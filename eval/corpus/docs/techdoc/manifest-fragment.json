@@ -1,0 +1,18 @@
+[
+  {
+    "path": "docs/techdoc/hard-passages-en.md",
+    "sha256": "0a960290bd4fd1cf3ad5c655ca3c4bba941a6d3ff47da67f4b5c85d4a7a8f04b",
+    "source_type": "techdoc",
+    "language": "en",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/techdoc/hard-passages-ru.md",
+    "sha256": "32daf6a375beeb2d0733b4aab1e9c10482509d8532e52c6f235a347c00f3982a",
+    "source_type": "techdoc",
+    "language": "ru",
+    "format": "text",
+    "provenance": "synthetic"
+  }
+]

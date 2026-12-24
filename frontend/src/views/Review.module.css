@@ -1,0 +1,113 @@
+.page {
+  min-width: 0;
+}
+
+/* Kind filter: a quiet segmented strip. */
+.tabs {
+  display: inline-flex;
+  gap: 1px;
+  padding: 2px;
+  margin-bottom: var(--space-3);
+  background: var(--surface-raised);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-control);
+  flex-wrap: wrap;
+}
+
+.tab,
+.activeTab {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  padding: var(--space-1) var(--space-3);
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+  font-size: var(--font-size-2);
+}
+
+.tab:hover {
+  color: var(--ink);
+}
+
+.activeTab {
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: 0 0 0 1px var(--rule-strong);
+}
+
+.count {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(16rem, 2fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.list {
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.detail {
+  min-width: 0;
+  border-left: 1px solid var(--rule);
+  padding-left: var(--space-5);
+  position: sticky;
+  top: var(--space-4);
+}
+
+@media (max-width: 899px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .detail {
+    border-left: 0;
+    padding-left: 0;
+    border-top: 1px solid var(--rule);
+    padding-top: var(--space-4);
+    position: static;
+  }
+}
+
+.batchbar {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: var(--space-2) var(--space-3);
+  background: var(--verdigris-tint);
+  border-radius: var(--radius-control);
+  margin-bottom: var(--space-3);
+}
+
+.batchSummary {
+  min-width: 0;
+}
+
+.batchList {
+  margin: var(--space-1) 0 0 0;
+  padding-left: var(--space-4);
+  font-size: var(--font-size-1);
+  max-height: 8rem;
+  overflow-y: auto;
+}
+
+.batchActions {
+  display: flex;
+  gap: var(--space-2);
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: var(--font-size-2);
+}

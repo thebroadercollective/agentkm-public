@@ -1,0 +1,44 @@
+PREREG — W1 SHARED SEMANTIC CLAIM MATCHER (km.claims.fact_match) — REVISION 2.1: REVISION 2 WITH fact_match.py RE-PINNED
+STATUS: REVISION 2.1 — DRAFT (session 136, lane TRACKB; drafted at the controller's instruction after Fable r2 on the lane,
+eval/reports/session-136/reviews/REVIEW-trackb-fable-r2.txt MAJOR-1). NOT TAGGED. The controller freezes it with an annotated,
+pushed tag m-prereg-w1-matcher-r2.1 BEFORE the C1 draw; from that tag on this file is never edited. Revision 2
+(PREREG-w1-matcher-r2.txt, tag m-prereg-w1-matcher-r2) is NOT edited and governs EVERY clause not named below.
+TEST CARD: NOT AN EVALUATION — an instrument-sha amendment of revision 2 (its own read, design, bars and order are unchanged); revision 2 predates R-129-13 and whether its C1 read needs a test card of its own is the controller's question, not this amendment's
+
+WHY THIS REVISION EXISTS (one change). Lane TRACKB (OI-686 Track B) fixed finding F-2 in src/km/claims/fact_match.py at the
+controller's instruction (Fable r1 MINOR-2 on that lane): `_si` folds U+00A0 / U+202F / U+2009 to a space before
+identity._parse_quantity_raw reads a quantity, the same codepoints numbers() already folds. Before it, a Russian value
+"17 800 ч" written with a no-break thousands separator SI-read as 17 with unit "800", so a SAME pair could read NO_MATCH;
+after it the C1-style irrelevance audit on gold reads 470 of 470 (eval/reports/session-136/lanes/trackb/run/08-card-c1.out
+"C1-IRRELEVANT pairs 470 verdict_equal 470 differs 0"; 468 of 470 before). Revision 2 §1 pins
+src/km/claims/fact_match.py at e6b2133ab6188cbedd952089db9cd484b7217368512c8f9fd422469dd80a1174, and its rule is that a
+draw-manifest module_sha mismatch VOIDS the pack (revision 2 §1, §4a: "A fact_match.py … edit after the tag voids an
+un-labelled pack and forces a new revision"). C1 is NOT yet drawn, so no labelled pack is voided — this revision names the
+new bytes BEFORE the draw.
+
+THE CHANGE (revision 2 §1, the fact_match.py line only):
+     src/km/claims/fact_match.py                    1dbaef2b267aa23329606738e3e14e755a9c0ef36e9647d878800196cd392d75
+   the other three lines of revision 2 §1 are UNCHANGED (fact_match_arms.py f9c62d9c…, policy.toml 1fbefaea…,
+   qualifiers.toml b34af725…) — executed: eval/reports/session-136/lanes/trackb/run/17-module-pins.out ("MODULE-PIN
+   src/km/claims/fact_match.py running 1dbaef2b… r2_section1 e6b2133a… equal False"; the other three "equal True").
+   The pin is ALSO a file: eval/packs/fact-match/module-pin-r2.1.json (the four files and their sha256).
+WHAT THE F-2 FOLD CAN MOVE IN C1 (stated before the draw): only a value pair whose SI reading changes when U+00A0 / U+202F /
+   U+2009 become spaces — a numeral with a no-break thousands (or other) space; the extent rule (revision 2 §1 D1), the
+   policies, bands, qualifiers and lexicon are untouched. Its incidence in C1 is unknown until the pack exists; the C1 lane
+   counts value_raw carrying non-ASCII whitespace per language on the drawn pack and reports it beside B2 (report-only; no
+   tool prints it today — the count is a runline step of the C1 read, registered here).
+THE DOOR (new mechanism, eval/tools/fact_match_c0/pins.py): revision 2's "a mismatch voids the pack" was a RULE no tool
+   enforced (Fable r2 on lane TRACKB MAJOR-1). Under 2.1 it is a refusal:
+     BEFORE the C1 draw:  `python eval/tools/fact_match_c0/pins.py --module-pin eval/packs/fact-match/module-pin-r2.1.json`
+                          (exit 2 refuses; draw.py --c1-pack has no pin flag of its own);
+     AFTER the draw:      `python eval/tools/fact_match_c0/pins.py --module-pin eval/packs/fact-match/module-pin-r2.1.json
+                          --manifest <C1 pack>/draw-manifest.json` (the pack's recorded module_sha must equal the pin);
+     AT the read:         `read_calibration.py … --module-pin eval/packs/fact-match/module-pin-r2.1.json` (refuses before the
+                          held-out ledger is written; revision 2 §4f's command otherwise unchanged).
+   Executed known-good / known-worse: eval/reports/session-136/lanes/trackb/run/18-doors.out ("DOOR pin_r2.1_vs_running
+   PASS", "DOOR pin_r2_section1_original_fact_match REFUSED"); tests/unit/eval_tools/test_fact_match_pins_door.py.
+ORDER: this draft -> the controller's Fable review -> the tag m-prereg-w1-matcher-r2.1 -> revision 2 §4a's order from "the C1
+   source export + silver pass" on, with the door commands above. If fact_match.py moves again before the C1 draw, this
+   revision is superseded by a 2.2 the same way.
+OUT OF SCOPE: finding F-1 (value_state never checks a unit absent on one side or unknown to the SI table) — its own proposed
+   OI row; revision 2.1 does not change the matcher's value rule beyond the F-2 fold.

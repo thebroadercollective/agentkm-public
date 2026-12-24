@@ -1,0 +1,16 @@
+From: Анна Орлова <a.orlova@selvag-cold.example>
+To: Комиссия по согласованиям <approvals-ru@selvag-cold.example>
+Subject: Сельвог: итоги согласования
+Date: Tue, 17 Feb 2026 14:20:00 +0100
+Message-ID: <20260217-selvag-soglasovanie-01@selvag-cold.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Коллеги,
+
+Ниже приведён протокол утреннего согласования по компании Сельвог Колд Лоджистикс и компании Кальтвинд Марин.
+
+С уважением,
+Анна Орлова
+Сельвог Колд Лоджистикс

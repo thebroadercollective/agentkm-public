@@ -1,0 +1,13 @@
+# Kryotek KT-500 Service Bulletin SB-114, Revision A
+
+Kryotek KT-500 reefer units fitted with the Isbryn IB-9 compressor and the Nordfrost NF-12 clip-on genset.
+
+## 1. Applicability
+
+See sections 2 and 4, and the corresponding sections of the previous issue of this bulletin.
+
+## 2. Pre-trip inspection
+
+See the current repair instruction for the seal-replacement procedure.
+
+## 4. Data logging

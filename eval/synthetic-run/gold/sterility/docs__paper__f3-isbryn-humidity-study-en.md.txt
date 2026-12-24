@@ -1,0 +1,11 @@
+# Humidity and Air-Circuit Behaviour in Reefer Rotations: The Isbryn Series
+
+Isbryn R-410 refrigerant — measurement series.
+
+## Abstract
+
+Phenomena — humidity envelope; kryolapse excursion.
+
+## Method
+
+## Results

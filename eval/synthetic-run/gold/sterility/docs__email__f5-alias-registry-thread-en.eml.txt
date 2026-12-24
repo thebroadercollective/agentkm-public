@@ -1,0 +1,18 @@
+From: Ivar Mundal <i.mundal@havbryn-alliance.example>
+To: Naming registry group <registry@havbryn-alliance.example>
+Subject: Naming registry — Latin/Cyrillic forms and plant particulars
+Date: Tue, 17 Mar 2026 08:40:00 +0100
+Message-ID: <20260317-havbryn-registry-01@havbryn-alliance.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Colleagues,
+
+Adding the naming registry group so that the Latin and the Cyrillic forms for MV Havbryn Star stay aligned before the next register update.
+
+Before we send the next revision, can the registry group confirm which written form of Kryomix K-22 the class register carries for the plant particulars below?
+
+Best regards,
+Ivar Mundal
+Havbryn Cold Chain Alliance

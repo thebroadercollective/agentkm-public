@@ -1,0 +1,35 @@
+{
+ "schema": "xp-arms/1",
+ "written_by": "python -m xprompt.arms write (TASKPLAN-XB2 3.1: arm T by production's own functions under the deployed km.toml; arm X read from prompts/extractor/xp1-pins.json; nothing typed by hand)",
+ "xp1_pins_sha256": "e5b05015e97c38eb14840a06fb174d27a34c927038aa69f82aa9fc9ceb4bd841",
+ "arms": {
+  "T": {
+   "prompt_variant": null,
+   "claims_rendered_sha256": "75a8319037f5249ec4511350891eef2154bd069cb381778e60863ec32c0966e3",
+   "relation_step_rendered_sha256": "5bad8d76f48f20111672b4b98eec6c84af239ddcb477f6e0439864f72dd97ed8",
+   "guided_schema_sha256": {
+    "unit": "c8f2ad68bef8ffcd45c730a1304e26b1dd3904bb7061d191d34a51a0e33ac0c1",
+    "relation_step": "84e2341ac0d8b87173a49611a71161018540b68f83cc81bed65f7a4b3e7166da"
+   },
+   "schema_names": [
+    "d334_unit_extract",
+    "km_pilot_relstep"
+   ],
+   "claim_stamp": "qwen3.6-35b-a3b-fp8/extractor-v2"
+  },
+  "X": {
+   "prompt_variant": "xp1",
+   "claims_rendered_sha256": "7d59f10211caf939919f41895dabdff6d1f942fb4b2d50911e850f7e1ea82aeb",
+   "relation_step_rendered_sha256": "d73fff6a2682235f38587a9f93d162b3e6683308f3d2e2b406ec42c66ce80f1e",
+   "guided_schema_sha256": {
+    "unit": "c4f08fef286b8997fdf3e99606a07c7862b8fbbade478e494fbb03c3c50b063a",
+    "relation_step": "2f87001d06f9a84e1d956399a4505ca6e2121f0c1b549bbe462e840086b56b56"
+   },
+   "schema_names": [
+    "km_xp1_unit_extract",
+    "km_xp1_relstep"
+   ],
+   "claim_stamp": "qwen3.6-35b-a3b-fp8/extractor-v2"
+  }
+ }
+}

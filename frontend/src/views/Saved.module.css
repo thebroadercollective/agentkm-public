@@ -1,0 +1,84 @@
+.page {
+  max-width: 56rem;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+}
+
+.item {
+  display: block;
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration: none;
+  overflow-wrap: break-word;
+}
+
+.item:hover {
+  color: var(--verdigris);
+}
+
+.meta {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.renameForm {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.input {
+  flex: 1;
+  min-width: 12rem;
+  min-height: 32px;
+  padding: 0 var(--space-2);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+.input:focus-visible {
+  outline: 2px solid var(--verdigris);
+  outline-offset: 1px;
+}
+
+.rowError {
+  flex-basis: 100%;
+}
+
+.confirmText {
+  margin: 0 0 var(--space-3);
+  line-height: var(--line-height-3);
+}

@@ -1,0 +1,89 @@
+{
+  "pack": "P4b",
+  "prereg": "eval/packs/ocr-bakeoff/PREREG-oi11.md §3b (P4b), §5.8; D-O-5 (D-IMPL-295)",
+  "trust_label": "synthetic",
+  "report_only": true,
+  "source_pdf": {
+    "path": "eval/synthetic-t4/corpus/c2-duty-matrix-en.pdf",
+    "sha256": "e3a53bf6cd9e949bc49be38f562fb4fe00a171cb0ecb285e6774852896d091b9"
+  },
+  "seed_rule": {
+    "rule": "the smallest integer >= render_scan_sim.DEFAULT_SEED for which assign_tier(<the key the renderer uses>, seed) == the pre-registered tier",
+    "prereg": "docs/plans/wave-8/w8-4-session-97-step2b-plan.md §2.5",
+    "default_seed": 20260715,
+    "preregistered_tier": "light",
+    "seed_key": "c2-duty-matrix-en",
+    "seed_key_is": "the source file's STEM — what render_scan_sim.main derives (:1312) and looks the tier and dpi up by (:1353, :1354), and what process_document re-derives (:1035)",
+    "seed": 20260737,
+    "preregistered_seed": 20260737,
+    "preregistered_in": "docs/plans/wave-8/w8-4-session-97-step2b-plan.md Rev 2.1 §2.5",
+    "seed_offset_from_default": 22,
+    "tier": "light",
+    "dpi": 245,
+    "dpi_range": [
+      200,
+      300
+    ],
+    "page_cap": 20,
+    "output_kind": "pdf",
+    "plan_literal_key_reading": {
+      "key": "c2-duty-matrix-en.pdf",
+      "seed": 20260727,
+      "tier_the_render_would_apply_at_that_seed": "medium",
+      "deviation": "the task plan §2.5 writes the rule with the file EXTENSION; the renderer keys on the stem. Following the literal string would render at tier 'medium' while the manifest claimed 'light'. The rule's INTENT (the pre-registered tier is what the artefact carries) governs, and this deviation is disclosed here and in the lane report rather than silently resolved."
+    }
+  },
+  "render": {
+    "tool": "eval/tools/render_scan_sim.py",
+    "tool_commit": "c01dfa0fcd0cd875e84c262c25d2ad2243bcf105",
+    "tool_sha256": "605e2cfa5c5486d86f8a522b6fa1c9b602d7d051ec3cd54396771d67db318ee4",
+    "interpreter": "Python 3.12.3",
+    "netns": "unavailable",
+    "seed": 20260737,
+    "tier": "light",
+    "tier_applied": "light",
+    "dpi": 245,
+    "native_page_count": 1,
+    "pages_emitted": 1,
+    "capped": false,
+    "degrade_fallback_pages": [],
+    "degrade_retries_total": 0,
+    "output_filename": "c2-duty-matrix-en.pdf",
+    "output_sha256": "068bcf50a926959f7604d2b4aada3b6414502efd1bfb64437768b74e8ba882e4"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "path": "eval/packs/ocr-bakeoff/p4b/pages/c2-duty-matrix-en/1.png",
+      "sha256": "6ef4e2efb8fae510c6e35526e881c9be88ca89c50c8ab1e0da87e6bc713af7d9",
+      "bytes": 2201068
+    }
+  ],
+  "page_count": 1,
+  "reference_cells": {
+    "path": "eval/packs/ocr-bakeoff/p4b/reference-cells.json",
+    "sha256": "965c1202b8465c978c84073b8d7691b94ca5b15332a326563e85912eb7caf8c0",
+    "note": "the D-O-5 reference this half is scored against. It is hashed HERE so the manifest is the self-contained freeze PREREG §3b names ('P4b is built and frozen by sha'); `scripts/oi11/pin_verify.py` pins it in its own right AND follows this sha."
+  },
+  "reproducibility": {
+    "page_pngs": "BYTE-REPRODUCIBLE from (seed, source pdf) — MEASURED, not assumed: two clean renders at this seed produced the identical page sha256 (lane-C report, §P4b).",
+    "degraded_pdf": "NOT byte-reproducible. `assemble_pdf` goes through Pillow's `save_all`, which stamps a creation date into the assembled PDF, so its sha256 differs between two otherwise identical renders. The PAGE PNGs are the OCR substrate and they DO reproduce; `degraded_pdf.sha256` pins THIS build's artefact, and a re-render is a different file, not a drifted one."
+  },
+  "degraded_pdf": {
+    "path": "eval/packs/ocr-bakeoff/p4b/render/c2-duty-matrix-en.pdf",
+    "sha256": "068bcf50a926959f7604d2b4aada3b6414502efd1bfb64437768b74e8ba882e4",
+    "bytes": 374947
+  },
+  "render_manifest": {
+    "path": "eval/packs/ocr-bakeoff/p4b/render/scan-manifest.json",
+    "sha256": "a78098d6742797fbc1d524adca3e51bfdb65f64678271ca7c7e253b7fea4a9a6"
+  },
+  "transcripts": {
+    "path": "eval/packs/ocr-bakeoff/p4b/transcripts",
+    "note": "the renderer's pdftotext transcripts of the SOURCE pages. They are a by-product, NOT P4b's reference: the reference is reference-cells.json (declared structure).",
+    "files": [
+      "1.txt",
+      "manifest.jsonl"
+    ]
+  }
+}

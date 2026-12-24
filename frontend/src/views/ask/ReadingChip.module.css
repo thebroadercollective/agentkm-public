@@ -1,0 +1,69 @@
+/* Reading chip (session 141): one quiet line under a follow-up's question. Tokens only (OI-787). */
+.chip {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  max-width: var(--measure-prose);
+  margin: calc(-1 * var(--space-2)) 0 var(--space-4);
+}
+
+.line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-2);
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-size-2);
+  line-height: var(--line-height-2);
+}
+
+.kind {
+  padding: 1px var(--space-2);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: var(--font-size-1);
+  font-weight: 600;
+}
+
+.main {
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.focus {
+  font-variant-numeric: tabular-nums;
+}
+
+.fix {
+  appearance: none;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--verdigris);
+  font: inherit;
+  font-size: var(--font-size-1);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.fix:hover {
+  color: var(--verdigris-strong);
+}
+
+.fix:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+  border-radius: var(--radius-1);
+}
+
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-1);
+  margin: 0;
+  color: var(--warn);
+  font-size: var(--font-size-1);
+}

@@ -1,0 +1,78 @@
+# W1 fact_match — PRE-REGISTERED BARS, REVISION 3 (FM-G) — DRAFT for the controller's Fable review, NOT TAGGED.
+# A NEW FILE beside bars.toml: bars.toml stays byte-identical (sha256 83b41cd6…, R-116-11; PREREG revision 2 pins it for
+# the S read on C1). This file is bars.toml with ONE change, owner S117-Q124 (OD-R1-2 (i)): B3 is REPORT-ONLY for G
+# ([b3_non_match_share_on_same] G moved from gated_populations to report_only_populations) — without an attribute band
+# B3's floor for G is set by the allocation, not by the matcher (eval/reports/session-117/lanes/r1/PLAN.txt R1.2 (b)).
+# Narrative, order, test card: PREREG-w1-matcher-r3.txt. Frozen only by the controller's annotated, pushed tag
+# m-prereg-w1-matcher-r3; after it this file is never edited. Every other key is bars.toml's, byte for byte.
+status = "REVISION-3-FMG-DRAFT"
+prereg = "PREREG-w1-matcher-r3.txt"
+
+[inputs]
+# bars gate the STRATIFIED held-out sample (actual labelled pairs, unweighted); the population-weighted reading is
+# printed beside it, report-only.
+gated_reading = "stratified_heldout"
+# binary collapse for agreement, kappa and every bar: SAME vs {DIFFERENT, PARTIAL} (fact_match); for
+# attribute_identity every component below must be Y for a positive, any N is a negative (E-2)
+positive_label_fact_match = ["SAME"]
+negative_labels_fact_match = ["DIFFERENT", "PARTIAL"]
+excluded_labels = ["CANNOT_TELL", "?"]
+ai_positive_components = ["attribute_same_property", "entity_same_referent"]
+max_excluded_share = 0.15          # above it the cell is UNLABELLABLE
+wilson_z = 1.959964
+wilson_n = "distinct_split_units_when_smaller"
+
+[scoring]
+# E-1: the AI-X same-passage half is scored under policy X, the cross-passage half under policy A (a two-passage pair
+# has no shared source anchor); draw.py records the same map in draw-manifest.json and in each pair's population
+policy_by_half = { same_chunk = "X", cross_chunk = "A" }
+
+[b0_ceiling]                        # report-only; conditions the rest
+kappa_min_labellable = 0.60         # binary-collapse Cohen's kappa, labeller A vs B; 4-class kappa reported
+
+[b1_match_precision]                # Wilson 95 % LB of P(POS | MATCH) on held-out
+formula = "max(0.85, min(0.90, a - 0.05))"   # a = binary-collapse raw agreement A vs B; 0.85 is a CONVENTION
+gated_populations = ["G", "S", "X"]
+# R-109-35: the Wilson bound is read on the population's language cells POOLED (a = the pooled agreement), AND every
+# language cell's own point precision k/n must reach the same bar value
+pooling = "population"
+per_language_point_check = true
+
+[b2_nomatch_predictive_value]       # Wilson 95 % LB of P(NEG | NO_MATCH) on held-out
+formula = "max(0.85, min(0.90, a - 0.05))"
+gated_populations = ["S", "X"]
+report_only_populations = ["G"]
+pooling = "population"              # R-109-35 names the per-language point check for MATCH precision only
+per_language_point_check = false
+
+[b3_non_match_share_on_same]        # (UNDECIDED + NO_MATCH) among held-out labelled-positive pairs, per language cell
+max_share = 0.15
+gated_populations = ["X"]
+report_only_populations = ["S", "A", "G"]   # revision 3: G report-only (S117-Q124 (i))
+
+[b4_arm_separation]                 # per-pair arms, per LANGUAGE cell (R-108-9: known-worse arms separate in every language)
+arms = ["value", "entity", "attribute", "num_x10", "quote_shift"]
+max_ratio_to_base = 0.5             # corrupted MATCH rate <= 0.5 x uncorrupted MATCH rate
+max_absolute = 0.10                 # AND corrupted MATCH rate <= 0.10
+# E-3: the gated arms per population; an arm not listed is printed report-only (A has no value component and no
+# shared anchor, so its value / num_x10 / quote_shift arms cannot separate by design)
+arms_by_population = { G = ["value", "entity", "attribute", "num_x10", "quote_shift"], S = ["value", "entity", "num_x10", "quote_shift"], X = ["value", "entity", "attribute", "num_x10", "quote_shift"], A = ["entity", "attribute"] }
+# the S attribute arm: tiers 1-2 are blind by construction; under R-108-24 (1b) it is gated through B5
+s_attribute_arm_gate = "b5_judge_1b"
+
+[b5_judge]                          # gates ONLY tier 3's use by W3 in S (R-108-9 (b); R-108-24 option 1b)
+kappa_min = 0.60                    # judge vs labels-final on held-out UNDECIDED pairs
+max_false_accept_on_corrupted = 0.05
+false_accept_scope = "per_arm"      # E-7: pooled AND every arm with at least the minimum judged n
+false_accept_min_judged_per_arm = 20   # r1 MINOR-4 / r2 NIT-2: below it one slip would flip the arm (arm report-only)
+fallback = "option 2: silver readings as ranges (match_lower, match_upper); attribute limitation printed"
+
+[fit]                               # dev half only; per population and component (attribute, entity)
+label = "component"                 # E-6: a component's band is fitted on that component's own Y/N label
+hi_precision_lb = 0.95              # smallest t: Wilson LB of P(POS | cos >= t, other components agree) >= 0.95
+lo_npv_lb = 0.95                    # largest t: Wilson LB of P(NEG | cos < t) >= 0.95
+no_band_if = "hi < lo or no t qualifies"   # a legitimate, reported outcome (S|entity and X|entity pre-determined, p08)
+
+[pinnable]
+population = "every language cell labellable (B0) AND pooled B1 AND pooled B2 (where gated) AND every language cell's B1 point precision >= the bar AND B3 per language cell (where gated) AND every gated B4 arm in every language cell"
+cell = "report-only: the same bars read on the cell alone"

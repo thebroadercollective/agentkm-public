@@ -1,0 +1,49 @@
+# W8-4 step-4 subset: the MAIN performance population (plan §2.1)
+#
+# Columns: sha256	source_type	language        (language absent in the manifest -> `null`)
+#
+# seeded stratified draw over the manifest rows with an EXTRACT job in the frozen E-final census, seed 'w8-4-step4-subset-v1', proportional per-source_type quota, the
+# census-max contradict document (cd11a6229b93) EXCLUDED BY RULE.
+#
+# n = 24
+# source_type {'chat': 1, 'code': 1, 'html': 13, 'other': 1, 'paper': 1, 'spreadsheet': 1, 'standard': 3, 'techdoc': 3}
+# language    {'en': 7, 'null': 7, 'ru': 10}
+#
+# RE-RUNNABLE (tests/unit/eval_tools/test_w8_4_step4_subsets.py asserts this file reproduces
+# byte for byte):   python eval/packs/w8-4-step4/build_subsets.py --write
+#
+# `source_type` is the promoted RUN manifest's (eval/real/corpus/manifest.json) — the AUTHORITY
+# under OI-66 / D-IMPL-89. `submit.sh` passes NO --source-type and asserts
+# source_type_origin = manifest on every submitted row, so a row here that disagreed with the
+# manifest is caught at submit rather than masking a manifest regression.
+#
+# The FILE PATH is deliberately absent: submit.sh resolves it from the manifest by sha256 and
+# re-hashes it on disk, so content drift under a pinned sha is caught before the arm runs.
+#
+# ⚠ The plan's §2.1 PIN for this subset, 1e6e6d15700fa3da88ed4a1e7448f6857b817365f83e34e1aed67225dd973ce8, is taken over the drawn MANIFEST ROWS
+# (sha, source_type, language, PATH; an absent language rendered `None`) — NOT over this file.
+# build_subsets.py computes and asserts both.
+00d50ae7dfbd745b24cf941f32049c08739fca325ed2a0c746ba53dede03b1da	html	ru
+02b10573105a08ea14fd18f951bb10b36312d5a6a3bb00eea84e62e90736c03e	html	ru
+0ae376d7372c99738dc71ba6d7dba11e9d495af448d144ad0369936a812fe71b	techdoc	en
+17d2ddcc9287ce0866c81aedf5ddb0b4c837ccead7c626e8c172b4afc924dba1	html	ru
+20648ddc37d5dae2e4b1fde5d41d9abfa65796dfa0cdeb64a56992c52e1c3747	html	en
+20ab8a3b491265ec72f0a04461e8028dc96585c44796d6dc21af72f8055e27ba	standard	null
+2a4bd5e36d50bdf4d7b8ce5dd432072a25fc2351ae693cd3f214a7cc6126af50	chat	ru
+48510c3c07fbb685b87c213920eefcc0f34801f82be214d3ed5ee640ebdc2ab1	html	ru
+4cfcd2e4a81204ac7d44531499bbe9633f010e67f88e7cf254f4a00d37f28128	html	ru
+6eef2edfc56783cc61f7bbdc161c759691071aa1ab1953512f1ffa09e001bb93	techdoc	null
+7c685ac81546154b8e39a1442e9b26e6783a49b83033cb4c073f5cc4b20e4d7e	html	en
+833e218c8416266ee599bfa216046d63ec72d312b0364ca3b315472921e2dc78	other	en
+8c13133ef7f057ca76ca8fba0cc6304fc4f8f09aad79cbaab6d778ddf16aa2fb	html	null
+ab1a93d04d9d75800f32f8c16f2175949da09fc7932905ece99c70039518a9ae	html	null
+ab699e53a0ea18aed23479617ca5798f214c286799d661788b5641f4a7d114b7	spreadsheet	ru
+ba87ab8e43e20bf215f10692bdbc262f214911e38ce65b0cc75093db71353334	paper	ru
+c1b9ab468b5a1b491736dc3b71dc6b2c3f2042afe19adb8e7fd4491bbeaea5e5	html	null
+c615a15d41fee8a22537eeff9a2d14f1ff2bfbfce89a51c2643beafd4d996609	code	ru
+ce0d889734cf642b3b4d90ed947186fc4e3b67fbca1cf540c6af7ff3f666c0af	html	en
+d71631ab32e8fb35fb495a8fa1ed833d28525c4b16805ebf3df9a296e7defa06	techdoc	ru
+ddd5cd71de21c252ba41371e72e301c2404379da62ddab7b6f3cb8359a65b359	html	en
+e00ff443857166e5b26deecfdc77a0a1c5ff17fc87a6a8c50b020ce7f4d516d9	standard	en
+e2649ceffa3db09ad19e0e445423ca70caa44dbb3b1302ad7014c3becfafb6eb	standard	null
+e9fd5e90b51291cc1e0763c761ecc1ba971e0ef0ca2e87f961a94f66841d8f40	html	null

@@ -1,0 +1,15 @@
+[08:05] t.brekke: Terminal watch, tundra transit corridor rotation — anything on the Brimfjord cold store?
+[08:10] a.orlova: We observed the power draw of the Brimfjord cold store at approximately 2400 kW.
+[08:18] a.orlova: Figures here are quoted for the tundra transit corridor. Tore Brekke signed off the inland leg with a maximum transit leg duration of 18 h.
+[08:25] i.mundal: The maximum transit leg duration of the tundra transit corridor is approximately 34 h.
+[08:31] t.brekke: The manufacturer specifies the maximum transit leg duration of the tundra transit corridor at roughly 34 h.
+[08:35] t.brekke: copy
+[08:39] i.mundal: As designed, the tundra transit corridor provides a maximum transit leg duration of 34 h.
+[08:42] t.brekke: Next round starts after the shift brief.
+[08:49] t.brekke: logged
+[08:55] a.orlova: standing by
+[08:59] i.mundal: Field measurements put the power draw of the Brimfjord cold store at 2400 kW.
+[09:05] t.brekke: Design documentation lists the maximum transit leg duration of the tundra transit corridor as 34 h.
+[09:12] i.mundal: During the shift, the power draw of the Brimfjord cold store was recorded at 2400 kW.
+[09:19] a.orlova: A cold-chain break is what the figures below are guarding against. Ivar Mundal plans the cold-store round around a minimum holdover time of 14 h.
+[09:28] i.mundal: Quick update: the power draw of the Brimfjord cold store is approximately 2400 kW.

@@ -1,0 +1,61 @@
+C0 TIER-3 JUDGE — dispatch text (W1 / OI-487, lane M, session 109; owner ruling R-108-24 option 1b)
+=====================================================================================================================
+JUDGE RUBRIC VERSION: c0-judge-v1. The controller records `sha256sum eval/tools/fact_match_c0/dispatch_judge.txt`
+and the sha256 of eval/tools/fact_match_c0/dispatch_label.txt (whose definitions this rubric reuses) in the dispatch
+record before the send; from the send on this file is frozen.
+
+WHAT THIS IS FOR (the controller's context — the judge is not told which item is which): the judge's verdicts are
+the tier-3 reading of the Fable-silver population S. They are READ, never trusted: bar B5 (eval/packs/fact-match/
+bars.toml) compares them with the blind labels on held-out undecided pairs (kappa) and counts how often the judge
+ACCEPTS a deliberately corrupted pair (false accept). If B5 fails, silver readings fall back to ranges (option 2).
+Tier 3 never governs the T1 instrument (R-108-9). The judge is the same model family as the labellers and the
+silver authors — disclosed; the corrupted pairs are the independent evidence.
+
+RUNS ONLY AFTER: labels-final exist (merge_labels.py final, rc 0) and the bands are fitted on the DEV half
+(fit_bands.py, rc 0); then
+  python eval/tools/fact_match_c0/judge_input.py build --pack eval/silver/fact-match-c0 --bands BANDS \
+      --cosines eval/silver/fact-match-c0-calib/cosines.jsonl --arms eval/silver/fact-match-c0-calib/arms.jsonl \
+      --bars eval/packs/fact-match/bars.toml --out RUN --key-out KEYDIR
+(pinned inputs: pack SHA256SUMS.txt sha256 2ed6a55836fa867865b80f6a7b66cdf8fb7bbe0c291e35124d1219ade6a0179c; arms.jsonl
+47453f1e667f40e6f21ff85f724baf29c3e3b0f2443bab47845f2122530d9c0f; cosines.jsonl
+b623ac3d48bae5709ab5d8d63e5a21a097af246f08d254437043c11a68811a93 — the PREREG §2 values)
+with rc 0, RUN = eval/reports/<session>/lanes/m/c0-run/local-only/judge (gitignored; the shards carry passage quotes
+and are re-derivable byte for byte) and KEYDIR = eval/reports/<session>/lanes/m/c0-run/local-only/judge-key — a
+SEPARATE directory the judge is never pointed at (the script refuses a KEYDIR inside RUN). It writes
+RUN/judge-input/shard-NN.jsonl, KEYDIR/judge-key.json and RUN/judge-build-manifest.json (the sha256 of every shard, the key and every input; no corpus text). The controller
+copies the manifest beside the dispatch record and sends only if every shard's sha256 matches it. The judge input
+reads NO label: it holds (i) every S pair whose tiers-1-2 verdict is UNDECIDED or MATCH and (ii) for every held-out S
+pair, each arm-corrupted twin that tiers 1-2 would NOT reject — all shuffled together under neutral item ids.
+
+YOU ARE the judge. Your input: RUN/judge-input/shard-NN.jsonl. The passage text: eval/silver/fact-match-c0/chunks.jsonl
+(the line whose chunk_id matches). Do NOT open anything outside RUN except chunks.jsonl (the item key lives elsewhere and you must not look for it), nor RUN's manifest, pairs.jsonl, draw-manifest.json,
+labels-*/, adjudication/, anything else under eval/reports/, eval/packs/fact-match/, or eval/tools/fact_match_c0/
+other than this file and dispatch_label.txt. Do not run any model, tool or matcher. Read, decide, write.
+
+EACH INPUT LINE: item_id; task ("fact_match"); language; chunk_id; row_A and row_B — each {entity, attribute,
+value_raw, quote}, two statements about the passage from two different processes, in random order. Some items are
+deliberately constructed so that the two rows do NOT state the same fact; judge every item on its own.
+
+FOR EACH ITEM answer two questions, using the definitions of dispatch_label.txt TASK "fact_match":
+  verdict:
+    SAME       row A and row B assert the same proposition in this passage (same thing, same property, same value;
+               units or wording may differ).
+    DIFFERENT  anything else — a different value, a different property, a different thing, OR only a part / a wider
+               version of the fact (what the labelling rubric calls PARTIAL is DIFFERENT here).
+    UNCLEAR    the passage does not let you decide. Use sparingly.
+  attribute_same_property: Y | N | ?   do the two attribute labels name the same property of the thing? Answer it
+               for EVERY item, whatever your verdict.
+
+OUTPUT: RUN/judge-output/shard-NN.jsonl (the same shard names), ONE JSON line per input line, nothing else:
+  {"item_id": "...", "verdict": "SAME|DIFFERENT|UNCLEAR", "attribute_same_property": "Y|N|?", "rationale": "<= 25 words"}
+Then the controller runs
+  python eval/tools/fact_match_c0/judge_input.py merge --key KEYDIR/judge-key.json --judge-output RUN/judge-output \
+      --out eval/silver/fact-match-c0-judge
+which refuses any orphan, missing or duplicate item_id and any value outside the enums (the whole output then comes
+back to you, it is never patched), and writes judge-verdicts.jsonl + judge-base.jsonl with their sha256 (the FileJudge
+form, km.claims.fact_match.FileJudge, pinned by that sha).
+
+WHAT MATTERS: judge MEANING in the passage, never string similarity. Two rows can share every word and state different
+facts, or share almost no words and state the same fact (translation, paraphrase, a different anchoring noun). An
+attribute label and its translation name the same property; "maximum" and "minimum", "inlet" and "outlet", or two
+different years do not. Report at the end: shards done, lines written, and any item you could not judge (item_id).

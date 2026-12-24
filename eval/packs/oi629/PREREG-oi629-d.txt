@@ -1,0 +1,61 @@
+PREREG — OI-629: the zh OCR-differential (d), redesigned (session 129 lane OI629; owner ruling R-129-8)
+Status: DRAFT until the CONTROLLER tags it (annotated tag, pushed) BEFORE the pilot submit. After the tag nothing below changes;
+a change is a new PREREG and a new tag. Report-only instrument (D-IMPL-278): no gate row, no lever, no km write.
+
+WHAT IS MEASURED
+  Whether the zh OCR-differential instrument (the pinned scorer eval/tools/score_ocr_differential.py's channel (i), the zh
+  route, the renderer's own transcripts as gold) reads the SHIPPED SEVERE tier worse than the SHIPPED LIGHT tier on the SAME
+  pages: arm B = light, arm W = severe (its documented fallback pages included), same seed 20260902, same DPI, page cap 8, both
+  arms OCR'd in ONE drive per stage. Per page delta = CER(W) - CER(B).
+
+THE RULE (R1) — PLAN.txt r3 section 2, implemented by eval/tools/oi629/r1.py (r1 / read)
+  m_d = the median page delta of document d; T = the MEDIAN of the m_d; p = the exact one-sided document sign-flip p of T.
+  SEPARATES iff p <= 0.05 AND T >= 0.10. DOES-NOT-SEPARATE iff p > 0.05 AND T < 0.10 — read as "no paired effect of at least
+  0.10 CER", never "no effect". INCONCLUSIVE otherwise. Floors (TEST reading only): >= 10 documents, >= 60 kept pairs, else
+  REFUSED. Thin cut: reference pages under 50 whitespace-collapsed characters are out (build_pairs_zh's rule, per pair).
+  Disclosed beside, never instead: the verdict without arm W's fallback pages; the verdict without marker-bearing pages;
+  per-arm document status (a quarantined arm document is scored on its pagetext, never dropped).
+
+THE GATE RULE — stated ONCE, in PLAN.txt r3 section 2 ("THE GATE RULE"); implemented by eval/tools/oi629/r1.py (gate) and
+  run by eval/tools/oi629/go.py on the PILOT reading at the realised TEST page counts (registry, arm B pairs, after the thin cut).
+  Simulation size 300, seed 20261012, render-null of record = the p02 severe OLD-NEW page pairs (10 documents, 120 pairs).
+  GO (exit 0) -> the 12-document test runs WITHOUT a second owner ask (R-129-8). NO-GO (exit 20) -> stop; the pilot reading goes
+  to the owner. The pilot documents never enter the test.
+
+THE POPULATIONS (eval/tools/oi629/common.py; PLAN section 1, from p11's EXECUTED kept-page counts)
+  PILOT (5): dubbo-what-core-features-zh, echarts-concepts-chart-size-zh, echarts-concepts-legend-zh, echarts-get-started-zh,
+    echarts-how-to-data-dynamic-data-zh — registry: 38 kept pairs.
+  TEST (12): the 7 zh pack sources + debian-install-guide-zh, dubbo-mannual-java-sdk-zh, echarts-basics-import-zh,
+    echarts-concepts-axis-zh, echarts-concepts-style-zh — registry: 80 kept pairs, per source [8, 8, 8, 6, 8, 1, 1, 8, 8, 8, 8, 8].
+
+DECISIVENESS ON RECORD (PLAN section 2, p18; the residual is disclosed, R-129-8 accepted it): under the null the procedure never
+  reads SEP; R-127-4's floors are met under the zh-tier model only; under the control models it mostly stops at NO-GO; wrong
+  decisive up to 0.065 (a DELTA_MIN straddle).
+
+PINNED BYTES (sha256; the tag must point at a commit carrying exactly these)
+  eval/tools/oi629/common.py                                97f952f676fbbaf42f80cd17138e5795b20eb48681d1f671260434eb9536650b
+  eval/tools/oi629/r1.py                                    00dada6f88ee989c1a3f066e2f805ba16f3d28b7a78094746cfcba823816cd6b
+  eval/tools/oi629/read.py                                  fb9c5fc3c73c9801d06e715bab4b151772cc77c1d4edf4215f20ac9602220b87
+  eval/tools/oi629/go.py                                    aca9ff8092b2d73f3cd21b3714ad6b75581e990cb73497edb0021ebc0964b408
+  eval/tools/oi629/meter.py                                 e1fb1b0539822e5bbdc2dce2314a3ff4e72897daf22c58840862962df00453a1
+  eval/tools/score_ocr_differential.py (pinned scorer)      0c2e45d667f2b1034a8f3660bc7cfda926cbea1336e52b7b80fdead52982394d
+  eval/reports/session-129/oi629/probes/p02_paired_rows.json c5cf5e48c480f782c0fc1d604d0536881e6f9671fd0bb840a9969cc318b9cdd4
+  eval/reports/session-129/oi629/stage/fragment-s129z-pilot.json 18a8d7cb9a3f2b7436adb0067cf06d5d52e9ea99f8a7751ec93765158b548b41
+  eval/reports/session-129/oi629/stage/fragment-s129z-test.json  36a34fe3e3ba5fa420f6fc1723fc4ed6a49671aa7020e0491d7ab93a4f6e2660
+  registry eval/real/gold/ocr-differential-zh-oi629 manifest.content_hash
+                                                            83c4715b8765102dbdf861b0a1a38083b7d5b5ed3b6c9ec609a4de551f033b9b
+  (registry pairs.json 86464b17718f4f30a3a901d6b3fb688aed89a7388f9c01acae1dc99c53f95799, dispositions.json
+   324be8f51679d85ba8656d6feb6e81f746a9c77611297d5b8cb41985ffa879fd)
+  The arm renders live OUTSIDE the repo (corpus-prep zh-oi629-{light,severe}-*); their bytes are pinned by the fragments'
+  sha256 values above (render bytes are not reproducible — never re-render).
+
+THE METER (Row 4): every gateway-ledger attempt row of the S129Z doc ids since T0; pause at 600 (pilot) and 2,200 (total) by
+  `km jobs hold --apply` on every added document with an open job. Corpus-wide steps without a doc_id are not counted. After a
+  fired pause the OWNER may raise the line for the current phase (`meter line <N> --reason`, recorded in the run's state file with
+  its reason and UTC; raise only) — an audited fact of the run, never a change to the pinned 600 / 2,200.
+SERVE IDENTITY (read.py): refused only when IDENTITY-BEARING ledger rows (carrying x-litellm-model-id) show two different
+  (model id, api_base) pairs for one engine. Rows WITHOUT a model id are counted per engine (serve_identity.identity_less) and
+  disclosed, never a refusal. On the real ledger these are NOT failed attempts: all 122 seen are OK km-embed-visual-ingestion
+  calls (that route carries no model id), so identity_less counts every such row and that alias is identity-blind by
+  construction; the CER does not depend on it (the OCR engines carry ids). This line supersedes read.py's docstring wording
+  ("a failed attempt without a model id"), left unedited so read.py's pinned sha does not move.

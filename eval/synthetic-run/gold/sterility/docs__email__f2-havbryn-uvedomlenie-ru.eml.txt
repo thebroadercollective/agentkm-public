@@ -1,0 +1,16 @@
+From: Секретариат альянса <sekretariat@havbryn-alliance.example>
+To: Участники альянса <uchastniki@havbryn-alliance.example>
+Subject: Хавбрюн: уведомление о классификации и сертификации
+Date: Mon, 14 Dec 2026 10:00:00 +0100
+Message-ID: <20261214-havbryn-uvedomlenie-01@havbryn-alliance.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Уважаемые коллеги,
+
+Уведомление Альянса холодовой цепи Хавбрюн по итогам квартального рассмотрения дел компании Фростлинье АС.
+
+С уважением,
+Секретариат
+Альянс холодовой цепи Хавбрюн

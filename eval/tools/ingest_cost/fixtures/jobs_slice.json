@@ -1,0 +1,25 @@
+{
+  "_note": "A SYNTHETIC km.jobs slice carrying every trap lane P's round-1 review found. No corpus content (NFR-1): ids, stages, timestamps and counters only. Times are ISO-8601 UTC; durations are the difference the census computes in SQL.",
+  "traps": [
+    "attempts = 1 (a never-retried done job — `attempts = 0` selects NOTHING, it increments AT CLAIM)",
+    "attempts > 1 (a genuinely retried job)",
+    "a decision-16-shaped row: attempts reset to 1 by the re-queue, started_at BEFORE run_after, so the queue proxy is NEGATIVE",
+    "status = 'failed' WITH a finished_at (migration 0015 gives terminal failures one too)",
+    "a NULL doc_id regen_pages row (the 0001 COALESCE dedupe / 0017 entity-or-topic keying)",
+    "the marker document, inside the bracket by construction",
+    "a row OUTSIDE the bracket (job_id > j_end)"
+  ],
+  "j_end": 1000,
+  "excluded_job_ids": [7],
+  "marker_doc_id": "b2ccdd3b-460a-42d8-91f2-d0e8a2be5669",
+  "rows": [
+    {"job_id": 1, "stage": "parse", "doc_id": "b2ccdd3b-460a-42d8-91f2-d0e8a2be5669", "status": "done", "attempts": 1, "run_after": "2026-09-09T03:39:00Z", "started_at": "2026-09-09T03:39:02Z", "finished_at": "2026-09-09T03:39:05Z", "trap": "marker document"},
+    {"job_id": 2, "stage": "parse", "doc_id": "11111111-1111-1111-1111-111111111111", "status": "done", "attempts": 1, "run_after": "2026-09-09T04:06:00Z", "started_at": "2026-09-09T04:06:10Z", "finished_at": "2026-09-09T04:06:14Z", "trap": "first-run"},
+    {"job_id": 3, "stage": "extract", "doc_id": "11111111-1111-1111-1111-111111111111", "status": "done", "attempts": 3, "run_after": "2026-09-09T05:00:00Z", "started_at": "2026-09-09T04:30:00Z", "finished_at": "2026-09-09T06:00:00Z", "trap": "retried: attempts > 1, started_at is the FIRST claim"},
+    {"job_id": 4, "stage": "extract", "doc_id": "22222222-2222-2222-2222-222222222222", "status": "failed", "attempts": 3, "run_after": "2026-09-09T05:10:00Z", "started_at": "2026-09-09T05:00:00Z", "finished_at": "2026-09-09T05:40:00Z", "trap": "terminal failure that still carries finished_at"},
+    {"job_id": 5, "stage": "regen_pages", "doc_id": null, "status": "done", "attempts": 1, "run_after": "2026-09-10T09:00:00Z", "started_at": "2026-09-10T09:00:01Z", "finished_at": "2026-09-10T09:00:02Z", "trap": "NULL doc_id"},
+    {"job_id": 6, "stage": "chunk", "doc_id": "33333333-3333-3333-3333-333333333333", "status": "done", "attempts": 1, "run_after": "2026-09-09T04:20:00Z", "started_at": "2026-09-09T06:20:00Z", "finished_at": "2026-09-09T06:21:00Z", "trap": "a long but LEGITIMATE queue proxy"},
+    {"job_id": 7, "stage": "extract", "doc_id": "44444444-4444-4444-4444-444444444444", "status": "done", "attempts": 1, "run_after": "2026-09-09T13:00:29Z", "started_at": "2026-09-09T09:30:00Z", "finished_at": "2026-09-09T15:00:00Z", "trap": "decision-16 re-queue: attempts reset to 1, started_at BEFORE run_after, queue proxy NEGATIVE"},
+    {"job_id": 1001, "stage": "extract", "doc_id": "55555555-5555-5555-5555-555555555555", "status": "done", "attempts": 1, "run_after": "2026-09-16T10:00:00Z", "started_at": "2026-09-16T10:00:05Z", "finished_at": "2026-09-16T10:30:00Z", "trap": "OUTSIDE the bracket — a later session's job"}
+  ]
+}

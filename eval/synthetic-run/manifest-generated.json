@@ -1,0 +1,890 @@
+{
+  "tool": "eval/tools/generate_corpus.py",
+  "seed": 20260728,
+  "worldspec_version": "0.2.0-spine",
+  "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9",
+  "documents": [
+    {
+      "path": "docs/chat/f4-quay-scope-watch-en.txt",
+      "sha256": "c97dbbebabf53b04cc4e9f3b6406b4f95ec71f170440c27158438752d9c73671",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/chat/f5-perepiska-po-nazvaniyam-ru.txt",
+      "sha256": "b805a162637bc42a1b97af6c278f2f20a06292acf48d0e342e6b802fe86c6c60",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/chat/f5-twin-surface-watch-en.txt",
+      "sha256": "67c49a410ff2d81ef740dff9c1d2b487e5c0156b28d9384d7c16e47e80f0e5dc",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/chat/f5-vakhta-dvukh-alfavitov-ru.txt",
+      "sha256": "4c27285f565b4b18d4709748cc716d20518959d57dbd88e9853c6a63e8d4f130",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/chat/f7-vakhta-dubl-a-ru.txt",
+      "sha256": "c6c139983a4dc76abb1ecf874bd16a635e85b8f10e2485e52f58ab881e2a4294",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/chat/f7-vakhta-dubl-b-ru.txt",
+      "sha256": "db7ccf8ce5c46421733eb6d657de9af2e01b2d2ddfb2b3ca5346f4d57568f269",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/chat/f8-berth-smalltalk-watch-en.txt",
+      "sha256": "b2deb7adfb811c1683560ece6e9616b5bbe1b8a94723cdc691ed3d3eed85a986",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/chat/f8-vakhta-ploshchadki-ru.txt",
+      "sha256": "2a4bd5e36d50bdf4d7b8ce5dd432072a25fc2351ae693cd3f214a7cc6126af50",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/chat/f8-vakhta-prichala-ru.txt",
+      "sha256": "c08e2385dc3003a47352f78a8098ce9895e4216e70bbf82f2c0817f5364fbb1f",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/chat/f8-yard-handover-watch-en.txt",
+      "sha256": "e4edc85b15d125af4c0fdc2eb2fd8ff3cb2e682954a411a60ef6f2a1aca2dcf1",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/chat/f9-slot-planning-watch-en.txt",
+      "sha256": "c79a767248a5337b57e3989ecc863842544cc68bb163455e493f2f3d9133f7bd",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/chat/f9-terminal-filler-watch-en.txt",
+      "sha256": "93359fc701b2493ec9deb675cfe2af52afef233322ff7e110f9c48c4609f7fea",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/chat/reefer-watch-en.txt",
+      "sha256": "c4837b99cb534d4601f07bd07d047dc46a009e8008f079bae7b9e7dc3b370572",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/chat/vakhta-reefer-ru.txt",
+      "sha256": "d447d074e2c721612525235944ffcd761bd3e383436495ae90aa4b0c5af95d04",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/contract/f2-marnes-dogovor-prichala-ru.md",
+      "sha256": "decc263f44f24fc555ba0e5d71efc970fa85834b2258c2e20ea37c8becdc4dfb",
+      "source_type": "contract",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/contract/f2-marnes-quay-service-agreement-en.md",
+      "sha256": "469eff7add6d49076228cf8b8141fa839b7f46ba2b7d0ce97da77e1cba48a8c6",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/contract/f2-nordfrost-dogovor-slotov-ru.md",
+      "sha256": "3da1beab2d013e7122bfb35182e365b03b0b825319c98349158cbe9c4802b101",
+      "source_type": "contract",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/contract/f2-nordfrost-reefer-slot-charter-en.md",
+      "sha256": "682f9486f1a0aeb1029645bc290206af2a086f767a35e023d9c9dc1c833fa689",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/contract/f2-selvag-arenda-kholodilnika-ru.md",
+      "sha256": "e7f30d56822771053b49c44b0beb5647c93c56b5314c4ea9245c6b2e1624316a",
+      "source_type": "contract",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/contract/f2-selvag-cold-store-lease-en.md",
+      "sha256": "2c1bf2d0b5ca85d6e9ab8a1f290c1b8c4458ca7be68b5cb2a032fdb0f7eb57b7",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/contract/f2-tundra-dogovor-perevozki-ru.md",
+      "sha256": "b35253d7d6aec69aa3048892c5c0adcf03b05ab2b5a770e09958a9f8fe413127",
+      "source_type": "contract",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/contract/f2-tundra-line-carriage-contract-en.md",
+      "sha256": "da9b6dd3edb89373bdffef9f944a40d404ae3c7d88740bc92a777ce8b95cbc05",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/contract/f3-brimfjord-cold-charter-en.md",
+      "sha256": "4391060bd9afd5840fc9f01a2c916b5047c15dd20273d36a2fc2fd1f75b44dbe",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/contract/f3-brimfjord-kholodnyi-charter-ru.md",
+      "sha256": "49da82541cc1ae800c57758cb6218e0763faf39feefd9eed9111ad74dc6291e4",
+      "source_type": "contract",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/contract/ferrymark-cold-charter-en.md",
+      "sha256": "0de186b9e29d435392724fa1293dd4014963000069db2ed8334df6b089cb0854",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/email/f2-havbryn-uvedomlenie-ru.eml",
+      "sha256": "1c13a9da8e9330916b76555c2e6d1c4261d96cb87ffbeb9e80ff8e1a8e759587",
+      "source_type": "email",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/email/f2-marnes-reshenie-po-slotam-ru.eml",
+      "sha256": "101de0da10351ae3de50196c784caff446beabbaf8ea7e15599d89edb4862f9e",
+      "source_type": "email",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/email/f2-marnes-slot-decision-en.eml",
+      "sha256": "844118ea598189f5c0114c685d17b6c9c5956d327d3907a83604a5f46edb63e6",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/email/f2-selvag-approval-thread-en.eml",
+      "sha256": "fb1eba4b155b179de24f2dae75f7b1265bbd74a203e9b1ce0b23e8da5472d58b",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/email/f2-selvag-soglasovanie-ru.eml",
+      "sha256": "f545847edaa403179a2591d39e0de78cc450c75b6a4b27ec7d191b3e8c7f6c44",
+      "source_type": "email",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/email/f2-tundra-okno-osvidetelstvovaniya-ru.eml",
+      "sha256": "161ea40025a86b959b7d982f775edb877d466a7be4049ba539fc6384b89762e4",
+      "source_type": "email",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/email/f2-tundra-survey-window-en.eml",
+      "sha256": "d17304bf07fedecca386138e5d21fe12a6119513d8eab8873a54a06062b05a6b",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+      "sha256": "6f3a8fade2fa5f3f9a8790c4864f4d421524429af801aec17d61ba6cf45ac037",
+      "source_type": "email",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/email/f4-brimfjord-scope-thread-en.eml",
+      "sha256": "cdd1e5e1f29766344324cd0e29f139c01661c7ad5d1a7137137fedc3c055be1b",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/email/f5-alias-registry-thread-en.eml",
+      "sha256": "cddce2101ec2b292da49ce2e5db714b96743758147999b36d45d92a299cffaa7",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/email/f7-slot-confirmation-a-en.eml",
+      "sha256": "2b80349080f74cbbfba30b7ad001e111bf8baa8c40d6983679cfdf25cbfcc2ab",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/email/f7-slot-confirmation-b-en.eml",
+      "sha256": "8753bd30aed3b86742432a296e63427a52697c8eb854dad25982be6f08380845",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/email/vaskehavn-pulldown-en.eml",
+      "sha256": "f3e28ddc1b2ce73d27751dc805a7c1ac68244300a0d992353935fcc5e87626e3",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/paper/f3-isbryn-humidity-study-en.md",
+      "sha256": "525ad63109b0c7515f930c9d11035c02c7e74c60125e52d792a69f31c96f5b37",
+      "source_type": "paper",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/paper/f3-isbryn-issledovanie-vlazhnosti-ru.md",
+      "sha256": "9462132398c925cfbd5c20ddda53b7101eb0b7eaac5c16cd7017fbbd32ab0d6b",
+      "source_type": "paper",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md",
+      "sha256": "dd1c4e1ddbcb8a26e13423d10b38777e3408bdb1dc7de19a1ae59f098946bab5",
+      "source_type": "paper",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/paper/f3-tundra-obzor-perevozok-ru.md",
+      "sha256": "89e8b60600d50aa51e0be3e73f225ccf7436035412241b630abb8d336b6e2204",
+      "source_type": "paper",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/paper/f6-homonym-survey-en.md",
+      "sha256": "940ebd8a346e0f785f4e5fd40593f292f575c98bea32a6e9f3a7024b72140056",
+      "source_type": "paper",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/paper/f6-obzor-omonimov-ru.md",
+      "sha256": "4e96fd75e0b97db21598cce86dc2608607e436e6a82f67e05bc2cc9343d03886",
+      "source_type": "paper",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/paper/kryolapse-field-study-en.md",
+      "sha256": "41b87f301b5b031e9d0f4172c3e56f9b969fdf68f25c4295ed91495a9abf246e",
+      "source_type": "paper",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f1-fl2-reefer-integrity-en.md",
+      "sha256": "2c05be22950d3acc3df5895b7d356623e2fc20bfbf11af65e69f35421d3bf0c1",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f1-fl2-tselostnost-ru.md",
+      "sha256": "0a1c1753ccae07380ad30a40142a00a9a8f417e6c364a0e6cb910bd01cb79f16",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f1-nordfrost-carriage-code-en.md",
+      "sha256": "81a4530ee85012e7ac26c9c3185e729f6dbdd3d90a836a9cfb0973d237541c19",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md",
+      "sha256": "22c6de585981b1ecb6a80e2e5577a0af04c083237a2ab6d4104ac28f15530d55",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md",
+      "sha256": "2c110ec9b4569391d2550e5099c4325c597574cbd0738a67d3b75362e5b8e126",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f1-skerry-survey-rules-en.md",
+      "sha256": "6c3d28d37ca007d19d88554acea791419cfc8e3d22ebd1bfdae33ae808e64898",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f3-havbryn-envelope-standard-en.md",
+      "sha256": "70dee4f3e397c26e897f71caff42e2ec1e0b3fdf20abace5a7b0026963eb6a35",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f3-havbryn-standart-obolochki-ru.md",
+      "sha256": "e92cfe6662ea0179b29bfb679411de0c649ba392fabc986c19d32664a4a6b981",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f3-marnes-cold-store-code-en.md",
+      "sha256": "2a46a35a1e025a9f2117aa39c6853bbfe286aa58d8e392f9d8ee05e90fb90b79",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f5-standart-registratsii-naimenovanii-ru.md",
+      "sha256": "900d425f82ff45674542748060294561d1022a413a9208c870972361ffb8f964",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f5-transliteration-registry-standard-en.md",
+      "sha256": "64febdc5fcb638612f1d0c734beb473780f028bca5ab6698f6089dda52887cb8",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f7-fl2-amendment-a-en.md",
+      "sha256": "e4d1f0e74b5d3557b2c34f73bc5fcc5e9d96780f84fdddba357a479a3917f350",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f7-fl2-amendment-b-en.md",
+      "sha256": "6d087eb1db4afef3eef203a867a8cd218b49e9abff6f2ab2ab70408320cb5318",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f7-fl2-popravka-a-ru.md",
+      "sha256": "17e769e462d6ce92e60462bd05eb9dec6a47d684a5954ce2a6e0c5dbd685f0d6",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f7-fl2-popravka-b-ru.md",
+      "sha256": "7fb3a2d966260bc6d30bc0a1bbd2d6fbaaba89e77723bd230be2f46eefd0d0b0",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f8-meo2-environmental-annex-en.md",
+      "sha256": "c08c75e47d536419633fe949b76424ceab904ced3abb907a88775dfb871ff90e",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f8-prd3-plug-annex-en.md",
+      "sha256": "6ce848e8c67faa6301e87c2f211bb7f31bacf0747ed869ded4345fa7aa906e21",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f8-prd3-prilozhenie-o-rozetkakh-ru.md",
+      "sha256": "53f854d473681fbfb4f85e83b55532f60c2f76278c9708174a9faaccebfe2d36",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f8-tcr8-prilozhenie-o-tranzite-ru.md",
+      "sha256": "fb200e9583c26a17750d6297f96bd3ac3df7e0408ac78e0b40a4b94d3c87faa3",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/f8-tcr8-transit-annex-en.md",
+      "sha256": "9e913e5474aedea4b393ca150f0400e86e2259c358be5203f5b87a7bbbaf2494",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/imcc-7-reefer-integrity-en.md",
+      "sha256": "6961e88c6f00c23e645441c86385eb9c0c2ae506e82b33ee0e92f74b9a29ed46",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/standard/imcc-7-tselostnost-ru.md",
+      "sha256": "6461da0073fafed3ac18697ff20aa9b61da7c4912ac7bd9a22fa9d2867c6cc42",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f1-havbryn-hb2-rukovodstvo-ru.md",
+      "sha256": "6a51fedb90eb65576be24a544a0c1dde8ea51604e18a3c5567ee24477e68bc91",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f1-havbryn-hb2-sensor-manual-en.md",
+      "sha256": "68969f794c75969421a5b9623764f5bc5f00b09c23fe1d5069147e383f66b701",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f1-kryotek-kt500-datasheet-en.md",
+      "sha256": "309e2dccac1c94ae735bf0e5a0f1b75a6caaf8a816d5eae3c42d1608df836554",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f1-kryotek-kt500-pasport-ru.md",
+      "sha256": "69e5190ea4b4dd9bd3cc56c008b29514f6757d25e31439565e764b9c5dc3a9b1",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f1-polarwatch-gateway-manual-en.md",
+      "sha256": "803efa9d511e2440a5ce8c9dd9020942d2492526d9a0ec59460eac28a3f733a7",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f1-polarwatch-shlyuz-rukovodstvo-ru.md",
+      "sha256": "daf04fcf559d61b2fb2d59eb675fedf0980aeb1edaf17ce91cdbd9fd4d52a5c5",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f1-tundra-liniya-tekhkarta-ru.md",
+      "sha256": "0bfa23b574100368e0451bcabf999a395be73be7e95bcb4bcaa53032bf6644a7",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+      "sha256": "d71631ab32e8fb35fb495a8fa1ed833d28525c4b16805ebf3df9a296e7defa06",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+      "sha256": "525fccd803b650ca3d09c915f81a296a88a7693ff519ec836af8af52f21b49b6",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f4-kv880-duty-matrix-en.md",
+      "sha256": "59070d6a773169d8103a9291677fa1e452ac753babd3ce90188a41f803bba541",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md",
+      "sha256": "1fcb2e00d1a4ebc2454eb0c064e69e662ce9c6ca3b3debec462dcae01131a879",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f4-polarwatch-scope-notes-en.md",
+      "sha256": "9f50c80598e12f44a209073bc7d41fb6696c98d9c73eab8a8351bd1a7173fdb6",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f7-hb2-install-guide-a-en.md",
+      "sha256": "bbd4047e4dee3c367bc693234f898be6c904f1fbbeb04a6cbc235ce0b4c411b4",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f7-hb2-install-guide-b-en.md",
+      "sha256": "f436af8841922deb0418fdc30241daa1ad6c5f041f225ea071d388e9d310bcbf",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f7-kt500-service-bulletin-a-en.md",
+      "sha256": "bd3d3190643641b284111df4023fcbbf6fbc0ea696e37825c4f7d7d6d62dee0b",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f7-kt500-service-bulletin-b-en.md",
+      "sha256": "b31c57e811ba7dd613bf65f6340931617c3723133218d364a755bf5160f0dbc6",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f7-kt500-servisnyi-byulleten-a-ru.md",
+      "sha256": "626caa8eb746c7f59b5c00222ff569c96bd902d0f07c8af1449882fcc7a4eb7e",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f7-kt500-servisnyi-byulleten-b-ru.md",
+      "sha256": "1ce73bcdd7aeb8b6a103b8f25e5bba10f2012aecae15f9c05e0afb1f73a29ac8",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f8-kv940-service-note-en.md",
+      "sha256": "afbce91ca74b38e84ede4bcc1bf5e495cf2074565c3e66c26ec70dd36421caf8",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f8-kv940-servisnaya-zametka-ru.md",
+      "sha256": "6663cd944fdf59c8be6b06df5f433c48139b582152926b76531ef77803b1240a",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f8-pw3-firmware-note-en.md",
+      "sha256": "4b680c229048cae77adcfd3b9ec4f59ae3079ab7e957e62e74ce13e0c8c9b6fa",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f8-pw3-zametka-o-proshivke-ru.md",
+      "sha256": "622daeecb9e17c4705377d02e822aec0f2b86faaa07c84e6ef83ece79d9c5a05",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/f8-sk2-seal-note-en.md",
+      "sha256": "f76dc5243069b006e9dfa995c17bfbc5179944434dde3df46a7797d01d33c27f",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/kv880-datasheet-en.md",
+      "sha256": "82d2756c5f4a1f85062241dd79a56c79e747f2607389e24cbe1bd64ff947c912",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/kv880-pasport-ru.md",
+      "sha256": "93be73c473270d270b6baea0f0b4b62290fc1589b730cf0a5627add77b5e652b",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/techdoc/kv880s-datasheet-en.md",
+      "sha256": "99e459fe64db3a4254e707eaaf69726c435f01055bea9f481bcdcd40d9ad7345",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/textbook/f6-cold-chain-primer-en.md",
+      "sha256": "ab6e0524fb3eb1078cf58b890b445812afc743b4c4476de5f11e80ae31b9966d",
+      "source_type": "textbook",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/textbook/f6-reefer-terminology-reader-en.md",
+      "sha256": "f37a29f03c04c382be6ac7b9b3d75043c2d98fc38cfc43fef6716152bc5b82f1",
+      "source_type": "textbook",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md",
+      "sha256": "f9af932130da7223a911d22f2d13d6d1f11e60465e99849b254a758d2fad31e3",
+      "source_type": "textbook",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/textbook/f9-cold-chain-workbook-en.md",
+      "sha256": "4674cde9e450361bfd5465d5041479500159da573be7ebaaa2285091581d04c7",
+      "source_type": "textbook",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    },
+    {
+      "path": "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md",
+      "sha256": "4d906b3e973bcd2bffdae71c52a0284d85ab97b9572752a07b21a59cd57bb935",
+      "source_type": "textbook",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic",
+      "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9"
+    }
+  ]
+}

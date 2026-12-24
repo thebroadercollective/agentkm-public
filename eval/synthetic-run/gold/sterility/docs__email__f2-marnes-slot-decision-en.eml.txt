@@ -1,0 +1,16 @@
+From: Tor Brekke <t.brekke@marnes-shipping.example>
+To: Slot board <slots@marnes-shipping.example>
+Subject: Marnes slot board — decisions of 3 March
+Date: Tue, 03 Mar 2026 11:40:00 +0100
+Message-ID: <20260303-marnes-slot-decision-01@marnes-shipping.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Colleagues,
+
+Recording the slot decisions taken for Marnes Shipping AS and Brimfjord Terminal Operators at today's board call.
+
+Regards,
+Tor Brekke
+Marnes Shipping AS

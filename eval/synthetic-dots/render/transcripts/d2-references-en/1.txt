@@ -1,0 +1,23 @@
+TBC Utilities — Line 4 mechanical package
+
+Annex C — Reference register
+Entries are listed in register order. The register is reproduced in full; a
+missing entry is a transcription loss, not an editorial one.
+1. Ashford, K. (2019). Centrifugal transfer pump acceptance testing. Rev 2, 14 pp.
+2. Беляев, П. С. (2020). Испытания насосов на стенде. Отчёт НИИ-14, 61 с.
+3. Carlisle, D. and Hughes, R. (2018). Vibration limits for packaged skids. ISO note 7.
+4. Данилова, М. А. (2021). Нормы кавитационного запаса. Сборник статей, с. 44–58.
+5. Eastman, J. (2017). Seal-plan selection for hot service. Maintenance Digest 4(2).
+6. Фомин, И. Р. (2022). Регламент виброконтроля. Инструкция ТБЦ-Л4-07.
+7. Gregory, A. (2016). NPSH margin in variable-speed service. Pump Review 31.
+8. Харитонов, В. (2019). Замеры расхода ультразвуковым методом. Метрология 9.
+9. Iverson, L. (2023). Commissioning records as evidence. Audit Practice 12(1).
+10. Ильина, Е. Д. (2018). Паспорт агрегата: требования. ГОСТ-обзор, 22 с.
+11. Jarrett, S. (2015). Bearing temperature trending. Reliability Notes 5.
+12. Кузнецов, А. А. (2024). Методика приёмки насосных агрегатов. ТБЦ, 38 с.
+
+Annex C — reference register — uncontrolled when printed
+
+Page 1 of 2
+
+

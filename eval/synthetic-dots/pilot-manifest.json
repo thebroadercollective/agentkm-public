@@ -1,0 +1,57 @@
+{
+ "consumer_note": "session 99 reads this file through a `--manifest <path>` override on eval/tools/ocr_bakeoff/pilot.py (that file is not covered by the OI-11 pin's scorer_commits). The PINNED eval/packs/ocr-bakeoff/pilot/manifest.json is never edited for this pack — a synthetic-trust pack is never pooled into the bake-off sets.",
+ "image_root": "/home/user/source/agentkm",
+ "image_root_note": "the rows carry ABSOLUTE image_path values under this root; regenerate with --image-root to point them at another checkout",
+ "kind": "oi433-synthetic-dots-page-sets",
+ "pack": "synthetic-dots",
+ "report_only": true,
+ "set_name_rule": "a set's name is its jsonl STEM, because that is what pilot.py:preflight looks up and sha-checks",
+ "sets": {
+  "pilot-set-born-digital": {
+   "by_language": {
+    "en": 5,
+    "ru": 5
+   },
+   "by_layout_class": {
+    "dense_plain": 4,
+    "figure_heavy": 2,
+    "multi_column": 2,
+    "table": 2
+   },
+   "by_substrate": {
+    "synthetic_en": 5,
+    "synthetic_ru": 5
+   },
+   "by_tier": {
+    "born_digital": 10
+   },
+   "n": 10,
+   "pages_jsonl": "eval/synthetic-dots/pilot-set-born-digital.jsonl",
+   "scored_pages": 0,
+   "sha256": "895237d03a4fcfb9fd114f7e0037e8a8c3e60ff2f3cbb000621933dbbdac3f18"
+  },
+  "pilot-set-scan-sim": {
+   "by_language": {
+    "en": 5,
+    "ru": 5
+   },
+   "by_layout_class": {
+    "dense_plain": 4,
+    "figure_heavy": 2,
+    "multi_column": 2,
+    "table": 2
+   },
+   "by_substrate": {
+    "synthetic_en": 5,
+    "synthetic_ru": 5
+   },
+   "by_tier": {
+    "light": 10
+   },
+   "n": 10,
+   "pages_jsonl": "eval/synthetic-dots/pilot-set-scan-sim.jsonl",
+   "scored_pages": 0,
+   "sha256": "88a35b9680087d9da62945cc0819238f34d09f5e517b312336b756ceab082380"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+# PRD-3 Annex B — Reefer Plug-in Window
+
+Annex B of the Port Reefer Plug Directive PRD-3 — terminal returns on the reefer plug-in window.
+
+## B.1 Purpose of the Annex
+
+The plug-in window, as defined in the directive's glossary.
+
+## B.2 The Plug-in Window
+
+See the reporting instruction for how returns under this annex are made.
+
+## B.3 Terminal Returns

@@ -1,0 +1,39 @@
+// OI-38 — type-checking coverage for the Playwright e2e tree.
+//
+// The app tsconfig.json is `include: ["src"]` with `types: ["vite/client"]`, so
+// `npm run build`'s `tsc --noEmit` has never looked at e2e/** — including
+// db.ts / pgadmin.ts / global-setup.ts, which shell out to psql and talk to a
+// live Postgres clone. ESLint covered the tree; the type checker did not.
+//
+// This config is deliberately SEPARATE (not an `include` widening of the app
+// config) because the two trees need different `types`: the app must NOT see
+// node globals (a `process.env` reference in src/ should stay an error), and
+// e2e must. Run it with `npm run typecheck:e2e`; it is not wired into
+// `npm run build`, which stays an app-only gate.
+//
+// `playwright.config.ts` is checked here too: it imports e2e/db.ts and is the
+// other root-level file the app config never saw.
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": [
+    "**/*.ts",
+    "../playwright.config.ts",
+    "../playwright.conversation.config.ts",
+    "../playwright.lane.config.ts"
+  ]
+}

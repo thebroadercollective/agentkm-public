@@ -1,0 +1,119 @@
+# OI-1148 removal card: THE CONTRACT VALUES THE CARD READS (lane DEL-8, session 147; r1).
+#
+# r1 (the fold of REVIEW-DEL8-card section 7): each section is re-read against what is ON MAIN 8ae449958 (and, for the
+# N-2 change set, main 1392d6e19: [retirement_route], [source_state]):
+# CONTRACT-K3 (sha256 fbc40f4a...; src/km/graph/contract/), migrations 0080 .. 0088 and W11-DEL's own records
+# (src/km/removal/contract.py, census.py, files.py). `status = "fixed"` = the value is on main, by the line named;
+# `status = "stub"` = the lane that owns it has not merged: a leg that reads the section prints NO READING (PRE.6)
+# and `w11del contract-status` lists it. Change a value here only by a recorded line; each change is reviewed and
+# the proof re-run.
+
+format = 2
+
+[retirement]                      # migrations/0080; km.graph.contract.vocab STANDINGS; K3_RULES entities.standing
+status = "fixed"
+column = "standing"               # km.entities column (0080: text, CHECK of the four STANDINGS)
+value = "retired"                 # the value every reader skips
+vector_column = "description_embedding"   # NULL on a retired row (K3_RULES: its vector goes by the demotion rule)
+alias_table = "entity_aliases"    # the alias rows of a retired row go (K3_RULES entities.standing; CONTRACT 3.5 unretire)
+ledger_table = "admission_ledger" # a new row records the retirement (K3_RULES admission_ledger)
+ledger_verdict = "retired"        # vocab ADMISSION_VERDICTS
+ledger_before_image = "before_image"
+ledger_before_vector = "before_vector"   # NULL on the rows of a retired thing (REM-1, D-2133)
+audit_actions = ["entity.retire", "entity.unretire"]   # vocab AUDIT_ACTIONS (ids only)
+
+[retirement_route]                # R-147-79 "a state every reader skips"; DK 1.2 THE ONE ENFORCEMENT POINT (main 1392d6e19)
+# FILLED (N-2; REVIEW-DEL8-merge4 section 4 RULING, controller D-2531): RET.6 reads the SCAN route, the reader the
+# standing predicate binds (src/km/api/entities.py:search_entities, GET /entities?q=&limit=, `standing_predicate`). NOT
+# the by-id route GET /entities/{entity_id}: a FOUND-BY-ID reader is exempt (km.graph.contract.fragments:
+# standing_predicate; km.graph.subjects.census READERS classes get_entity BY_ID), so a retired thing answers 200 there by
+# contract; AL-7.1 (L7's retrieval rungs) does not cover it. The scan's query is the thing's canonical name, read at the
+# snapshot into its local-only artefact (LANE.09; never printed; loopback API only).
+status = "fixed"
+scan_route = "/entities?q={name}&limit={limit}"   # GET; status 'active' and the standing predicate (no /api prefix)
+scan_limit = 100                  # the route's own maximum page (Query le=100): a full page that does not list a thing
+                                  # is NOT absence by the predicate (NO READING for that thing)
+id_key = "entity_id"              # EntitySummary.entity_id
+control_status = 200              # a kept, active thing of the act is LISTED by the same route and cookie first
+
+[removal_audit]                   # src/km/removal/contract.py (W11-DEL's own record; A45.3)
+status = "fixed"
+action = "document.remove"        # AUDIT_ACTION_REMOVE
+files_action = "document.remove.files"   # AUDIT_ACTION_FILES (the file step's own rows)
+personal_action = "pus.document.delete"  # src/km/pus/delete.py AUDIT_ACTION
+doc_id_key = "doc_id"
+sha256_key = "sha256"
+counts_key = "counts"
+# AuditRecord.ref / the file step's ref: the closed vocabulary of every string value that is not an id (AUD.3)
+# `reason` (added after main 1392d6e19, card L-17's recorded line): the label K3 lane L2's retirement writes into its
+# entity.retire / entity.unretire row (km.graph.subjects.retire:_audit), one a writer: the removal's rule
+# (km.graph.subjects.removal:_ACTOR_REASON), the re-ingest hook (km.graph.subjects.hook:HOOK_REASON), the unevidenced
+# sweep (km.graph.subjects.retire:sweep_unevidenced) and the unretire command's default (km.graph.subjects.commands).
+# A closed list, never LABEL_RE (a single lower-case word matches LABEL_RE); a person's own --reason label is added
+# here by a recorded line before a leg reads it.
+enum_values = { act = ["removal", "reingest_in_place", "directed_version"], files = ["after_commit", "none"], state = ["done", "resubmitted", "error"], reason = ["entities.removal", "entities.reingest", "entities.unevidenced", "entities.unretired"] }
+count_labels = { passages = "chunks", facts = "claims", relations = "relations" }   # counts keys AUD.5 compares
+
+[tension]                         # K3_RULES tensions; AL-5.1; R-147-82
+status = "fixed"
+flag_column = "needs_reeval"      # with [graph.conflict].acts OFF a removed pole is flagged, as today
+acts_lever = "conflict_acts"      # km.graph.contract.levers GraphLevers field ([graph.conflict].acts)
+
+[tension_acts]                    # with [graph.conflict].acts ON: lane L5's (merged at 051d6231d); filled before T-S12
+status = "stub"
+retracted_reason = "pole_removed" # tensions.retracted_reason of a machine retraction (DK 1.9 M-1 / M-5): STUB
+
+[review_close]                    # W-r1 A3.10; src/km/removal/rules_shared.py (CLOSER, ORPHAN_BASIS)
+status = "fixed"
+machine_statuses = ["auto_resolved"]
+human_statuses = ["decided"]
+orphan_kind = "supersession"      # A3.6: the item a NULLed human pointer files for a person
+orphan_basis = "removal_orphan"
+orphan_kept_key = "source_claim_id"     # the surviving fact
+orphan_removed_key = "loser_claim_id"   # the removed fact its pointer named
+
+[floor]                           # R-147-77; DK 1.6; AL-6.1: the VALUE is a lever read from the store's km.toml a leg
+status = "fixed"
+synth_lever = ["synth", "provisional_page_min_claims"]      # today's floor (legs with floor_lever = "synth")
+graph_lever = ["graph", "pages", "off_floor_min_facts"]     # the K3 graph's floor (floor_lever = "graph")
+graph_passages_lever = ["graph", "pages", "off_floor_min_passages"]   # ... and its passage floor (R-147-354); absent = 1
+
+[source_state]                    # R-147-72, R-147-73; PLAN-W11DEL r0 D-04: lane DEL-6's reads (main 1392d6e19)
+# FILLED (N-2): what main shows, read by path:symbol. A removed passage: GET /chunks/{chunk_id}/view?doc_id=<its
+# document> answers 404 WITH source_state "removed" (no documents row) or "updated" (the document stays, its passages made
+# again) (src/km/api/ask.py: SOURCE_REMOVED / SOURCE_UPDATED; corpus plane only, and only when doc_id is sent). An old page
+# version: GET /pages/{page_id}/revisions lists each revision with `sources_gone`, the cited facts and relations no longer
+# in the store (src/km/api/pages.py:RevisionMeta, _REVISIONS_SQL): > 0 is "source removed" (removed and updated cannot be
+# told apart there, by DEL-6's own words). A conversation's fact-row source: NO route on main shows its state (DEL-6
+# ships none): claim_route stays empty, so SRC.3 reads WAITING wherever such a source names a removed fact.
+status = "fixed"
+passage_route = "/chunks/{chunk_id}/view?doc_id={doc_id}"
+passage_status = 404              # the status a removed passage answers WITH the field (200 = still served: a FAIL)
+state_field = "source_state"
+removed_value = "removed"
+updated_value = "updated"
+revision_route = "/pages/{page_id}/revisions"   # the list; one read a page
+revision_rev_key = "rev"
+revision_gone_key = "sources_gone"              # > 0 on an old revision that cites a row the act took
+claim_route = ""                  # none on main (above)
+
+[hold]                            # R-147-74; lane DEL-5 (merged at 1392d6e19): the values are right (K-10, D-2527); the
+                                  # fill, the fixture's held marker and m-5 are owed before R-2, not R-1
+status = "stub"
+intake_copy = "kept"              # "kept" | "none": STUB
+item_kind = "supersession"
+
+[registry]                        # src/km/removal/census.py (P-2)
+status = "fixed"
+module = "km.removal.census"
+tables_attr = "REGISTRY"          # rows with .table and one Disposition a policy (.kind = TableClass)
+pending_fn = "pending"            # pending(policy): the rule rows whose path does not import yet
+class_map = { "rule" = ["GO", "RECORD", "KEEP-MUT"], "covered" = ["GO", "KEEP-OLD", "OLD-ONLY", "RECORD"], "kept_by_ruling" = ["KEEP", "KEEP-OLD"], "kept_record" = ["RECORD", "EITHER", "KEEP"], "not_document_derived" = ["NONE", "EITHER", "EMPTY"], "view" = ["NONE"] }
+
+[files]                           # R-147-72, R-147-73; src/km/removal/files.py DERIVED_TREES
+status = "fixed"
+per_document_subtrees = ["canon", "claimcapture", "converted", "pages", "pagetext"]
+not_per_document_subtrees = ["gateway-ledger", "f-bundles"]
+per_document_by_record = ["runaway-capture"]   # D-2167 (2): each record names its document (key `doc_id`)
+record_doc_key = "doc_id"
+recorded_path_keys = ["submit_path", "intake_relpath"]   # km.documents.meta (src/km/ingest/intake.py)

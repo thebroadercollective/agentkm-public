@@ -1,0 +1,14 @@
+[08:05] o.mundal: Reefer watch handover for MV Nordfrostr is done.
+[08:14] t.brekke: Quick update: the power draw of the Vaskehavn cold terminal is 42.0 kW (duty: transit).
+[08:16] o.mundal: Instrument readings show the maximum set-point temperature of the KV-880 at -17.5 °C.
+[08:24] o.mundal: We observed the power draw of the Vaskehavn cold terminal at roughly 42.0 kW (duty: transit).
+[08:26] o.mundal: Quick update: the maximum set-point temperature of the KV-880 is approximately -17.5 °C.
+[08:33] h.larsen: During the shift, the power draw of the Vaskehavn cold terminal was recorded at 42.0 kW (duty: transit).
+[08:39] t.brekke: will do
+[08:42] o.mundal: Instrument readings show the power draw of the Vaskehavn cold terminal at approximately 42.0 kW (duty: transit).
+[08:47] o.mundal: Field measurements put the power draw of the Vaskehavn cold terminal at 42.0 kW (duty: transit).
+[08:52] o.mundal: ack
+[08:59] o.mundal: Logged value: power draw of the Vaskehavn cold terminal — approximately 42.0 kW (duty: transit).
+[09:07] t.brekke: noted
+[09:09] o.mundal: Measured maximum set-point temperature of the KV-880 came to -17.5 °C.
+[09:11] o.mundal: Setpoint drift was a key consideration for this unit. We observed the maximum set-point temperature of the KV-880 at approximately -17.5 °C.

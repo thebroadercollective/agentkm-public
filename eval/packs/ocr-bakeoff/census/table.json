@@ -1,0 +1,52 @@
+{
+  "census": "table",
+  "prereg_section": "5.8",
+  "report_only": true,
+  "cells": {
+    "P2": {
+      "pack": "eval/silver/ocr-fable-ru",
+      "silver_substrate": {
+        "pages": 58,
+        "pages_with_line_structure": 0,
+        "pages_with_a_pipe_character": 0,
+        "supports_line_level_reading": false,
+        "supports_table_structure_reading": false
+      },
+      "pages": 58,
+      "layout_class_table_pages": 7,
+      "table_pages_with_a_parsed_gfm_table": 0,
+      "tables_parsed": 0,
+      "table_rows_parsed": 0,
+      "table_widths": {},
+      "adjacent_duplicate_cell_occurrences": 0,
+      "by_language": {
+        "und": 5,
+        "ru": 2
+      }
+    },
+    "P3": {
+      "pack": "eval/silver/ocr-1b-lightmedium",
+      "silver_substrate": {
+        "pages": 119,
+        "pages_with_line_structure": 0,
+        "pages_with_a_pipe_character": 0,
+        "supports_line_level_reading": false,
+        "supports_table_structure_reading": false
+      },
+      "pages": 120,
+      "layout_class_table_pages": 7,
+      "table_pages_with_a_parsed_gfm_table": 0,
+      "tables_parsed": 0,
+      "table_rows_parsed": 0,
+      "table_widths": {},
+      "adjacent_duplicate_cell_occurrences": 0,
+      "by_language": {
+        "ru": 4,
+        "en": 3
+      }
+    },
+    "_substrate_finding": "MEASURED, and it decides this census: the Fable OCR silver for BOTH packs is LINE-FREE and TABLE-FREE flat text — 0 of 58 (P2) and 0 of 119 (P3) transcripts contain a newline or a pipe character. The reference therefore cannot express a table at all, and the 0 parsed tables below is a property of the REFERENCE, not of the incumbent's transcription. Every structural question (§5.8 tables, §5.9(ii) line-level recall, §5.5 reading order) is REFERENCE-BLOCKED on these packs; CER/WER are unaffected, because the scorer collapses whitespace runs before scoring anyway (km.evalx.scoring.ocr._norm_ws).",
+    "_merged_cell_note": "MERGED-CELL INCIDENCE IS NOT OBSERVABLE IN THESE PACKS. The Fable silver is itself markdown, and GFM has no span concept, so a rowspan is already gone before any scorer reads it — on both sides of the comparison. `adjacent_duplicate_cell_occurrences` is a colspan-REPETITION signature only (`html_table_to_gfm` repeats a spanned cell's text and IGNORES rowspan, src/km/evalx/ocr_normalize.py:46-71). The T4 C2 question (0/24 merged-cell recall) is therefore answerable only against truth-by-construction — the cell structure declared in eval/synthetic-t4/generator-manifest.json — never against a markdown reference.",
+    "_flip_note": "A `[ocr].hybrid_enabled` FLIP cannot fix C2: the 0/24 loss was measured on the BORN-DIGITAL parse path (src/km/ingest/parse.py:252 `rows_to_gfm`, which has no colspan/rowspan concept), which no OCR-path boolean touches."
+  }
+}

@@ -1,0 +1,76 @@
+CS3 PLANTED GRADER CHECK — codesplit Row 4 option-B pool labels (owner ruling R-130-22, 2026-10-14). PRE-REGISTERED with the
+pool rubric: the registration tag codesplit-row4-rubric must hold this file at its pinned sha (cs3_labelsit.PLANTED_SHA256) and its
+message must name a tracked review that carries this sha and the line "PLANTED: SHOWN" — before any grading. A change to this file
+is a new instrument. The numbers below are code constants of eval/tools/cs3_labelsit.py, pinned equal to this text by test.
+The labelling agents never see this file: they see only the rubric (whose verbatim oi341x sentence "Some chunks are deliberately
+irrelevant (random negatives)" this check makes true).
+
+WHAT IS PLANTED
+PLANTED_PER_SUBLANE = 6
+  6 planted records in EVERY one of the 48 sub-lane views -> 288 planted records (4.8 % of 5,992 + 288 = 6,280 graded records).
+  An equal count per sub-lane, because the per-sub-lane rule below reads each grader on the same number of controls.
+
+CONSTRUCTION (seeded, reproducible, no model, no database: from the recorded shards' own chunk pool, read only)
+  seed = sha256("cs3-planted-v1|" + sha256(label-draw.json) + "|" + sha256(label-map.json)) — fixed by the draw, not chosen.
+  For each sub-lane (plan order) and each of its 6 slots:
+   1. TARGET: a seeded draw of one REAL record of that sub-lane's own view; the planted record copies its question fields
+      (qid, query, query_language, needs) — so the planted questions follow the sub-lane's own question / language mix.
+   2. DONOR: a seeded draw of one chunk of the shards' pool (any record's chunk fields: chunk_id, doc, source_type,
+      chunk_language, section_path, text) such that
+      (a) the donor chunk's own question belongs to a DIFFERENT work than the target question (pack field `work`; every
+          translation family lies inside one work, so this also excludes the question's family);
+      (b) the donor's document never appears for ANY question of the target's work: not in any drawn record (no arm put any
+          chunk of it in any head-12 for that work) and not among that work's gold judgments;
+      (c) chunk_language == the TARGET record's chunk_language (so a planted record cannot be spotted by a language mismatch:
+          planted records follow the real (query_language, chunk_language) mix exactly); when no donor of that language
+          qualifies, any language (counted: language_fallback);
+      (d) the donor chunk does not occur in the target sub-lane's view, and no donor chunk is planted twice.
+   3. ID: label_id = oi341_shards.mint_label_id(qid, donor chunk_id, salt "cs3") — the SAME function and salt as every real id,
+      so a planted id is indistinguishable (lab-<16 hex>) even to someone who recomputes ids; (qid, chunk) is never a drawn pair
+      by (b), so it never collides.
+   4. POSITION: the 6 records are inserted at seeded positions of the view; serialised exactly as the draw serialises its records.
+  The recorded shards, the label map and their shas NEVER change: the views are a run-root copy (local-only), and
+  "view minus planted == the sub-shard slice == the shard, byte for byte" is asserted at plan, at every open and at ready. The
+  planted id map lives orchestrator-side only ($RUN/local-only/planted.json), never in a render, a prompt or the answers dir.
+
+STRIPPING (fold's contract unchanged)
+  At close, an accepted answers file is split: the planted lines go to $RUN/local-only/planted-grades/; the remaining lines, byte
+  for byte in their order, are the answers-<sNNkM>.jsonl that csbuild runline 12's fold reads — label-map ids only.
+
+THE GRADE A PLANTED RECORD COUNTS AS: the highest of its need-group grades (every drawn record carries exactly one need-group).
+
+RULE 1 — PER SUB-LANE (re-grade)
+LENIENT_SUBLANE_MEAN = 1
+  A sub-lane whose answers are valid and whose 6 planted grades SUM to >= 6 (mean >= 1, i.e. the irrelevant controls average at
+  least "same topic") is NOT accepted: it goes back to pending and is re-graded by a FRESH agent in a later wave (booked on the
+  meter: its whole view, 130 or 131 records).
+MAX_LENIENT_REGRADES = 1
+  At most one leniency re-grade per sub-lane; a re-grade that trips again is accepted and counted (lenient_final) — rule 2 then
+  decides whether leniency is widespread. A leniency re-grade never counts as a validation failure (no HELD).
+
+RULE 2 — POOLED (NO READING)
+POOLED_MEAN_NO_READING = 0.75
+  (early) Leniency re-grades are dispatched only after EVERY sub-lane has a graded first attempt. Before the first of them, the
+  pooled mean of the 288 FIRST-attempt planted grades is read: >= 0.75 is model-wide leniency that re-grades would only pay for
+  again -> NO READING at once, no re-grade dispatched (`open` refuses and records it).
+  (final) Otherwise, over the FINAL accepted answers of all 48 sub-lanes (288 planted grades): a mean >= 0.75 -> NO READING.
+  NO READING for the planted check is NO READING for Row 4 (cs3_labelsit ready exits 6; the controller relays; the owner decides
+  the consequence, R-127-8). Otherwise the check PASSES.
+
+SIZING (exact convolution + a seeded whole-flow simulation of exactly these rules, 4,000 sittings per case;
+eval/reports/session-130/cslabel/probes/p08_planted_sim.out):
+  careful graders (planted grade 0/1/2/3 probabilities strict .90/.08/.02/.00, mid .80/.15/.04/.01, broad .65/.25/.08/.02 —
+  "may honestly give a 1, rarely a 2"); lenient = every grade shifted up by 1 (with probability 1, 0.8, 0.5).
+  Rule 1 per sub-lane: false alarm strict 0.0004 / mid 0.0126 / broad 0.0786; power 1.0 under a full +1 shift for every careful
+  profile (a +1-shifted grader grades no planted record below 1, so 6 planted sum to >= 6); 0.50 / 0.68 / 0.86 under a 0.8 shift.
+  Whole flow: all careful (strict / mid / broad) -> P(PASS) 1.0000 each, mean leniency re-grades 0.02 / 0.58 / 3.73; model-wide
+  lenient (+1, from any profile, or +1 w.p. 0.8) -> P(NO READING) 1.0000 with 0 re-grades (the early read); isolated lenient
+  agents (each agent w.p. 0.10 / 0.25, re-grade agents included) -> P(PASS) 1.0000 / 0.9998 with 0.52 / 3.09 lenient sub-lanes
+  left in the final set on average. The grey zone: a model-wide grader shifting HALF its grades up reads NO READING with
+  P 0.55 (its pooled mean sits at the cutoff) — named, not hidden.
+
+COST (meter): first dispatches book the 6 planted records per sub-lane (288 in all — they are NOT in the draw's 5,992 booking);
+the 5,992 real records stay reconciled against the draw's booking; every re-dispatch (invalid answers, a void, a leniency
+re-grade) books all of its view's records (real + planted). The option-B hard stop 18,125 refuses every admit past it.
+  At registration (meter read by the real preflight, cslabel probes p01_real_preflight.out): spent 7,846 (1,854 authoring + the
+  draw's 5,992) + 288 planted first-dispatch = 8,134 -> 9,991 judgements of headroom for every re-dispatch of the sitting.

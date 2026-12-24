@@ -1,0 +1,134 @@
+/* Conversation Ask page (session 141 lane UISHELL). Layout comes from Ask.module.css; these are the additions:
+   the turn list, the selected-turn marker, the conversation bar and the star. Tokens only (OI-787). */
+.thread {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.turnWrap {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding-left: var(--space-4);
+  border-left: 2px solid transparent;
+  scroll-margin-top: var(--space-5);
+  transition: border-color var(--transition-fast);
+}
+
+/* "This turn" (DESIGN §4.2): the turn the rail's first group refers to. */
+.selected {
+  border-left-color: var(--verdigris);
+}
+
+.question {
+  margin: 0 0 var(--space-4);
+  max-width: var(--measure-prose);
+  font-size: var(--font-size-5);
+  line-height: var(--line-height-5);
+  font-weight: 500;
+  color: var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.turnActions {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.convBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  max-width: 50rem;
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--rule);
+}
+
+.convLang {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--muted);
+  font-size: var(--font-size-1);
+}
+
+.select {
+  appearance: none;
+  max-width: 14rem;
+  min-height: 28px;
+  padding: 0 var(--space-5) 0 var(--space-2);
+  font-size: var(--font-size-1);
+  color: var(--ink);
+  background-color: var(--surface-raised);
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+    linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position:
+    calc(100% - 13px) 50%,
+    calc(100% - 9px) 50%;
+  background-size: 4px 4px;
+  background-repeat: no-repeat;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-control);
+  cursor: pointer;
+}
+
+.select:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.note {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  max-width: 50rem;
+  margin: 0 0 var(--space-4);
+  color: var(--muted);
+  font-size: var(--font-size-2);
+}
+
+.star,
+.starOn {
+  display: inline-flex;
+}
+
+/* A starred conversation: the bookmark glyph is filled. */
+.starOn {
+  color: var(--verdigris);
+}
+
+.starOn svg path {
+  fill: currentColor;
+}
+
+/* Session 141 UIWIRE: the thread footer (Consolidate + what it does / why it is not available yet). */
+.threadFooter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  max-width: var(--measure-prose);
+  margin: var(--space-4) 0 0;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--rule);
+}
+
+.hint {
+  color: var(--muted);
+  font-size: var(--font-size-1);
+}
+
+/* R-141-27: the conversation header stays pinned to the top of the scrolling content pane (AppShell .content), over
+   the thread, with the page background so scrolled text never shows through. It wraps at narrow widths. */
+.stickyHead {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  background: var(--paper);
+}

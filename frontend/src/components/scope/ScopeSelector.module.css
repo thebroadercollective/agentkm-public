@@ -1,0 +1,19 @@
+.selector {
+  padding: var(--space-2) var(--space-3) 0;
+}
+
+.note {
+  margin: 0 0 var(--space-3);
+  color: var(--muted);
+  font-size: var(--font-size-2);
+}
+
+.badge {
+  margin: var(--space-2) auto 0;
+  padding: 0 var(--space-1);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-1, 4px);
+  color: var(--accent);
+  font-size: var(--font-size-1, 0.75rem);
+  text-align: center;
+}

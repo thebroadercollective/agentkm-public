@@ -1,0 +1,130 @@
+# E6 model-stack validator — PRE-REGISTERED BARS
+#
+# SHAPES now; the numeric values are pinned at the D-IMPL-183 pre-execution review, AFTER the
+# incumbent baseline exists and BEFORE any candidate `arm-register`. The sha256 of this file is
+# frozen into the first candidate's arm record (`arms.py`), and `scorecard.py` REFUSES to render
+# a verdict when the file's sha differs from the recorded one or when `[meta].pinned` is false.
+# Nothing in this file moves after the first candidate registers — a bar that turns out to be
+# wrong is recorded as wrong against the reading it produced, and its defect is filed.
+#
+# The freeze is ANCHORED IN GIT, not only in the run root (Fable review, session 68, blocker B1):
+# the pin commit carries the annotated tag named in `[meta].pin_tag`, and both the scorecard and
+# `arm-register` refuse when a commit after that tag touched this file or the overlay, when
+# either is dirty, or when either is read from a path that is not its canonical repo path.
+# Without that, "edit a bar post-pin" cost nothing: a NEW run root has a new `arms.json`, and the
+# edited file's sha is simply what the new record says it is.
+#
+# The prose statement of every rule below is `PREREG-e6.md`; where the two disagree, THIS FILE is
+# what the code reads and the prose is the defect.
+#
+# The values shipped here are DELIBERATELY INERT placeholders (a bound nothing can breach, a
+# floor nothing can miss). The freeze is `[meta].pinned`, never the numbers — an unpinned file
+# must never be mistakable for a pinned one, and an inert bar that leaked into a reading is
+# visible as such. `bars.SHIPPED_INERT` records these values and `require_pinned` REFUSES a pin
+# that still carries one unless `[meta].deliberately_inert` names it, so a bar cannot be pinned
+# by forgetting it.
+
+[meta]
+pinned = true
+pinned_utc = "2026-09-05T03:02:26Z" # RFC-3339 UTC, TZ-AWARE; every incumbent number must be scored BEFORE this
+pinned_commit = "e6ae4b6aed9b25267a80e802abc9dc493b7880a4" # the PARENT of the pin commit — a commit that exists when this line is
+                             #   written (the pin commit does not yet), and which must be an ancestor
+                             #   of every candidate arm record's `commit`
+pin_tag = "e6-pin-w1-ingestion" # the ANNOTATED tag on the pin commit: `e6-pin-<window>`, e.g.
+                             #   `e6-pin-w1-ingestion`. This is the freeze's anchor outside the run root
+baseline_run = "eval/reports/session-69/e6/w1-ingestion/incumbent" # …/w1-ingestion/incumbent — the ONE baseline this pin was set against
+overlay_sha256 = "e20d8ab2210a8848762b97b24c26b152f8b488abb5b553051c25ae1a8e8dac49" # sha256 of oi144-scope/aliases-overlay.json at the pin [N-5]
+baseline_scope_raw_sha256 = "6585f41a375ec504db128c9257de41d3c5ac4ab676d3c2e2a36cb263cf1f0b5c" # sha256 of the incumbent's scope/raw.jsonl AT THE PIN [M1]. The
+                             #   post-pin scope re-score is exempt from the incumbent stamp rule ONLY
+                             #   against THIS log; without it a `scope --resume` after the pin buys new
+                             #   model time into the baseline and still satisfies the exemption
+deliberately_inert = [] # `<section>.<name>` keys knowingly left at their shipped value [M4]
+
+[scope]                      # design §1.5
+symmetry_metric = "symmetry_all_labels"  # [N-3] the design-literal variant; `symmetry` (matched >= 1) is reported, never gated
+symmetry_margin_over_incumbent = -0.025 # HIGH: cand.<symmetry_metric> >= inc.<symmetry_metric> + margin
+emission_recall_floor_high = 0.2 # MUST be > 0 at the pin [M9]: symmetry_all_labels counts an
+                                         #   agreeing EMPTY pair as agreement, so a silent model scores
+                                         #   1.0; this floor is the only bar silence fails
+control_leakage_ceiling = 0.25
+anchor_delta_regression_bound = -0.15 # cand.anchor - inc.anchor < bound ⇒ at most MODERATE (design §1.5)
+directional_family_n = 10                # per-family cells below this n are DIRECTIONAL ONLY, and labelled so
+
+[tier1]                      # minimum BENEFIT deltas vs incumbent for a Tier-1 arm to count as a benefit [M10c]
+gfail_fabricated_min_improvement = 0.01 # [M11] on `fabricated_rate` (failed AND absent from canon).
+                                         #   Was `gfail_not_in_canon_min_improvement`, which named a metric
+                                         #   no scorer emits: `not-in-canon` covers BOTH a fabricated quote and
+                                         #   an ambiguous one that IS in canon, and only the first is the defect.
+polarity_double_encoding_min_improvement = 0.10
+collapse_new_binding_kinds_max = 0       # a FLAG threshold, not a benefit
+
+[tier2]                      # each bound carries its OWN tolerance [M10b][rM10]: a breach within `tolerance` of the bound
+min_decode_tps = 46.5          # = throughput_abs_floor.bound (km.toml:699); pinned session 69
+                             # is a CONDITION (SWAP-WITH-CONDITIONS eligible); beyond it, a NO-SWAP. abs-max/abs-min: tolerance 0 always.
+                             #
+                             # `file` / `metric` / `higher_is_better` are part of the pin [M5]: WHICH key a
+                             # bound is compared on is itself a bar. Before the review fold they lived in a
+                             # scorecard constant the sha does not cover, so swapping the metric moved a
+                             # pre-registered bar without moving its sha. The scorecard cross-checks the file
+                             # it opened against `file`, and an arm pair whose RESOLVED metric names differ
+                             # is unmeasured (never silently comparable).
+                             #
+                             # The FIELD NAMES below are L5-fix's (session 68): a bound names the exact
+                             # key it reads, and the scorecard voids a row whose file says the reading is
+                             # not evidence (`voided` / `fence_present: false` / `timed_out` /
+                             # `report_is_for_suite: false` on a suite; `chunks_errored` on realcorpus;
+                             # `streams != width` on throughput).
+extraction_f1 = { bound = -0.02, kind = "abs-delta", tolerance = 0.03, file = "tier2/extraction.json", metric = "f1", higher_is_better = true }
+resolution = { bound = 0.0, kind = "abs-delta", tolerance = 0.03, file = "tier2/resolution.json", metric = "false_merge_rate", higher_is_better = false }
+contradiction = { bound = -0.05, kind = "abs-delta", tolerance = 0.05, file = "tier2/contradiction.json", metric = "per_type_accuracy", metric_fallbacks = ["accuracy"], higher_is_better = true }
+# `jaccard_shipped` is the SHIPPED span-bucketed assertion key (`_text_assertion_key`) — the key
+# production's saturation vote counting uses. `jaccard_strict` / `jaccard_divergence` are REPORTED
+# CONTEXT and never gated (L5-fix §4.1).
+stability_jaccard = { bound = 0.80, kind = "abs-min", tolerance = 0.0, file = "tier2/stability.json", metric = "jaccard_shipped", higher_is_better = true }
+# VOID unless both arms report `chunks_errored == 0` and the same `chunks_extracted` (L5-fix §4.4).
+realcorpus_floor = { bound = -0.05, kind = "abs-delta", tolerance = 0.05, file = "tier2/realcorpus.json", metric = "deterministic_floor_recall", higher_is_better = true }
+# PER LANGUAGE (`by_language[L]`), once for each language present in EITHER arm — a pooled CER
+# would hide exactly the RU gap OI-191 exists about. Each language row is its OWN condition for
+# `swap_with_conditions_max_breached_tier2` (PREREG §4/§6).
+# `clean_tier_median_cer` is the PACK-language clean tier; `s61_clean_median_cer` is reported
+# beside it and never gated (L5-fix §4.2).
+# ⚠ shipped inert = a ceiling nothing can breach. The earlier shipped 0.0/0 were the STRICTEST
+# possible ceilings, not inert ones — corrected at the Fable review fold [M4].
+ocr_clean_median_cer = { bound = 2.0, kind = "ratio-max", tolerance = 0.5, file = "tier2/ocr.json", metric = "clean_tier_median_cer", higher_is_better = false }
+# OI-257 is the NEAR-BLANK class; empty output is its strict subset. Both are gated, because a
+# candidate that turns empty pages into three-character pages has not fixed anything (L5-fix §4.3).
+ocr_empty_output_pages = { bound = 0, kind = "abs-max", tolerance = 0.0, file = "tier2/ocr.json", metric = "empty_output_pages", higher_is_better = false }
+ocr_near_blank_pages = { bound = 0.0, kind = "abs-delta", tolerance = 2.0, file = "tier2/ocr.json", metric = "near_blank_pages", higher_is_better = false }
+# Read at `streams == width == 8 x served engines` (the per-ENGINE cap, D-IMPL-216 — never 2x);
+# a file whose `streams != width` is VOID, not slow (L5-fix §4.5).
+throughput_per_stream = { bound = 0.5, kind = "ratio-min", tolerance = 0.2, file = "tier2/throughput.json", metric = "per_stream_tps_min", higher_is_better = true }
+# An ABSOLUTE decode floor beside the ratio one [minor 7]: a candidate that is 0.95x an already
+# slow incumbent passes the ratio and still misses the production floor that sizes the output cap
+# and the 1,530 s decode deadline. Pin from `km.toml:699 min_decode_tps = 46.5` (tok/s/stream, the
+# gpu-host worst-case decode floor for the whole extract pool) — cited, not invented here.
+# AT THE PIN also set the bare scalar `[tier2].min_decode_tps` to the SAME number: the throughput
+# leg reads that one while it runs (`tier2._decode_floor`), and `bars.load` refuses a file where
+# the two disagree. It is left ABSENT here on purpose — absent means the leg falls back to
+# km.toml's 46.5 for pre-pin dry runs, which an inert 0.0 would silently replace. [m3] The
+# absence is legal ONLY while unpinned: `require_pinned` REFUSES a pinned file that carries the
+# throughput_abs_floor bound without the scalar, so the pin cannot leave the leg reading an
+# admin-editable km.toml value while the scorecard reads the pinned bound.
+throughput_abs_floor = { bound = 46.5, kind = "abs-min", tolerance = 0.0, file = "tier2/throughput.json", metric = "per_stream_tps_min", higher_is_better = true }
+# The window-2 claim-plane leg is a BOUND, not a presence check [M3]. Language policy is
+# zero-tolerance (CLAUDE.md: answers in the query language), and its NON-MODEL mechanism is
+# `tier2.language_policy_count` — a script-level comparison through `km.common.lang`, no model in
+# the loop. In THIS build the leg records `language_policy.status = "not_measured"` (no answer
+# source until window-2 prep wires answer capture), which the scorecard reads as UNMEASURED and
+# therefore WITHHELD — never as a passing check.
+task_language_policy_violations = { bound = 0, kind = "abs-max", tolerance = 0.0, file = "tier2/task.json", window = "w2-retrieval", metric = "language_policy.mismatches", higher_is_better = false }
+
+[tier3]                      # the scorecard applies THESE, never census.diff's own constants [M6]
+failed_jobs_max = 0
+advisory_rate_delta_max = 0.05
+
+[verdict]                    # the rules AS DATA [M10d]; PREREG-e6.md §6 states them in prose
+swap_requires_scope_rating = "HIGH"                   # [M10a] MODERATE never SWAPs
+swap_with_conditions_max_breached_tier2 = 1           # exactly one tier-2 bound breached, within ITS tolerance ⇒ SWAP-WITH-CONDITIONS
+tier3_flag_blocks_swap = true
+claim_plane_requires_task_leg = true                  # [N-4] an extraction candidate is a claim-plane candidate: without tier2/task.json
+                                                      # (window 2) the scorecard renders SWAP-PENDING-W2, never SWAP

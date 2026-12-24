@@ -1,0 +1,285 @@
+{
+ "gated_n_p3": 119,
+ "gated_synthetic_ru_share": 0.2941,
+ "kind": "oi11-step2b-pilot-sets",
+ "plan": "docs/plans/wave-8/w8-4-session-97-step2b-plan.md \u00a72.1",
+ "plan_step3": "docs/plans/wave-8/w8-4-session-98-step3-plan.md \u00a72.1",
+ "rules": {
+  "arm-b": "arm-b-reference.jsonl rows whose page \u2264 the scan half's pages_emitted AND whose scan-half page image exists; language = declared, else _ru_ slug token \u21d2 ru, else en (step 3, \u00a72.6)",
+  "full-p2-rest": "P2 sample minus rep-p2-light (the report-only full-pack P2 reading; step 3)",
+  "full-p3-rest": "P3 sample minus (rep-p3-ru \u222a rep-p3-en) (the real_clean page with no silver; step 3)",
+  "p4b": "the single rendered page of eval/packs/ocr-bakeoff/p4b/manifest.json (synthetic, report-only; step 3)",
+  "rep-p2-light": "P2 sample, tier == light (the D-O-6 (d) default population)",
+  "rep-p3-en": "P3 sample, tier == real_clean, clean, non-figure, silver present (the D1 option (d) real-scan population)",
+  "rep-p3-ru": "P3 sample, detected ru, tier in {light, medium}, clean, non-figure (the 35 gated pages)",
+  "set-f": "seeded draw (seed 97, n 20) from P3 clean figure_heavy rest, sorted by (sha256, page)",
+  "set-k": "(P3 \u222a P2 inventory) \\ (P3 \u222a P2 samples), quality_tier == clean, layout_class != figure_heavy, one row per (sha256, page)",
+  "set-t": "(P3 \u222a P2 inventory) \\ (P3 \u222a P2 samples), layout_class == table, one row per (sha256, page)"
+ },
+ "set_k_synthetic_ru_share": 0.0,
+ "sets": {
+  "arm-b": {
+   "by_language": {
+    "en": 40,
+    "ru": 16
+   },
+   "by_layout_class": {
+    "figure_bearing": 56
+   },
+   "by_pack": {
+    "ocr-differential": 56
+   },
+   "by_quality_tier": {
+    "clean": 56
+   },
+   "by_substrate": {
+    "real_en": 40,
+    "synthetic_ru": 16
+   },
+   "by_tier": {
+    "heavy": 11,
+    "light": 11,
+    "medium": 30,
+    "severe": 4
+   },
+   "n": 56,
+   "scored_pages": 0,
+   "sha256": "2581a0dcaadab0a92329712454599e2f2a483d475c40d5cfb3bd0e32b69de1e5"
+  },
+  "full-p2-rest": {
+   "by_language": {
+    "ru": 41
+   },
+   "by_layout_class": {
+    "dense_plain": 20,
+    "multi_column": 3,
+    "sparse": 13,
+    "table": 5
+   },
+   "by_pack": {
+    "ocr-fable-ru": 41
+   },
+   "by_quality_tier": {
+    "clean": 3,
+    "degraded": 38
+   },
+   "by_substrate": {
+    "synthetic_ru": 41
+   },
+   "by_tier": {
+    "heavy": 13,
+    "medium": 3,
+    "severe": 25
+   },
+   "n": 41,
+   "scored_pages": 41,
+   "sha256": "b2272babd8340d4e75afda823915083355bccb978657b7cde904dc53e514b249"
+  },
+  "full-p3-rest": {
+   "by_language": {
+    "en": 1
+   },
+   "by_layout_class": {
+    "dense_plain": 1
+   },
+   "by_pack": {
+    "ocr-1b-lightmedium": 1
+   },
+   "by_quality_tier": {
+    "clean": 1
+   },
+   "by_substrate": {
+    "real_en": 1
+   },
+   "by_tier": {
+    "real_clean": 1
+   },
+   "n": 1,
+   "scored_pages": 1,
+   "sha256": "642b2de78ebc24123a940d9b7efc144f9effd6e43a1b5eaea1ad2591788520ec"
+  },
+  "p4b": {
+   "by_language": {
+    "en": 1
+   },
+   "by_layout_class": {
+    "table": 1
+   },
+   "by_pack": {
+    "ocr-bakeoff-p4b": 1
+   },
+   "by_quality_tier": {
+    "clean": 1
+   },
+   "by_substrate": {
+    "synthetic_en": 1
+   },
+   "by_tier": {
+    "light": 1
+   },
+   "n": 1,
+   "scored_pages": 0,
+   "sha256": "f27416754355424dd5ce95de0f6846e268cd4530bab53d0e49331e57b3a8db01"
+  },
+  "rep-p2-light": {
+   "by_language": {
+    "ru": 17
+   },
+   "by_layout_class": {
+    "dense_plain": 12,
+    "sparse": 3,
+    "table": 2
+   },
+   "by_pack": {
+    "ocr-fable-ru": 17
+   },
+   "by_quality_tier": {
+    "clean": 17
+   },
+   "by_substrate": {
+    "synthetic_ru": 17
+   },
+   "by_tier": {
+    "light": 17
+   },
+   "n": 17,
+   "scored_pages": 17,
+   "sha256": "382409ae801e788e2174993b9b36b7667d112f9f4f7d1fd9f6534f675d376caf"
+  },
+  "rep-p3-en": {
+   "by_language": {
+    "en": 84
+   },
+   "by_layout_class": {
+    "dense_plain": 65,
+    "sparse": 16,
+    "table": 3
+   },
+   "by_pack": {
+    "ocr-1b-lightmedium": 84
+   },
+   "by_quality_tier": {
+    "clean": 84
+   },
+   "by_substrate": {
+    "real_en": 84
+   },
+   "by_tier": {
+    "real_clean": 84
+   },
+   "n": 84,
+   "scored_pages": 84,
+   "sha256": "33aa48589e036ccbd1e693fa325670887cbaee10c49f099b81a89ca5a93b6de5"
+  },
+  "rep-p3-ru": {
+   "by_language": {
+    "ru": 35
+   },
+   "by_layout_class": {
+    "dense_plain": 23,
+    "multi_column": 3,
+    "sparse": 5,
+    "table": 4
+   },
+   "by_pack": {
+    "ocr-1b-lightmedium": 35
+   },
+   "by_quality_tier": {
+    "clean": 35
+   },
+   "by_substrate": {
+    "synthetic_ru": 35
+   },
+   "by_tier": {
+    "light": 28,
+    "medium": 7
+   },
+   "n": 35,
+   "scored_pages": 35,
+   "sha256": "e0ca6749ec6972c004393be7cc7445bab58f3e5d3f90ac768a056e39fafb49c2"
+  },
+  "set-f": {
+   "by_language": {
+    "en": 20
+   },
+   "by_layout_class": {
+    "figure_heavy": 20
+   },
+   "by_pack": {
+    "ocr-1b-lightmedium": 20
+   },
+   "by_quality_tier": {
+    "clean": 20
+   },
+   "by_substrate": {
+    "real_en": 20
+   },
+   "by_tier": {
+    "None": 20
+   },
+   "n": 20,
+   "scored_pages": 0,
+   "sha256": "e0a5939606af938fe5f4e7b87c2180349998a4694e6fbd7d45a745dd12f39529"
+  },
+  "set-k": {
+   "by_language": {
+    "en": 90,
+    "ru": 1
+   },
+   "by_layout_class": {
+    "dense_plain": 60,
+    "sparse": 26,
+    "table": 5
+   },
+   "by_pack": {
+    "ocr-1b-lightmedium": 91
+   },
+   "by_quality_tier": {
+    "clean": 91
+   },
+   "by_substrate": {
+    "real_en": 91
+   },
+   "by_tier": {
+    "None": 91
+   },
+   "n": 91,
+   "scored_pages": 0,
+   "sha256": "170fdca06318603fae527ef98e471f44f5e0a04d3488b92d4530168abaf6a30d"
+  },
+  "set-t": {
+   "by_language": {
+    "en": 9,
+    "ru": 3
+   },
+   "by_layout_class": {
+    "table": 12
+   },
+   "by_pack": {
+    "ocr-1b-lightmedium": 9,
+    "ocr-fable-ru": 3
+   },
+   "by_quality_tier": {
+    "clean": 5,
+    "degraded": 7
+   },
+   "by_substrate": {
+    "real_en": 9,
+    "synthetic_ru": 3
+   },
+   "by_tier": {
+    "None": 12
+   },
+   "n": 12,
+   "scored_pages": 0,
+   "sha256": "ac4746c2739865bfc9d9b2278fbea3912a9505e701893705af19957550b8cde9"
+  }
+ },
+ "sources": {
+  "packs": [
+   "eval/silver/ocr-1b-lightmedium",
+   "eval/silver/ocr-fable-ru"
+  ],
+  "ru_shas": "eval/silver/ocr-fable-ru/ru-shas.txt"
+ }
+}

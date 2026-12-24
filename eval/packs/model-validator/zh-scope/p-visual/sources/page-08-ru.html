@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>Технический обзор (страница 8)</title>
+<style>
+ @page { size: A4; margin: 20mm; }
+ body { font-family: "Noto Serif CJK SC", "Noto Serif", serif; font-size: 12pt; line-height: 1.7; }
+ h1 { font-size: 16pt; border-bottom: 1px solid #000; padding-bottom: 4px; }
+ p { text-align: justify; }
+</style></head>
+<body>
+<h1>Технический обзор (страница 8)</h1>
+<p>Очередь заданий использует построчную выборку с пропуском заблокированных строк, чтобы рабочие процессы не боролись за одно и то же задание.</p>
+<p>Кэш должен явно обходиться при каждом измерении, иначе измеряется попадание в кэш, а не вывод модели.</p>
+<p>Каждый запрос обрабатывает 4 фрагмента в пакете, тогда как размер пакета для эмбеддингов равен 62.</p>
+</body>
+</html>

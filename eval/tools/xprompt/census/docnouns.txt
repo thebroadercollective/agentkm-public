@@ -1,0 +1,14 @@
+# census/docnouns.txt (TASKPLAN-XB2 XB2-C; CARD-XPROMPT 6.1 H3d, appendix A M9.coverage_docnoun). DATA, read by
+# xprompt.census.docnouns() through the sha door (census/SHA256SUMS). One noun a line: <language> TAB <noun>.
+# Membership is p4lib.norm(surface) in the set (the census normaliser; no new one). Source: the nouns the FROZEN
+# prompt file prompts/extractor/unit-xp1.md names for a fact about the document being read, with their plurals:
+# line 138 "(standard, contract, report)" and lines 53-54 "this report" (en); line 54 "настоящий документ" (ru).
+# Nothing else is listed: en "document" and the other Russian cases are NOT named by the prompt (ledger I10).
+en	standard
+en	standards
+en	contract
+en	contracts
+en	report
+en	reports
+ru	документ
+ru	документы

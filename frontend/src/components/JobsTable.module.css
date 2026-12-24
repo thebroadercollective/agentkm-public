@@ -1,0 +1,41 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.table {
+  border-collapse: collapse;
+  font-size: var(--font-size-2);
+  width: 100%;
+}
+
+.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.error {
+  color: var(--error);
+  max-width: 30rem;
+  overflow-wrap: anywhere;
+}
+
+.empty {
+  color: var(--muted);
+}
+
+/* Plan OUTAGE Row 2 (H): an operator-held stage's queued count beside its oldest-queued age. */
+.held {
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* Plan OUTAGE Row 2: free (outage / timeout) claims beside a failure's attempts. */
+.free {
+  color: var(--muted);
+}
+
+.table {
+  min-width: 28rem;
+}

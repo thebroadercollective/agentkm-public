@@ -1,0 +1,179 @@
+PREREG-oi548-stage1 — OI-548 STAGE 1: THE DIFFERENT-REFERENT RATE OF THE LLM-ACCEPT GUARD'S ACCEPTED PICKS (control-first)
+==================================================================================================================================
+STATUS: DRAFT — committed by lane F1S (session 131), NOT TAGGED. Before the tag: a diff-scoped Fable r4 of PLAN-r4 + this file,
+then the D-IMPL-183 Fable pre-execution review; the controller cuts the annotated, pushed tag. FROM THE TAG ON THIS FILE IS
+NEVER EDITED; a change is a new revision with its own tag. No stage-1 label may exist before the tag.
+REVISION r2 — TAG oi548-stage1-prereg-r2 (this revision's registered tag). Tag 1 (oi548-stage1-prereg @ 4356486ab) CLOSED stage
+  1 at its build, before any rating, by the registered rendering cause: "controls unlocated 12 > 5" (items sha256 cae146ca…, 0
+  rater calls; f1s/REPORT.txt "TAG-1 BUILD OUTCOME"). Cause table of the 12 (d/probes/q10_unlocated_causes.out "Q10_CAUSES"):
+  whitespace 8, punctuation 1, elsewhere-in-document 1, partial 2 (the surface genuinely absent from the chunk); the probe
+  diagnoses the TAG-1 locate (it loads kit.py from 4356486ab; re-run byte-identical, d/probes/q10_rerun_cmp.out). r2 changes
+  ONLY the control renderer (the registered draw, both key lists, the canaries, the rubric and the rule are unchanged):
+  locate_tiered (exact | whitespace | alnum, the two relaxed tiers BOUNDED — no alphanumeric on either side of the located
+  span), in the registered chunk ONLY (kit review r5 BLOCKER-1 dropped a same-document fallback whose one real instance was a
+  one-letter surface matched 9.8k characters from the chunk, and bounded the relaxed tiers after "No. 2" located inside "No.
+  22"). The 3 surfaces that still do not locate stay unlocated, in the denominator (§2 dispositions): 2 genuinely absent and the
+  one-letter surface; the numbered-neighbour control now locates at its own bounded occurrence. Tag-2 items are written under
+  local-only/stage1-r2/ (the tag-1 items stay, write-once, under stage1/).
+GOVERNING PLAN: eval/reports/session-131/f1s/d/PLAN-r4.txt (sha256 a93aa529fe2b9f2488c1bf43b817d4ec64da9bf4189e34c7dbb3d9b27bbe60b0
+at the commit that adds this file); reviews: eval/reports/session-131/f1s/REVIEW-f1s-r1.txt, REVIEW-f1s-r2.txt,
+eval/reports/session-131/f1s/reviews/REVIEW-f1s-r3.txt (r3: card GO WITH FIXES, all six TEST-CARD fields SHOWN; folded in r4).
+The TEST CARD is the plan's; this file registers the instrument, the draw and the outputs.
+RULINGS CARRIED (never re-asked): S117-Q045 (OI-548 funded: a Fable-silver labelled measurement of >= 150 items, pre-registered,
+with a known-worse control), R-104-16 (the guard stays ARMED as a posture until a reading; no reading switches a lever),
+R-127-8 (machine-only; the owner decides each consequence), R-129-13 (the TEST CARD), the controller's r1 decision (control-
+first inside ">= 150"; the per-clause size goes to the owner AFTER stage 1, costed from its reading).
+
+----------------------------------------------------------------------------------------------------------------------------------
+§1 QUESTION AND DECISION
+----------------------------------------------------------------------------------------------------------------------------------
+What share of the guard's ACCEPTED picks (two_high_llm binds never vetoed) are truly a DIFFERENT referent from the surface — the
+guard's false-accept rate P_ctl — and therefore what per-clause stage-2 round can measure each veto clause's precision against it?
+  SIZED    -> ONE costed owner question: the stage-2 round the SIZE table names at U1c (items, Fable rater calls), with P_ctl
+              and its interval. Nothing else moves.
+  RE-PLAN  -> (after §3.3's confirmation when due) a finding on OI-548: the accept-side precision with its interval and the
+              rater diagnostics (§5) + a re-plan / stop question to the owner.
+  NO READING -> by cause (§3.2): fix the rubric / rendering / rater and re-rate the SAME frozen items.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§2 POPULATION AND DRAW (frozen; zero-cost; reproduced by the committed probes)
+----------------------------------------------------------------------------------------------------------------------------------
+Frame: eval/reports/session-131/f1s/d/local-only/frame.json (gitignored; surfaces are corpus text), sha256
+  c12d42983e33a20676f6cc584f1c65194b802ad6f152d43f2975abd1ee5e26bb (km READ ONLY, census epoch 1 to audit id 462078; p01).
+Control frame: FIT two_high_llm pairs never vetoed, with a description (13,407; p05 "P05_CONTROL_FRAME").
+Stage-1 controls: the first 150 by sha256("oi548-r2-ctl|" + pair key) — key-list sha 3540ca2f29bff521 (p05 / p08).
+Twins: the first 50 of those 150 by sha256("oi548-r2-twin|" + pair key) — key-list sha 6edf6f6745e6f842 (p08).
+Canaries: 50 reject + 50 accept distinct pairs of the committed human adjudication gold
+  (eval/gold/resolution/adjudication/gold-2026-08{,-cert,-cert-attempt2}), the first 50 of each side by
+  sha256("oi548-r4-canary|" + pair_key); truth = the human verdict (reject = DIFFERENT, accept = SAME). POOL (r4 MINOR-1):
+  every distinct pair_key across the three sitting files; its verdict = the FIRST DECIDING (reject / accept) verdict row
+  across the files in the order gold-2026-08, -cert, -cert-attempt2; a pair no row decides (`unsure` only) is EXCLUDED;
+  decision_path is NOT a selection criterion (every path is eligible). ELIGIBILITY (kit review r3 MAJOR-1), applied BEFORE the
+  order key: the LEFT entity has >= 1 claim whose quote locates verbatim in the current canon of its document (kit.py
+  locating_claim), so every drawn canary renders in the CONTROL shape. Code: scripts/oi548/kit.py canary_pool() / canary_items().
+  Pools: 734 reject / 283 accept by verdict, 563 / 239 eligible (d/probes/q08_canary_reading.out "Q08_POOL_ELIGIBLE").
+Item = one pair rendering: the surface with about 300 characters of chunk context either side (the pair's FIRST audit row's
+  chunk; r2: the surface is located by the FIRST matching tier — exact casefold | whitespace (its tokens joined by any
+  whitespace run) | alnum (its alphanumerics as a contiguous run of the chunk's, punctuation ignored, >= 2); the whitespace and
+  alnum tiers take the FIRST occurrence with no alphanumeric character on either side (kit.py bounded); the exact tier is
+  unchanged since tag 1 and has NO boundary rule (known: 4 of 138 exact locates sit inside a longer word, e.g. a plural — same
+  referent, correct passage; its offsets come from the casefolded text, 0 of 150 drift today); NO same-document fallback; else
+  UNLOCATED, rendered from the chunk start — kit.py locate_tiered / render_control / control_items), and the pick's canonical
+  name, type, aliases, description and up to 3 of its claim quotes. Canaries are rendered in this CONTROL shape around the FIRST
+  left claim quote that locates verbatim in the current canon (read through km.common.spanmap.read_canon_text); the eligibility
+  rule makes that every drawn canary. Pre-tag canary reading on the committed gold + host canon, by the items stage's own code:
+  control-shape 100 of 100, empty contexts 0, surface located 70 of 100 (d/probes/q08_canary_reading.out "Q08_CANARY_READING").
+  BUILD = READING (kit review r4 NIT-2): the build's printed canary counts (eligible pool 563 / 239, control-shape 100, empty
+  contexts 0, surface located 70 of 100) must EQUAL these registered q08 counts; any difference stops stage 1 before any rating
+  as a rendering cause (§6). The same holds for the CONTROL arm's registered r2 reading (d/probes/q11_control_reading.out, the
+  build's own code on the same canon and km): "Q11_CONTROL_TIERS {'alnum': 2, 'exact': 138, 'unlocated': 3, 'whitespace': 7}",
+  controls unlocated 3 of 150, r1_noop 10, r2_alias_noop 42. Both readings are ENFORCED: kit.py REGISTERED_META carries every
+  one of these counts and `shards` refuses (NO READING (rendering)) unless items-meta.json equals it field by field.
+  CROSS-SCRIPT CANARIES (kit review r4 MINOR-1, controller ruling: no surface redesign): the 30 canaries whose surface does not
+  occur in their context (mostly an English canonical name over Russian text) are rated as they are, under rubric rule 1 (judge
+  meaning, not spelling or script); a NO READING (rater: unsure) whose UNSURE excess is concentrated in them is a RENDERING
+  cause (§6: a new tag, never a re-rate).
+Twin variants: R1 = the context window shifted 40 characters, only within the slack that keeps the located surface inside the
+  window (right if room and the surface stays, else left if room and the surface stays, else a NO-OP; an unlocated surface is a
+  NO-OP); R1 no-ops and "surface not located in its chunk" are COUNTED and printed by the items stage. R2 = the surface
+  re-cased (title-case <-> lower-case) with leading / trailing whitespace padding, and the pick's alias list reversed (a no-op
+  for <= 1 alias: 42 of the 50, p08 "P08_R2_ALIAS_NOOP").
+RENDERING DISPOSITIONS (kit review r2 MINOR-1 / MINOR-2; enforced by `kit.py shards --wave S1` from items-meta.json before any
+  rater sees an item): an UNLOCATED control (its surface not found in its chunk) stays in the control denominator and the UNSURE
+  gate and its count is reported beside P_ctl; more than 5 unlocated controls is NO READING (rendering). An R1 NO-OP twin stays
+  in `compared` (it is then a test-retest pair) and its count is reported beside the flip rate; the irrelevance gate is read on
+  all 100 comparisons as registered. A canary whose surface (the left entity's canonical name) does not occur in its rendered
+  context stays in its side; "canary surface located in its context: n of 100" is printed and reported, and fewer than 50 of 100
+  is NO READING (rendering). Both numbers (5, 50) are pre-registered CONVENTIONS, not measured floors (the canary reading of 70
+  clears 50 by 20; a passing count is not evidence that the canaries render well). A NO READING (rendering) CLOSES stage 1 under
+  this tag (see §6): st_items is deterministic, so a re-render is a kit change, a §7 re-pin and a NEW tag — never a re-rate of
+  these items.
+Twin PAIRING: twin t (its position in the "oi548-r2-twin" order) renders control c:k (k = its position in the stage-1
+  order); the items file carries that `base` on every v1 / v2 row and the scorer reads the pairing from it (kit.twin_bases /
+  items_bases), never from an index. The real pairing is non-identity (d/probes/q05_twin_pairing.out).
+Batches: 25 items; controls, twin variants and canaries interleaved by sha256("oi548-r4-batch|" + item id); 350 items = 14 batches.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§3 THE INSTRUMENT
+----------------------------------------------------------------------------------------------------------------------------------
+§3.1 RATER: a Fable-silver rater agent, Fable 5.1 or newer (owner model floor), confined (Read + Write only; one prompt FILE path
+     per batch) — the agent type eval/reports/session-131/f1s/d/agents/oi548-rater.md (installed by the controller, byte-equal);
+     rubric eval/packs/oi548/rubric-stage1-v1.txt sha256 9770d9229e7bdd31000edba010cce18d127e727b72b228d74d7717c5e9b781cb
+     (its closed reason list). Each item: SAME (the surface refers to this entity) / DIFFERENT (another referent: homonym,
+     part / whole, hypernym, a different instance) / UNSURE, plus one reason class from a closed list. The rater never sees
+     the arm (control, twin, canary), the guard's scores, the pick index or the rendering variant.
+§3.2 VERDICT: eval/reports/session-131/f1s/d/probes/stage1_rule_r4.py decide() on the counts (its INPUT CONTRACT): control
+     (k_diff, k_same, k_unsure) over the 150 BASE renderings; canaries (ks, ns, us) reject side and (kf, na, ua) accept side,
+     an UNSURE canary excluded from its side's denominator; twins (flips, compared) over each variant against ITS base (the
+     items file's pairing), counted when decided in both renderings. Gates first match wins: NO READING (rater: canaries)
+     | (rater: unsure) | (rater: irrelevance) | SIZED | RE-PLAN, exactly as the module docstring and PLAN-r4 section 3 state.
+§3.3 RE-PLAN CONFIRMATION: if decide() reads RE-PLAN and fresh_rerate_due() (twin flip POINT rate > f0), the SAME 350 frozen
+     items are re-rated by a FRESH rater agent (a new agent, same type and rubric, no access to the first labels) and the
+     FINAL verdict is confirm(first, fresh). A RE-PLAN is never relayed before this when it is due. (Simulated: a first-rating
+     RE-PLAN is due 0.095 of the time at true 0.24 and 0.370 at true 0.55 — p09_r4 "CONFIRMATION-DUE" lines.)
+§3.4 SIZE TABLE: re-run p09_r4_stage1.py with the canary-measured rates as arguments — --sens ks/ns --fpr kf/na --unsure the
+     pooled UNSURE share — and read its SIZE lines; stage 2 is the row of the smallest grid point >= U1c. A design above 823 per
+     clause is capped at below_accept_band's fit frame and re-simulated at its real n before the owner question.
+§3.5 RERUN: 2 of the 14 batches (the first 2 by sha256("oi548-r4-rerun|" + batch id)) are re-rated by a fresh rater agent
+     (wave RR, fresh opaque ids). STATISTIC (r4 MINOR-2): RAW agreement = the share of RERUN items decided (SAME / DIFFERENT)
+     in BOTH readings whose two labels are equal, with its two-sided 95 % Wilson interval, printed beside its EXPECTATION under
+     independent rater errors at the canary-measured SENS / FPR and the point-corrected control rate (kit.py
+     expected_agreement(); at the plan's assumed rates 0.922 / 0.916 / 0.904 at true 0.03 / 0.10 / 0.24 — p09_r4
+     "RERUN-AGREEMENT-EXPECTED" lines). Report-only: no gate reads it; it rides with any RE-PLAN.
+§3.6 ORDER (r4 MINOR-3): S1 (14 batches) -> compare -> audit-reads -> RR (2 batches) -> compare -> audit-reads -> score: decide()
+     on S1's labels and the RERUN statistic from RR's labels against S1's; then, ONLY if §3.3 is due: CF (all 14 batches, fresh
+     agents) -> compare -> audit-reads -> score --confirm. The RERUN statistic is ALWAYS RR-vs-S1 and never reads CF; CF never
+     replaces S1's labels except through confirm(). The items file is written ONCE; every wave records the items.jsonl sha256
+     it was sharded from and score refuses unless all equal the current bytes. score reads the PREREG blob at the tag
+     oi548-stage1-prereg-r2 itself. Build, dispatch, audit and score run from ONE checkout (the one whose paths the prompt files
+     name; snapshot refuses otherwise).
+
+----------------------------------------------------------------------------------------------------------------------------------
+§4 COST
+----------------------------------------------------------------------------------------------------------------------------------
+14 batches + 2 RERUN batches = 16 Fable rater calls; + 14 only if §3.3 is due. 0 local-plane calls. The gold-like accept rate
+(0.239) would size stage 2 at the ladder top, 4,200 items (PLAN-r4 section 5).
+
+----------------------------------------------------------------------------------------------------------------------------------
+§5 OUTPUTS (counts only in tracked files; items, labels and reasons local-only with sha256)
+----------------------------------------------------------------------------------------------------------------------------------
+P_ctl point + two-sided 95 % Wilson interval on decided controls; canary SENS / FPR points + intervals; UNSURE shares; twin flip
+rate, f0 and the 99 % lower bound; U1c; the verdict (and, when §3.3 ran, both ratings' verdicts); the SIZE row (items, Fable
+calls) or the RE-PLAN diagnostics line (stage1_rule_r4.diagnostics + the RERUN agreement); the canary rendering counts (control
+shape / quote-only); the "surface not located in its chunk" and R1 / R2 no-op counts; "canary surface located in its context:
+n of 100". Hand-backs before the tag: counts only.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§6 NO-READING CAUSES (registered)
+----------------------------------------------------------------------------------------------------------------------------------
+canaries (accuracy credibly below 0.90 or no separation) / unsure (> 0.20) / irrelevance (flip rate credibly above f0 + 0.05) /
+unstable (a confirmed-due RE-PLAN that the fresh rating SIZES). Each sends the plan to a rubric / rendering / rater fix and a re-rate
+of the SAME frozen items; no new draw. Mechanics (kit review r4 NIT-1): any such fix changes a §7-pinned file, so it is a §7
+re-pin and a NEW tag with the items UNCHANGED (the same items.jsonl bytes re-rated under the new tag).
+rendering (unlocated controls > 5 or canary surface located < 50 of 100; read by `shards` from items-meta.json BEFORE any rating):
+closes stage 1 under THIS tag — the fix is a kit change, a §7 re-pin and a NEW tag, never a re-rate; no rater is dispatched.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§7 CODE OF RECORD (sha256 at the commit that adds this file; the execution runline asserts every row by sha256sum -c and
+     refuses on a mismatch)
+----------------------------------------------------------------------------------------------------------------------------------
+6a9866cb96a2782a496c84bbb47e8a7a124e38c36ae209c16c23791421d87abb  eval/reports/session-131/f1s/d/probes/stage1_rule_r4.py
+af3c865e7690b98f4bcf93401ac0de500dcc000d62fa6db9f839091ddf887c86  eval/reports/session-131/f1s/d/probes/p09_r4_stage1.py
+43ae505fcf4b65ebf23d9c1dc015865cd672dc078c97e74acfc028c9e8dea92f  eval/reports/session-131/f1s/d/probes/oi548_rule.py
+745e71be0c0766bd62259ee4f3a2718ab9f9bec1a5e92449de5dace1d5055151  eval/reports/session-131/f1s/d/probes/p05_frame_r2.py
+fe4b33503fb8f8c179aea18c293b265fc923b31607840cf4e7eb35c17b8241b1  eval/reports/session-131/f1s/d/probes/p08_twins_r3.py
+4223d277d49ee2dc0d7b30b32673de9f89ac8bc8620c99fd5e61716986c60c46  eval/reports/session-131/f1s/d/probes/p10_r4_stage1_real.py
+a12044fa5d1de3c5160b06dd6e04f4be9ac6174d36ceb036c4b2cbc42170bc31  eval/reports/session-131/f1s/d/probes/rodb.py
+1060cab4e3df4f8c18147486f2d7a4ac5edebca070d20ab597dbd97a7b0ea8ac  scripts/oi548/kit.py
+e23bd2e05a2624ec40ebf492d32996789bee2d0386f47120cf47e04096be29dc  scripts/oi548/run-stage1.sh
+9770d9229e7bdd31000edba010cce18d127e727b72b228d74d7717c5e9b781cb  eval/packs/oi548/rubric-stage1-v1.txt
+c06fbf448ac982d718c0da04c0ea622435f3ef4903d413d121eac6f28fb90756  eval/reports/session-131/f1s/d/agents/oi548-rater.md
+The rater kit (items / prompts / shards / confinement / audit / score: scripts/oi548/kit.py), the rubric and the agent template
+are pinned above; the tracked prompt files are written by `kit.py kit-prompts` after the tag and pinned by the execution
+runline's own sha256 list.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§8 WHAT IS NOT DONE BEFORE THE TAG
+----------------------------------------------------------------------------------------------------------------------------------
+No item is rendered, no rater is dispatched, no label exists. The canary draw order key ("oi548-r4-canary") and the batch /
+RERUN order keys are registered here and first evaluated after the tag.

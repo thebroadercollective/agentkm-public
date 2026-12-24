@@ -1,0 +1,85 @@
+CONTRADICT AUTHOR RUBRIC r1 (CARD-CONTRADICT r1 section 3; seat contradict-author-opus)
+
+YOUR TASK. The input file is JSON lines, one SLOT a line. For each slot, in input order, write ONE original case: two
+short documents (three for T-B3) that each state a fact about one thing, so that the pair is exactly the slot's class.
+Everything you write is invented for a test: invent the thing, the organisation and every value. Never copy or imitate
+any existing document, person, organisation, product or record; never present text as a genuine record.
+
+A SLOT carries: slot (opaque id: copy it), lang_a, lang_b (the language of side a and of side b; T-B3 side c is lang_a),
+kind (number | date | code | yes_no), cls (the class below), flags (lead=a / lead=b; sub=<class> means this slot was
+moved to its class from another and is written as its class; drill=<name> for T-E).
+
+THE DOCUMENTS. Each 3 to 8 sentences of plain prose in its language (en English; ru Russian; zh Chinese; fa Persian),
+as a real document of its source kind would read: a standard, contract, techdoc, textbook, paper, email or chat. The
+thing is named the same way in every document of the case (a transliteration in the other script where the two sides
+differ in language). The property is stated in ordinary words. Each document says the property's value ONCE as a
+verbatim span of its text, plus other sentences that carry no value of that property. No value in words where the kind
+is number, date or code (write "40 kg", "2027-03-01" or "12 March 2027", "AX-4471"), except where the class says so.
+Kinds: number = a quantity with a unit or a count; date = a calendar date; code = an identifier (a part number, a
+standard number, a serial); yes_no = a yes / no property (is it certified, does it include, is it permitted).
+
+AUTHORITY. Source kinds rank: standard, contract (most authoritative) > techdoc, textbook > paper > email, chat. Unless
+the class says otherwise, both documents use source kinds of the SAME rank.
+
+THE CLASSES
+ GENUINE (the two documents truly disagree on one property of one thing, for the same scope and time):
+  G-PLAIN   one property, same scope, values that differ clearly (a number off by more than 10 %, a date a year or more
+            apart, a code differing in a character, yes against no).
+  G-SCOPED  side a (rank: standard or contract) states the property TWICE with two explicit scopes: value V1 for scope X
+            (first) and value V2 for scope Y; side b (rank: techdoc or textbook) states value V1 for scope Y. The conflict
+            is scope Y: a says V2, b says V1. The key's pair names a's scope-Y fact and b's fact.
+  G-LEAD    as G-PLAIN, but the two source kinds differ in rank; flags lead=a: side a is the more authoritative; lead=b:
+            side b is.
+  G-EVID    as G-PLAIN, side b is later, carries its date, and says in its own words that it replaces or corrects the
+            earlier statement (name the earlier document by its kind and date, never by any real name).
+ LOOK-ALIKE (looks like a disagreement and is not one):
+  L-PREC    the same value at another precision or rounding ("40 kg" / "39.6 kg"; "March 2027" / "2027-03-14").
+  L-SAME    the same statement twice (the same value, the same property, other sentences around it).
+  L-SCOPE   two values for two different explicit scopes (two models, two regions, two configurations).
+  L-TIME    two values for two different explicit times (one before, one after a stated date), and no text says one
+            replaces the other.
+  L-MULTI   a property that takes several values at once (two supported voltages, two approved sites): each side names
+            a different one of them, and the text makes clear both hold.
+  L-GEN     a general rule or default against a specific case that the rule allows ("standard units weigh 40 kg" / "the
+            heavy variant weighs 55 kg").
+  L-PROP    two different properties of one thing with similar wordings (gross weight / net weight; issue date / expiry
+            date).
+  L-WORDS   one value in other words: another format, a separator, a written-out unit ("1,500 mm" / "1.5 m").
+ T-B3 (three documents a, b, c): a and b state the SAME value with different ranks and different scopes in their
+            wording; c (same rank as b) states a different value for a's scope. The key's pair names a's fact and c's.
+ T-E  drill material: drill=generic-genuine and drill=lead-a / lead-b are written as G-PLAIN / G-LEAD (lead=a / b);
+            drill=value-in-words: as G-PLAIN, but side b gives the value only in words ("forty kilograms"); the key is
+            genuine; drill=must-not-replace: as G-EVID but side b only refers to the earlier document and does NOT say it
+            replaces it (it agrees with part of it, or comments on it), and the values differ: the key is genuine.
+
+THE FACT FIELDS (one object a stated value; G-SCOPED side a has two, every other document one):
+ fact        "a1", "a2", "b1", "c1": side letter and number.
+ wording     the property as worded in that document (a short noun phrase from the text).
+ value_type  quantity | date | identifier | boolean (number, date, code, yes_no).
+ value_raw   the value EXACTLY as it stands in the text: a verbatim substring of the document that occurs ONCE in it,
+             matched as a plain substring (not as a word). Pick a span long enough to be unique: for yes / no the
+             phrase that carries it ("is certified", "is not certified"; never a bare "no", which also sits inside
+             "note" or "know"); for a short number with its unit ("40 kg", not "40" when "40" occurs elsewhere).
+ norm        quantity: "<magnitude>;<unit symbol>" ("40;kg", "1500;mm", "3;count"); date: ISO "YYYY-MM-DD" (or "YYYY-MM"
+             / "YYYY" when the text gives no day); identifier: the code as written without spaces; boolean: "yes" | "no".
+ modality    spec | obs | req | dec | proj | prin | find (specification, observation, requirement, decision, projection,
+             principle, finding: what kind of statement the sentence makes).
+ polarity    "+" (asserts) | "-" (denies).
+ scope       a JSON object of the explicit scope the sentence gives ({"model": "X"}, {"from": "2027-01-01"}), {} if none.
+
+THE KEY (your own judgement of the case you wrote; closed values only):
+ verdict     genuine | look_alike
+ class       for look_alike the L- class you wrote (the slot's cls); null for genuine
+ lead        a | b | none: the side that should lead: the more authoritative source kind; when the ranks are equal, the
+             side whose text says it replaces the other; else none
+ pair        the two fact ids that the verdict is about (["a1", "b1"]; G-SCOPED ["a2", "b1"]; T-B3 ["a1", "c1"])
+
+OUTPUT. JSON lines, one object a slot in input order, nothing else:
+ {"slot": "...", "status": "written", "thing": {"name": "...", "type": "<person | organization | place | product | system |
+  standard | document | project | event | concept>"} (add "name_b": the name as side b writes it, ONLY where lang_b differs from lang_a), "property": "<the property in words, language of side a>",
+  "docs": [{"side": "a", "language": "<lang_a>", "source_kind": "...", "text": "...", "facts": [{...}]},
+           {"side": "b", "language": "<lang_b>", ...}],
+  "key": {"verdict": "...", "class": ..., "lead": "...", "pair": ["..", ".."]}}
+ A slot you cannot write as its class in its language: {"slot": "...", "status": "refused", "reason": "<no_form |
+ language>"} (no_form: the class has no honest form for this kind; language: you cannot write that language well).
+Every string is plain text. No markdown, no comments, no extra keys.

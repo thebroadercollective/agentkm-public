@@ -1,0 +1,13 @@
+# Kaltvind KV-940 Reefer Unit — Berth Service Note (Halvard Sound)
+
+Routine attendance of the Kaltvind KV-940 reefer unit, Halvard Sound berth.
+
+## 1. Purpose of the Note
+
+See the shift instruction for plug-row access and crane movements before routine attendance.
+
+## 2. Site Conditions
+
+See the equipment register for the acceptance limits and the attendance log.
+
+## 3. Service Access

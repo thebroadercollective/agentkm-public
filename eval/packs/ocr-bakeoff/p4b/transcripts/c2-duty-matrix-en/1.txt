@@ -1,0 +1,38 @@
+Air-handling duty matrix — supply and return legs
+Column semantics are carried by the stacked header: the leg is named once,
+above the pair of parameter columns it governs.
+Unit
+
+Kelbrun
+AHU-14 air
+handler
+Merrow FB-3
+fan box
+
+Supply air
+Supply air
+rated airflow
+8200 m³/h
+
+differential
+pressure
+410 Pa
+
+2650 m³/h
+
+175 Pa
+
+Return air
+Return air
+rated airflow
+7600 m³/h
+
+differential
+pressure
+380 Pa
+
+2410 m³/h
+
+160 Pa
+
+

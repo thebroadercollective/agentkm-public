@@ -1,0 +1,29 @@
+C0 ADJUDICATION — dispatch text for the THIRD, blind pass (W1 / OI-487, lane M; drafted session 108, pinned 109)
+=====================================================================================================================
+RUBRIC VERSION: c0-rubric-v1 (the SAME definitions and enums as eval/tools/fact_match_c0/dispatch_label.txt; the
+controller records the sha256 of both files in the dispatch record before sending).
+
+RUNS ONLY AFTER labels-A and labels-B are complete and pass
+  python eval/tools/fact_match_c0/merge_labels.py pre-adjudicate --pack eval/silver/fact-match-c0 \
+      --labels-a eval/silver/fact-match-c0/labels-A --labels-b eval/silver/fact-match-c0/labels-B --out RUN
+with rc 0, where RUN = eval/reports/<session>/lanes/m/c0-run/local-only (gitignored: the input shards carry passage
+quotes and are re-derivable byte for byte from the committed pack and labels). That command writes
+RUN/adjudication-input/shard-NN.jsonl — ONLY the pairs where labellers A and B disagree on ANY component — and
+RUN/pre-adjudicate-manifest.json with the sha256 of every input and output shard; the controller copies the manifest
+(it holds no corpus text) beside the dispatch record and sends only if every shard's sha256 matches it.
+
+Each input line carries the same neutral fields as a labelling line (pair_id, task, language, chunk_id[, chunk_id_B]
+— text in eval/silver/fact-match-c0/chunks.jsonl — row_A, row_B, with the row order freshly randomised) PLUS
+"labels": the two labellers' answers as an UNORDERED list of two objects, sorted canonically, without labeller names
+(you cannot know which labeller said what).
+
+YOU ARE the adjudicator. Do not read pairs.jsonl, draw-manifest.json, labels-A/, labels-B/, the manifest, anything
+under eval/reports/ other than your input shards, eval/packs/fact-match/, or eval/tools/fact_match_c0/ other than the
+two rubric files. Do not run any model, tool or matcher.
+For each line decide the final answer with the SAME rubric as dispatch_label.txt (same enums, same definitions);
+you may agree with either label or with neither. Output eval/silver/fact-match-c0/adjudication/shard-NN.jsonl (the
+same shard names), one line per input line:
+  {"pair_id": "...", "same_fact": ..., "entity_same_referent": ..., "attribute_same_property": ...,
+   "value_same": ..., "reason": "<= 25 words: what decided it"}
+labels-final = the agreed label where A and B agree, else your answer (merge_labels.py final; it refuses an
+adjudication for a pair that was not disagreed and a disagreed pair without one). Report shards done and lines written.

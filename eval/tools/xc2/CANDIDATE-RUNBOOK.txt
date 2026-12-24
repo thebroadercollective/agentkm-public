@@ -1,0 +1,92 @@
+XC2 CANDIDATE RUNBOOK — one candidate model, from its URL to the comparison with production (owner R-144-13)
+
+CLOSED FOR NEW ROUNDS (2026-12-22; owner R-147-300, LANE.16; OI-1354). Do not stage a new rater round with this kit.
+  Why: the kit's labeller (scripts/xc2/agents/xc2-labeller-opus.md) is on Opus 5.5, the model the finished r4 rounds ran
+  on, and 5.5 is below today's floor (Opus 5.6). It cannot be re-pinned in place: the definition and the kit's code are
+  in kit_sha() (scripts/xc2/xc2_kit.py), which every manifest of a finished round carries, so one moved byte (a comment
+  too) makes those rounds unreadable. The installed definition was moved to .claude/agents-archive/; that copy is on
+  Opus 5.6 while the kit's own is on 5.5, so re-installing it would record 5.5 for work done by 5.6 raters.
+  A finished r4 round stays on the model it ran on and is still read, scored and compared with this kit. A new round needs a
+  NEW KIT COPY on Opus 5.6 with "effort: high", its own verdict-cache namespace, its own PREREG and a pilot.
+  main-stage itself does not refuse: this notice is the stop. Steps 1 and 2 (the model run) use no rater; steps 3 and 4
+  are closed; step 5 is open for a round already rated.
+
+An ad-hoc evaluation: the candidate is ANY OpenAI-compatible engine on the local network (a LiteLLM gateway or the
+engine itself). Nothing in km.toml, an alias, a dispatcher row or the serve record changes; no gate is needed.
+Production's own extraction path and prompt run (door D3 unchanged). The support judge: the PIPELINE arm (default)
+runs it on the candidate too ("extractor + its own judge"); the EXTRACTOR-ONLY arm (--support-judge production)
+runs it on the production model through the gateway (PREREG r2 section 12 D4). The arm is stated in run.json, the
+report header and compare.json. Instrument: PREREG-xc2 r2 (tag m-prereg-xc2-r2; eval/reports/session-145/lanes/
+s145-xc2fix/PREREG-xc2-two-readings-r2.txt).
+BASELINE UNDER r2: rubric A v2 opened namespace 3a3d5a92aa422f31, so the r1 baseline's cache (main-r1, namespace
+084440696f4cb571) is NOT servable (main-stage --cache refuses it; no bridge). The baseline is re-run and rated in
+full under r2 first (D-843); its run root's cache/3a3d5a92aa422f31 is then the --cache of every candidate.
+
+Shell for every step (a clean checkout of this tree; the main checkout's km.toml is "deployed"):
+  K=<this checkout>; PY=/home/user/source/agentkm/.venv/bin/python
+  export PYTHONPATH=$K/src:$K/eval/tools
+  B=<the r2 baseline round>                            # read-only: never stage into it (main-r1 is r1: not servable)
+  R=/home/user/km-runs/<session>/xc2-cand/<label>         # this candidate's run root (outside every checkout)
+  # a keyed engine: export XC2_CANDIDATE_API_KEY=... (never recorded; the gateway's key goes only to the gateway)
+
+1. DRY RUN (no model call, no network read but the host lookup): prints the doors, what is removed and kept, the
+   concurrency ceiling and its source.
+   $PY -m xc2.run run --base-url http://<host>:<port>/v1 --model <served model name> --label <label> --reps 2 \
+       --out $R [--max-concurrency N] [--reasoning-off-body '<JSON>'] --dry-run
+
+2. RUN (model calls only here; about 4,800 calls).
+   $PY -m xc2.run run --base-url http://<host>:<port>/v1 --model <served model name> --label <label> --reps 2 \
+       --out $R [--max-concurrency N] [--reasoning-off-body '<JSON>']
+   --reps 2: the comparison refuses a different rep count from the baseline's.
+   --max-concurrency N (alias --width): a HARD ceiling on in-flight requests to the engine, across every claims
+     pass, the relation step and the support judge (a semaphore every call passes). Set it for the hardware.
+     Without it: the engine-reported max_num_seqs (a labelled vllm:*_info metric; vLLM 0.33/0.34 expose none),
+     else 8. The value and its source are printed at start and in run.json (candidate.max_concurrency[_source],
+     candidate.peak_in_flight_requests). N < 1 refuses.
+   --reasoning-off-body: the request fields that turn reasoning OFF on this serve (reasoning keys only:
+     chat_template_kwargs, reasoning_effort, thinking_token_budget). Default: the Qwen chat-template switch.
+   --support-judge candidate|production (PREREG r2): "candidate" = the PIPELINE arm (default); "production" = the
+     EXTRACTOR-ONLY arm: every support-judge call goes to the deployed [extraction].endpoint alias, admitted and
+     placed by km-dispatch (KM_DISPATCH_URL must be set, env or env file, else the run refuses; PLANE.06), capped
+     by the serve arrangement's entry for that ONE alias; a judge call outside production's routed set or with an
+     unread placed engine, or a claims call on production, VOIDS. Identity / WINDOW doors require the judge alias
+     (another production engine is read if it can be; a judge call placed on one unread at the start voids).
+     The arm refuses unless the run's [system].phase is "ingestion" (km-dispatch admits only there). With a drain
+     running, the judge calls take slots in turn with it, within production's caps (the drain slows by their share). Each arm is its own run and its own
+     rater round (the cache serves what both share).
+   Refusals before any call: a host outside the LAN; an engine whose max_model_len is unread or below
+     [extraction].context_window_tokens (WINDOW); an unreadable engine identity; a dirty tool tree.
+   VOID (exit 3, NO READING): any failed call, a final non-ok row, a moved engine identity, a foreign system
+     prompt (D3). Output: $R/local-only/<label>/<run id>/ (<run id>.xc2-predictions.jsonl, .calls.jsonl with one
+     row per call: model, url, finish / stop reason, token counts, request sha256, no text; run.json; gateway-ledger/).
+
+3. (CLOSED for new rounds, see the top.) STAGE THE CANDIDATE ROUND against the baseline's cache: only facts and pairs whose cache key the cache does
+   not serve are rated, plus every known-answer unit and the READING B drift sample (every cached U and P of the
+   candidate's cache hits plus 30 cached S per language, re-read blind).
+   $PY -B $K/scripts/xc2/xc2_kit.py main-stage --run-root $R \
+       --predictions $R/local-only/<label>/<run id>/<run id>.xc2-predictions.jsonl \
+       --cache $B/cache/3a3d5a92aa422f31     # the r2 baseline's cache (B = the r2 baseline round)
+   It prints XC2-MAIN-STAGE CACHE served_from_cache / new_to_rate / drift_sample and the units per read BEFORE any
+   dispatch. A cache of another namespace refuses (a bridge is not built). Further candidates may add the earlier
+   candidates' caches ($R_prev/cache/<namespace>) as more --cache arguments.
+
+4. (CLOSED for new rounds: the labeller is on Opus 5.5, below the floor of R-147-300; see the top.) The agent type
+   xc2-labeller-opus is NOT installed (it is in .claude/agents-archive/); do not re-install it, and do not re-pin it here.
+   THE RATER ROUND, as the finished rounds ran it (the controller dispatches): follow $R/counts/DISPATCH.txt exactly as for the baseline — canary (4 shards) -> main-third --group 1 -> main-check ->
+   the main shards -> main-third --group 2 -> its third reads.
+
+5. FINALS, SCORE, COMPARE (zero model calls).
+   $PY -B $K/scripts/xc2/xc2_kit.py main-finals --run-root $R
+   $PY -B -m xc2.score score --run-root $R
+   $PY -B -m xc2.score compare --production $B --candidate $R --out $R/compare
+   main-finals prints the drift strata and refuses the score (DRIFT-STOP) when the cached-S stratum's agreement on
+   the collapse is below 0.90, or the cached-U/P stratum's below 0.70 on at least 20 re-read units (PREREG
+   section 9). A served unit scores with its CACHED label; the score writes ONLY the newly rated verdicts into
+   $R/cache/<namespace>/. compare.json: the support-judge arm of each side; per language and view both models' own
+   figures (per rep and the mean of reps), the paired differences with 95 % intervals, the production rep-to-rep
+   difference, and the two plain facts (share and count point the same way; the drift shift exceeds the paired
+   half-width). Figures and ranges only (R-143-98).
+
+LIMITS. A cached READING A label from the baseline carries no sub-answers (the baseline cache did not store them):
+a served PARTIAL counts its sub-answers as "not_cached" in the PARTIAL breakdown (new verdicts store them). The drift shift is pooled over languages
+and read against each cell's READING B half-width; there is no READING A drift (section 9 defines it on S / P / U).

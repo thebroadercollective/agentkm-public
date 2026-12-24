@@ -1,0 +1,76 @@
+{
+ "counts": {
+  "cells": {
+   "chat/fa": 12,
+   "contract/fa": 12,
+   "email/fa": 12,
+   "paper/fa": 12,
+   "standard/fa": 12,
+   "techdoc/fa": 12,
+   "textbook/fa": 12
+  },
+  "claims": 70,
+  "documents": 10,
+  "entities": 103,
+  "relations": 2,
+  "rows": 84,
+  "rows_without_claims": 14
+ },
+ "files": {
+  "corpus-rows.json": "8329cf98e4e1327bd8c00af4f3f0ea2e0fb99cbf8586cbf2bfe8f923e0fdfd73",
+  "docs/chat/ops-shift-log-fa.md": "f915dcbf921cef656866f46e01ab186a8ce0e0467e4dc390b873daed33361f40",
+  "docs/contract/nova-supply-agreement-fa.md": "c6a6c7134f7ce52a65859a71e3b63df974de91ee27bbe4e12db6d9219d3d6874",
+  "docs/email/orion-commissioning-fa.md": "54effb252a070f2e2f0e04c516e113dcadb3b695cd67d17df6f321dfd92177e0",
+  "docs/paper/cavitation-field-study-fa.md": "f8cd3bab8e6f79d65705031e586acdc7945837ca77c2a63e92937afa674af538",
+  "docs/standard/stp-7412-pump-acceptance-fa.md": "05212d23692f70eb1d8650ff84b0e3a5402a9737fd0384b8dec9b579200bb906",
+  "docs/standard/tr-1108-pressure-vessels-fa.md": "22cf255b8db8f2921fca8a08113755f982bd32c70bfc07966c2f9df48b9e1fb6",
+  "docs/techdoc/ns3000-datasheet-fa.md": "6e54103bc81f7315b2c2e6871e910daee3e3751d051eb4140ffddb19dd96c80d",
+  "docs/techdoc/pkl40-manual-fa.md": "d26cd454495f82b7b7ad9c5fff3b872d98781413fcab5dda037436ebd4884411",
+  "docs/techdoc/vikhr120-datasheet-fa.md": "81a3da7f0beef86e493f1237211d373a7f4709b37e7c0263b2363efb0b6533ca",
+  "docs/textbook/hydraulics-basics-fa.md": "e3a9a479cc0cd601f432653e543b6d1c7ab78aa46083cd72280a56ed7e5b5bf7",
+  "passages-fa.jsonl": "d909891ebe5dc8df1fc81cf9420cf659d9df3eecfcb015e4a5b0139a41b0aa22"
+ },
+ "schema": "fa-synth-pack-1",
+ "source": {
+  "en_gold": "eval/gold/extraction/passages.jsonl",
+  "en_gold_sha256": "e97bdaf78a78fcc9e53f067a2885e04f41ff2648f76392f5c125f06dfb0ef422",
+  "revalidation_sha256": "e8b653d467b17f827d9ac6d518158f5f1af48fa190c4beb3f186b6090f54f864",
+  "sha256": "1912677c8d03172b80c05228d6fe4e70e8bf6b857c9e752445e7ddecf7890599",
+  "where": "the C7 round-3 run root's local-only folder, synth/passages-fa-r2.jsonl (T1 + T1T merged)"
+ },
+ "staged": {
+  "load_today": "scripts/fa/gold/land_synth_slice.py stage-root --out <dir>",
+  "state": "STAGED in a subdirectory: not loaded by load_suite, not in the suite content_hash",
+  "suite_content_hash_left_untouched": "9720f0256bc4e9cc61ac029a2fe0bb3725f5afa2b70f7f015f41799de2be75f7",
+  "why": "the extraction suite content_hash is pinned by eval/packs/fact-match/PREREG-w1-matcher-r3.txt and refused on any other value by eval/tools/fact_match_c0/draw_g.py"
+ },
+ "suite_manifest": {
+  "annotation": {
+   "trust_label": "synthetic-aligned, Fable-revalidated",
+   "units": "84 of 84"
+  },
+  "content_hash": "f7652b9065d170fe424cccf1d318b4f00d9e11d0e83dcc394578cfbb15b3a265",
+  "created": "2026-11-15",
+  "item_count": 84,
+  "provenance": "synthetic",
+  "strata_counts": {
+   "chat/fa": 12,
+   "contract/fa": 12,
+   "email/fa": 12,
+   "paper/fa": 12,
+   "standard/fa": 12,
+   "techdoc/fa": 12,
+   "textbook/fa": 12
+  },
+  "suite": "extraction",
+  "version": "1.0.0-synthetic-fa-slice"
+ },
+ "trust": {
+  "holds": "claim identity is copied from the EN synthetic gold row by construction; the Persian surfaces and quotes are a Fable translation (waves W-T1, W-T1T); spans are computed and checked in code; every row passed the blind 2-of-3 re-alignment (C7 round 3, wave W-V2; no tie-break needed)",
+  "label": "synthetic-aligned, Fable-revalidated",
+  "not_claimed": "translation quality beyond span alignment: the revalidation is two Fable lanes locating the same items in the same Persian text (overlap rule), not a reader's check",
+  "units": "84 of 84",
+  "units_dropped": 0
+ },
+ "what": "the Farsi synthetic extraction slice (FA-GOLD.1, waves W-T1 + W-T1T), landed STAGED"
+}

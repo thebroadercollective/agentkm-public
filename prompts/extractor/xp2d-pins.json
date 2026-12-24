@@ -1,0 +1,47 @@
+{
+ "variant": "xp2d",
+ "status": "CANDIDATE",
+ "note": "owner R-147-54 (controller D-1853): xp2a's claims prompt without the reference-plane rule and the KNOWN_CONCEPTS context line; xp2a's relation-step file; evaluation waived by the owner for this change",
+ "rendered_under": "this tree's km.toml [languages] (production's renderer: the chunk-tag anchor substitution and strip)",
+ "schema_reference_shape": [
+  [
+   "0",
+   [
+    0,
+    1,
+    2
+   ]
+  ],
+  [
+   "1",
+   [
+    0,
+    1
+   ]
+  ]
+ ],
+ "schema_sha256": {
+  "unit": "c4f08fef286b8997fdf3e99606a07c7862b8fbbade478e494fbb03c3c50b063a",
+  "relation_step": "2f87001d06f9a84e1d956399a4505ca6e2121f0c1b549bbe462e840086b56b56"
+ },
+ "prompts": {
+  "unit": {
+   "path": "prompts/extractor/unit-xp2d.md",
+   "file_sha256": "40a9176e4de9dd1a1aef468f514b6aa5502232f89c27df2510f90bfa0aee4bb5",
+   "file_bytes": 27932,
+   "rendered_sha256": "9340ad878848ce78cb941712b1a7fdc5385045c9cb475e28630e2c55937d2151",
+   "rendered_bytes": 27934,
+   "source_file": "/home/user/km-runs/s147/noref-scratch/cand/unit-xp2d.md",
+   "source_file_sha256": "40a9176e4de9dd1a1aef468f514b6aa5502232f89c27df2510f90bfa0aee4bb5"
+  },
+  "relation_step": {
+   "path": "prompts/extractor/relation-step-xp2a.md",
+   "file_sha256": "72977a996c74944baa767881abe01af8071baf4b4f24204bb7364455e584e7e3",
+   "file_bytes": 11299,
+   "rendered_sha256": "fba096160eddcd26dd4fb0608d0fd759766ff36d530d357991d66ea53f9d2caf",
+   "rendered_bytes": 11298,
+   "source_file": "/home/user/km-runs/s147/noref-scratch/cand/relation-step-xp2a.md",
+   "source_file_sha256": "72977a996c74944baa767881abe01af8071baf4b4f24204bb7364455e584e7e3"
+  }
+ }
+}

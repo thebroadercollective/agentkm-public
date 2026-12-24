@@ -1,0 +1,34 @@
+[
+  {
+    "path": "docs/code/modbus-register-map-en.c",
+    "sha256": "c8357a7576757ade0fb2178be7aca212c6e7fd04378fb3c7413ae49bd477a4b3",
+    "source_type": "code",
+    "language": "en",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/code/opros-datchikov-ru.py",
+    "sha256": "a66ffb31e7594629d2a23e82685615e29017596f188b39d86321eb6af819018a",
+    "source_type": "code",
+    "language": "ru",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/code/pump-controller-en.py",
+    "sha256": "261750a827f29076628106a638d9f4e2fa0afb27a86c4085da770209280f9607",
+    "source_type": "code",
+    "language": "en",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/code/telemetry-parser-en.py",
+    "sha256": "1241f52221be7a82706f7223647c5d5c6f12dae4f3f7f7f8b82ea08a4d9cb720",
+    "source_type": "code",
+    "language": "en",
+    "format": "text",
+    "provenance": "synthetic"
+  }
+]

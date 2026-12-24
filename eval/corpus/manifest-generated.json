@@ -1,0 +1,167 @@
+{
+  "tool": "eval/tools/generate_corpus.py",
+  "seed": 42,
+  "worldspec_version": "1.0.0-synthetic",
+  "documents": [
+    {
+      "path": "docs/chat/ops-shift-log-en.txt",
+      "sha256": "cfb4aa81d7a40c066cd2c5b09a73bc295e690bff62e5604dccca34d7369973fc",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/chat/zhurnal-smeny-ru.txt",
+      "sha256": "a92b84785b62142008c58aba3d0ab1b4360282868052778268b96e6d86d81981",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/contract/dogovor-postavki-nasosov-ru.md",
+      "sha256": "08ec3ff15f768d7cee64a6b10c58ab492cd4accd1d81ce908beca480fe0955dd",
+      "source_type": "contract",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/contract/nova-supply-agreement-en.md",
+      "sha256": "2737dd8e0368ea1d0f5c52e51ae9898c5b189cb8383f6c716c5947b5ed2d4d6e",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/email/orion-commissioning-en.eml",
+      "sha256": "635414bf3de5546daee1df9361cfd296c82529e9a08493604292392c01349ca5",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/email/soglasovanie-priemki-ru.eml",
+      "sha256": "24c93e9202e907150a7df7ab147fc308da452920d95f6163409b264ae12ac083",
+      "source_type": "email",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/paper/cavitation-field-study-en.md",
+      "sha256": "65aad6a7bf7c4395b25744812c34f6ba1b53f88684c998f43e8b817e0567ed94",
+      "source_type": "paper",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/paper/issledovanie-kavitatsii-ru.md",
+      "sha256": "651a2a50381f5888b16a332d2fb00789de378edfc0afc1c56adbad90bbaf2e9d",
+      "source_type": "paper",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/standard/stp-7412-priemka-nasosov-ru.md",
+      "sha256": "33493ca6b1e1cb523707980ea486ee1090aad78c0845771a8b699f64bd888498",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/standard/stp-7412-pump-acceptance-en.md",
+      "sha256": "ae46314786c5189d7f3304aada39caa6bba576f23165b654bee018e07e11b8be",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/standard/tr-1108-pressure-vessels-en.md",
+      "sha256": "a5042a0a27a9b0e200e969bb8360fa61226678844b2b38d5e41d5f1e29e12195",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/techdoc/ns3000-datasheet-en.md",
+      "sha256": "17f3301855ad1069cbe1a1d1ab7cbb7cde4dc5c76929092db7f944dac28ed014",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/techdoc/ns3000-pasport-ru.md",
+      "sha256": "fdec4df46a43002ae1dca8abf6e6f838295097e53f16c4ea900d248aba2b92d5",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/techdoc/ns3000m-dopolnenie-ru.md",
+      "sha256": "527cb2eaea43fde1a8cdbdb1eb196ad005273959f1e6023bbd5392fcb9c56f69",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/techdoc/pkl40-manual-en.md",
+      "sha256": "4542aab60ab491dd3bd5a597b52a28f70985d32f94f1aeef4cfc536ba7731070",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/techdoc/pkl40-rukovodstvo-ru.md",
+      "sha256": "5770b2c8a8a94305b52cde9595594615c5eaa1b8745bbd750c02d76b1a569866",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/techdoc/vikhr120-datasheet-en.md",
+      "sha256": "b1e3575f2890cdfb71be26895e3294526ca6df4712398a87db322b4020bd17b5",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/techdoc/zd25-pasport-ru.md",
+      "sha256": "7d36ad867e5881641b2f2b77009223fb9b59bfbcc7b4ba99435acb0547f85135",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/textbook/hydraulics-basics-en.md",
+      "sha256": "16a409fedfdfdbf44696dee773eb50072091b3fb24975241eed78ac59136f574",
+      "source_type": "textbook",
+      "language": "en",
+      "format": "text",
+      "provenance": "synthetic"
+    },
+    {
+      "path": "docs/textbook/osnovy-gidravliki-ru.md",
+      "sha256": "a3cd6e119d4259051b243d8820db4df7c611a4e2dc816394dc881c7b78095c21",
+      "source_type": "textbook",
+      "language": "ru",
+      "format": "text",
+      "provenance": "synthetic"
+    }
+  ]
+}

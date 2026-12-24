@@ -1,0 +1,276 @@
+.page {
+  padding: var(--space-4, 1rem);
+}
+
+.h2 {
+  margin: 0 0 var(--space-4, 1rem);
+  font-size: var(--font-size-5, 1.5rem);
+}
+
+.panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+  gap: var(--space-4, 1rem);
+  align-items: start;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3, 0.75rem);
+}
+
+.panelTitle {
+  margin: 0;
+  font-size: var(--font-size-4, 1.25rem);
+}
+
+.panelLede {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-size-2, 0.875rem);
+  line-height: var(--line-height-3, 1.5);
+}
+
+.panelBody {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3, 0.75rem);
+}
+
+.panelActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+}
+
+.hint {
+  color: var(--muted);
+  font-size: var(--font-size-1, 0.75rem);
+}
+
+/* Truncation notice (OI-35 / silent-degradation-discoverability). Mirrors
+   EntityGraph.module.css's `.truncated` treatment verbatim for consistency. */
+.truncated {
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-1);
+  background: var(--warn-bg);
+  color: var(--warn);
+  font-size: var(--font-size-2);
+}
+
+/* --- Precision meter (signature) --- */
+.meter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1, 4px);
+}
+
+.meterHead {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2, 8px);
+}
+
+.meterValue {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-5, 1.5rem);
+  font-weight: 700;
+  color: var(--fg);
+  font-variant-numeric: tabular-nums;
+}
+
+.meterValue[data-empty="true"] {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.track {
+  position: relative;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.fillOk,
+.fillWarn {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  border-radius: 999px 0 0 999px;
+  transition: width var(--transition-fast, 150ms) ease;
+}
+
+.fillOk {
+  background: var(--ok);
+}
+
+.fillWarn {
+  background: var(--warn);
+}
+
+/* The threshold marker — a vertical line the fill must reach to clear the gate. */
+.marker {
+  position: absolute;
+  inset-block: -2px;
+  width: 2px;
+  margin-left: -1px;
+  background: var(--fg);
+}
+
+.meterFoot {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: var(--font-size-1, 0.75rem);
+  min-height: 1.1em;
+}
+
+.gateLabel {
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--fg);
+}
+
+/* --- Report body --- */
+.reportGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: var(--space-3, 0.75rem);
+}
+
+.cardTitle {
+  margin: 0 0 var(--space-2, 8px);
+  font-size: var(--font-size-2, 0.875rem);
+  color: var(--muted);
+}
+
+.bigStat {
+  margin: 0;
+  font-size: var(--font-size-6, 2rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.subStat {
+  margin: var(--space-1, 4px) 0 0;
+  color: var(--muted);
+  font-size: var(--font-size-2, 0.875rem);
+}
+
+.kv {
+  margin: var(--space-2, 8px) 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.kvRow {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3, 0.75rem);
+  font-size: var(--font-size-2, 0.875rem);
+}
+
+.kvRow dt {
+  color: var(--muted);
+}
+
+.kvRow dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.strata {
+  list-style: none;
+  margin: var(--space-2, 8px) 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1, 4px);
+  max-height: 12rem;
+  overflow-y: auto;
+}
+
+.strata li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  font-size: var(--font-size-1, 0.75rem);
+}
+
+.stratumKey {
+  font-family: var(--font-mono);
+  color: var(--muted);
+}
+
+.queues {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3, 0.75rem);
+}
+
+.queueLabel {
+  margin: 0;
+  font-size: var(--font-size-1, 0.75rem);
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.none {
+  margin: var(--space-1, 4px) 0 0;
+  color: var(--muted);
+  font-size: var(--font-size-2, 0.875rem);
+}
+
+.detail {
+  margin-top: var(--space-3, 0.75rem);
+  padding-top: var(--space-3, 0.75rem);
+  border-top: 1px solid var(--border);
+}
+
+.detailTitle {
+  margin: 0 0 var(--space-3, 0.75rem);
+  font-size: var(--font-size-3, 1rem);
+}
+
+/* --- Modal form --- */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3, 0.75rem);
+}
+
+.formDesc {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-size-2, 0.875rem);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1, 4px);
+  font-size: var(--font-size-2, 0.875rem);
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.field textarea {
+  font: inherit;
+  font-size: var(--font-size-3, 1rem);
+  font-weight: 400;
+  color: var(--fg);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-1, 4px);
+  padding: var(--space-2, 8px);
+}

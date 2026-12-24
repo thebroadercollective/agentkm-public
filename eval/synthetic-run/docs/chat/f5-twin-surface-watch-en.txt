@@ -1,0 +1,21 @@
+[08:05] t.brekke: Watch handover — MV Skerry Dawn and the vessels alongside her; nothing to add to what the previous watch left.
+[08:09] h.larsen: Measured minimum evaporator pressure of the MV Selvag Frost came to roughly 1.5 bar.
+[08:15] t.brekke: During the shift, the minimum evaporator pressure of the MV Tundraskaal was recorded at approximately 1.2 bar.
+[08:23] h.larsen: Instrument readings show the minimum evaporator pressure of the Skerry Dawn at approximately 1.4 bar.
+[08:27] t.brekke: We observed the minimum evaporator pressure of the MV Polar Reach at approximately 1.6 bar.
+[08:29] h.larsen: noted
+[08:34] t.brekke: Instrument readings show the minimum evaporator pressure of the MV Polar Reach at 1.6 bar.
+[08:39] i.mundal: During the shift, the minimum evaporator pressure of the MV Selvag Frost was recorded at 1.5 bar.
+[08:48] i.mundal: Measured minimum evaporator pressure of the MV Polar Reach came to approximately 1.6 bar.
+[08:53] i.mundal: Field measurements put the minimum evaporator pressure of the MV Selvag Frost at approximately 1.5 bar.
+[08:57] i.mundal: Names again this watch — anything for the register team, or does it wait for the opposite watch?
+[09:06] t.brekke: Measured minimum evaporator pressure of the MV Skerry Dawn came to 1.4 bar.
+[09:11] t.brekke: Measured minimum evaporator pressure of the MV Tundraskaal came to 1.2 bar.
+[09:14] t.brekke: copy that
+[09:22] i.mundal: Quick update: the minimum evaporator pressure of the MV Selvag Frost is 1.5 bar.
+[09:27] h.larsen: ack
+[09:30] t.brekke: During the shift, the minimum evaporator pressure of the Skerry Dawn was recorded at 1.4 bar.
+[09:34] i.mundal: We observed the minimum evaporator pressure of the MV Tundraskaal at roughly 1.2 bar.
+[09:42] h.larsen: Logged value: minimum evaporator pressure of the Skerry Dawn — roughly 1.4 bar.
+[09:44] t.brekke: Quick update: the minimum evaporator pressure of the MV Polar Reach is 1.6 bar.
+[09:48] i.mundal: Field measurements put the minimum evaporator pressure of the MV Tundraskaal at 1.2 bar.

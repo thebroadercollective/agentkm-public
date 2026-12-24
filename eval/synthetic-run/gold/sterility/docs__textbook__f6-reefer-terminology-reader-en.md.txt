@@ -1,0 +1,19 @@
+# Reefer Terminology Reader
+
+This reader lists the fluids, systems and record-keepers a reefer engineer meets on a northern rotation, together with the reference figures used across the marine cold chain.
+
+## A. Fluids and Charges
+
+Skerry is four things at once: MV Skerry Dawn, the Skerry Point reefer yard she works, the Skerry SK-2 door seal fitted to her boxes, and the Skerry Class Survey Rules the yard is audited against.
+
+Two secondary fluids dominate the northern rotation: Glacine GL-7 brine in the older loops and Frostgel FG-3 coolant in retrofitted ones.
+
+## B. Systems, Sensors and Ledgers
+
+Havbryn is the widest collision in this reader: MV Havbryn Star discharges into the Havbryn transit store, every pallet is watched by a Havbryn HB-2 sensor, the readings are written to the Havbryn Chain Ledger, the envelope itself comes from the Havbryn Envelope Standard HE-1, and the scheme is administered by the Havbryn Cold Chain Alliance.
+
+Where a record carries only a bare family name, the reader's duty is to keep the candidates apart and raise the question, not to merge them into one entry of the marine cold chain register.
+
+## C. Reference Figures
+
+Polar splits between hardware and software: the Polar Watch PW-3 datalogger is a box in the container, while the Polar Watch monitoring platform is the service that reads it; MV Polar Reach and the Polar Quay cold terminal share the word and nothing else.

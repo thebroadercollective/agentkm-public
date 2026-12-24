@@ -1,0 +1,41 @@
+From: Priya Nair <p.nair@deltafluidcontrols.example>
+To: Tom Reyes <t.reyes@sever-site.example>,
+ Elena Marsh <e.marsh@orionprogram.example>
+Subject: =?utf-8?q?Re=3A_Orion_commissioning_readiness_=E2=80=94_Sever_site?=
+Date: Wed, 14 May 2025 11:30:00 +0200
+Message-ID: <orion-comm-0003@deltafluidcontrols.example>
+In-Reply-To: <orion-comm-0002@sever-site.example>
+References: <orion-comm-0001@orionprogram.example>
+ <orion-comm-0002@sever-site.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Tom, Elena,
+
+We have completed our review of warranty claim WC-2025-041 for the
+GT-80 mechanical seal returned from the Sever site.
+
+Under clause 9.2 of the supply agreement, the warranty period for the
+GT-80 mechanical seal is 12 months from the date of delivery, and the
+claim was filed well within that window. The warranty terms do,
+however, exclude operation outside the published service envelope.
+
+The trend logs attached to the claim show that the GT-80 seal was
+operated at 135 °C for roughly forty minutes during the trial run,
+which is above the published service envelope for this seal class. On
+that basis we consider the warranty claim rejected. Our field engineer
+can support a root-cause review of the hot-running event if that would
+be useful to your team.
+
+We would be happy to quote a replacement cartridge on commercial terms.
+
+Best regards,
+Priya Nair
+Customer Support, Delta Fluid Controls
+
+On Mon, 12 May 2025 at 14:05, Tom Reyes <t.reyes@sever-site.example> wrote:
+> - During the same run the GT-80 mechanical seal on the duty pump ran
+>   hot and we had to swap the cartridge overnight. We have submitted a
+>   warranty claim to Delta with the trend logs attached. Priya, could
+>   you give us a status on that claim?

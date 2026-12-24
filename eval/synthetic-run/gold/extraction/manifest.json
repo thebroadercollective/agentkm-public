@@ -1,0 +1,36 @@
+{
+  "suite": "extraction",
+  "version": "1.1.0-synthetic-revalidated",
+  "provenance": "synthetic",
+  "content_hash": "e8452246c0783eb178c3c83d3b5902a3d48e9408dc418fa2dde5fbf06abc87db",
+  "item_count": 2042,
+  "strata_counts": {
+    "chat/en": 117,
+    "chat/ru": 107,
+    "contract/en": 92,
+    "contract/ru": 75,
+    "email/en": 120,
+    "email/ru": 90,
+    "paper/en": 118,
+    "paper/ru": 94,
+    "standard/en": 234,
+    "standard/ru": 199,
+    "techdoc/en": 369,
+    "techdoc/ru": 263,
+    "textbook/en": 88,
+    "textbook/ru": 76
+  },
+  "annotation": {
+    "revalidation": {
+      "session": 58,
+      "date": "2026-08-30",
+      "method": "D-IMPL-226 leg 1: deterministic prepass + 16 blind Fable lanes + blind confirmation + third-pass tiebreak (2-of-3 rule)",
+      "report": "eval/reports/session-58/leg1-revalidation.md",
+      "trust_label": "synthetic, Fable-revalidated",
+      "repairs": "7 OI-163 surfaces; 52 percent-si convention; 12 date value_raw bound restorations; 3 claim entity_surface referents; 2 relation predicates (uses->conforms_to)",
+      "annotated_not_repaired": "20 items (worldspec band machinery, range point mag, relation vocab/render classes) — see eval/reports/session-58/leg1/annotations.json",
+      "previous_content_hash": "b0f273fdc3f1eedcbbabd9e6f97f326724921477cd3600d8fa041619925028a0"
+    }
+  },
+  "created": "2026-07-29"
+}

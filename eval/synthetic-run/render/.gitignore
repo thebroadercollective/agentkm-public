@@ -1,0 +1,16 @@
+# Corpus plan §2.0: `eval/synthetic-run/render/` holds bucket D's D3 binaries
+# and D5 scans — GITIGNORED, regenerable at a pinned seed:
+#
+#   python -m eval.tools.render_binary_fixtures --mode w2-d3
+#   python -m eval.tools.render_binary_fixtures --mode w2-scan-sources
+#   <corpus-prep venv> eval/tools/render_scan_sim.py ... --seed 20260728
+#   python -m eval.tools.render_binary_fixtures --mode w2-d5-fragment
+#
+# The COMMITTED artifacts are the two T-M1 manifest fragments, one directory
+# up: eval/synthetic-run/manifest-fragments/{D3,D5}.json. They carry the
+# sha256 of every file under here, so a regeneration that changes bytes is
+# caught by T-M1's on-disk re-verification rather than passing silently.
+#
+# Nested rule (this file is inside the ignored tree, so it self-excepts).
+*
+!.gitignore

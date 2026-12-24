@@ -1,0 +1,19 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cycle {
+  display: inline;
+  opacity: 1;
+  transition: opacity 220ms ease;
+}
+
+.out {
+  opacity: 0;
+}

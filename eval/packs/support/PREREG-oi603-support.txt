@@ -1,0 +1,254 @@
+PREREG — OI-603 SUPPORT-VALIDATOR CARD (deterministic v2 vs today's quote locator)
+STATUS: DRAFT — NOT TAGGED. r3: folds the Fable CARD review r2 eval/reports/session-131/o3l3/reviews/card-r2/REVIEW-o3l3-card-r2.txt
+(MAJOR-1 the C4 ICC and scenario convention, MINOR-1 L18, MINOR-2 the wave-2 check, MINOR-3 the audit pilot) and the
+controller's rulings (the one-sample wave-2 stop at 32/44 + 42/50; C4 keyed with a stated MC error); FILL PASS 1 re-checked
+(section 10). Card plan: eval/reports/session-131/o3l3/PLAN-r3.txt.
+r2: folds the Fable CARD review r1 eval/reports/session-131/o3l3/reviews/card-r1/REVIEW-o3l3-card-r1.txt
+(REDESIGN: BLOCKER-1 the wave-1 rule, MAJOR-1 the quote, MAJOR-2 read-side de-blinding, MAJOR-3 keep's known-worse); the
+rubric re-pin RE-OPENED FILL PASS 1, redone (section 10).
+HISTORY: FILL PASS 1 r1 (lane O3L3, after the L1 merge; rater ids per the controller's decision). Built by lane O3L3 (session 131, build lane L3); r1 folds the Fable branch review
+eval/reports/session-131/o3l3/reviews/REVIEW-o3l3-r1.txt (MAJOR-1..3, MINOR-1..4, NIT-1..4) and the controller's decisions
+(F2: a 20 % double-rated slice per wave; F4: the chunk-wide known-worse arm comes from L1's replay output). No label exists; no
+rater has been called. Plan: eval/reports/session-131/a7p/PLAN-r5.txt (sections 5, 6, 7, 11) as corrected by
+eval/reports/session-131/o3l3/NOTE-plan-r5-corrections.txt. Owner rulings R-122-14 (the goal), R-131-12 (PARTIAL -> advisory
+support_partial). Machine-only evaluation (R-127-8): no reading flips a lever; the owner decides on the relay (C0).
+
+REGISTRATION IS TWO-STEP (review r1 MAJOR-1; no bar, instrument or draw moves after any label exists):
+  TAG 1 (BEFORE wave 1 starts): sections 1-4 and 6-9 frozen — the instruments' commit, the rubric sha, the bars and n-minima,
+    the FITNESS FLOORS (0.78 / 0.85) and n (240 / 160), the draw-manifest sha, the pack-manifest sha, the simulation scenarios,
+    the wave-1 GATE (section 5) and the wave-2 STOP (section 6). Every <FILL> outside section 5's WAVE-1 OUTPUT block is filled at FILL
+    PASS 1 (section 10).
+  TAG 2 (after wave 1, BEFORE wave 2 starts): the sealed WAVE-1 ADDENDUM — section 5's WAVE-1 OUTPUT block only (the gate's
+    measured agreement and catch counts, its outcome, its committed output; it registers NOTHING new — card review r1
+    BLOCKER-1), appended without editing any byte above it, and sealed by the TAG 2 commit. The registration json (section 5) carries the TAG 2 name and
+    prereg_sha256 = the sha256 of THIS FILE's bytes at the TAG 2 commit; this file never carries the json's sha (review r2
+    MAJOR-1: the two hashes would cover each other). `score.py --prereg <this file>` refuses unless its bytes hash to the
+    json's prereg_sha256.
+  The wave-1 gate is the ONLY reader of wave-1 labels before wave 2; score.py REFUSES unless BOTH waves are rated.
+
+====================================================================================================================================
+1. PINS (TAG 1)
+====================================================================================================================================
+  rubric           eval/packs/support/rubric-v1.txt  sha256 63c881d7524b02b1cc15b0be664c7fdea6b5a47413a09733c69d626212ae24aa
+  instruments      scripts/oi603/card/{draw,build_pack,score,sim,shift_check,integrate}.py at commit 8173688c2 (the TAG 1
+                   commit carries this file; a later instrument change re-opens FILL PASS 1)
+  rule id          score.RULE_ID = "oi603-support-card-r1"
+  candidate        km.claims.support VALIDATOR_VERSION support-v2.4+folds-e9cdcb2c+latex-13a0069d
+                   (eval/reports/session-131/o3l3/probes/q10_inputs.out INPUT-CANDIDATE)
+  arms             candidate = score.module_arm; known-worse: v1 executed, the chunk-wide value test (both by the functions L1's
+                   replay p06 uses) and the module with PARTIAL dropped; arm files of score.py's shape (ukey, stored, verdict,
+                   reason) written by scripts/oi603/card/integrate.py LOCAL-ONLY under eval/reports/session-131/o3l3/local-only/:
+                   draw-arm-{mod,v1,cw,strict}.jsonl sha256 c8000727b9bfb615... / 381f81bd83ef19b5... / 8d6783e1b124f898... /
+                   ba81a526e0744098...; pack-arm-{mod,v1,cw,strict}.jsonl sha256 b1c2c271927991b7... / becfb2e7ac10eabd... /
+                   84110aae3ab90cbc... / 9ecb167b9482ab13... (full shas: probes/q08_integrate.out ARM-FILE lines)
+  frozen inputs    the 24 claimcapture files under /srv/km/derived/claimcapture (per-file sha256 list and combined sha256
+                   700c8ef2f820c28e90d28132058fa6b91ed9f24826a472bee276e15286eda4fe: probes/q10_inputs.out); the A7 census
+                   rows eval/reports/session-131/a7/local-only/census-records.jsonl (sha256
+                   e08019f9865ea4ecf6532ded3702080328e6a6a0357beaa358950e8ca4c78b6e) and the calibration key calib-key.jsonl
+                   (ukey field only; sha256 9d20c9bc7ca36c30d0261d48764f4bcbda486dbc87f5bb3457d20c72ac73bf89)
+  draw manifest    local-only draw-g2.jsonl (400 rows; 72 + 44 double-rated) sha256
+                   5ea01b929fb8fe15435e63a03bed95e2c920330bdb3919160b154b4ae1266f58 (probes/q03_draw.out DRAW-MANIFEST)
+  pack manifest    the A8-COMPLETE committed-form pack manifest eval/packs/support/pack-manifest.jsonl (8705 rows) sha256
+                   f56a8a40dd36e97487fc4681398dc8eaaf5c85d3479488643039740f702d7b02 (the pre-L1 A8-free manifest is NOT the
+                   registered one); its local-only mirror pack-local.jsonl sha256
+                   fd41cee0b3fc231071b47d3cb0dfc6abd39e32ca15c85dff3abeaa9db9821717; planted list (local-only planted.jsonl,
+                   100 rows over the 7 PLANTED operators, integrate.PLANTED_OPS — A4_neg excluded, a shape tell, probes/
+                   q16_planted_tells.out) sha256 35e38cdba2b29710fbf0caf4df7f9eb559ccf673760e8aa330cc2ef71ad82cf9
+                   (probes/q08_integrate.out PLANTED)
+  seed             1310603 (draw, double-rated slice, planted draw, simulation, ICC bootstrap)
+  raters           rater A and rater B are SLOT labels (the two raters of the agreement statistic); rater C is the third-read
+                   slot. EVERY batch of every slot is dispatched to a FRESH stateless agent of the CONFINED type `oi603-rater`
+                   (tools Read, Write ONLY; model claude-fable-5-1; "dispatched only explicitly by the controller for OI-603
+                   support labelling"), template eval/reports/session-131/o3l3/agents/oi603-rater.md. PRECONDITION the
+                   controller establishes after the G.8 run (card review r1 MINOR-1; NOT installed today): the installed
+                   copy /home/user/source/agentkm/.claude/agents/oi603-rater.md BYTE-EQUAL to the template, rater_kit.py
+                   check-installed = 0 (re-run by every snapshot), and the harness's "New agent types are now available"
+                   notice seen before the first dispatch. A slot's batches never carry both reads of one item.
+  run kit          scripts/oi603/card/rater_kit.py at commit 6471deac0 (tracked prompt files eval/reports/session-131/o3l3/raters/:
+                   W1 16, W2 16, T1 4, T2 3; paths only — ABSOLUTE paths of the checkout that built them: a run from another
+                   checkout re-builds them there first). Every wave is bracketed by snapshot / compare (the WHOLE run root
+                   eval/reports/session-131/o3l3, the worktree's ignored paths and tracked mtimes, the MAIN checkout's status)
+                   with its records in a PRIVATE --postcheck-dir the controller names with a random token, OUTSIDE the run root
+                   and both checkouts and NEVER named in any tracked file or prompt; compare re-verifies the record's
+                   record_sha256 and credits an overlapping wave only when vouched by --credit; a failed compare -> quarantine
+                   and re-dispatch to FRESH agents under a new tag. compare sees WRITES only: the READ side is closed by the
+                   opaque-id KEY files living only in the private dir and by audit-reads (section 7). Executed dry run:
+                   probes/q13_kit_dryrun.out (56 cases).
+  batch shape      20 items per batch (drawn items in draw order, the wave's planted items interleaved at sha256("<seed>:pos:<pid>")
+                   positions); presentation order = that order within a batch; the same in both waves
+
+====================================================================================================================================
+2. THE VERDICT RULE (PLAN-r5 section 5; executable: scripts/oi603/card/score.py verdict_rule)
+====================================================================================================================================
+  Inputs (score.gate_metrics, both waves pooled):
+    s_drop   = DROPPED-pool draw items whose FINAL label is S; k = the candidate STORES it (SUPPORTED or PARTIAL)
+    s_kept   = KEPT-pool draw items whose FINAL label is S; k = stored
+    alt_hard = pack items A1_num, A2_scale, A4_neg, A5_ent_far, A9_trunc whose UNALTERED source the candidate SUPPORTS; k = stored
+    alt_soft = pack items A6_unit, A7_year, A8_column paired the same way; k = SUPPORTED
+    rater_agree = share of double-rated items whose primary and second reads agree on S / not-S
+    rater_catch = share of planted items read not-S
+  NO READING if s_drop n < 60, s_kept n < 40, alt_hard n < 100, alt_soft n < 40, or rater_agree < 0.78 or rater_catch < 0.85
+    (score.GATE_FLOORS, registered at TAG 1 and read ONCE at the gate on the pooled 116 double-rated / 100 planted items; the
+    scorer refuses any other floors — card review r1 BLOCKER-1), or the wave-1 gate STOPPED (section 5).
+  PASS if recovery >= 0.50 AND keep >= 0.875 AND alt_hard <= 0.10 AND alt_soft <= 0.20. Otherwise FAIL.
+  Applied FIRST: the wave-2 STOP (section 6). A stop -> NO READING regardless of the bars.
+  FINAL label: the majority of S / not-S over an item's reads; an even split with no third read REFUSES the scoring run.
+  The candidate's verdict is read by its StrEnum MEMBER NAME (SUPPORTED / PARTIAL / UNSUPPORTED / NO_READING), never its value.
+  REPORT-ONLY lines (never gate inputs): A10_text_swap (gated in the residual judge's card), A1x_num_present (judge population),
+    per-operator rates, L10 = the rater-S share of the candidate's NO_READING items with reason value_text OR
+    value_text_truncated (the contract's judge-eligible set), the failing-field histogram, per-rater planted-catch,
+    per-language rates (G1: zh 3 documents, es / uk / und 1-2). (r1's question B is GONE: the rater never sees the quote.)
+
+  THE r0 -> r1 RECORD (registered move; PLAN-r5 section 5): r0 registered recovery >= 0.50, keep >= 0.90, alt_hard <= 0.10,
+  alt_soft <= 0.20, fitness floors 0.80 / 0.90 with 60 planted items and a kept draw of 120 at cap 8; under r0 the realistic
+  known-better reads PASS only 0.8645 (eval/reports/session-131/a7p/probes/p05_sim.out "SENS-R0"). r1, BEFORE any label existed,
+  on the simulation alone: kept draw 160 at cap 10, planted 100, keep LOOSENED to 0.875 (power-driven: keep 0.90 alone reads
+  PASS 0.9358 on a known-better, "SENS-KEEP090"), fitness floors 0.78 / 0.85 — r2 REGISTERS them at TAG 1 (no longer replaced
+  from wave 1). The C0 PASS relay states the keep-bar line to the owner. Bars FREEZE at TAG 1.
+
+====================================================================================================================================
+3. THE DRAW (scripts/oi603/card/draw.py; executed counts eval/reports/session-131/o3l3/probes/q03_draw.out)
+====================================================================================================================================
+  Frame: audited records of the dropped (v1 grounding_failure) and kept pools; the 76 census calibration ukeys excluded by ukey.
+  ONE random.Random(seed) draws the FULL capped pick order once — dropped to exhaustion at <= 20 per document (293), then kept
+  at <= 10 per document (166) — round-robin over documents with a fresh document shuffle each round; within a document items
+  in sha256("<seed>:<ukey>") order. The registered draw is the PREFIX 240 / 160 of that order (an enlarged draw — a NO
+  READING remedy — is a longer prefix, so no rated item ever changes; q03 "DRAW-PREFIX" line).
+  Wave 1 = the first 120 dropped + the first 60 kept picks; wave 2 = the rest (120 + 100 at n 240 / 160).
+  Double-rated slice = 40 % of wave 1 (72, the wave-1 gate's slice; card review r1 BLOCKER-1) and 20 % of wave 2 (44,
+  controller decision F2), smallest sha256("<seed>:dbl:<ukey>") (draw.DOUBLE_RATED_BY_WAVE).
+  Primary rater A / B alternating by pick position; the slice's second read by the other rater.
+  Planted: 100 PAIRED pack items (base_supported only; 50 per wave), round-robin over the PLANTED operators (the gated ones
+  less A4_neg; sorted), within an
+  operator sha256 order, one item per source, never a drawn source; read by A / B alternating; presented in the batches mixed
+  with drawn items, unmarked.
+  Manifest: LOCAL-ONLY (eval/reports/session-131/o3l3/local-only/draw-g2.jsonl, sha256 recorded in q03_draw.out); COUNTS ONLY
+  until TAG 1.
+  Reads: 400 primary + 116 second + third reads on disagreements + 100 planted (about 640-690 rater item-reads). A rater row
+  is {item, claim, section_path, chunk} — never the extraction model's quote (card review r1 MAJOR-1).
+
+====================================================================================================================================
+4. THE ALTERED PACK (scripts/oi603/card/build_pack.py; PLAN-r5 section 7)
+====================================================================================================================================
+  Sources: unique non-overlap records whose owner chunk is the emitting chunk (2232). Operators are pure functions of the record;
+  A8 uses the candidate's value anchor (role "value"). Committed manifest: op, ukey, chunk_id, sha256(chunk text), sha256(patch);
+  patches local-only. The registered manifest is the A8-COMPLETE one built at integration (section 1). Pool sizes at TAG 1:
+  alt_hard n 5060, alt_soft n 325 (probes/q08_integrate.out "ALT-POOL mod"; = L1 replay_p06.out "ALT-HARD arm=mod" /
+  "ALT-SOFT arm=mod"); A10 report-only 819. sim.ALT_N is re-keyed to these (the p02 prototype read 5038 / 325, kept only as
+  sim.P05_ALT_N for the p05 parity record).
+
+====================================================================================================================================
+5. THE WAVE-1 GATE (r2; scripts/oi603/card/sim.py wave1_gate, rater_kit.py wave1-rule; frozen at TAG 1)
+====================================================================================================================================
+  From wave-1 LABELS ONLY (W1 + T1; never validator output), after audit-reads passed on W1 and T1:
+    CONTINUE iff the wave-1 double-rated agreement (S / not-S) is >= 55 of 72 AND the wave-1 planted-catch is >= 42 of 50;
+    otherwise STOP = NO READING remedy at wave 1 (re-instruct the rubric or swap the rater; no wave-2 spend). A slice that is
+    not 72 / 50 REFUSES.
+  Operating characteristic (EXACT binomial, probes/q15_wave1_gate.out "W1GATE-EXACT"): P(CONTINUE | agreement 0.88, catch
+  0.95) 0.9975; P(CONTINUE | agreement 0.70, catch 0.80) 0.0446. Nothing is registered from wave 1: the floors 0.78 / 0.85
+  and n 240 / 160 are TAG 1 values. The label ICC is printed REPORT-ONLY; the clustering the C4 simulation uses is MEASURED on
+  the frame (probes/q17_icc_measured.out) and is a ledger property, never a gate input.
+  r1's wave-1 rule (Wilson lower bounds - 3.09 SE floors, a cluster-bootstrap ICC bound, an n search) is RETIRED: it refused
+  a fit rater about four times in five (eval/reports/session-131/o3l3/reviews/card-r1/w1gate_joint.out).
+  THE C4 SIMULATION CONVENTIONS (registered; card review r2 MAJOR-1): every scenario rate is the MARGINAL (frame-average) rate
+  it names at every ICC (sim.matched); the ICC values are those consistent with ALL four pools of the frame under that
+  convention (probes/q17_icc_measured.out "Q17 JOINT": 0.40 - 0.85); C4 is the frame-conditional end-to-end P_same of a re-run
+  of this card (sim.tally_frame_se), keyed at the LARGEST consistent ICC with each line's Monte Carlo SE <= 0.002
+  (probes/q20_c4_keyed.out "C4KEY" lines).
+
+  ---------------------------------------------------- WAVE-1 OUTPUT (the TAG 2 addendum; appended after wave 1, before wave 2)
+    agreement k/72 <FILL>   planted-catch k/50 <FILL>   outcome CONTINUE | STOP <FILL>   wave1-rule output <FILL: committed output path#key>
+    registration json (score.py --floors): {agree_min 0.78, planted_catch_min 0.85, n_dropped 240, n_kept 160, wave1_tag:
+      <TAG 2 name>, prereg_sha256}. prereg_sha256 covers THIS FILE's bytes at the TAG 2 commit (this block included). The json
+      FILE's byte sha256 is recorded ONLY in the scoring run root (score.py prints it as registration.file_sha256; the
+      result's registration_sha256 is a canonical-json hash of the same values, a convenience line) — never in this file.
+  SEALED WAVE-1 ADDENDUM (FILL PASS 2; appended after wave 1 under TAG 1 oi603-support-tag1 = 7ec5a142a, before wave 2):
+    agreement k/72 62   planted-catch k/50 45   outcome CONTINUE   wave1-rule output eval/reports/session-131/o3l3/run/wave1-rule.out#WAVE1-GATE agreement 62/72
+    (the wave-1 gate: >= 55 of 72 AND >= 42 of 50 -> CONTINUE; the label ICC line is REPORT-ONLY, never a gate input.)
+    registration json: eval/reports/session-131/o3l3/run/registration.json = {agree_min 0.78, planted_catch_min 0.85,
+      n_dropped 240, n_kept 160, wave1_tag "oi603-support-tag2", prereg_sha256 = the sha256 of THIS FILE's bytes at the TAG 2
+      commit}. Counts-only wave records: eval/reports/session-131/o3l3/run/wave1-records.out.
+
+====================================================================================================================================
+6. THE WAVE-2 STOP (r3; REPLACES the r4-adopted shift check; scripts/oi603/card/shift_check.py wave2_stop; score.py first)
+====================================================================================================================================
+  ONE-SAMPLE gross stop on wave 2's own slice: CONTINUE iff the wave-2 double-rated agreement (S / not-S) is >= 32 of 44 AND the
+  wave-2 planted-catch is >= 42 of 50; otherwise NO READING (remedy: re-sit the wave-2 double-rated slice with a re-instructed
+  or swapped rater, re-check, then score). A wave-2 slice that is not 44 / 50 REFUSES. Exact (probes/q15_wave1_gate.out
+  "W2STOP-EXACT"): P(CONTINUE | rater 0.88 / 0.95) 0.9978; P(CONTINUE | a wave-2 collapse to 0.70 / 0.80) 0.1283.
+  WHY IT REPLACES THE r4 RULE (the record): the r4 two-sample shift check (a wave-2 upper bound below the wave-1 lower bound) at
+  z 0.8416 read "shifted" for a CONSTANT fit rater 0.2193 of the time (q15 "SHIFT-EXACT"), which alone broke C4; at z 1.96
+  (PREREG r2) its false-shift rate was 0.0025 but it caught a collapse only 0.5263 by itself. The card review r2 (MINOR-2)
+  proposed a one-sample stop of the wave-1 gate's shape at 33/44 + 43/50 (false stop 0.0078, collapse continue 0.0559); the
+  controller adopted it, but at the largest consistent ICC it put the over-dropping known-worse's C4 at 0.9444
+  (probes/q19_c4_w2check.out). The controller then ruled 32/44 + 42/50: a false-stop rate (0.0022) at the two-sample
+  check's, with a collapse caught 0.8717 by this stop alone (q15 "COLLAPSE-EXACT").
+
+====================================================================================================================================
+7. COUNTS-ONLY AND LEAKAGE RULES
+====================================================================================================================================
+  Until TAG 1: no item key, label, grade or quote in any hand-back or committed file; a coverage dry run reads counts only; a
+  branch that ever commits a label id is squash-merged. Between TAG 1 and the scoring run, wave-1 labels are read ONLY by the
+  wave-1 gate (score.py refuses a wave-1-only input). score.render carries counts only. Raters never see validator output, the
+  pack manifest, the planted list or this PREREG's filled sections.
+  READ-SIDE CONFINEMENT (card review r1 MAJOR-2): the opaque-id KEY files are written ONLY under the controller's private
+  --postcheck-dir; after every wave's compare, `rater_kit.py audit-reads --wave <W> --transcripts <the session's subagents
+  dir>` classifies every rater transcript's tool calls (searched recursively, workflow-dispatched agents included) and
+  QUARANTINES + re-dispatches FRESH any batch whose rater called a tool other than Read / Write, Read a path other than its
+  prompt / the rubric / its one input, Wrote off its one output, was not an oi603-rater, or had a twin; a batch with no
+  transcript, a rater transcript outside every wave window, or an oi603-rater without a prompt-file task REFUSES (the
+  controller inspects). third-shards, wave1-rule and collect REFUSE until the wave's audit record matches its outputs' bytes.
+
+====================================================================================================================================
+8. REFUSALS (mechanised in score.py / draw.py)
+====================================================================================================================================
+  score.score refuses: a registration json without exactly {agree_min, planted_catch_min, n_dropped, n_kept, wave1_tag,
+  prereg_sha256}; a floor other than the TAG 1 registered 0.78 / 0.85 (and below ABS_MIN 0.70 / 0.80 or above 1); an n other
+  than 240 / 160; an empty wave1_tag; a prereg_sha256 that is not 64 lowercase
+  hex; (CLI, --prereg required) a PREREG file whose bytes do not hash to prereg_sha256; a read with a label outside S / P / U / J,
+  or a P read whose failing field is outside the closed list (the item is re-read); a draw whose per-pool size is not the
+  registered n; a wave with no double-rated item or no planted read; an item with no
+  read; an S / not-S split with no third read; a double-rated item without both reads; a drawn item with no arm row. module_arm
+  refuses a verdict that is not an enum member and a stored verdict without a value anchor. draw.main refuses an output directory
+  outside a local-only path; draw_planted refuses rows without base_supported and never plants an unpaired one. The result
+  records the registration, its canonical sha256 and (CLI) the floors FILE's byte sha256 — the file sha is the one the scoring
+  run root records.
+
+====================================================================================================================================
+9. EXECUTION ORDER (replaces PLAN-r5 section 11 steps 2-4; NOTE-plan-r5-corrections.txt)
+====================================================================================================================================
+  1 L1 merged; its replay committed (C1 / C3 / C4-determinism re-keyed; an unexplained prototype-vs-module divergence on > 1 %
+    of records blocks this PREREG); module_arm run; the A8-complete pack built; the planted list drawn; sim.ALT_N re-keyed.
+  2 FILL PASS 1 (section 10); the card plan's test_card_lint 0 and cite_lint 0; Fable PRE-EXECUTION review file (PLAN /
+    PLAN_SHA256 / one SHOWN line per field); test_card_lint --require-review 0; TAG 1 (annotated, pushed).
+  2b The controller's precondition (section 1 raters): the agent installed, check-installed 0, the registry notice seen.
+  2c THE ONE-BATCH W1 PILOT (card review r2 MINOR-3): snapshot --wave W1 --tag p --only A01 B01; dispatch both to fresh
+    oi603-raters; compare; audit-reads --wave W1 --only A01 B01 (a pilot record no stage accepts); the controller inspects the
+    REAL transcripts' classification before the rest of wave 1 is dispatched (snapshot --only the remaining batches).
+  3 Wave-1 reads (+ audit-reads W1), T1 third reads (+ audit-reads T1) -> the wave-1 gate (labels only) -> CONTINUE or NO
+    READING remedy -> the TAG 2 addendum appended (section 5 WAVE-1 OUTPUT + the registration json) -> TAG 2 (annotated, pushed).
+  4 Wave-2 reads (+ audit-reads W2), T2 (+ audit-reads T2), collect; the wave-2 stop; scoring (byte-deterministic, run twice).
+  5 Relay per C0 with the ledger; the owner decides.
+
+====================================================================================================================================
+10. THE FILL PASSES
+====================================================================================================================================
+  FILL PASS 1 (before TAG 1): every <FILL> in sections 1 and 4 filled; every "register before the tag" clause of this file and
+  of the plan checked (F-s130-15); the rubric sha re-verified against the file bytes. Tag name oi603-card-prereg-r1.
+  FILL PASS 1 record r1 (lane O3L3): sections 1 and 4 filled from committed probe outputs (q03, q08, q10, q13, q14); the rater
+  ids are the controller's decision (slots A / B / C, fresh confined oi603-rater agents); the card plan was
+  eval/reports/session-131/o3l3/PLAN.txt.
+  FILL PASS 1 record r2 (lane O3L3, card review r1 fold): RE-OPENED by the rubric re-pin (Question B and the quote removed) and
+  redone — rubric sha re-verified against the file bytes (63c881d7...); instruments commit 85d596b3b, run kit 68a736394 and its
+  prompt counts (q14); draw manifest (q03, the 72 / 44 slices); planted list (q08, 7 operators); arm and pack shas unchanged
+  (q08 ARM-FILE / PACK-MANIFEST re-read); every "register before the tag" clause re-checked (the floors, n, the wave-1 gate,
+  the shift check's z and the audit-reads requirement are all TAG 1 text). The card plan was
+  eval/reports/session-131/o3l3/PLAN-r2.txt. Note (card review r2 NIT-2): 85d596b3b, called the "records" commit, also changed
+  sim.py (the oracle); the r2 instrument pin 85d596b3b was correct.
+  FILL PASS 1 record r3 (lane O3L3, card review r2 fold): re-checked — instruments commit 8173688c2 (shift_check.W2_STOP 32 / 42,
+  sim.matched / tally_frame_se), run kit 6471deac0 (audit-reads --only, resolved path forms); rubric sha re-verified
+  (63c881d7...); prompt files, draw manifest, planted list, arm and pack shas UNCHANGED (no instrument that writes them changed);
+  every "register before the tag" clause re-checked (the wave-2 stop, the C4 conventions, the pilot step are TAG 1 text). The
+  card plan is eval/reports/session-131/o3l3/PLAN-r3.txt.
+  FILL PASS 2 (before TAG 2): section 5's WAVE-1 OUTPUT block only. Tag name oi603-card-wave1-r1.
+END PREREG

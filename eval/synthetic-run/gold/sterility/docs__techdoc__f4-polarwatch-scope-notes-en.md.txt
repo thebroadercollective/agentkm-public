@@ -1,0 +1,9 @@
+# Polar Watch Scope Notes — Yard and Hub Duty Limits
+
+These notes collect the duty limits the Polar Watch monitoring platform reports for the Skerry Point reefer yard and the Tundra Gate cold hub, each recorded against the duty mode in force at the time.
+
+## Reading These Notes
+
+## Yard Limits
+
+## Hub Limits

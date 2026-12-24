@@ -1,0 +1,88 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: var(--overlay);
+  display: flex;
+  justify-content: flex-end;
+  z-index: 100;
+}
+
+.panel {
+  height: 100%;
+  background: var(--surface);
+  border-left: 1px solid var(--rule);
+  box-shadow: var(--shadow-overlay);
+  display: flex;
+  flex-direction: column;
+  outline: none;
+  animation: slide var(--transition-panel);
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(24px);
+    opacity: 0;
+  }
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--rule);
+}
+
+.heading {
+  min-width: 0;
+  padding-top: 4px;
+}
+
+.title {
+  font-size: var(--font-size-3);
+  font-weight: 600;
+  margin: 0;
+  color: var(--ink);
+}
+
+.subtitle {
+  margin-top: 2px;
+  font-size: var(--font-size-1);
+  color: var(--muted);
+}
+
+.close {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-control);
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0;
+}
+
+.close:hover {
+  color: var(--ink);
+  background: var(--ink-hover);
+}
+
+.body {
+  flex: 1;
+  padding: var(--space-4);
+  overflow-y: auto;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--rule);
+}

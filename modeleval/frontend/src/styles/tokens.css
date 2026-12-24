@@ -1,0 +1,289 @@
+/*
+ * Design tokens: the "Apparatus" system (session 138 UI overhaul, lane L-S;
+ * replaces the Wave 6a A1a palette).
+ *
+ * This file is the ONLY place a literal colour may appear in frontend/src
+ * (OI-787). Every module stylesheet reads colours through the variables below.
+ *
+ * Structure (pinned, three blocks for the colour set):
+ *   :root                                     light palette = the default.
+ *   @media (prefers-color-scheme: dark)
+ *     :root:not([data-theme="light"])         dark palette when the OS prefers
+ *                                             dark and the user chose "system".
+ *   :root[data-theme="dark"|"light"]          the explicit choice written by
+ *                                             theme.ts; wins over both above.
+ *                                             The same blocks also match a
+ *                                             nested [data-theme] scope.
+ * The dark values are duplicated in the media block and the [data-theme="dark"]
+ * block on purpose (light-dark() support is not guaranteed on the team's
+ * browsers). Keep the two dark blocks identical.
+ *
+ * Naming: the semantic palette is --paper, --surface, --surface-raised, --ink,
+ * --muted, --rule, --verdigris, --amber, --signal-red and their tints. The
+ * older names (--bg, --fg, --accent, --border, --code-bg, ...) are kept as
+ * aliases onto the new palette so every view renders in both themes.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  /* ---- Palette (light) ---- */
+  --paper: #f5f7fa;
+  --surface: #ffffff;
+  --surface-raised: #eef1f5;
+  --ink: #18212c;
+  --muted: #5a6676;
+  --rule: #dde2e9;
+  --rule-strong: #c5ccd6;
+  --verdigris: #0e6b62;
+  --verdigris-strong: #0a524b;
+  --amber: #a35f00;
+  --signal-red: #b3261e;
+  --on-accent: #ffffff;
+  --overlay: rgb(14 19 24 / 40%);
+  --shadow-overlay: 0 16px 40px rgb(14 19 24 / 16%), 0 2px 6px rgb(14 19 24 / 8%);
+
+  /* Categorical series (admin trend charts only). */
+  --series-1: #0e6b62;
+  --series-2: #3b5ba9;
+  --series-3: #a35f00;
+  --series-4: #7a4fb0;
+  --series-5: #b3261e;
+  --series-6: #2f7d32;
+  --series-7: #a8327a;
+  --series-8: #00708f;
+  --series-9: #6b6f1d;
+  --series-10: #6d7787;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0e1318;
+    --surface: #151b22;
+    --surface-raised: #1c242d;
+    --ink: #e4e9f0;
+    --muted: #97a2b2;
+    --rule: #27313c;
+    --rule-strong: #364250;
+    --verdigris: #4fc0b2;
+    --verdigris-strong: #7ad3c8;
+    --amber: #e3a447;
+    --signal-red: #f2766e;
+    --on-accent: #0e1318;
+    --overlay: rgb(0 0 0 / 60%);
+    --shadow-overlay: 0 16px 40px rgb(0 0 0 / 55%), 0 2px 6px rgb(0 0 0 / 40%);
+
+    --series-1: #4fc0b2;
+    --series-2: #8aa8f0;
+    --series-3: #e3a447;
+    --series-4: #b998e8;
+    --series-5: #f2766e;
+    --series-6: #7cc47f;
+    --series-7: #ee8cc6;
+    --series-8: #5cc4e0;
+    --series-9: #c9cc6a;
+    --series-10: #a3adbb;
+  }
+}
+
+:root[data-theme="dark"],
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --paper: #0e1318;
+  --surface: #151b22;
+  --surface-raised: #1c242d;
+  --ink: #e4e9f0;
+  --muted: #97a2b2;
+  --rule: #27313c;
+  --rule-strong: #364250;
+  --verdigris: #4fc0b2;
+  --verdigris-strong: #7ad3c8;
+  --amber: #e3a447;
+  --signal-red: #f2766e;
+  --on-accent: #0e1318;
+  --overlay: rgb(0 0 0 / 60%);
+  --shadow-overlay: 0 16px 40px rgb(0 0 0 / 55%), 0 2px 6px rgb(0 0 0 / 40%);
+
+  --series-1: #4fc0b2;
+  --series-2: #8aa8f0;
+  --series-3: #e3a447;
+  --series-4: #b998e8;
+  --series-5: #f2766e;
+  --series-6: #7cc47f;
+  --series-7: #ee8cc6;
+  --series-8: #5cc4e0;
+  --series-9: #c9cc6a;
+  --series-10: #a3adbb;
+}
+
+/* Explicit light: wins over an OS dark preference. Values equal :root. */
+:root[data-theme="light"],
+[data-theme="light"] {
+  color-scheme: light;
+
+  --paper: #f5f7fa;
+  --surface: #ffffff;
+  --surface-raised: #eef1f5;
+  --ink: #18212c;
+  --muted: #5a6676;
+  --rule: #dde2e9;
+  --rule-strong: #c5ccd6;
+  --verdigris: #0e6b62;
+  --verdigris-strong: #0a524b;
+  --amber: #a35f00;
+  --signal-red: #b3261e;
+  --on-accent: #ffffff;
+  --overlay: rgb(14 19 24 / 40%);
+  --shadow-overlay: 0 16px 40px rgb(14 19 24 / 16%), 0 2px 6px rgb(14 19 24 / 8%);
+
+  --series-1: #0e6b62;
+  --series-2: #3b5ba9;
+  --series-3: #a35f00;
+  --series-4: #7a4fb0;
+  --series-5: #b3261e;
+  --series-6: #2f7d32;
+  --series-7: #a8327a;
+  --series-8: #00708f;
+  --series-9: #6b6f1d;
+  --series-10: #6d7787;
+}
+
+/*
+ * Theme-independent tokens. Everything below is derived from the palette with
+ * color-mix(). A custom property that references others is computed on the
+ * element that declares it, so this block is declared on :root AND on every
+ * [data-theme] scope: a nested scope (the kitchen sink's side-by-side light and
+ * dark sheets) recomputes its tints from its own palette.
+ */
+:root,
+[data-theme] {
+  /* ---- Derived tints ---- */
+  --verdigris-tint: color-mix(in srgb, var(--verdigris) 10%, var(--surface));
+  --verdigris-tint-strong: color-mix(in srgb, var(--verdigris) 16%, var(--surface));
+  --verdigris-hover: color-mix(in srgb, var(--verdigris) 7%, var(--surface));
+  --amber-tint: color-mix(in srgb, var(--amber) 12%, var(--surface));
+  --signal-red-tint: color-mix(in srgb, var(--signal-red) 10%, var(--surface));
+  --ink-hover: color-mix(in srgb, var(--ink) 6%, transparent);
+  --code-surface: color-mix(in srgb, var(--ink) 4%, var(--surface));
+
+  /* ---- Backward-compatible aliases (pre-session-138 names) ---- */
+  --bg: var(--paper);
+  --bg-elevated: var(--surface);
+  --surface-2: var(--surface-raised);
+  --fg: var(--ink);
+  --fg-inverse: var(--on-accent);
+  --accent: var(--verdigris);
+  --accent-bg: var(--verdigris-tint);
+  --border: var(--rule);
+  --ok: var(--verdigris);
+  --warn: var(--amber);
+  --warning: var(--amber);
+  --warn-bg: var(--amber-tint);
+  --error: var(--signal-red);
+  --danger: var(--signal-red);
+  --sel-bg: var(--verdigris-tint);
+  --focus-bg: var(--verdigris-hover);
+  --head-bg: var(--surface-raised);
+  --code-bg: var(--code-surface);
+  --detail-bg: var(--surface-raised);
+  --add-bg: var(--verdigris-tint-strong);
+  --del-bg: var(--signal-red-tint);
+  --blank-bg: var(--surface-raised);
+  --btn-bg: var(--surface);
+
+  /* ---- Spacing (4/8/12/16/24/32/48) ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* ---- Type scale (minor third from 14px UI): 12 / 14 / 16.8 / 20 / 24 / 29 ---- */
+  --font-size-1: 0.75rem;
+  --font-size-2: 0.875rem;
+  --font-size-3: 1.05rem;
+  --font-size-4: 1.25rem;
+  --font-size-5: 1.5rem;
+  --font-size-6: 1.8125rem;
+  --line-height-1: 1.4;
+  --line-height-2: 1.45;
+  --line-height-3: 1.45;
+  --line-height-4: 1.35;
+  --line-height-5: 1.3;
+  --line-height-6: 1.2;
+  --font-size-prose: 1.0625rem; /* 17px answer reading text */
+  --line-height-prose: 1.6;
+  --measure-prose: 72ch;
+
+  /* ---- Families: bundled webfonts (styles/fonts.css), CJK via system fonts ---- */
+  --font-sans:
+    "IBM Plex Sans", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-serif: "Source Serif 4", "Noto Serif CJK SC", "Songti SC", "SimSun", Georgia, serif;
+  --font-mono:
+    "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, "Noto Sans Mono CJK SC", monospace;
+
+  /* ---- Shape: 6 for controls, 10 for panels ---- */
+  --radius-1: 6px;
+  --radius-2: 10px;
+  --radius-control: var(--radius-1);
+  --radius-panel: var(--radius-2);
+
+  /* ---- Elevation: one shadow, overlays only ---- */
+  --shadow-1: none;
+  --shadow-2: var(--shadow-overlay);
+
+  /* ---- Motion (user-caused only; reduced-motion zeroes it in index.css) ---- */
+  --transition-fast: 120ms ease;
+  --transition-panel: 180ms cubic-bezier(0.2, 0, 0, 1);
+
+  /* ---- Focus ring (WCAG 2.4.7), visible in both themes ---- */
+  --focus-ring-color: var(--verdigris);
+  --focus-ring: 0 0 0 2px var(--surface), 0 0 0 4px var(--focus-ring-color);
+
+  /* ---- Shell ---- */
+  --rail-width: 232px;
+  --rail-width-collapsed: 56px;
+}
+
+/*
+ * kmeval additions (lane L5-ui). Everything above is AgentKM's Apparatus
+ * tokens, copied unchanged; these are kmeval's own fixed series.
+ *   --lang-en/ru/zh   the three pack languages, identical in every view.
+ *   --run-a/b/c       runs in a comparison (A = the reference), never a language.
+ * Each triple passes the dataviz palette validator (all pairs, CVD + normal
+ * vision, contrast) against --surface in both themes. The two triples are
+ * never charted together, and every mark also carries a text label (EN, A).
+ */
+:root,
+[data-theme="light"] {
+  --lang-en: #3b5ba9;
+  --lang-ru: #a8327a;
+  --lang-zh: #6b6f1d;
+  --run-a: #c2511b;
+  --run-b: #6250d6;
+  --run-c: #0b87ab;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --lang-en: #5b7fd6;
+    --lang-ru: #d0559f;
+    --lang-zh: #8f932a;
+    --run-a: #d9662e;
+    --run-b: #8a7cf0;
+    --run-c: #1f9fbd;
+  }
+}
+
+:root[data-theme="dark"],
+[data-theme="dark"] {
+  --lang-en: #5b7fd6;
+  --lang-ru: #d0559f;
+  --lang-zh: #8f932a;
+  --run-a: #d9662e;
+  --run-b: #8a7cf0;
+  --run-c: #1f9fbd;
+}

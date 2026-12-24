@@ -1,0 +1,108 @@
+.figure {
+  margin: 0;
+}
+
+.plot {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  grid-template-rows: 168px;
+  height: 168px;
+}
+
+.yaxis {
+  position: relative;
+  font-size: var(--font-size-1);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.yaxis span {
+  position: absolute;
+  right: 6px;
+  transform: translateY(-50%);
+  line-height: 1;
+}
+
+.area {
+  position: relative;
+  border-left: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.grid {
+  stroke: var(--rule);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.delivered {
+  fill: var(--verdigris);
+}
+
+.above {
+  fill: var(--amber);
+}
+
+.below {
+  fill: var(--rule-strong);
+}
+
+.tau {
+  stroke: var(--signal-red);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 3;
+  vector-effect: non-scaling-stroke;
+}
+
+.cut {
+  stroke: var(--ink);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+  vector-effect: non-scaling-stroke;
+}
+
+.tauLabel,
+.cutLabel {
+  position: absolute;
+  font-size: var(--font-size-1);
+  line-height: 1.2;
+  padding: 1px 4px;
+  border-radius: 3px;
+  background: var(--surface);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.tauLabel {
+  right: 0;
+  transform: translateY(-115%);
+  color: var(--signal-red);
+  font-weight: 500;
+}
+
+.cutLabel {
+  top: 0;
+  color: var(--ink);
+}
+
+.xaxis {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 28px;
+  padding-top: 2px;
+  font-size: var(--font-size-1);
+  color: var(--muted);
+}
+
+.empty {
+  color: var(--muted);
+  margin: 0;
+}

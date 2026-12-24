@@ -1,0 +1,101 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.entityTop {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.description {
+  margin: 0 0 var(--space-4);
+  color: var(--muted);
+  max-width: var(--measure-prose);
+}
+
+.claimCount {
+  margin-left: auto;
+  font-size: var(--font-size-1);
+  color: var(--muted);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 20rem;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.main {
+  min-width: 0;
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+  border-left: 1px solid var(--rule);
+  padding-left: var(--space-5);
+}
+
+.sideHeading {
+  margin: 0;
+  font-size: var(--font-size-2);
+  font-weight: 600;
+  color: var(--muted);
+}
+
+@media (max-width: 60rem) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .side {
+    border-left: 0;
+    padding-left: 0;
+    border-top: 1px solid var(--rule);
+    padding-top: var(--space-4);
+  }
+}
+
+.tensionList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.tensionItem {
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.tensionMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.tensionImpact {
+  margin-left: auto;
+  font-size: var(--font-size-1);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.tensionRationale {
+  margin: var(--space-1) 0 0;
+  font-size: var(--font-size-2);
+  color: var(--muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

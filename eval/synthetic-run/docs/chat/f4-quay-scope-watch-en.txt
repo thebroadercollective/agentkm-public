@@ -1,0 +1,52 @@
+[08:05] m.tveit: Quay scope watch — Selvag quay 4 and Skerry Point reefer yard rotations; picking up where the previous watch left off, nothing outstanding to hand over yet.
+[08:13] k.aalborg: Quick update: the maximum quay move rate of the Skerry Point reefer yard is roughly 6 moves/h (duty: standby).
+[08:22] m.tveit: Field measurements put the maximum defrost duration of the Marnes Bay terminal at 34 min (stowage: in hold).
+[08:29] m.tveit: We observed the fresh-air exchange rate of the defrost cycle at approximately 90 m3/h (duty: defrost).
+[08:36] m.tveit: Figures here are quoted for the tundra transit corridor. Logged value: maximum transit leg duration of the Vaskehavn cold terminal — roughly 36 h (leg: inland).
+[08:44] s.riis: We observed the maximum quay move rate of the Marnes Bay terminal at approximately 15 moves/h (power: clip-on genset; stowage: on deck).
+[08:53] m.tveit: We observed the maximum door-open time of the Skerry Point reefer yard at approximately 5 min (cargo: frozen).
+[09:00] k.aalborg: Logged value: maximum door-open time of the Skerry Point reefer yard — 5 min (cargo: frozen).
+[09:06] k.aalborg: Instrument readings show the maximum transit leg duration of the Vaskehavn cold terminal at approximately 36 h (leg: inland).
+[09:10] k.aalborg: Measured fresh-air exchange rate of the defrost cycle came to 90 m3/h (duty: defrost).
+[09:18] s.riis: Instrument readings show the fresh-air exchange rate of the defrost cycle at roughly 90 m3/h (duty: defrost).
+[09:23] m.tveit: copy that
+[09:30] s.riis: Logged value: maximum defrost duration of the Marnes Bay terminal — 34 min (stowage: in hold).
+[09:33] k.aalborg: During the shift, the maximum transit leg duration of the Selvag quay 4 was recorded at 10 h (cargo: frozen; leg: inland).
+[09:39] k.aalborg: ack
+[09:44] m.tveit: Quick update: the maximum transit leg duration of the Vaskehavn cold terminal is 36 h (leg: inland).
+[09:47] m.tveit: Logged value: maximum quay move rate of the Marnes Bay terminal — roughly 15 moves/h (power: clip-on genset; stowage: on deck).
+[09:49] m.tveit: Instrument readings show the maximum transit leg duration of the Selvag quay 4 at 10 h (cargo: frozen; leg: inland).
+[09:51] s.riis: Measured maximum quay move rate of the Skerry Point reefer yard came to 6 moves/h (duty: standby).
+[09:58] s.riis: During the shift, the maximum transit leg duration of the Vaskehavn cold terminal was recorded at 36 h (leg: inland).
+[10:06] m.tveit: Figures here are quoted for the tundra transit corridor. Quick update: the maximum transit leg duration of the Selvag quay 4 is roughly 10 h (cargo: frozen; leg: inland).
+[10:13] s.riis: During the shift, the maximum defrost duration of the Marnes Bay terminal was recorded at approximately 34 min (stowage: in hold).
+[10:22] m.tveit: Field measurements put the fresh-air exchange rate of the defrost cycle at 90 m3/h (duty: defrost).
+[10:27] m.tveit: Instrument readings show the maximum quay move rate of the Marnes Bay terminal at 15 moves/h (power: clip-on genset; stowage: on deck).
+[10:32] s.riis: Measured maximum transit leg duration of the Selvag quay 4 came to roughly 10 h (cargo: frozen; leg: inland).
+[10:36] k.aalborg: We observed the maximum transit leg duration of the Selvag quay 4 at 10 h (cargo: frozen; leg: inland).
+[10:40] m.tveit: Logged value: maximum transit leg duration of the Selvag quay 4 — approximately 10 h (cargo: frozen; leg: inland).
+[10:46] m.tveit: Quick update: the fresh-air exchange rate of the defrost cycle is roughly 90 m3/h (duty: defrost).
+[10:54] m.tveit: Field measurements put the maximum transit leg duration of the Vaskehavn cold terminal at 36 h (leg: inland).
+[10:57] m.tveit: Field measurements put the maximum quay move rate of the Marnes Bay terminal at 15 moves/h (power: clip-on genset; stowage: on deck).
+[11:05] m.tveit: Quick update: the maximum door-open time of the Skerry Point reefer yard is roughly 5 min (cargo: frozen).
+[11:11] s.riis: Quick update: the maximum defrost duration of the Marnes Bay terminal is roughly 34 min (stowage: in hold).
+[11:17] m.tveit: Instrument readings show the maximum door-open time of the Skerry Point reefer yard at 5 min (cargo: frozen).
+[11:24] k.aalborg: We observed the maximum quay move rate of the Skerry Point reefer yard at 6 moves/h (duty: standby).
+[11:33] s.riis: Measured maximum defrost interval of the MV Halvard came to 9 h (leg: ocean; duty: transit).
+[11:42] k.aalborg: Field measurements put the maximum door-open time of the Skerry Point reefer yard at roughly 5 min (cargo: frozen).
+[11:48] m.tveit: Quick update: the maximum quay move rate of the Marnes Bay terminal is 15 moves/h (power: clip-on genset; stowage: on deck).
+[11:54] m.tveit: The defrost cycle was taken into account for this figure. Measured maximum defrost duration of the Marnes Bay terminal came to approximately 34 min (stowage: in hold).
+[12:00] m.tveit: The defrost cycle was taken into account for this figure. Field measurements put the maximum defrost interval of the MV Halvard at roughly 9 h (leg: ocean; duty: transit).
+[12:02] k.aalborg: Measured maximum door-open time of the Skerry Point reefer yard came to 5 min (cargo: frozen).
+[12:04] m.tveit: logged
+[12:13] m.tveit: Logged value: maximum defrost interval of the MV Halvard — roughly 9 h (leg: ocean; duty: transit).
+[12:21] m.tveit: Field measurements put the maximum quay move rate of the Skerry Point reefer yard at approximately 6 moves/h (duty: standby).
+[12:25] s.riis: We observed the maximum defrost duration of the Marnes Bay terminal at 34 min (stowage: in hold).
+[12:34] k.aalborg: We observed the maximum transit leg duration of the Vaskehavn cold terminal at roughly 36 h (leg: inland).
+[12:41] m.tveit: During the shift, the maximum defrost interval of the MV Halvard was recorded at 9 h (leg: ocean; duty: transit).
+[12:47] k.aalborg: During the shift, the fresh-air exchange rate of the defrost cycle was recorded at 90 m3/h (duty: defrost).
+[12:50] k.aalborg: Instrument readings show the maximum defrost interval of the MV Halvard at roughly 9 h (leg: ocean; duty: transit).
+[12:56] m.tveit: Logged value: maximum quay move rate of the Skerry Point reefer yard — 6 moves/h (duty: standby).
+[13:01] m.tveit: Measured maximum quay move rate of the Marnes Bay terminal came to approximately 15 moves/h (power: clip-on genset; stowage: on deck).
+[13:09] s.riis: We observed the maximum defrost interval of the MV Halvard at 9 h (leg: ocean; duty: transit).
+[13:15] m.tveit: Instrument readings show the maximum quay move rate of the Skerry Point reefer yard at roughly 6 moves/h (duty: standby).

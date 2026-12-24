@@ -1,0 +1,731 @@
+{
+ "doc": "d4-matritsa-ru",
+ "language": "ru",
+ "page_count": 1,
+ "pages": [
+  {
+   "closing": "Значения приведены по состоянию на приёмку. Показание, приведённое без объединённого заголовка (рабочая или резервная точка), фактом об агрегате не является.",
+   "facts": [
+    {
+     "attribute": "рабочий расход",
+     "entity": "Н-201",
+     "recoverable_only_from": "colspan",
+     "unit": "м³/ч",
+     "value": "44,5"
+    },
+    {
+     "attribute": "резервный напор",
+     "entity": "Н-201",
+     "recoverable_only_from": "colspan",
+     "unit": "м",
+     "value": "35,5"
+    },
+    {
+     "attribute": "резервный расход",
+     "entity": "Н-202",
+     "recoverable_only_from": "colspan",
+     "unit": "м³/ч",
+     "value": "23,0"
+    },
+    {
+     "attribute": "рабочий напор",
+     "entity": "Н-203",
+     "recoverable_only_from": "colspan",
+     "unit": "м",
+     "value": "31,0"
+    },
+    {
+     "attribute": "резервный напор",
+     "entity": "Н-204",
+     "recoverable_only_from": "colspan",
+     "unit": "м",
+     "value": "30,5"
+    },
+    {
+     "attribute": "ввод в эксплуатацию",
+     "entity": "Н-204",
+     "recoverable_only_from": "rowspan",
+     "unit": null,
+     "value": "27.01.2025"
+    }
+   ],
+   "furniture": {
+    "footer": "Документ ТБЦ-Л4-МЕХ-014 — при печати не контролируется",
+    "header": "ТБЦ Инженерные системы — механический пакет Линии 4",
+    "page_number": "Стр. 1 из 1"
+   },
+   "page": 1,
+   "table": {
+    "bbox_pt": [
+     60.0,
+     173.0,
+     535.0,
+     329.0
+    ],
+    "caption": "Таблица 1. Рабочая и резервная точки насосов перекачки, Линия 4.",
+    "cells": [
+     {
+      "bbox_pt": [
+       60.0,
+       173.0,
+       132.0,
+       233.0
+      ],
+      "col": 0,
+      "colspan": 1,
+      "row": 0,
+      "rowspan": 2,
+      "text": "Агрегат"
+     },
+     {
+      "bbox_pt": [
+       132.0,
+       173.0,
+       286.0,
+       203.0
+      ],
+      "col": 1,
+      "colspan": 2,
+      "row": 0,
+      "rowspan": 1,
+      "text": "Рабочая точка"
+     },
+     {
+      "bbox_pt": [
+       286.0,
+       173.0,
+       440.0,
+       203.0
+      ],
+      "col": 3,
+      "colspan": 2,
+      "row": 0,
+      "rowspan": 1,
+      "text": "Резервная точка"
+     },
+     {
+      "bbox_pt": [
+       440.0,
+       173.0,
+       535.0,
+       233.0
+      ],
+      "col": 5,
+      "colspan": 1,
+      "row": 0,
+      "rowspan": 2,
+      "text": "Ввод в эксплуатацию"
+     },
+     {
+      "bbox_pt": [
+       132.0,
+       203.0,
+       214.0,
+       233.0
+      ],
+      "col": 1,
+      "colspan": 1,
+      "row": 1,
+      "rowspan": 1,
+      "text": "Расход (м³/ч)"
+     },
+     {
+      "bbox_pt": [
+       214.0,
+       203.0,
+       286.0,
+       233.0
+      ],
+      "col": 2,
+      "colspan": 1,
+      "row": 1,
+      "rowspan": 1,
+      "text": "Напор (м)"
+     },
+     {
+      "bbox_pt": [
+       286.0,
+       203.0,
+       368.0,
+       233.0
+      ],
+      "col": 3,
+      "colspan": 1,
+      "row": 1,
+      "rowspan": 1,
+      "text": "Расход (м³/ч)"
+     },
+     {
+      "bbox_pt": [
+       368.0,
+       203.0,
+       440.0,
+       233.0
+      ],
+      "col": 4,
+      "colspan": 1,
+      "row": 1,
+      "rowspan": 1,
+      "text": "Напор (м)"
+     },
+     {
+      "bbox_pt": [
+       60.0,
+       233.0,
+       132.0,
+       257.0
+      ],
+      "col": 0,
+      "colspan": 1,
+      "row": 2,
+      "rowspan": 1,
+      "text": "Н-201"
+     },
+     {
+      "bbox_pt": [
+       132.0,
+       233.0,
+       214.0,
+       257.0
+      ],
+      "col": 1,
+      "colspan": 1,
+      "row": 2,
+      "rowspan": 1,
+      "text": "44,5"
+     },
+     {
+      "bbox_pt": [
+       214.0,
+       233.0,
+       286.0,
+       257.0
+      ],
+      "col": 2,
+      "colspan": 1,
+      "row": 2,
+      "rowspan": 1,
+      "text": "30,0"
+     },
+     {
+      "bbox_pt": [
+       286.0,
+       233.0,
+       368.0,
+       257.0
+      ],
+      "col": 3,
+      "colspan": 1,
+      "row": 2,
+      "rowspan": 1,
+      "text": "19,5"
+     },
+     {
+      "bbox_pt": [
+       368.0,
+       233.0,
+       440.0,
+       257.0
+      ],
+      "col": 4,
+      "colspan": 1,
+      "row": 2,
+      "rowspan": 1,
+      "text": "35,5"
+     },
+     {
+      "bbox_pt": [
+       440.0,
+       233.0,
+       535.0,
+       257.0
+      ],
+      "col": 5,
+      "colspan": 1,
+      "row": 2,
+      "rowspan": 1,
+      "text": "11.03.2024"
+     },
+     {
+      "bbox_pt": [
+       60.0,
+       257.0,
+       132.0,
+       281.0
+      ],
+      "col": 0,
+      "colspan": 1,
+      "row": 3,
+      "rowspan": 1,
+      "text": "Н-202"
+     },
+     {
+      "bbox_pt": [
+       132.0,
+       257.0,
+       214.0,
+       281.0
+      ],
+      "col": 1,
+      "colspan": 1,
+      "row": 3,
+      "rowspan": 1,
+      "text": "49,0"
+     },
+     {
+      "bbox_pt": [
+       214.0,
+       257.0,
+       286.0,
+       281.0
+      ],
+      "col": 2,
+      "colspan": 1,
+      "row": 3,
+      "rowspan": 1,
+      "text": "28,5"
+     },
+     {
+      "bbox_pt": [
+       286.0,
+       257.0,
+       368.0,
+       281.0
+      ],
+      "col": 3,
+      "colspan": 1,
+      "row": 3,
+      "rowspan": 1,
+      "text": "23,0"
+     },
+     {
+      "bbox_pt": [
+       368.0,
+       257.0,
+       440.0,
+       281.0
+      ],
+      "col": 4,
+      "colspan": 1,
+      "row": 3,
+      "rowspan": 1,
+      "text": "32,5"
+     },
+     {
+      "bbox_pt": [
+       440.0,
+       257.0,
+       535.0,
+       281.0
+      ],
+      "col": 5,
+      "colspan": 1,
+      "row": 3,
+      "rowspan": 1,
+      "text": "11.03.2024"
+     },
+     {
+      "bbox_pt": [
+       60.0,
+       281.0,
+       132.0,
+       305.0
+      ],
+      "col": 0,
+      "colspan": 1,
+      "row": 4,
+      "rowspan": 1,
+      "text": "Н-203"
+     },
+     {
+      "bbox_pt": [
+       132.0,
+       281.0,
+       214.0,
+       305.0
+      ],
+      "col": 1,
+      "colspan": 1,
+      "row": 4,
+      "rowspan": 1,
+      "text": "47,5"
+     },
+     {
+      "bbox_pt": [
+       214.0,
+       281.0,
+       286.0,
+       305.0
+      ],
+      "col": 2,
+      "colspan": 1,
+      "row": 4,
+      "rowspan": 1,
+      "text": "31,0"
+     },
+     {
+      "bbox_pt": [
+       286.0,
+       281.0,
+       368.0,
+       305.0
+      ],
+      "col": 3,
+      "colspan": 1,
+      "row": 4,
+      "rowspan": 1,
+      "text": "21,0"
+     },
+     {
+      "bbox_pt": [
+       368.0,
+       281.0,
+       440.0,
+       305.0
+      ],
+      "col": 4,
+      "colspan": 1,
+      "row": 4,
+      "rowspan": 1,
+      "text": "36,0"
+     },
+     {
+      "bbox_pt": [
+       440.0,
+       281.0,
+       535.0,
+       305.0
+      ],
+      "col": 5,
+      "colspan": 1,
+      "row": 4,
+      "rowspan": 1,
+      "text": "27.01.2025"
+     },
+     {
+      "bbox_pt": [
+       60.0,
+       305.0,
+       132.0,
+       329.0
+      ],
+      "col": 0,
+      "colspan": 1,
+      "row": 5,
+      "rowspan": 1,
+      "text": "Н-204"
+     },
+     {
+      "bbox_pt": [
+       132.0,
+       305.0,
+       214.0,
+       329.0
+      ],
+      "col": 1,
+      "colspan": 1,
+      "row": 5,
+      "rowspan": 1,
+      "text": "52,5"
+     },
+     {
+      "bbox_pt": [
+       214.0,
+       305.0,
+       286.0,
+       329.0
+      ],
+      "col": 2,
+      "colspan": 1,
+      "row": 5,
+      "rowspan": 1,
+      "text": "26,5"
+     },
+     {
+      "bbox_pt": [
+       286.0,
+       305.0,
+       368.0,
+       329.0
+      ],
+      "col": 3,
+      "colspan": 1,
+      "row": 5,
+      "rowspan": 1,
+      "text": "25,5"
+     },
+     {
+      "bbox_pt": [
+       368.0,
+       305.0,
+       440.0,
+       329.0
+      ],
+      "col": 4,
+      "colspan": 1,
+      "row": 5,
+      "rowspan": 1,
+      "text": "30,5"
+     },
+     {
+      "bbox_pt": [
+       440.0,
+       305.0,
+       535.0,
+       329.0
+      ],
+      "col": 5,
+      "colspan": 1,
+      "row": 5,
+      "rowspan": 1,
+      "text": "27.01.2025"
+     }
+    ],
+    "column_semantics": [
+     "Агрегат",
+     "Рабочий расход",
+     "Рабочий напор",
+     "Резервный расход",
+     "Резервный напор",
+     "Ввод в эксплуатацию"
+    ],
+    "grid": [
+     [
+      {
+       "colspan": 1,
+       "rowspan": 2,
+       "text": "Агрегат"
+      },
+      {
+       "colspan": 2,
+       "rowspan": 1,
+       "text": "Рабочая точка"
+      },
+      {
+       "colspan": 2,
+       "rowspan": 1,
+       "text": "Резервная точка"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 2,
+       "text": "Ввод в эксплуатацию"
+      }
+     ],
+     [
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "Расход (м³/ч)"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "Напор (м)"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "Расход (м³/ч)"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "Напор (м)"
+      }
+     ],
+     [
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "Н-201"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "44,5"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "30,0"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "19,5"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "35,5"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "11.03.2024"
+      }
+     ],
+     [
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "Н-202"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "49,0"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "28,5"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "23,0"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "32,5"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "11.03.2024"
+      }
+     ],
+     [
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "Н-203"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "47,5"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "31,0"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "21,0"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "36,0"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "27.01.2025"
+      }
+     ],
+     [
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "Н-204"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "52,5"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "26,5"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "25,5"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "30,5"
+      },
+      {
+       "colspan": 1,
+       "rowspan": 1,
+       "text": "27.01.2025"
+      }
+     ]
+    ],
+    "merged_cells": [
+     {
+      "bbox_pt": [
+       60.0,
+       173.0,
+       132.0,
+       233.0
+      ],
+      "col": 0,
+      "colspan": 1,
+      "row": 0,
+      "rowspan": 2,
+      "text": "Агрегат"
+     },
+     {
+      "bbox_pt": [
+       132.0,
+       173.0,
+       286.0,
+       203.0
+      ],
+      "col": 1,
+      "colspan": 2,
+      "row": 0,
+      "rowspan": 1,
+      "text": "Рабочая точка"
+     },
+     {
+      "bbox_pt": [
+       286.0,
+       173.0,
+       440.0,
+       203.0
+      ],
+      "col": 3,
+      "colspan": 2,
+      "row": 0,
+      "rowspan": 1,
+      "text": "Резервная точка"
+     },
+     {
+      "bbox_pt": [
+       440.0,
+       173.0,
+       535.0,
+       233.0
+      ],
+      "col": 5,
+      "colspan": 1,
+      "row": 0,
+      "rowspan": 2,
+      "text": "Ввод в эксплуатацию"
+     }
+    ],
+    "n_header_rows": 2
+   },
+   "targets": [
+    "merged_table",
+    "furniture"
+   ]
+  }
+ ],
+ "pdf": "eval/synthetic-dots/corpus/d4-matritsa-ru.pdf",
+ "sha256": "8633b7dc25fbcc7d07d7a127dd23f3c2fe75f3aa46909878f5d010f05bd05680",
+ "source_type": "techdoc"
+}

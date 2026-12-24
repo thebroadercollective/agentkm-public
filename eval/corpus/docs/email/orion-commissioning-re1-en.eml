@@ -1,0 +1,38 @@
+From: Tom Reyes <t.reyes@sever-site.example>
+To: Elena Marsh <e.marsh@orionprogram.example>
+Cc: Priya Nair <p.nair@deltafluidcontrols.example>
+Subject: =?utf-8?q?Re=3A_Orion_commissioning_readiness_=E2=80=94_Sever_site?=
+Date: Mon, 12 May 2025 14:05:00 +0300
+Message-ID: <orion-comm-0002@sever-site.example>
+In-Reply-To: <orion-comm-0001@orionprogram.example>
+References: <orion-comm-0001@orionprogram.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Elena,
+
+Two flags from the commissioning side before we lock the punch list:
+
+- The 52 kW reading from the trial run looks noticeably above the
+  datasheet figure for the NS-3000. We are re-checking the power-meter
+  calibration and the impeller trim before drawing any conclusions.
+
+- During the same run the GT-80 mechanical seal on the duty pump ran
+  hot and we had to swap the cartridge overnight. We have submitted a
+  warranty claim to Delta with the trend logs attached. Priya, could
+  you give us a status on that claim?
+
+Neither issue blocks the June date yet, but I want both on the Orion
+risk register.
+
+Tom
+
+On Mon, 12 May 2025 at 09:42, Elena Marsh <e.marsh@orionprogram.example> wrote:
+> 1. Commissioning date. The board has set the commissioning date for the
+>    Orion modernization program at the Sever site to 1 June 2025. Please
+>    plan the remaining punch-list work around that date.
+>
+> 4. Trial run. During Thursday's four-hour trial run the NS-3000 pump
+>    drew 52 kW at the duty point, as read from the station power meter.
+>    Vibration levels stayed within limits throughout.

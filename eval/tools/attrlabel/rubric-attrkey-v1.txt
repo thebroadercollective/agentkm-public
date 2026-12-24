@@ -1,0 +1,72 @@
+ATTRKEY T1 RUBRIC v1 (property-name pairs; the T1 label round of OI-1120, plan PLAN-ATTRNAMES-BUILD-r1.1 section B3)
+The sha256 of THIS FILE's bytes is the instrument: the prompt file names it, and a label written under any other
+sha is not a T1 label.
+
+YOUR TASK
+Each unit shows TWO property names, PROPERTY A and PROPERTY B. A property name is the label a document's facts are
+filed under ("boiling point", "publisher", "date of birth"). For each property the unit shows its language, its
+value type, its dimension when it has one, and some example facts filed under it (a thing, and the value the
+document gives for it). The two properties come from different documents and usually from different languages.
+Answer one question per unit:
+
+  "Would a fact filed under PROPERTY A be rightly filed under PROPERTY B, and the other way round?"
+
+Use ONLY what the unit shows. Judge every unit on its own. Never use what another unit shows.
+
+THE LABEL (exactly one per unit)
+  SAME       a fact filed under one would be rightly filed under the other. Wording, language, script, word order,
+             abbreviations and units of measure may differ ("boiling point" = "температура кипения" = "沸点";
+             "thickness, wall" = "wall thickness"; values in kPa on one side and in psi on the other).
+  DIFFERENT  anything else. Give exactly one CLASS:
+             qualifier          one name carries a qualifier the other lacks or contradicts, and it changes which
+                                facts belong ("minimum wall thickness" against "average wall thickness"; "upstream
+                                water level" against "downstream water level")
+             broader_narrower   one is a wider property that contains the other ("thickness" against "wall
+                                thickness"; "code" against "postal code")
+             sibling            two different properties of the same family, neither containing the other
+                                ("boiling point" against "melting point"; "given name" against "family name")
+             unrelated          properties with nothing in common ("postal code" against "flash point")
+             dimension_or_type  the two measure different kinds of thing: another dimension or value type ("date of
+                                birth", a date, against "age", a duration; "focal length" against "aperture")
+  UNSURE     the unit does not let you tell. Use it when the names and examples together truly leave both answers
+             open, never as a softer DIFFERENT. A unit you cannot tell is re-read; it is not a failure.
+
+HOW TO DECIDE
+  - The NAMES carry the decision. The example facts show how each name is used: read them to resolve what a name
+    means (which thing it is about, which kind of value it holds), never to compare the two sides' values. The two
+    sides are usually about different things, so their values are expected to differ.
+  - The value type and the dimension are recorded by a machine from the values; they can be missing or rough. A
+    clear disagreement (a date against a length) is evidence of DIFFERENT; agreement proves nothing by itself.
+  - A qualifier matters when it changes which facts belong: words such as "minimum", "average", "upper", "lower",
+    "design", "allowable", "upstream", "downstream", their equivalents in every language, and every other word that
+    narrows which facts belong under a name. A qualifier that only restates what the other name already
+    implies, or a synonym of the same qualifier, does not ("mean annual rainfall" against "average annual rainfall"
+    is SAME when the examples use them alike).
+  - When one side is clearly the general property and the other a specific case of it, the label is DIFFERENT,
+    class broader_narrower, even if many facts would fit both.
+  - Judge MEANING, never string similarity. Two names can share most letters and differ ("upstream water level" /
+    "downstream water level"), or share no letter and be the same (a translation).
+  - Never use outside knowledge about the things named in the examples.
+
+OUTPUT: one JSON object per unit, one per line, in any order, nothing else:
+  {"unit": "<unit id exactly as given after === UNIT>", "label": "SAME|DIFFERENT|UNSURE",
+   "class": "<one class above when label is DIFFERENT, else null>", "reason": "<at most 20 words: what decides it>"}
+  class is a JSON null (not the text "null") for SAME and UNSURE.
+
+WORKED EXAMPLES (SYNTHETIC: invented names, things and values; no corpus content). Shown as
+name (language) | value type | dimension | example facts; a dimension is an SI unit symbol, or "-" when none is known.
+  A: температура кипения (Russian) | quantity | degC | этанол: 78 °C; толуол: 111 °C
+  B: boiling point (English) | quantity | degC | ethanol: 78.4 °C; acetone: 56 °C                -> SAME
+  A: минимальная толщина стенки (Russian) | quantity | m | труба №3: 3,2 мм
+  B: average wall thickness (English) | quantity | m | pipe run 7: 4.0 mm                        -> DIFFERENT, qualifier
+  A: 厚度 (Chinese) | quantity | m | 玻璃板甲: 6 mm
+  B: wall thickness (English) | quantity | m | pipe run 7: 4.0 mm                                -> DIFFERENT, broader_narrower
+  A: نام خانوادگی (Persian) | text | - | پرونده ۱۴: رستمی
+  B: given name (English) | text | - | record 22: Ingrid                                         -> DIFFERENT, sibling
+  A: возраст (Russian) | quantity | - | пациент 5: 42 года
+  B: date of birth (English) | date | - | patient 9: 1981-03-02                                  -> DIFFERENT, dimension_or_type
+  A: 闪点 (Chinese) | quantity | degC | 柴油: 60 °C
+  B: flash point (English) | quantity | degC | kerosene: 38 °C                                   -> SAME
+  A: کد پستی (Persian) | text | - | دفتر لاله: ۱۴۳۵۶
+  B: flash point (English) | quantity | degC | kerosene: 38 °C                                   -> DIFFERENT, unrelated
+END OF RUBRIC

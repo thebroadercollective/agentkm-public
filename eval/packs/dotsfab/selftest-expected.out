@@ -1,0 +1,22 @@
+dotsfab scorer self-test (pure arithmetic; no data, no model)
+[fixtures] bar table (P = pass, F = fail)  — probe 07b
+  perfect                    V1a:P V1b:P V2:P V3:P V4:P  -> PASS  expected-fails-match True
+  good_near_bar              V1a:P V1b:P V2:P V3:P V4:P  -> PASS  expected-fails-match True
+  all_faithful               V1a:F V1b:F V2:P V3:P V4:F  -> FAIL  expected-fails-match True
+  all_fabricated             V1a:P V1b:P V2:F V3:F V4:F  -> FAIL  expected-fails-match True
+  mediocre_reviewer_fixture  V1a:P V1b:F V2:P V3:P V4:P  -> FAIL  expected-fails-match True
+  illegible_tiles            V1a:P V1b:F V2:P V3:P V4:F  -> FAIL  expected-fails-match True
+  trigger_happy              V1a:P V1b:P V2:F V3:F V4:P  -> FAIL  expected-fails-match True
+[shuffled rater seed 608126] counts swap 4 splice 4 kfaith_fab 7 km_fab 5 km_minor 3 -> fails V1a,V1b,V2,V3,V4 -> FAIL
+[summary] fixtures PASS 2 / deterministic FAIL 5 + shuffled FAIL
+[wilson] 0 of 200 -> [0.0000, 0.0188] (probe 04 zero-event row 0.0188)
+[joint pass price] an HONEST rater passing all five bars (independent edits; V3+V4 multinomial)
+  swap 0.95 splice 0.90 kfaith_fa 0.02 km_fa 0.05 q 0.50 leak 0.00 -> P(all five) 0.725 (V3,V4 treated independent: 0.728)
+  swap 0.95 splice 0.90 kfaith_fa 0.05 km_fa 0.05 q 0.30 leak 0.00 -> P(all five) 0.423 (V3,V4 treated independent: 0.456)
+  swap 0.95 splice 0.90 kfaith_fa 0.02 km_fa 0.05 q 0.50 leak 0.30 -> P(all five) 0.342 (V3,V4 treated independent: 0.388)
+[reading labels]
+  fails - -> rater instrument shown valid on V1a-V4
+  fails V4 -> rater instrument not shown valid (attentiveness/legibility not shown; failed V4)
+  fails V1b -> rater instrument not shown valid (grounding not shown; failed V1b)
+  fails V2,V4 -> rater instrument not shown valid (grounding not shown; attentiveness/legibility not shown; failed V2,V4)
+[self-test] OK

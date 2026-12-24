@@ -1,0 +1,12 @@
+{
+  "purpose": "Explicit, complete statement of everything the T1 calibration registry leaves OUT of its denominators. A page absent from this file and present in pairs.json IS in the denominator; there is no third state.",
+  "scope": "T1 OCR calibration registry (eval/synthetic-run/gold/ocr-t1/) only. The real differential suite's dispositions live in eval/real/gold/ocr-differential/dispositions.json and are NOT restated here.",
+  "authored": "2026-08-01",
+  "authored_by": "session-20, corpus-plan T-G2 (T1 calibration arm)",
+  "generated_by": "eval/synthetic-run/gold/ocr-t1/build_registry.py",
+  "classes": {
+    "blank-transcript-page": "a page render_scan_sim drew nothing on — no reference text. On a T1 render this is a renderer defect, not a source property."
+  },
+  "counts": {},
+  "dispositions": []
+}

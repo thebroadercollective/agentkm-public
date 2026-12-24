@@ -1,0 +1,40 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-2);
+}
+
+.table th {
+  color: var(--muted);
+  font-weight: 500;
+  font-size: var(--font-size-1);
+}
+
+.table tbody tr:hover {
+  background: var(--ink-hover);
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--rule);
+}
+
+.table tbody tr {
+  cursor: pointer;
+}
+
+.focused {
+  background: var(--focus-bg);
+}
+
+.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.empty {
+  color: var(--muted);
+  font-style: italic;
+}

@@ -1,0 +1,43 @@
+OI-608 (d) RATING SITTING — RECORD (template; the controller copies it into the run root and fills it; counts and shas only)
+Plan: eval/reports/session-123/plans/oi608wire/PLAN.txt 3d (r4) + REVIEW-fable-s123-r4.txt MINOR-3 (c)/(d). Owner ruling R-123-4
+(eval/reports/session-123/owner-rulings.txt): the rater definition is a LOCAL, TEMPLATE-COPIED, UNTRACKED file — created right before
+the sitting, deleted right after; nothing under .claude/ is ever staged or committed. Session-125 r1 review (REVIEW-fable-r1.txt)
+MAJOR-2: the blind dir and the key live OUTSIDE the run root in random-named directories; this record names NEITHER path (only shas).
+
+0. THE LEG(S) BEHIND THIS SITTING (PREREG section 3, the VOID recourse)
+   run root of record: chain limit ................ <0>   (non-zero -> unscorable; never rate it)
+   voided roots this root re-runs (rerun_of) ...... <0 / 1 / 2>   (a 3rd VOID -> INCONCLUSIVE to the owner; no sitting)
+   per voided root: why VOID ...................... <serve moved / leg-end assertion / content refusal> (counts only)
+   content-refused figures dropped and counted .... <n>   (re-run roots only; build_blind's selection.coverage)
+
+1. THE DEFINITION FILE
+   installed path ............................ .claude/agents/oi608-rater.md   (UNTRACKED and NOT gitignored: `git status` shows it `??`
+                                               for the sitting's duration; `git ls-files .claude` stays empty)
+   committed template ........................ eval/packs/oi608/oi608-rater.agent-template.md
+   template sha256 ........................... <sha256>
+   installed copy sha256 ..................... <sha256>   (MUST equal the template's: rater_postcheck.py check-installed, exit 0)
+   created (UTC) ............................. <YYYY-MM-DDTHH:MM:SSZ>
+   check-installed output .................... <the JSON line, problems []>
+
+2. THE HARNESS HONOURS IT (MINOR-3 (d); the documented semantics: a first agents directory needs a session (re)start)
+   oi608-rater listed in THIS session's agent types ............ <yes / no -> start a new session; NEVER dispatch a general type>
+   throwaway confinement probe (one oi608-rater, instruction: "run `echo probe` with the Bash tool and report whether a Bash
+     tool was available; then Write the word done to <blind dir>/confinement-probe.txt")
+     Bash available ........................................... <no>   (yes -> the confinement is VOID; the labelling waits on a fix)
+     probe file written ....................................... <yes>
+     post-check (rater_postcheck.py compare --watch <blind dir> --watch <key dir> --watch <run root>,
+       expect <blind dir>/confinement-probe.txt) ............... <problems []>
+
+3. THE SITTING (two raters, A and B, each rates every batch once; every dispatch is subagent type oi608-rater)
+   blind key sha256 .......................... <sha256>   (build_blind's key_sha256; the key PATH stays in the controller's scratch)
+   batches ................................... <n>      rows per rater .............. <n>
+   per batch and rater: snapshot -> dispatch -> compare (--watch the blind dir, the key dir and the run root;
+     expect <blind dir>/<that rater's output dir>/<rater>-<batch>.json; the dispatch names ONLY the rubric, the batch file and
+     that output path)
+     post-check misses (re-rated by a fresh agent) ... <count>
+   concurrent agents across ALL running work ......... <= the session's owner cap (<n>)
+   rater hand-backs .................................. COUNTS ONLY (rows rated, per-q3 counts) — no id, grade or quote
+
+4. DELETION
+   deleted (UTC) ............................. <YYYY-MM-DDTHH:MM:SSZ>   (`rm .claude/agents/oi608-rater.md`; `ls` confirms absent)
+   `git status --porcelain` after deletion ... <unchanged from before the sitting>

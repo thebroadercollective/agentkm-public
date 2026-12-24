@@ -1,0 +1,188 @@
+# RU→EN ATTRIBUTE TRANSLATION SEED (OI-72). Discovery input only — never a merge authority.
+#
+# WHY THIS FILE EXISTS
+#   `find_attribute_twins` (src/km/claims/attribute_merge.py) discovers merge candidates by
+#   pg_trgm `similarity(canonical_name, canonical_name)`. Trigram similarity between a Cyrillic
+#   and a Latin string is 0 — they share no 3-grams — so that arm is STRUCTURALLY BLIND
+#   to every RU/EN attribute pair. Migration 0019's transliteration work (OI-71) was
+#   entity_aliases-only and does not transfer: attribute names need TRANSLATION, not
+#   romanization. This dictionary is the missing discovery input.
+#
+# WHAT CONSUMES IT
+#   `find_attribute_twins_by_translation` (the second arm, alongside the trigram arm) and the
+#   `km attributes twins --cross-lingual` flag. It NEVER merges anything by itself: it emits
+#   candidate (winner=EN, loser=RU) pairs that already SHARE AN ENTITY, for a human to run
+#   through `km attributes merge --actor <human> [--dry-run]` (invariant 3).
+#   Operating procedure: docs/runbooks/attribute-merge.md.
+#
+# HARD SCOPE RULE (enforced by tests/unit/claims/test_attribute_translations.py, mirroring
+# tests/unit/claims/test_translit_variants.py's exonym guard):
+#   PREDICATE NAMES ONLY. Each data line is  russian<TAB>english  — a bare attribute/predicate
+#   name. NO values, NO magnitudes, NO units, NO dates, NO entity names, NO digits. This is a
+#   deterministic dictionary, never a gold-set backdoor.
+#
+# GOLD-CONTAMINATION HAZARD — READ BEFORE USING THIS FILE ANY OTHER WAY
+#   Section 1 is machine-derived from eval/synthetic-run/worldspec-w2.json `attributes[].surface`,
+#   i.e. from the RUN GOLD. It is safe as a POST-DRAIN DISCOVERY input (extraction has already
+#   happened; the dictionary only groups rows the model minted on its own). It is NOT safe to
+#   pre-seed into `km.attributes` with status='canonical' before ingest: `select_known_attributes`
+#   (src/km/claims/extract.py:2666-2699) reads `WHERE status='canonical'` and
+#   `_render_known_attributes` (src/km/claims/prompt.py:89-102) renders canonical_name + aliases
+#   into the extractor prompt — that would hand the model the gold attribute vocabulary.
+#
+# DIRECTION RULE: the ENGLISH row is always the merge WINNER (CLAUDE.md language policy —
+# canonical tokens / registry names in English/SI; value_raw/quote stay verbatim source language).
+#
+# COVERAGE NOTE: this seed is a PRIOR, not a measurement. Section 1 is exact (the surfaces appear
+# verbatim in the rendered synthetic docs — verified). Sections 2-3 are curated from the walk
+# DB's live Cyrillic registry and the run corpus's RU domain list; the extractor mints free-form
+# names, so real hit rate must be measured post-drain, not assumed.
+#
+# format: russian<TAB>english
+
+# ── Section 1 — worldspec-w2 synthetic bucket (D, 150 docs / 70 RU). MACHINE-DERIVED,
+#    exact: worldspec attributes[].surface.{ru,en}, verified verbatim in the rendered docs.
+#    34 pairs; value_type is 'quantity' except approval_status/service_class (enum) and
+#    certification_date/charter_start_date/decommissioning_date/survey_due_date (date).
+максимальная задержка сигнализации	maximum alarm delay
+максимальная температура окружающей среды	maximum ambient temperature
+годовой рефрижераторный грузооборот	annual reefer throughput
+статус согласования	approval status
+дата сертификации	certification date
+дата начала чартера	charter start date
+вместимость холодильного склада	cold-store capacity
+максимальная частота вращения компрессора	maximum compressor speed
+максимальное давление конденсации	maximum condenser pressure
+дата вывода из эксплуатации	decommissioning date
+максимальная длительность оттайки	maximum defrost duration
+максимальный интервал оттайки	maximum defrost interval
+максимальное время открытия двери	maximum door-open time
+минимальное давление испарения	minimum evaporator pressure
+допустимый диапазон отклонения	excursion tolerance band
+кратность воздухообмена	fresh-air exchange rate
+минимальная автономность генератора	minimum genset autonomy
+минимальное время автономности	minimum holdover time
+максимальный интервал регистрации	maximum logging interval
+минимальная доступность мониторинга	minimum monitoring uptime
+потребляемая мощность	power draw
+максимальная длительность предрейсовой проверки	maximum PTI duration
+максимальное время выхода на режим	maximum pull-down time
+максимальная интенсивность перегрузки	maximum quay move rate
+вместимость рефрижераторных слотов	reefer slot capacity
+масса заправки хладагента	refrigerant charge mass
+максимальная относительная влажность	maximum relative humidity
+максимальная температура обратного воздуха	maximum return-air temperature
+класс обслуживания	service class
+максимальная уставка температуры	maximum set-point temperature
+минимальный перегрев на всасывании	minimum suction superheat
+максимальная температура приточного воздуха	maximum supply-air temperature
+срок очередного освидетельствования	survey due date
+максимальная длительность транзитного плеча	maximum transit leg duration
+
+# ── Section 2 — corpus-independent generic predicates. Curated from the LIVE walk registry's
+#    top Cyrillic attributes by claim mass (определение 382, статус 105, значение 105,
+#    действие 63, классификация 40 …) plus their measured EN counterparts (definition 1205,
+#    status 512, action 562, role 749, type 673, location 766). These carry across corpora.
+определение	definition
+статус	status
+значение	value
+действие	action
+тип	type
+вид	kind
+класс	class
+категория	category
+роль	role
+функция	function
+назначение	purpose
+цель	purpose
+описание	description
+содержание	content
+состав	composition
+расположение	location
+местоположение	location
+применение	application
+использование	usage
+результат	result
+причина	cause
+последствие	consequence
+эффект	effect
+свойство	property
+характеристика	characteristic
+параметр	parameter
+единица измерения	unit of measurement
+обозначение	designation
+наименование	name
+название	title
+классификация	classification
+принцип действия	operating principle
+порядок действий	procedure
+требование	requirement
+ограничение	limitation
+условие	condition
+рекомендация	recommendation
+
+# ── Section 3 — run-corpus RU domain vocabulary (buckets A + E: antarctic / coldchain / hsr /
+#    hydro / seismo / std-GOST / tech, each with an EN twin-domain). PRIOR, not measured —
+#    documents-run is new content that has never been ingested.
+разработчик	developer
+производитель	manufacturer
+изготовитель	manufacturer
+владелец	owner
+оператор	operator
+автор	author
+издатель	publisher
+страна	country
+дата публикации	publication date
+дата принятия	adoption date
+дата утверждения	approval date
+дата вступления в силу	effective date
+дата ввода в эксплуатацию	commissioning date
+дата основания	founding date
+дата открытия	opening date
+дата аварии	accident date
+срок действия	validity period
+срок годности	expiry date
+срок хранения	shelf life
+периодичность	interval
+продолжительность	duration
+условия хранения	storage conditions
+температура хранения	storage temperature
+температура	temperature
+максимальная температура	maximum temperature
+минимальная температура	minimum temperature
+давление	pressure
+влажность	humidity
+# POLYSEMY ADVISORY (Fable review 2026-08-01): напряжение also means mechanical STRESS —
+# hydro/seismo entities can carry both senses; inspect candidates on this key before any merge.
+# Same caution, milder: содержание (content/maintenance/concentration), цель (purpose/goal).
+напряжение	voltage
+частота	frequency
+установленная мощность	installed capacity
+мощность	power
+производительность	throughput
+пропускная способность	capacity
+скорость	speed
+максимальная скорость	maximum speed
+длина	length
+ширина	width
+высота	height
+глубина	depth
+диаметр	diameter
+площадь	area
+объём	volume
+масса	mass
+население	population
+численность персонала	staff count
+количество	count
+доля	share
+стоимость	cost
+магнитуда	magnitude
+интенсивность	intensity
+эпицентр	epicentre
+координаты	coordinates
+высота над уровнем моря	elevation
+точность	accuracy
+погрешность	measurement error
+доза	dose
+хладагент	refrigerant
+материал	material

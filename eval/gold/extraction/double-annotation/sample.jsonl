@@ -1,0 +1,40 @@
+{"id": "ext-0001", "text": "This Supply Agreement is concluded between Atlas Industrial LLC (the Supplier) and the operator of the Sever pumping station (the Buyer) for the needs of the Orion modernization program.", "source_type": "contract", "language": "en"}
+{"id": "ext-0011", "text": "Normative requirement: the warranty period of the GT-80 mechanical seal — 12 months.", "source_type": "contract", "language": "en"}
+{"id": "ext-0021", "text": "Настоящий договор заключён между НПО «Север» (Поставщик) и эксплуатирующей организацией насосной станции «Север» (Заказчик) в рамках программы «Орион».", "source_type": "contract", "language": "ru"}
+{"id": "ext-0031", "text": "Для задвижки ЗД-25 параметр «номинальное давление» равен 4 МПа.", "source_type": "contract", "language": "ru"}
+{"id": "ext-0041", "text": "Normative requirement: the minimum NPSH margin of the centrifugal pump — 1.5 m.", "source_type": "standard", "language": "en"}
+{"id": "ext-0051", "text": "The noise level of the Nasos-3000 centrifugal pump shall be 80 dB(A).", "source_type": "standard", "language": "en"}
+{"id": "ext-0061", "text": "Установлено: изделие Вихрь-120К подлежит сертификации ATEX.", "source_type": "standard", "language": "ru"}
+{"id": "ext-0071", "text": "According to the technical documentation, the maximum inlet pressure of the DF-7 electromagnetic flow sensor is approximately 1.6 MPa.", "source_type": "standard", "language": "en"}
+{"id": "ext-0081", "text": "Cavitation behaviour was a key consideration for this unit. According to the technical documentation, the required NPSH of the NS-3000 is approximately 3.5 m.", "source_type": "techdoc", "language": "en"}
+{"id": "ext-0091", "text": "Design documentation lists the dry mass of the Nasos-3000 centrifugal pump as 412 kg.", "source_type": "techdoc", "language": "en"}
+{"id": "ext-0101", "text": "As designed, the NS-3000 provides a warranty period of 18 months.", "source_type": "techdoc", "language": "en"}
+{"id": "ext-0111", "text": "As designed, the NS-3000 provides a required NPSH of 3.5 m.", "source_type": "techdoc", "language": "en"}
+{"id": "ext-0121", "text": "При назначении этого параметра учитывался гидравлический удар. Изготовителем установлено значение параметра «номинальное давление» для насоса Насос-3000: примерно 1,6 МПа.", "source_type": "techdoc", "language": "ru"}
+{"id": "ext-0131", "text": "The manufacturer specifies the maximum inlet pressure of the DF-7 electromagnetic flow sensor at 2 MPa.", "source_type": "techdoc", "language": "en"}
+{"id": "ext-0141", "text": "Parameter files are prepared with the Atlas configuration tool; commissioning support is available from Atlas Industrial LLC.", "source_type": "techdoc", "language": "en"}
+{"id": "ext-0151", "text": "ПКЛ-40: цикл опроса — 20 мс.", "source_type": "techdoc", "language": "ru"}
+{"id": "ext-0161", "text": "The Vikhr-120 is a slurry pump designed for abrasive media.", "source_type": "techdoc", "language": "en"}
+{"id": "ext-0171", "text": "The maximum flow rate of the Vikhr-120 slurry pump is approximately 80 L/s (impeller: standard trim).", "source_type": "techdoc", "language": "en"}
+{"id": "ext-0181", "text": "As designed, the VH-120 provides a maximum flow rate of 80 L/s (impeller: standard trim).", "source_type": "techdoc", "language": "en"}
+{"id": "ext-0191", "text": "Design documentation lists the power consumption of the VH-120 as approximately 38 kW (duty: peak).", "source_type": "techdoc", "language": "en"}
+{"id": "ext-0201", "text": "В технических характеристиках задвижки ЗД-25 указано: номинальное давление — 2,5 МПа.", "source_type": "techdoc", "language": "ru"}
+{"id": "ext-0211", "text": "Для насоса Насос-3000М параметр «максимальная рабочая температура» равен 90 °C (уплотнение: EPDM).", "source_type": "techdoc", "language": "ru"}
+{"id": "ext-0221", "text": "КПД насоса Насос-3000М составляет 78 %.", "source_type": "techdoc", "language": "ru"}
+{"id": "ext-0231", "text": "Reference texts give a typical efficiency of approximately 85 % for the centrifugal pump class.", "source_type": "textbook", "language": "en"}
+{"id": "ext-0241", "text": "Для наглядности значения сопоставляются с насосом Насос-3000. Считается, что минимальный кавитационный запас для оборудования типа «центробежный насос» составляет примерно 1,5 м.", "source_type": "textbook", "language": "ru"}
+{"id": "ext-0251", "text": "В качестве примера здесь рассматривается насос Насос-3000. Для оборудования класса «центробежный насос» типичное значение параметра «КПД» составляет примерно 85 %.", "source_type": "textbook", "language": "ru"}
+{"id": "ext-0261", "text": "Measured maximum flow rate of the NS-3000 came to approximately 118 L/s.", "source_type": "paper", "language": "en"}
+{"id": "ext-0271", "text": "Работа выполнена на объектах программы «Орион»: насосной станции «Север» и терминале «Балтика».", "source_type": "paper", "language": "ru"}
+{"id": "ext-0281", "text": "Измерения подтверждают: требуемый кавитационный запас насоса Насос-3000 — примерно 4,8 м.", "source_type": "paper", "language": "ru"}
+{"id": "ext-0291", "text": "We agreed to set the commissioning date for the Orion modernization program to 1 June 2025.", "source_type": "email", "language": "en"}
+{"id": "ext-0301", "text": "Направляю итоги совещания по приёмке оборудования в рамках программы «Орион».", "source_type": "email", "language": "ru"}
+{"id": "ext-0311", "text": "Измерения подтверждают: напряжение питания датчика ДФ-7 — 24 В.", "source_type": "email", "language": "ru"}
+{"id": "ext-0321", "text": "[08:50] o.petrov: Confirmed — the Vikhr-120 slurry pump has been returned to service.", "source_type": "chat", "language": "en"}
+{"id": "ext-0331", "text": "[08:05] i.golubev: Приезжали специалисты НПО «Север», осмотрели задвижку ЗД-25.", "source_type": "chat", "language": "ru"}
+{"id": "ext-0341", "text": "[09:02] v.stepanov: Сейчас уровень шума насоса Насос-3000 держится на уровне ориентировочно 84 дБ(А).", "source_type": "chat", "language": "ru"}
+{"id": "ext-auth-0004", "text": "Under firmware 2.1 the PKL-40 controller guarantees a response time of 40 ms. The scan cycle is fixed at 20 ms and does not depend on the firmware line. Readers should note that the Russian edition of the manual describes firmware 3.0 and therefore quotes a different response time.", "source_type": "techdoc", "language": "en"}
+{"id": "ext-auth-0014", "text": "The seal-systems textbook states a general service limit for a mechanical end-face seal: a maximum operating temperature of 120 °C. During the July incident, however, the GT-80 seal was observed running at 135 °C for roughly forty minutes. Whether the class limit is conservative or the reading was wrong is still open with the vendor. The GT-80 cartridge is part of the Nasos-3000M seal assembly.", "source_type": "techdoc", "language": "en"}
+{"id": "ext-auth-0024", "text": "Температурные пределы Насос-3000М зависят от типа установленного торцевого уплотнения. С уплотнением EPDM максимальная рабочая температура составляет 90 °C; с уплотнением FKM допускается температура до 140 °C. В заявках на ремонт тип уплотнения часто не указывают, из-за чего пределы путают.", "source_type": "techdoc", "language": "ru"}
+{"id": "ext-auth-0034", "text": "По паспорту изделия для Насос-3000 взрывозащищённое исполнение не предусмотрено. Для Вихрь-120К требования иные: по СТП-7412 насос подлежит сертификации ATEX до передачи в приёмку.", "source_type": "techdoc", "language": "ru"}
+{"id": "ext-auth-0044", "text": "По итогам разбора аварии контроллер ПКЛ-40 на второй линии заменён; решение оформлено актом от 14 марта. Для задвижки ЗД-25 в протоколе приёмочной комиссии зафиксировано: «принято в эксплуатацию».", "source_type": "techdoc", "language": "ru"}

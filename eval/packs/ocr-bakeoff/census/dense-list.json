@@ -1,0 +1,74 @@
+{
+  "census": "dense-list",
+  "prereg_section": "5.9(ii)",
+  "report_only": true,
+  "rule": {
+    "list_fraction": 0.6,
+    "min_list_lines": 12,
+    "line_is_list_like": "a markdown list marker, or a year / ordinal in the first 24 characters",
+    "line_unit": "a non-blank line of the Fable-silver transcript",
+    "pre_registered_in": "docs/plans/wave-8/w8-3/lane-O-plan.md §4.3 (before this script ran)"
+  },
+  "positive_control": {
+    "expected": "e3b8d244699c-0008",
+    "note": "OI-258's exemplar (session-61 finding 3). It is NOT flagged, and the cause is the SUBSTRATE, not the rule: its silver transcript is ONE line of 3,386 characters (5,829 UTF-8 bytes — the text is Cyrillic). The detector is deliberately NOT retuned to force a hit — that would be exactly the pack-composition mover the pre-registration exists to prevent.",
+    "page_id": "e3b8d244699c-0008",
+    "pack": "eval/silver/ocr-fable-ru",
+    "lines": 1,
+    "list_like": 0,
+    "share": 0.0,
+    "dense_list": false
+  },
+  "reference_blocked": true,
+  "reference_blocked_reason": "the pre-registered unit is 'a maximal run of non-newline characters in the silver transcript', and every silver transcript in both packs is a SINGLE such run: 0 of 58 (P2) and 0 of 119 (P3) carry a newline. Line-level recall is unmeasurable against this reference at ANY parameter — which is why the sweep is uniformly 0, and that 0 must never be read as 'no dense-list pages'. OI-258 needs a line-structured reference (a purpose-built dense-list pack, or the born-digital half of a differential pair) before it can be scored.",
+  "cells": {
+    "P2": {
+      "pack": "eval/silver/ocr-fable-ru",
+      "silver_substrate": {
+        "pages": 58,
+        "pages_with_line_structure": 0,
+        "pages_with_a_pipe_character": 0,
+        "supports_line_level_reading": false,
+        "supports_table_structure_reading": false
+      },
+      "pages_with_silver": 58,
+      "dense_list_pages": 0,
+      "pages": [],
+      "sweep": {
+        "fraction=0.5,min_lines=8": 0,
+        "fraction=0.5,min_lines=12": 0,
+        "fraction=0.5,min_lines=16": 0,
+        "fraction=0.6,min_lines=8": 0,
+        "fraction=0.6,min_lines=12": 0,
+        "fraction=0.6,min_lines=16": 0,
+        "fraction=0.7,min_lines=8": 0,
+        "fraction=0.7,min_lines=12": 0,
+        "fraction=0.7,min_lines=16": 0
+      }
+    },
+    "P3": {
+      "pack": "eval/silver/ocr-1b-lightmedium",
+      "silver_substrate": {
+        "pages": 119,
+        "pages_with_line_structure": 0,
+        "pages_with_a_pipe_character": 0,
+        "supports_line_level_reading": false,
+        "supports_table_structure_reading": false
+      },
+      "pages_with_silver": 119,
+      "dense_list_pages": 0,
+      "pages": [],
+      "sweep": {
+        "fraction=0.5,min_lines=8": 0,
+        "fraction=0.5,min_lines=12": 0,
+        "fraction=0.5,min_lines=16": 0,
+        "fraction=0.6,min_lines=8": 0,
+        "fraction=0.6,min_lines=12": 0,
+        "fraction=0.6,min_lines=16": 0,
+        "fraction=0.7,min_lines=8": 0,
+        "fraction=0.7,min_lines=12": 0,
+        "fraction=0.7,min_lines=16": 0
+      }
+    }
+  }
+}

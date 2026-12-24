@@ -1,0 +1,47 @@
+{
+ "variant": "xp1",
+ "status": "FROZEN",
+ "note": "owner R-146-19 (copy wording kept), R-146-20 (Chinese text kept), R-146-21 (the ten types, null when none fits, no role mark) answered as drafted; controller D-1287",
+ "rendered_under": "this tree's km.toml [languages] (production's renderer: the chunk-tag anchor substitution and strip)",
+ "schema_reference_shape": [
+  [
+   "0",
+   [
+    0,
+    1,
+    2
+   ]
+  ],
+  [
+   "1",
+   [
+    0,
+    1
+   ]
+  ]
+ ],
+ "schema_sha256": {
+  "unit": "c4f08fef286b8997fdf3e99606a07c7862b8fbbade478e494fbb03c3c50b063a",
+  "relation_step": "2f87001d06f9a84e1d956399a4505ca6e2121f0c1b549bbe462e840086b56b56"
+ },
+ "prompts": {
+  "unit": {
+   "path": "prompts/extractor/unit-xp1.md",
+   "file_sha256": "6637e9bec075344f8667c0228f615e4a959be4c819854f1dcd97e19c9c95b70e",
+   "file_bytes": 28374,
+   "rendered_sha256": "7d59f10211caf939919f41895dabdff6d1f942fb4b2d50911e850f7e1ea82aeb",
+   "rendered_bytes": 28376,
+   "source_draft": "eval/reports/session-146/xprompt/DRAFT-unit-xp1.txt",
+   "source_draft_sha256": "b9c768c4386e5d09b9d45619b8384c7fba358d3c42d990c64df5cd7b840a77d9"
+  },
+  "relation_step": {
+   "path": "prompts/extractor/relation-step-xp1.md",
+   "file_sha256": "d96f175b1dd7786f23080948ec1c5726c644b3444113c6e8e0c612d2fb42e108",
+   "file_bytes": 10321,
+   "rendered_sha256": "d73fff6a2682235f38587a9f93d162b3e6683308f3d2e2b406ec42c66ce80f1e",
+   "rendered_bytes": 10320,
+   "source_draft": "eval/reports/session-146/xprompt/DRAFT-relation-step-xp1.txt",
+   "source_draft_sha256": "be3737b491bd7ddd835b5cc42bbef0f18cbc075aaf1bc388c783adbd493c303b"
+  }
+ }
+}

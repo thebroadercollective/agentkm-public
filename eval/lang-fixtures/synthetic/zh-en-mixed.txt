@@ -1,0 +1,17 @@
+本文件为合成双语技术文本 (synthetic bilingual fixture)，仅用于语言识别回归测试。
+
+制冷机组 The chiller unit 的额定制冷量 rated cooling capacity 为 1250 kW，蒸发器进水温度 evaporator inlet water temperature 为 12 °C。
+
+冷凝器 The condenser 的设计压力 design pressure 为 1.6 MPa，水压试验压力 hydrostatic test pressure 取设计压力的 1.5 倍，保压 30 min。
+
+给水泵 The feedwater pump 为单级单吸卧式离心泵 single-stage single-suction horizontal centrifugal pump，流量 flow rate 100 m3/h，扬程 head 50 m。
+
+机械密封 The mechanical seal 的冷却水过滤器 cooling water strainer 滤网孔径 mesh aperture 不大于 0.5 mm，温升 temperature rise 不超过 15 K。
+
+管道 Piping 材质为不锈钢 stainless steel，公称直径 nominal diameter DN 100，壁厚 wall thickness 4 mm，焊缝 welds 全数射线检测 radiographic testing。
+
+控制系统 The control system 采用可编程逻辑控制器 programmable logic controller，采样周期 sampling period 1 s，温度偏差 temperature deviation ±0.5 °C。
+
+连续试运行 Continuous trial operation 七十二小时 72 hours，振动速度有效值 vibration velocity RMS 不大于 4.5 mm/s，轴承温度 bearing temperature 记录在案。
+
+年度维护 Annual maintenance 包括换热管清洗 tube cleaning、安全阀校验 safety valve testing 与绝缘电阻测量 insulation resistance measurement，不低于 5 MΩ。

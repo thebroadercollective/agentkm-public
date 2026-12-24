@@ -1,0 +1,1405 @@
+{
+  "lane": "f7",
+  "documents": [
+    {
+      "path": "docs/techdoc/f7-kt500-service-bulletin-a-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] EN KT-500 service bulletin, revision A — BASE member of near-dupe pair P1 (divergence: value, on e-sp-023 | pti_duration_max).",
+      "render": {
+        "title": "# Kryotek KT-500 Service Bulletin SB-114, Revision A",
+        "sections": [
+          "## 1. Applicability",
+          "## 2. Pre-trip inspection",
+          "## 4. Data logging"
+        ],
+        "narratives": [
+          {
+            "text": "Kryotek KT-500 reefer units fitted with the Isbryn IB-9 compressor and the Nordfrost NF-12 clip-on genset.",
+            "mentions": [
+              [
+                "e-sp-017",
+                "Kryotek KT-500"
+              ],
+              [
+                "e-sp-023",
+                "Isbryn IB-9"
+              ],
+              [
+                "e-sp-019",
+                "Nordfrost NF-12"
+              ]
+            ],
+            "relations": [
+              [
+                "Isbryn IB-9",
+                "part_of",
+                "Kryotek KT-500"
+              ]
+            ]
+          },
+          {
+            "text": "See sections 2 and 4, and the corresponding sections of the previous issue of this bulletin.",
+            "mentions": []
+          },
+          {
+            "text": "See the current repair instruction for the seal-replacement procedure.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "Scaffold states applicability, cross-references and revision identity only; every grounded value in this document is generator-rendered from a declared fact. The pair member differs from its twin document only in the revision marker and in the ONE planted divergence."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f7-kt500-service-bulletin-b-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] EN KT-500 service bulletin, revision B — VARIANT member of near-dupe pair P1; byte-similar to revision A apart from the revision marker and the single value divergence.",
+      "render": {
+        "title": "# Kryotek KT-500 Service Bulletin SB-114, Revision B",
+        "sections": [
+          "## 1. Applicability",
+          "## 2. Pre-trip inspection",
+          "## 4. Data logging"
+        ],
+        "narratives": [
+          {
+            "text": "Kryotek KT-500 reefer units fitted with the Isbryn IB-9 compressor and the Nordfrost NF-12 clip-on genset.",
+            "mentions": [
+              [
+                "e-sp-017",
+                "Kryotek KT-500"
+              ],
+              [
+                "e-sp-023",
+                "Isbryn IB-9"
+              ],
+              [
+                "e-sp-019",
+                "Nordfrost NF-12"
+              ]
+            ],
+            "relations": [
+              [
+                "Isbryn IB-9",
+                "part_of",
+                "Kryotek KT-500"
+              ]
+            ]
+          },
+          {
+            "text": "See sections 2 and 4, and the corresponding sections of the previous issue of this bulletin.",
+            "mentions": []
+          },
+          {
+            "text": "See the current repair instruction for the seal-replacement procedure.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "Scaffold states applicability, cross-references and revision identity only; every grounded value in this document is generator-rendered from a declared fact. The pair member differs from its twin document only in the revision marker and in the ONE planted divergence."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f7-hb2-install-guide-a-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] EN HB-2 installation guide, issue A — BASE member of near-dupe pair P2 (divergence: date, on e-sp-019 | charter_start_date).",
+      "render": {
+        "title": "# Havbryn HB-2 Sensor Installation Guide, Issue A",
+        "sections": [
+          "## 1. Scope",
+          "## 3. Charter applicability",
+          "## 5. Logging and inspection duties"
+        ],
+        "narratives": [
+          {
+            "text": "Havbryn HB-2 sensor installation on Nordfrost NF-12 clip-on gensets hired under the Port Reefer Plug Directive PRD-3.",
+            "mentions": [
+              [
+                "e-sp-018",
+                "Havbryn HB-2"
+              ],
+              [
+                "e-sp-019",
+                "Nordfrost NF-12"
+              ],
+              [
+                "e-sp-040",
+                "Port Reefer Plug Directive PRD-3"
+              ]
+            ],
+            "relations": [
+              [
+                "Nordfrost NF-12",
+                "conforms_to",
+                "Port Reefer Plug Directive PRD-3"
+              ]
+            ]
+          },
+          {
+            "text": "See clauses 3 and 5, and the corresponding clauses of the previous issue of this guide.",
+            "mentions": []
+          },
+          {
+            "text": "See the yard register instruction before energising the sensor.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "Scaffold states applicability, cross-references and revision identity only; every grounded value in this document is generator-rendered from a declared fact. The pair member differs from its twin document only in the revision marker and in the ONE planted divergence."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f7-hb2-install-guide-b-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] EN HB-2 installation guide, issue B — VARIANT member of near-dupe pair P2; byte-similar to issue A apart from the issue marker and the single date divergence.",
+      "render": {
+        "title": "# Havbryn HB-2 Sensor Installation Guide, Issue B",
+        "sections": [
+          "## 1. Scope",
+          "## 3. Charter applicability",
+          "## 5. Logging and inspection duties"
+        ],
+        "narratives": [
+          {
+            "text": "Havbryn HB-2 sensor installation on Nordfrost NF-12 clip-on gensets hired under the Port Reefer Plug Directive PRD-3.",
+            "mentions": [
+              [
+                "e-sp-018",
+                "Havbryn HB-2"
+              ],
+              [
+                "e-sp-019",
+                "Nordfrost NF-12"
+              ],
+              [
+                "e-sp-040",
+                "Port Reefer Plug Directive PRD-3"
+              ]
+            ],
+            "relations": [
+              [
+                "Nordfrost NF-12",
+                "conforms_to",
+                "Port Reefer Plug Directive PRD-3"
+              ]
+            ]
+          },
+          {
+            "text": "See clauses 3 and 5, and the corresponding clauses of the previous issue of this guide.",
+            "mentions": []
+          },
+          {
+            "text": "See the yard register instruction before energising the sensor.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "Scaffold states applicability, cross-references and revision identity only; every grounded value in this document is generator-rendered from a declared fact. The pair member differs from its twin document only in the revision marker and in the ONE planted divergence."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f7-kt500-servisnyi-byulleten-a-ru.md",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] RU сервисный бюллетень KT-500, редакция А — BASE member of near-dupe pair P3 (divergence: value, on e-sp-025 | door_open_time_max).",
+      "render": {
+        "title": "# Сервисный бюллетень Kryotek KT-500 SB-115, редакция А",
+        "sections": [
+          "## 1. Область применения",
+          "## 2. Предрейсовая проверка",
+          "## 4. Регистрация данных"
+        ],
+        "narratives": [
+          {
+            "text": "Рефрижераторные установки Kryotek KT-500 с уплотнением двери Скерри СК-2.",
+            "mentions": [
+              [
+                "e-sp-017",
+                "Kryotek KT-500"
+              ],
+              [
+                "e-sp-025",
+                "Скерри СК-2"
+              ]
+            ],
+            "relations": [
+              [
+                "Скерри СК-2",
+                "part_of",
+                "Kryotek KT-500"
+              ]
+            ]
+          },
+          {
+            "text": "См. разделы 2 и 4, а также соответствующие разделы предыдущего выпуска бюллетеня.",
+            "mentions": []
+          },
+          {
+            "text": "Замечания по настоящему бюллетеню — через службу технической поддержки.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f7-kt500-servisnyi-byulleten-b-ru.md",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] RU сервисный бюллетень KT-500, редакция Б — VARIANT member of near-dupe pair P3; byte-similar to редакция А apart from the revision marker and the single value divergence.",
+      "render": {
+        "title": "# Сервисный бюллетень Kryotek KT-500 SB-115, редакция Б",
+        "sections": [
+          "## 1. Область применения",
+          "## 2. Предрейсовая проверка",
+          "## 4. Регистрация данных"
+        ],
+        "narratives": [
+          {
+            "text": "Рефрижераторные установки Kryotek KT-500 с уплотнением двери Скерри СК-2.",
+            "mentions": [
+              [
+                "e-sp-017",
+                "Kryotek KT-500"
+              ],
+              [
+                "e-sp-025",
+                "Скерри СК-2"
+              ]
+            ],
+            "relations": [
+              [
+                "Скерри СК-2",
+                "part_of",
+                "Kryotek KT-500"
+              ]
+            ]
+          },
+          {
+            "text": "См. разделы 2 и 4, а также соответствующие разделы предыдущего выпуска бюллетеня.",
+            "mentions": []
+          },
+          {
+            "text": "Замечания по настоящему бюллетеню — через службу технической поддержки.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/standard/f7-fl2-amendment-a-en.md",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] EN FL-2 amendment 3, draft A — BASE member of near-dupe pair P4 (divergence: scope, on e-sp-040 | logging_interval_max).",
+      "render": {
+        "title": "# Frostlinje FL-2 Reefer Integrity Standard — Amendment 3, Draft A",
+        "sections": [
+          "## A1. Purpose",
+          "## A2. Plug-dependent duties",
+          "## A4. Quay duties"
+        ],
+        "narratives": [
+          {
+            "text": "Amendment 3 to the Frostlinje FL-2 reefer integrity standard under the Port Reefer Plug Directive PRD-3.",
+            "mentions": [
+              [
+                "e-sp-035",
+                "Frostlinje FL-2"
+              ],
+              [
+                "e-sp-040",
+                "Port Reefer Plug Directive PRD-3"
+              ]
+            ],
+            "relations": [
+              [
+                "Frostlinje FL-2",
+                "uses",
+                "Port Reefer Plug Directive PRD-3"
+              ]
+            ]
+          },
+          {
+            "text": "Clauses A2 and A4 below, with the Vaskehavn Port Authority file reference.",
+            "mentions": [
+              [
+                "e-sp-031",
+                "Vaskehavn Port Authority"
+              ]
+            ]
+          },
+          {
+            "text": "See the base standard for all other clauses.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/standard/f7-fl2-amendment-b-en.md",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] EN FL-2 amendment 3, draft B — VARIANT member of near-dupe pair P4; byte-similar to draft A apart from the draft marker and the single scope divergence.",
+      "render": {
+        "title": "# Frostlinje FL-2 Reefer Integrity Standard — Amendment 3, Draft B",
+        "sections": [
+          "## A1. Purpose",
+          "## A2. Plug-dependent duties",
+          "## A4. Quay duties"
+        ],
+        "narratives": [
+          {
+            "text": "Amendment 3 to the Frostlinje FL-2 reefer integrity standard under the Port Reefer Plug Directive PRD-3.",
+            "mentions": [
+              [
+                "e-sp-035",
+                "Frostlinje FL-2"
+              ],
+              [
+                "e-sp-040",
+                "Port Reefer Plug Directive PRD-3"
+              ]
+            ],
+            "relations": [
+              [
+                "Frostlinje FL-2",
+                "uses",
+                "Port Reefer Plug Directive PRD-3"
+              ]
+            ]
+          },
+          {
+            "text": "Clauses A2 and A4 below, with the Vaskehavn Port Authority file reference.",
+            "mentions": [
+              [
+                "e-sp-031",
+                "Vaskehavn Port Authority"
+              ]
+            ]
+          },
+          {
+            "text": "See the base standard for all other clauses.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/standard/f7-fl2-popravka-a-ru.md",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] RU поправка 4 к FL-2, проект А — BASE member of near-dupe pair P5 (divergence: value, on e-sp-039 | logging_interval_max).",
+      "render": {
+        "title": "# Стандарт целостности рефконтейнеров Frostlinje FL-2 — поправка 4, проект А",
+        "sections": [
+          "## П1. Назначение",
+          "## П2. Периодичность регистрации",
+          "## П4. Предрейсовые проверки"
+        ],
+        "narratives": [
+          {
+            "text": "Поправка 4 к стандарту целостности рефконтейнеров Frostlinje FL-2 в соответствии с Регламентом перевозки холодовой цепи ССР-14.",
+            "mentions": [
+              [
+                "e-sp-035",
+                "Frostlinje FL-2"
+              ],
+              [
+                "e-sp-039",
+                "Регламентом перевозки холодовой цепи ССР-14"
+              ]
+            ],
+            "relations": [
+              [
+                "Frostlinje FL-2",
+                "conforms_to",
+                "Регламент перевозки холодовой цепи ССР-14"
+              ]
+            ]
+          },
+          {
+            "text": "См. пункты П2 и П4 настоящей поправки, а также соответствующие пункты базового стандарта.",
+            "mentions": []
+          },
+          {
+            "text": "Замечания по настоящему проекту — через секретариат технического комитета.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/standard/f7-fl2-popravka-b-ru.md",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] RU поправка 4 к FL-2, проект Б — VARIANT member of near-dupe pair P5; byte-similar to проект А apart from the draft marker and the single value divergence.",
+      "render": {
+        "title": "# Стандарт целостности рефконтейнеров Frostlinje FL-2 — поправка 4, проект Б",
+        "sections": [
+          "## П1. Назначение",
+          "## П2. Периодичность регистрации",
+          "## П4. Предрейсовые проверки"
+        ],
+        "narratives": [
+          {
+            "text": "Поправка 4 к стандарту целостности рефконтейнеров Frostlinje FL-2 в соответствии с Регламентом перевозки холодовой цепи ССР-14.",
+            "mentions": [
+              [
+                "e-sp-035",
+                "Frostlinje FL-2"
+              ],
+              [
+                "e-sp-039",
+                "Регламентом перевозки холодовой цепи ССР-14"
+              ]
+            ],
+            "relations": [
+              [
+                "Frostlinje FL-2",
+                "conforms_to",
+                "Регламент перевозки холодовой цепи ССР-14"
+              ]
+            ]
+          },
+          {
+            "text": "См. пункты П2 и П4 настоящей поправки, а также соответствующие пункты базового стандарта.",
+            "mentions": []
+          },
+          {
+            "text": "Замечания по настоящему проекту — через секретариат технического комитета.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/email/f7-slot-confirmation-a-en.eml",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] EN slot-confirmation thread, first send — BASE member of near-dupe pair P6 (divergence: date, on e-sp-031 | charter_start_date).",
+      "render": {
+        "narratives": [
+          {
+            "text": "Reefer slot allocation for the coming season — Vaskehavn Port Authority.",
+            "mentions": [
+              [
+                "e-sp-031",
+                "Vaskehavn Port Authority"
+              ]
+            ]
+          },
+          {
+            "text": "The board minute below, with the Cold Chain Carriage Regulation CCR-14 file reference for the charter commencement and the quay logging duty.",
+            "mentions": [
+              [
+                "e-sp-039",
+                "Cold Chain Carriage Regulation CCR-14"
+              ]
+            ]
+          },
+          {
+            "text": "Please file this note against the slot dossier and acknowledge by return.",
+            "mentions": []
+          }
+        ],
+        "email": {
+          "From": "Marit Holt <m.holt@vaskehavn-port.example>",
+          "To": "Slot desk <slots@vaskehavn-port.example>",
+          "Subject": "Reefer slot confirmation — board minute",
+          "Date": "Tue, 13 Jan 2026 09:40:00 +0100",
+          "Message-ID": "<20260113-vaskehavn-slot-01@vaskehavn-port.example>",
+          "greeting": "Colleagues,",
+          "signature": "Regards,\nMarit Holt\nVaskehavn Port Authority"
+        },
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/email/f7-slot-confirmation-b-en.eml",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] EN slot-confirmation thread, reissued send — VARIANT member of near-dupe pair P6; same body apart from the single date divergence (headers differ, as a resend's must).",
+      "render": {
+        "narratives": [
+          {
+            "text": "Reefer slot allocation for the coming season — Vaskehavn Port Authority.",
+            "mentions": [
+              [
+                "e-sp-031",
+                "Vaskehavn Port Authority"
+              ]
+            ]
+          },
+          {
+            "text": "The board minute below, with the Cold Chain Carriage Regulation CCR-14 file reference for the charter commencement and the quay logging duty.",
+            "mentions": [
+              [
+                "e-sp-039",
+                "Cold Chain Carriage Regulation CCR-14"
+              ]
+            ]
+          },
+          {
+            "text": "Please file this note against the slot dossier and acknowledge by return.",
+            "mentions": []
+          }
+        ],
+        "email": {
+          "From": "Marit Holt <m.holt@vaskehavn-port.example>",
+          "To": "Slot desk <slots@vaskehavn-port.example>",
+          "Subject": "Reefer slot confirmation — board minute (reissued)",
+          "Date": "Thu, 19 Mar 2026 09:40:00 +0100",
+          "Message-ID": "<20260319-vaskehavn-slot-02@vaskehavn-port.example>",
+          "greeting": "Colleagues,",
+          "signature": "Regards,\nMarit Holt\nVaskehavn Port Authority"
+        },
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/chat/f7-vakhta-dubl-a-ru.txt",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] RU вахтенная сводка по причалу, копия А — BASE member of near-dupe pair P7 (divergence: scope, on e-sp-031 | door_open_time_max).",
+      "render": {
+        "narratives": [
+          {
+            "text": "Сводка вахты по причалу — по линии Администрации порта Васкехавн.",
+            "mentions": [
+              [
+                "e-sp-031",
+                "Администрации порта Васкехавн"
+              ]
+            ]
+          },
+          {
+            "text": "Ниже — по Директиве о рефрозетках ПРД-3, как обычно.",
+            "mentions": [
+              [
+                "e-sp-040",
+                "Директиве о рефрозетках ПРД-3"
+              ]
+            ]
+          },
+          {
+            "text": "Замечания по смене пишите в общий чат.",
+            "mentions": []
+          }
+        ],
+        "chat": {
+          "nicks": [
+            "a.rud",
+            "n.solheim",
+            "k.vik"
+          ],
+          "fillers": [
+            "принято",
+            "понял",
+            "ок"
+          ]
+        },
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/chat/f7-vakhta-dubl-b-ru.txt",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F7] RU вахтенная сводка по причалу, копия Б — VARIANT member of near-dupe pair P7; same transcript apart from the single scope divergence.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Сводка вахты по причалу — по линии Администрации порта Васкехавн.",
+            "mentions": [
+              [
+                "e-sp-031",
+                "Администрации порта Васкехавн"
+              ]
+            ]
+          },
+          {
+            "text": "Ниже — по Директиве о рефрозетках ПРД-3, как обычно.",
+            "mentions": [
+              [
+                "e-sp-040",
+                "Директиве о рефрозетках ПРД-3"
+              ]
+            ]
+          },
+          {
+            "text": "Замечания по смене пишите в общий чат.",
+            "mentions": []
+          }
+        ],
+        "chat": {
+          "nicks": [
+            "a.rud",
+            "n.solheim",
+            "k.vik"
+          ],
+          "fillers": [
+            "принято",
+            "понял",
+            "ок"
+          ]
+        },
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-f7-001",
+      "entity": "e-sp-019",
+      "attribute": "pti_duration_max",
+      "value_raw": "3 h",
+      "value_norm": {
+        "mag": 3,
+        "unit": "h",
+        "si": 10800
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f7-kt500-service-bulletin-a-en.md",
+        "docs/techdoc/f7-kt500-service-bulletin-b-en.md"
+      ]
+    },
+    {
+      "id": "f-f7-002",
+      "entity": "e-sp-023",
+      "attribute": "logging_interval_max",
+      "value_raw": "10 min",
+      "value_norm": {
+        "mag": 10,
+        "unit": "min",
+        "si": 600
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f7-kt500-service-bulletin-a-en.md",
+        "docs/techdoc/f7-kt500-service-bulletin-b-en.md"
+      ]
+    },
+    {
+      "id": "f-f7-003",
+      "entity": "e-sp-023",
+      "attribute": "pti_duration_max",
+      "value_raw": "4 h",
+      "value_norm": {
+        "mag": 4,
+        "unit": "h",
+        "si": 14400
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f7-kt500-service-bulletin-a-en.md"
+      ]
+    },
+    {
+      "id": "f-f7-004",
+      "entity": "e-sp-023",
+      "attribute": "pti_duration_max",
+      "value_raw": "6 h",
+      "value_norm": {
+        "mag": 6,
+        "unit": "h",
+        "si": 21600
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f7-kt500-service-bulletin-b-en.md"
+      ]
+    },
+    {
+      "id": "f-f7-005",
+      "entity": "e-sp-019",
+      "attribute": "logging_interval_max",
+      "value_raw": "15 min",
+      "value_norm": {
+        "mag": 15,
+        "unit": "min",
+        "si": 900
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f7-hb2-install-guide-a-en.md",
+        "docs/techdoc/f7-hb2-install-guide-b-en.md"
+      ]
+    },
+    {
+      "id": "f-f7-006",
+      "entity": "e-sp-040",
+      "attribute": "pti_duration_max",
+      "value_raw": "2 h",
+      "value_norm": {
+        "mag": 2,
+        "unit": "h",
+        "si": 7200
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f7-hb2-install-guide-a-en.md",
+        "docs/techdoc/f7-hb2-install-guide-b-en.md"
+      ]
+    },
+    {
+      "id": "f-f7-007",
+      "entity": "e-sp-019",
+      "attribute": "charter_start_date",
+      "value_raw": "1 March 2026",
+      "value_norm": "2026-03-01",
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f7-hb2-install-guide-a-en.md"
+      ]
+    },
+    {
+      "id": "f-f7-008",
+      "entity": "e-sp-019",
+      "attribute": "charter_start_date",
+      "value_raw": "1 June 2026",
+      "value_norm": "2026-06-01",
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f7-hb2-install-guide-b-en.md"
+      ]
+    },
+    {
+      "id": "f-f7-009",
+      "entity": "e-sp-025",
+      "attribute": "pti_duration_max",
+      "value_raw": "2 ч",
+      "value_norm": {
+        "mag": 2,
+        "unit": "h",
+        "si": 7200
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-a-ru.md",
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-b-ru.md"
+      ]
+    },
+    {
+      "id": "f-f7-010",
+      "entity": "e-sp-025",
+      "attribute": "logging_interval_max",
+      "value_raw": "30 мин",
+      "value_norm": {
+        "mag": 30,
+        "unit": "min",
+        "si": 1800
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-a-ru.md",
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-b-ru.md"
+      ]
+    },
+    {
+      "id": "f-f7-011",
+      "entity": "e-sp-025",
+      "attribute": "door_open_time_max",
+      "value_raw": "6 мин",
+      "value_norm": {
+        "mag": 6,
+        "unit": "min",
+        "si": 360
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-a-ru.md"
+      ]
+    },
+    {
+      "id": "f-f7-012",
+      "entity": "e-sp-025",
+      "attribute": "door_open_time_max",
+      "value_raw": "9 мин",
+      "value_norm": {
+        "mag": 9,
+        "unit": "min",
+        "si": 540
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-b-ru.md"
+      ]
+    },
+    {
+      "id": "f-f7-013",
+      "entity": "e-sp-040",
+      "attribute": "door_open_time_max",
+      "value_raw": "4 min",
+      "value_norm": {
+        "mag": 4,
+        "unit": "min",
+        "si": 240
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/f7-fl2-amendment-a-en.md",
+        "docs/standard/f7-fl2-amendment-b-en.md"
+      ]
+    },
+    {
+      "id": "f-f7-014",
+      "entity": "e-sp-040",
+      "attribute": "charter_start_date",
+      "value_raw": "1 April 2026",
+      "value_norm": "2026-04-01",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/standard/f7-fl2-amendment-a-en.md",
+        "docs/standard/f7-fl2-amendment-b-en.md"
+      ]
+    },
+    {
+      "id": "f-f7-015",
+      "entity": "e-sp-031",
+      "attribute": "pti_duration_max",
+      "value_raw": "3 h",
+      "value_norm": {
+        "mag": 3,
+        "unit": "h",
+        "si": 10800
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/f7-fl2-amendment-a-en.md",
+        "docs/standard/f7-fl2-amendment-b-en.md"
+      ]
+    },
+    {
+      "id": "f-f7-016",
+      "entity": "e-sp-040",
+      "attribute": "logging_interval_max",
+      "value_raw": "20 min",
+      "value_norm": {
+        "mag": 20,
+        "unit": "min",
+        "si": 1200
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/standard/f7-fl2-amendment-a-en.md"
+      ],
+      "scope": {
+        "plug": "quay"
+      }
+    },
+    {
+      "id": "f-f7-017",
+      "entity": "e-sp-040",
+      "attribute": "logging_interval_max",
+      "value_raw": "20 min",
+      "value_norm": {
+        "mag": 20,
+        "unit": "min",
+        "si": 1200
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/standard/f7-fl2-amendment-b-en.md"
+      ],
+      "scope": {
+        "plug": "genset"
+      }
+    },
+    {
+      "id": "f-f7-018",
+      "entity": "e-sp-039",
+      "attribute": "pti_duration_max",
+      "value_raw": "4 ч",
+      "value_norm": {
+        "mag": 4,
+        "unit": "h",
+        "si": 14400
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/standard/f7-fl2-popravka-a-ru.md",
+        "docs/standard/f7-fl2-popravka-b-ru.md"
+      ]
+    },
+    {
+      "id": "f-f7-019",
+      "entity": "e-sp-039",
+      "attribute": "door_open_time_max",
+      "value_raw": "6 мин",
+      "value_norm": {
+        "mag": 6,
+        "unit": "min",
+        "si": 360
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/standard/f7-fl2-popravka-a-ru.md",
+        "docs/standard/f7-fl2-popravka-b-ru.md"
+      ]
+    },
+    {
+      "id": "f-f7-020",
+      "entity": "e-sp-039",
+      "attribute": "charter_start_date",
+      "value_raw": "1 мая 2026 г.",
+      "value_norm": "2026-05-01",
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/standard/f7-fl2-popravka-a-ru.md",
+        "docs/standard/f7-fl2-popravka-b-ru.md"
+      ]
+    },
+    {
+      "id": "f-f7-021",
+      "entity": "e-sp-039",
+      "attribute": "logging_interval_max",
+      "value_raw": "15 мин",
+      "value_norm": {
+        "mag": 15,
+        "unit": "min",
+        "si": 900
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/standard/f7-fl2-popravka-a-ru.md"
+      ]
+    },
+    {
+      "id": "f-f7-022",
+      "entity": "e-sp-039",
+      "attribute": "logging_interval_max",
+      "value_raw": "30 мин",
+      "value_norm": {
+        "mag": 30,
+        "unit": "min",
+        "si": 1800
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/standard/f7-fl2-popravka-b-ru.md"
+      ]
+    },
+    {
+      "id": "f-f7-023",
+      "entity": "e-sp-031",
+      "attribute": "logging_interval_max",
+      "value_raw": "12 min",
+      "value_norm": {
+        "mag": 12,
+        "unit": "min",
+        "si": 720
+      },
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/email/f7-slot-confirmation-a-en.eml",
+        "docs/email/f7-slot-confirmation-b-en.eml"
+      ]
+    },
+    {
+      "id": "f-f7-024",
+      "entity": "e-sp-039",
+      "attribute": "charter_start_date",
+      "value_raw": "1 May 2026",
+      "value_norm": "2026-05-01",
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/email/f7-slot-confirmation-a-en.eml",
+        "docs/email/f7-slot-confirmation-b-en.eml"
+      ]
+    },
+    {
+      "id": "f-f7-025",
+      "entity": "e-sp-031",
+      "attribute": "charter_start_date",
+      "value_raw": "12 January 2026",
+      "value_norm": "2026-01-12",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/email/f7-slot-confirmation-a-en.eml"
+      ]
+    },
+    {
+      "id": "f-f7-026",
+      "entity": "e-sp-031",
+      "attribute": "charter_start_date",
+      "value_raw": "16 March 2026",
+      "value_norm": "2026-03-16",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/email/f7-slot-confirmation-b-en.eml"
+      ]
+    },
+    {
+      "id": "f-f7-027",
+      "entity": "e-sp-031",
+      "attribute": "pti_duration_max",
+      "value_raw": "3 ч",
+      "value_norm": {
+        "mag": 3,
+        "unit": "h",
+        "si": 10800
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/chat/f7-vakhta-dubl-a-ru.txt",
+        "docs/chat/f7-vakhta-dubl-b-ru.txt"
+      ]
+    },
+    {
+      "id": "f-f7-028",
+      "entity": "e-sp-040",
+      "attribute": "door_open_time_max",
+      "value_raw": "4 мин",
+      "value_norm": {
+        "mag": 4,
+        "unit": "min",
+        "si": 240
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/chat/f7-vakhta-dubl-a-ru.txt",
+        "docs/chat/f7-vakhta-dubl-b-ru.txt"
+      ]
+    },
+    {
+      "id": "f-f7-029",
+      "entity": "e-sp-031",
+      "attribute": "door_open_time_max",
+      "value_raw": "5 мин",
+      "value_norm": {
+        "mag": 5,
+        "unit": "min",
+        "si": 300
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/chat/f7-vakhta-dubl-a-ru.txt"
+      ],
+      "scope": {
+        "cargo": "frozen"
+      }
+    },
+    {
+      "id": "f-f7-030",
+      "entity": "e-sp-031",
+      "attribute": "door_open_time_max",
+      "value_raw": "5 мин",
+      "value_norm": {
+        "mag": 5,
+        "unit": "min",
+        "si": 300
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/chat/f7-vakhta-dubl-b-ru.txt"
+      ],
+      "scope": {
+        "cargo": "chilled"
+      }
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "an-f7-001",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P1: two revisions of the same KT-500 service bulletin, near-identical prose, with EXACTLY ONE planted divergence — the maximum PTI duration of the Isbryn IB-9 compressor reads 4 h in revision A and 6 h in revision B (50 % apart, well outside the 5 % band). Both members share f-f7-001 and f-f7-002 verbatim, so dedupe and corroboration clustering are both exercised. Companion pair anomaly: an-f7-002.",
+      "docs": [
+        "docs/techdoc/f7-kt500-service-bulletin-a-en.md",
+        "docs/techdoc/f7-kt500-service-bulletin-b-en.md"
+      ],
+      "divergence": "value",
+      "coverage": "rendered"
+    },
+    {
+      "id": "an-f7-002",
+      "kind": "contradiction",
+      "note": "FIX-4 companion of an-f7-001: the P1 value divergence declared as a pair anomaly. Two specification-plane poles on e-sp-023 | pti_duration_max, same duty, same language, incompatible values (4 h vs 6 h) -> hard.",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-003",
+        "f-f7-004"
+      ],
+      "docs": [
+        "docs/techdoc/f7-kt500-service-bulletin-a-en.md",
+        "docs/techdoc/f7-kt500-service-bulletin-b-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f7-003",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P2: two issues of the same HB-2 installation guide, near-identical prose, with EXACTLY ONE planted divergence — the hire-charter commencement from which the install duty runs reads 1 March 2026 in issue A and 1 June 2026 in issue B (92 days apart, outside the +/-30-day band). Both members share f-f7-005 and f-f7-006. Companion: an-f7-004.",
+      "docs": [
+        "docs/techdoc/f7-hb2-install-guide-a-en.md",
+        "docs/techdoc/f7-hb2-install-guide-b-en.md"
+      ],
+      "divergence": "date",
+      "coverage": "rendered"
+    },
+    {
+      "id": "an-f7-004",
+      "kind": "contradiction",
+      "note": "FIX-4 companion of an-f7-003: the P2 date divergence declared as a pair anomaly. Issue A states the charter commencement as a requirement, issue B as a specification (requirement x specification -> requirement_gap); the dates are 92 days apart. The modality shift is inherent to requirement_gap — every recipe row for that type pairs two DIFFERENT modalities — and is the only difference beyond the date itself.",
+      "expected_tension": "requirement_gap",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-007",
+        "f-f7-008"
+      ],
+      "docs": [
+        "docs/techdoc/f7-hb2-install-guide-a-en.md",
+        "docs/techdoc/f7-hb2-install-guide-b-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f7-005",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P3: two revisions of the same RU KT-500 service bulletin, near-identical prose, with EXACTLY ONE planted divergence — the maximum door-open time of the Скерри СК-2 door seal reads 6 мин in редакция А and 9 мин in редакция Б (50 % apart). Both members share f-f7-009 and f-f7-010. Companion: an-f7-006. | coverage flipped to declared-only 2026-08-01: independent fact-rendering diverges (32-60% sim); T-W7 paired-render mode restores 'rendered' (the F7 pack's recorded reversal condition).",
+      "docs": [
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-a-ru.md",
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-b-ru.md"
+      ],
+      "divergence": "value",
+      "coverage": "rendered"
+    },
+    {
+      "id": "an-f7-006",
+      "kind": "contradiction",
+      "note": "FIX-4 companion of an-f7-005: the P3 value divergence declared as a pair anomaly. Two specification-plane RU poles on e-sp-025 | door_open_time_max with incompatible values (6 мин vs 9 мин) -> hard. Same language on both sides, so cross_language=false.",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-011",
+        "f-f7-012"
+      ],
+      "docs": [
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-a-ru.md",
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-b-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f7-007",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P4: two drafts of the same FL-2 amendment, near-identical prose, with EXACTLY ONE planted divergence — the PRD-3 logging duty is stated for quay supply in draft A and for clip-on genset supply in draft B. The VALUE is identical (20 min) in both; only the scope moves, which is what makes this a scope divergence and not a value one. Both members share f-f7-013, f-f7-014 and f-f7-015. Companion: an-f7-008. | coverage flipped to declared-only 2026-08-01: independent fact-rendering diverges (32-60% sim); T-W7 paired-render mode restores 'rendered' (the F7 pack's recorded reversal condition).",
+      "docs": [
+        "docs/standard/f7-fl2-amendment-a-en.md",
+        "docs/standard/f7-fl2-amendment-b-en.md"
+      ],
+      "divergence": "scope",
+      "coverage": "rendered"
+    },
+    {
+      "id": "an-f7-008",
+      "kind": "scope_trap",
+      "note": "FIX-4 companion of an-f7-007: the P4 scope divergence declared as a pair anomaly. The two poles share the scope key 'plug' with DIFFERENT values (quay vs genset) -> incompatible, not a subset, so scope_compatibility gates first and the engine mints scope_mismatch even though the magnitudes agree.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-016",
+        "f-f7-017"
+      ],
+      "docs": [
+        "docs/standard/f7-fl2-amendment-a-en.md",
+        "docs/standard/f7-fl2-amendment-b-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f7-009",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P5: two drafts of the same RU FL-2 amendment, near-identical prose, with EXACTLY ONE planted divergence — the ССР-14 maximum logging interval reads 15 мин in проект А and 30 мин in проект Б (100 % apart). Both members share f-f7-018, f-f7-019 and f-f7-020. Companion: an-f7-010. | coverage flipped to declared-only 2026-08-01: independent fact-rendering diverges (32-60% sim); T-W7 paired-render mode restores 'rendered' (the F7 pack's recorded reversal condition).",
+      "docs": [
+        "docs/standard/f7-fl2-popravka-a-ru.md",
+        "docs/standard/f7-fl2-popravka-b-ru.md"
+      ],
+      "divergence": "value",
+      "coverage": "rendered"
+    },
+    {
+      "id": "an-f7-010",
+      "kind": "contradiction",
+      "note": "FIX-4 companion of an-f7-009: the P5 value divergence declared as a pair anomaly. Two requirement-plane RU poles on e-sp-039 | logging_interval_max with incompatible values (15 мин vs 30 мин) -> hard.",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-021",
+        "f-f7-022"
+      ],
+      "docs": [
+        "docs/standard/f7-fl2-popravka-a-ru.md",
+        "docs/standard/f7-fl2-popravka-b-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f7-011",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P6: an EN slot-confirmation email and its reissue, identical body prose, with EXACTLY ONE planted divergence — the board's decision on the quay charter commencement reads 12 January 2026 in the first send and 16 March 2026 in the reissue (63 days apart, outside the +/-30-day band). Both members share f-f7-023 and f-f7-024. Companion: an-f7-012. | coverage flipped to declared-only 2026-08-01: independent fact-rendering diverges (32-60% sim); T-W7 paired-render mode restores 'rendered' (the F7 pack's recorded reversal condition).",
+      "docs": [
+        "docs/email/f7-slot-confirmation-a-en.eml",
+        "docs/email/f7-slot-confirmation-b-en.eml"
+      ],
+      "divergence": "date",
+      "coverage": "rendered"
+    },
+    {
+      "id": "an-f7-012",
+      "kind": "contradiction",
+      "note": "FIX-4 companion of an-f7-011: the P6 date divergence declared as a pair anomaly. Two decision-plane poles on e-sp-031 | charter_start_date (a board minute and its reissue) with conflicting dates 63 days apart -> governance.",
+      "expected_tension": "governance",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-025",
+        "f-f7-026"
+      ],
+      "docs": [
+        "docs/email/f7-slot-confirmation-a-en.eml",
+        "docs/email/f7-slot-confirmation-b-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f7-013",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P7: two copies of the same RU quay watch summary, near-identical transcripts, with EXACTLY ONE planted divergence — the Port Authority's door-open limit is stated for frozen cargo in копия А and for chilled cargo in копия Б. The VALUE is identical (5 мин) in both; only the scope moves. Both members share f-f7-027 and f-f7-028. Companion: an-f7-014. | coverage flipped to declared-only 2026-08-01: independent fact-rendering diverges (32-60% sim); T-W7 paired-render mode restores 'rendered' (the F7 pack's recorded reversal condition).",
+      "docs": [
+        "docs/chat/f7-vakhta-dubl-a-ru.txt",
+        "docs/chat/f7-vakhta-dubl-b-ru.txt"
+      ],
+      "divergence": "scope",
+      "coverage": "rendered"
+    },
+    {
+      "id": "an-f7-014",
+      "kind": "scope_trap",
+      "note": "FIX-4 companion of an-f7-013: the P7 scope divergence declared as a pair anomaly. The two poles share the scope key 'cargo' with DIFFERENT values (frozen vs chilled) -> incompatible; scope gates before value, so scope_mismatch is minted despite equal magnitudes.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-029",
+        "f-f7-030"
+      ],
+      "docs": [
+        "docs/chat/f7-vakhta-dubl-a-ru.txt",
+        "docs/chat/f7-vakhta-dubl-b-ru.txt"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    }
+  ]
+}

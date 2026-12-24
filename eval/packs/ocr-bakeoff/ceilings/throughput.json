@@ -1,0 +1,8 @@
+{
+  "bar": "throughput_pages_per_hour",
+  "prereg_section": "5.6",
+  "kind": "incumbent floor",
+  "value": null,
+  "reason": "no computable incumbent ceiling from frozen inputs. (i) the frozen legs ran at width 1 (P3) and 1 (P2) while §5.6 pre-registers streams == width == 8 x served engines; (ii) no frozen P1/P2/P3 emission file carries a per-page latency or a completion-token count (the only per-attempt latency_ms lives in the HOST-LOCAL, untracked gateway ledger, which this lane does not slice or commit); (iii) the mix term is ZERO on both silver packs, so a ratio read there is not the production mix. The throughput comparison is a W8-4 in-window reading on both arms, or it is nothing.",
+  "source": "F1.width / F2.width (absence of latency and token fields)"
+}

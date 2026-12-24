@@ -1,0 +1,32 @@
+DEV SELECTOR — the bridge confirm prompt (session 113 lane L-BR row 3; Fable plan r1 fold 7). PINNED BEFORE THE DEV RUN:
+this file, the DEV set and the three prompts are committed together, and scripts/s113/br/dev_confirm.py REFUSES unless the
+sha256 of each file equals the value below.
+
+INPUTS (sha256 of the file bytes)
+ eval/packs/kg-bridge/dev-confirm.jsonl        d1482b4dff9db8c8325c084f03870cb2f61eeed0b02b5ef194523c1a3d32e53c   (66 SAME / 99 DIFFERENT, authored, general knowledge only)
+ eval/packs/kg-bridge/build_dev_confirm.py     d6fbd113c64792b9a61219caf791b0076dd8f6550407400e55c4dce8192ef364
+ prompts/retrieval/bridge-confirm-v1.md        982461567066b9f9bfaf1caa133d93f2a405e0bdbabee054300da259a81118f4  (name + aliases)
+ prompts/retrieval/bridge-confirm-v2.md        30f44d36412c6549ae6300bcaae3433e37d933d73b2248a07842fd282f74ad90  (+ entity type + description)
+ prompts/retrieval/bridge-confirm-v3.md        04507287f6d2ad4bd82ea2d563172ef18be58909db64b49349d0e1c408816d79  (+ the whole question)
+
+RUN (pinned): model alias km-generate (engine-reported weights root recorded in the run log); temperature 0.0; seed 0;
+ max_tokens 32; enable_thinking false; gateway cache busted; each prompt run over the WHOLE DEV set TWICE (run a, run b, same
+ seed) — the second run measures verdict stability only; the selection reads run a. Fan-out k = resolve_fanout_width over
+ km-generate, logged with the in-flight peak. KM_DATABASE_URL = the clone km_s112r3b (LANE-RULES 23).
+
+READINGS per prompt (run a): SAME recall = share of the 66 SAME rows answered "same"; FALSE-ACCEPT = share of the 99
+ DIFFERENT rows answered "same" ("unsure" and unparsed replies count as NOT accepted); per-class false-accept; unparsed count;
+ run a vs run b verdict agreement.
+
+SELECTION RULE (pinned):
+ 1. ELIGIBLE = the prompts whose SAME recall >= 0.85 (the recall floor: the check must not cost more than 15 % of true
+    bridges on names the bridge exists for).
+ 2. Among the eligible, choose the MINIMUM FALSE-ACCEPT over the 99 DIFFERENT rows (every DEV negative is a hard negative by
+    construction). Ties (equal false-accept) -> the higher SAME recall -> the shorter prompt file (bytes).
+ 3. If NO prompt is eligible, choose the maximum SAME recall and FLAG "recall floor not met" in the run record; the pick is
+    then provisional and goes to the controller before the PREREG pin.
+ The chosen id becomes km.common.prompts ROLE_DEFAULT_IDS["kg_bridge_confirm"] in a SEPARATE commit that cites the run record;
+ the other two prompts are REPORT-ONLY from then on (never re-selected on the labelled set).
+
+WHAT THIS IS NOT: a PASS/FAIL gate or a strata-gate row. It picks one prompt on authored data before any labelled E.5 pair
+is read; the prompt's quality on REAL pairs is B2's reading (PREREG-kg-bridge P5).

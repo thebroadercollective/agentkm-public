@@ -1,0 +1,2031 @@
+{
+  "lane": "f2",
+  "version": "0.2.0-f2",
+  "domain": "Fictional maritime cold-chain logistics — lane F2 fragment of the R14 run-corpus world W2: 12 requirement_gap + 12 governance declared contradictions (16 cross-language) across four EN/RU contract twin pairs, three EN/RU email twin pairs and one RU-only alliance notice. Absorbs the pilot rows an-w001 (f-w010/f-w011), f-w040 and f-w051 per lane-pack §2.",
+  "documents": [
+    {
+      "path": "docs/contract/f2-nordfrost-reefer-slot-charter-en.md",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] EN reefer slot charter (tier 1) — hosts the Nordfrost Line slot-capacity requirement pole and the charter-start / approval-status decision poles; twinned by the RU slot charter.",
+      "render": {
+        "title": "# Reefer Slot Charter Agreement",
+        "sections": [
+          "## 1. Parties and Subject",
+          "## 2. Slot Allocation",
+          "## 3. Approvals and Dates"
+        ],
+        "narratives": [
+          {
+            "text": "See: Nordfrost Line AS; Kaltvind Marine AS.",
+            "mentions": [
+              [
+                "e-sp-026",
+                "Nordfrost Line AS"
+              ],
+              [
+                "e-sp-027",
+                "Kaltvind Marine AS"
+              ]
+            ]
+          },
+          {
+            "text": "Slot allocation, cold-store handling and the approval calendar are governed by this section and by the schedules annexed to it.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/contract/f2-selvag-cold-store-lease-en.md",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] EN cold store lease (tier 1) — Selvag slot/survey requirement poles and the Kaltvind Marine approval-status requirement pole.",
+      "render": {
+        "title": "# Cold Store Lease Agreement",
+        "sections": [
+          "## 1. Leased Premises",
+          "## 2. Capacity and Survey",
+          "## 3. Standing of the Parties"
+        ],
+        "narratives": [
+          {
+            "text": "The sections below are indexed under two account headings, Selvag Cold Logistics and Kaltvind Marine AS, on the terms recorded in the schedules.",
+            "mentions": [
+              [
+                "e-sp-028",
+                "Selvag Cold Logistics"
+              ],
+              [
+                "e-sp-027",
+                "Kaltvind Marine AS"
+              ]
+            ]
+          },
+          {
+            "text": "Schedules to this Lease are listed in the annex index under the Havbryn Cold Chain Alliance heading.",
+            "mentions": [
+              [
+                "e-sp-032",
+                "Havbryn Cold Chain Alliance"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/contract/f2-marnes-quay-service-agreement-en.md",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] EN quay service agreement (tier 1) — Marnes Shipping cold-store specification and certification requirement poles, Brimfjord decommissioning specification pole.",
+      "render": {
+        "title": "# Quay Service Agreement",
+        "sections": [
+          "## 1. Scope of Services",
+          "## 2. Cold Store and Certification",
+          "## 3. Term"
+        ],
+        "narratives": [
+          {
+            "text": "See: Marnes Shipping AS; Brimfjord Terminal Operators; Marnes Bay terminal.",
+            "mentions": [
+              [
+                "e-sp-029",
+                "Marnes Shipping AS"
+              ],
+              [
+                "e-sp-033",
+                "Brimfjord Terminal Operators"
+              ],
+              [
+                "e-sp-010",
+                "Marnes Bay terminal"
+              ]
+            ]
+          },
+          {
+            "text": "Certification, service classification and the term of this Agreement are dealt with in the sections that follow.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/contract/f2-tundra-line-carriage-contract-en.md",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] EN carriage contract (tier 1) — Tundra Reefer Line slot requirement and survey specification poles, Frostlinje service-class decision pole.",
+      "render": {
+        "title": "# Carriage Contract",
+        "sections": [
+          "## 1. Subject of Carriage",
+          "## 2. Slot Capacity and Survey",
+          "## 3. Service Class"
+        ],
+        "narratives": [
+          {
+            "text": "See: Tundra Reefer Line; Frostlinje AS.",
+            "mentions": [
+              [
+                "e-sp-030",
+                "Tundra Reefer Line"
+              ],
+              [
+                "e-sp-034",
+                "Frostlinje AS"
+              ]
+            ]
+          },
+          {
+            "text": "Slot capacity, the survey calendar and the agreed service class are set out in the following sections.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/contract/f2-nordfrost-dogovor-slotov-ru.md",
+      "source_type": "contract",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] RU slot charter — twin of the EN reefer slot charter; carries the RU poles of four cross-language contradictions.",
+      "render": {
+        "title": "# Договор о рефрижераторных слотах",
+        "sections": [
+          "## 1. Стороны и предмет договора",
+          "## 2. Распределение слотов",
+          "## 3. Согласования и сроки"
+        ],
+        "narratives": [
+          {
+            "text": "См.: Нордфрост Лайн; Кальтвинд Марин.",
+            "mentions": [
+              [
+                "e-sp-026",
+                "Нордфрост Лайн"
+              ],
+              [
+                "e-sp-027",
+                "Кальтвинд Марин"
+              ]
+            ]
+          },
+          {
+            "text": "Распределение слотов, обработка на холодильном складе и календарь согласований регулируются настоящим разделом и приложениями к нему.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      },
+      "twin_of": "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+    },
+    {
+      "path": "docs/contract/f2-selvag-arenda-kholodilnika-ru.md",
+      "source_type": "contract",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] RU cold store lease — twin of the EN lease; RU poles of the Selvag slot and survey-date contradictions.",
+      "render": {
+        "title": "# Договор аренды холодильного склада",
+        "sections": [
+          "## 1. Предмет аренды",
+          "## 2. Вместимость и освидетельствование",
+          "## 3. Положение сторон"
+        ],
+        "narratives": [
+          {
+            "text": "Разделы ниже составлены по двум учётным рубрикам — Сельвог Колд Лоджистикс и Кальтвинд Марин — на условиях, приведённых в приложениях.",
+            "mentions": [
+              [
+                "e-sp-028",
+                "Сельвог Колд Лоджистикс"
+              ],
+              [
+                "e-sp-027",
+                "Кальтвинд Марин"
+              ]
+            ]
+          },
+          {
+            "text": "Приложения к настоящему договору перечислены в указателе приложений под рубрикой «Альянс холодовой цепи Хавбрюн».",
+            "mentions": [
+              [
+                "e-sp-032",
+                "Альянс холодовой цепи Хавбрюн"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      },
+      "twin_of": "docs/contract/f2-selvag-cold-store-lease-en.md"
+    },
+    {
+      "path": "docs/contract/f2-marnes-dogovor-prichala-ru.md",
+      "source_type": "contract",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] RU quay service agreement — twin of the EN agreement; RU poles of the Marnes cold-store and certification-date contradictions.",
+      "render": {
+        "title": "# Договор на причальное обслуживание",
+        "sections": [
+          "## 1. Объём услуг",
+          "## 2. Холодильный склад и сертификация",
+          "## 3. Срок действия"
+        ],
+        "narratives": [
+          {
+            "text": "См.: Марнес Шиппинг; Бримфьорд Терминал Оперейторс; Терминал Марнес-Бей.",
+            "mentions": [
+              [
+                "e-sp-029",
+                "Марнес Шиппинг"
+              ],
+              [
+                "e-sp-033",
+                "Бримфьорд Терминал Оперейторс"
+              ],
+              [
+                "e-sp-010",
+                "Терминал Марнес-Бей"
+              ]
+            ]
+          },
+          {
+            "text": "Вопросы сертификации, классификации обслуживания и срока действия договора рассматриваются в последующих разделах.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      },
+      "twin_of": "docs/contract/f2-marnes-quay-service-agreement-en.md"
+    },
+    {
+      "path": "docs/contract/f2-tundra-dogovor-perevozki-ru.md",
+      "source_type": "contract",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] RU carriage contract — twin of the EN carriage contract; RU poles of the Tundra slot and survey contradictions plus the Frostlinje certification requirement.",
+      "render": {
+        "title": "# Договор перевозки",
+        "sections": [
+          "## 1. Предмет перевозки",
+          "## 2. Вместимость слотов и освидетельствование",
+          "## 3. Класс обслуживания"
+        ],
+        "narratives": [
+          {
+            "text": "См.: Тундра Рифер Лайн; Фростлинье АС.",
+            "mentions": [
+              [
+                "e-sp-030",
+                "Тундра Рифер Лайн"
+              ],
+              [
+                "e-sp-034",
+                "Фростлинье АС"
+              ]
+            ]
+          },
+          {
+            "text": "Вместимость слотов, календарь освидетельствований и согласованный класс обслуживания приведены в следующих разделах.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      },
+      "twin_of": "docs/contract/f2-tundra-line-carriage-contract-en.md"
+    },
+    {
+      "path": "docs/email/f2-selvag-approval-thread-en.eml",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] EN approval thread (tier 4) — decision poles for the Selvag approval status and service class, and for the Kaltvind Marine standing.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Minutes of this morning's approval call for Selvag Cold Logistics and Kaltvind Marine AS are below.",
+            "mentions": [
+              [
+                "e-sp-028",
+                "Selvag Cold Logistics"
+              ],
+              [
+                "e-sp-027",
+                "Kaltvind Marine AS"
+              ]
+            ]
+          }
+        ],
+        "email": {
+          "From": "Ingrid Vollan <i.vollan@selvag-cold.example>",
+          "To": "Approvals board <approvals@selvag-cold.example>",
+          "Subject": "Selvag approval call — outcomes",
+          "Date": "Tue, 17 Feb 2026 14:05:00 +0100",
+          "Message-ID": "<20260217-selvag-approval-01@selvag-cold.example>",
+          "greeting": "All,",
+          "signature": "Best regards,\nIngrid Vollan\nSelvag Cold Logistics"
+        },
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/email/f2-marnes-slot-decision-en.eml",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] EN slot decision thread (tier 4) — decision poles for the Marnes approval status and charter start, and the Brimfjord decommissioning decision.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Recording the slot decisions taken for Marnes Shipping AS and Brimfjord Terminal Operators at today's board call.",
+            "mentions": [
+              [
+                "e-sp-029",
+                "Marnes Shipping AS"
+              ],
+              [
+                "e-sp-033",
+                "Brimfjord Terminal Operators"
+              ]
+            ]
+          }
+        ],
+        "email": {
+          "From": "Tor Brekke <t.brekke@marnes-shipping.example>",
+          "To": "Slot board <slots@marnes-shipping.example>",
+          "Subject": "Marnes slot board — decisions of 3 March",
+          "Date": "Tue, 03 Mar 2026 11:40:00 +0100",
+          "Message-ID": "<20260303-marnes-slot-decision-01@marnes-shipping.example>",
+          "greeting": "Colleagues,",
+          "signature": "Regards,\nTor Brekke\nMarnes Shipping AS"
+        },
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/email/f2-tundra-survey-window-en.eml",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] EN survey window thread (tier 4) — decision poles for the Tundra approval status and decommissioning date, and the Frostlinje service-class decision.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Survey window and classification outcomes for Tundra Reefer Line and Frostlinje AS, as agreed on the call.",
+            "mentions": [
+              [
+                "e-sp-030",
+                "Tundra Reefer Line"
+              ],
+              [
+                "e-sp-034",
+                "Frostlinje AS"
+              ]
+            ]
+          }
+        ],
+        "email": {
+          "From": "Oda Mundal <o.mundal@tundra-reefer.example>",
+          "To": "Survey planning <survey@tundra-reefer.example>",
+          "Subject": "Tundra survey window — agreed outcomes",
+          "Date": "Wed, 22 Apr 2026 09:15:00 +0200",
+          "Message-ID": "<20260422-tundra-survey-window-01@tundra-reefer.example>",
+          "greeting": "Team,",
+          "signature": "Kind regards,\nOda Mundal\nTundra Reefer Line"
+        },
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/email/f2-selvag-soglasovanie-ru.eml",
+      "source_type": "email",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] RU approval thread — twin of the EN approval thread; RU poles of the Selvag approval-status and service-class governance contradictions.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Ниже приведён протокол утреннего согласования по компании Сельвог Колд Лоджистикс и компании Кальтвинд Марин.",
+            "mentions": [
+              [
+                "e-sp-028",
+                "Сельвог Колд Лоджистикс"
+              ],
+              [
+                "e-sp-027",
+                "Кальтвинд Марин"
+              ]
+            ]
+          }
+        ],
+        "email": {
+          "From": "Анна Орлова <a.orlova@selvag-cold.example>",
+          "To": "Комиссия по согласованиям <approvals-ru@selvag-cold.example>",
+          "Subject": "Сельвог: итоги согласования",
+          "Date": "Tue, 17 Feb 2026 14:20:00 +0100",
+          "Message-ID": "<20260217-selvag-soglasovanie-01@selvag-cold.example>",
+          "greeting": "Коллеги,",
+          "signature": "С уважением,\nАнна Орлова\nСельвог Колд Лоджистикс"
+        },
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      },
+      "twin_of": "docs/email/f2-selvag-approval-thread-en.eml"
+    },
+    {
+      "path": "docs/email/f2-marnes-reshenie-po-slotam-ru.eml",
+      "source_type": "email",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] RU slot decision thread — twin of the EN slot decision; RU poles of the Marnes approval-status and charter-start governance contradictions.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Ниже приведён протокол сегодняшнего рассмотрения слотов по компании Марнес Шиппинг.",
+            "mentions": [
+              [
+                "e-sp-029",
+                "Марнес Шиппинг"
+              ]
+            ]
+          }
+        ],
+        "email": {
+          "From": "Виктор Степанов <v.stepanov@marnes-shipping.example>",
+          "To": "Слот-комиссия <slots-ru@marnes-shipping.example>",
+          "Subject": "Марнес: решения слот-комиссии от 3 марта",
+          "Date": "Tue, 03 Mar 2026 12:05:00 +0100",
+          "Message-ID": "<20260303-marnes-reshenie-01@marnes-shipping.example>",
+          "greeting": "Коллеги,",
+          "signature": "С уважением,\nВиктор Степанов\nМарнес Шиппинг"
+        },
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      },
+      "twin_of": "docs/email/f2-marnes-slot-decision-en.eml"
+    },
+    {
+      "path": "docs/email/f2-tundra-okno-osvidetelstvovaniya-ru.eml",
+      "source_type": "email",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] RU survey window thread — twin of the EN survey window; RU poles of the Tundra approval-status and decommissioning-date governance contradictions.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Итоги по окну освидетельствования и классификации компании Тундра Рифер Лайн.",
+            "mentions": [
+              [
+                "e-sp-030",
+                "Тундра Рифер Лайн"
+              ]
+            ]
+          }
+        ],
+        "email": {
+          "From": "Ирина Голубева <i.golubeva@tundra-reefer.example>",
+          "To": "Планирование освидетельствований <survey-ru@tundra-reefer.example>",
+          "Subject": "Тундра: окно освидетельствования, согласованные итоги",
+          "Date": "Wed, 22 Apr 2026 09:35:00 +0200",
+          "Message-ID": "<20260422-tundra-okno-01@tundra-reefer.example>",
+          "greeting": "Коллеги,",
+          "signature": "С уважением,\nИрина Голубева\nТундра Рифер Лайн"
+        },
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      },
+      "twin_of": "docs/email/f2-tundra-survey-window-en.eml"
+    },
+    {
+      "path": "docs/email/f2-havbryn-uvedomlenie-ru.eml",
+      "source_type": "email",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F2] RU-only Havbryn alliance notice (tier 4) — the alliance's own service-class decision and the Frostlinje certification observation.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Уведомление Альянса холодовой цепи Хавбрюн по итогам квартального рассмотрения дел компании Фростлинье АС.",
+            "mentions": [
+              [
+                "e-sp-032",
+                "Альянс холодовой цепи Хавбрюн"
+              ],
+              [
+                "e-sp-034",
+                "Фростлинье АС"
+              ]
+            ]
+          }
+        ],
+        "email": {
+          "From": "Секретариат альянса <sekretariat@havbryn-alliance.example>",
+          "To": "Участники альянса <uchastniki@havbryn-alliance.example>",
+          "Subject": "Хавбрюн: уведомление о классификации и сертификации",
+          "Date": "Mon, 14 Dec 2026 10:00:00 +0100",
+          "Message-ID": "<20261214-havbryn-uvedomlenie-01@havbryn-alliance.example>",
+          "greeting": "Уважаемые коллеги,",
+          "signature": "С уважением,\nСекретариат\nАльянс холодовой цепи Хавбрюн"
+        },
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-w010",
+      "entity": "e-reefer-kv880",
+      "attribute": "pulldown_time_max",
+      "value_raw": "6 h",
+      "value_norm": {
+        "mag": 6,
+        "unit": "h",
+        "si": 21600
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/imcc-7-reefer-integrity-en.md"
+      ]
+    },
+    {
+      "id": "f-w011",
+      "entity": "e-reefer-kv880",
+      "attribute": "pulldown_time_max",
+      "value_raw": "8 h",
+      "value_norm": {
+        "mag": 8,
+        "unit": "h",
+        "si": 28800
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/kv880-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-w040",
+      "entity": "e-reefer-kv880",
+      "attribute": "power_draw",
+      "value_raw": "9.4 kW",
+      "value_norm": {
+        "mag": 9.4,
+        "unit": "kW",
+        "si": 9400
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/email/vaskehavn-pulldown-en.eml"
+      ]
+    },
+    {
+      "id": "f-w051",
+      "entity": "e-std-imcc7",
+      "attribute": "certification_date",
+      "value_raw": "15 января 2026",
+      "value_norm": "2026-01-15",
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/standard/imcc-7-tselostnost-ru.md"
+      ]
+    },
+    {
+      "id": "f-f2-001",
+      "entity": "e-sp-026",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "600 TEU",
+      "value_norm": {
+        "mag": 600,
+        "unit": "TEU",
+        "si": 600
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-002",
+      "entity": "e-sp-026",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "720 TEU",
+      "value_norm": {
+        "mag": 720,
+        "unit": "TEU",
+        "si": 720
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-nordfrost-dogovor-slotov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f2-003",
+      "entity": "e-sp-026",
+      "attribute": "cold_store_capacity",
+      "value_raw": "18,000 t",
+      "value_norm": {
+        "mag": 18000,
+        "unit": "t",
+        "si": 18000000
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-004",
+      "entity": "e-sp-026",
+      "attribute": "cold_store_capacity",
+      "value_raw": "14 500 т",
+      "value_norm": {
+        "mag": 14500,
+        "unit": "t",
+        "si": 14500000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-nordfrost-dogovor-slotov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f2-005",
+      "entity": "e-sp-028",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "480 TEU",
+      "value_norm": {
+        "mag": 480,
+        "unit": "TEU",
+        "si": 480
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-selvag-cold-store-lease-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-006",
+      "entity": "e-sp-028",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "560 TEU",
+      "value_norm": {
+        "mag": 560,
+        "unit": "TEU",
+        "si": 560
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-selvag-arenda-kholodilnika-ru.md"
+      ]
+    },
+    {
+      "id": "f-f2-007",
+      "entity": "e-sp-028",
+      "attribute": "survey_due_date",
+      "value_raw": "15 March 2027",
+      "value_norm": "2027-03-15",
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-selvag-cold-store-lease-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-008",
+      "entity": "e-sp-028",
+      "attribute": "survey_due_date",
+      "value_raw": "30 июня 2027",
+      "value_norm": "2027-06-30",
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-selvag-arenda-kholodilnika-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Согласно настоящему договору, {attr} {ent_g} — {val}.",
+          "mention_surface": "Сельвог Колд Лоджистикс"
+        },
+        {
+          "template": "{attr_cap} {ent_g}: {val}.",
+          "mention_surface": "Сельвог Колд Лоджистикс"
+        },
+        {
+          "template": "Стороны зафиксировали: {attr} {ent_g} — {val}.",
+          "mention_surface": "Сельвог Колд Лоджистикс"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-009",
+      "entity": "e-sp-029",
+      "attribute": "cold_store_capacity",
+      "value_raw": "9,200 t",
+      "value_norm": {
+        "mag": 9200,
+        "unit": "t",
+        "si": 9200000
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-marnes-quay-service-agreement-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-010",
+      "entity": "e-sp-029",
+      "attribute": "cold_store_capacity",
+      "value_raw": "7 400 т",
+      "value_norm": {
+        "mag": 7400,
+        "unit": "t",
+        "si": 7400000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-marnes-dogovor-prichala-ru.md"
+      ]
+    },
+    {
+      "id": "f-f2-011",
+      "entity": "e-sp-029",
+      "attribute": "certification_date",
+      "value_raw": "10 February 2026",
+      "value_norm": "2026-02-10",
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-marnes-quay-service-agreement-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-012",
+      "entity": "e-sp-029",
+      "attribute": "certification_date",
+      "value_raw": "20 мая 2026",
+      "value_norm": "2026-05-20",
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-marnes-dogovor-prichala-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Согласно настоящему договору, {attr} {ent_g} — {val}.",
+          "mention_surface": "Марнес Шиппинг"
+        },
+        {
+          "template": "{attr_cap} {ent_g}: {val}.",
+          "mention_surface": "Марнес Шиппинг"
+        },
+        {
+          "template": "Стороны зафиксировали: {attr} {ent_g} — {val}.",
+          "mention_surface": "Марнес Шиппинг"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-013",
+      "entity": "e-sp-030",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "350 TEU",
+      "value_norm": {
+        "mag": 350,
+        "unit": "TEU",
+        "si": 350
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-tundra-line-carriage-contract-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-014",
+      "entity": "e-sp-030",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "412 TEU",
+      "value_norm": {
+        "mag": 412,
+        "unit": "TEU",
+        "si": 412
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-tundra-dogovor-perevozki-ru.md"
+      ]
+    },
+    {
+      "id": "f-f2-015",
+      "entity": "e-sp-030",
+      "attribute": "survey_due_date",
+      "value_raw": "20 January 2027",
+      "value_norm": "2027-01-20",
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-tundra-line-carriage-contract-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-016",
+      "entity": "e-sp-030",
+      "attribute": "survey_due_date",
+      "value_raw": "5 апреля 2027",
+      "value_norm": "2027-04-05",
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-tundra-dogovor-perevozki-ru.md"
+      ],
+      "render": [
+        {
+          "template": "По имеющимся данным {attr} {ent_g} — {val}.",
+          "mention_surface": "Тундра Рифер Лайн"
+        },
+        {
+          "template": "Фактически {attr} {ent_g} приходится на {val}.",
+          "mention_surface": "Тундра Рифер Лайн"
+        },
+        {
+          "template": "Зафиксировано: {attr} {ent_g} — {val}.",
+          "mention_surface": "Тундра Рифер Лайн"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-017",
+      "entity": "e-sp-027",
+      "attribute": "cold_store_capacity",
+      "value_raw": "12,000 t",
+      "value_norm": {
+        "mag": 12000,
+        "unit": "t",
+        "si": 12000000
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-018",
+      "entity": "e-sp-027",
+      "attribute": "cold_store_capacity",
+      "value_raw": "15,000 t",
+      "value_norm": {
+        "mag": 15000,
+        "unit": "t",
+        "si": 15000000
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-selvag-cold-store-lease-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-019",
+      "entity": "e-sp-033",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "240 TEU",
+      "value_norm": {
+        "mag": 240,
+        "unit": "TEU",
+        "si": 240
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-selvag-arenda-kholodilnika-ru.md"
+      ]
+    },
+    {
+      "id": "f-f2-020",
+      "entity": "e-sp-033",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "300 TEU",
+      "value_norm": {
+        "mag": 300,
+        "unit": "TEU",
+        "si": 300
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-marnes-dogovor-prichala-ru.md"
+      ]
+    },
+    {
+      "id": "f-f2-021",
+      "entity": "e-sp-034",
+      "attribute": "certification_date",
+      "value_raw": "1 сентября 2026",
+      "value_norm": "2026-09-01",
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-tundra-dogovor-perevozki-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Настоящим договором для {ent_g} установлено: {attr} — не позднее {val}.",
+          "mention_surface": "Фростлинье АС"
+        },
+        {
+          "template": "Требование договора: {attr} {ent_g} — {val}.",
+          "mention_surface": "Фростлинье АС"
+        },
+        {
+          "template": "Стороны согласовали, что {attr} {ent_g} наступает {val}.",
+          "mention_surface": "Фростлинье АС"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-022",
+      "entity": "e-sp-034",
+      "attribute": "certification_date",
+      "value_raw": "15 декабря 2026",
+      "value_norm": "2026-12-15",
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/email/f2-havbryn-uvedomlenie-ru.eml"
+      ],
+      "render": [
+        {
+          "template": "По записи в реестре {attr} {ent_g} — {val}.",
+          "mention_surface": "Фростлинье АС"
+        },
+        {
+          "template": "Фактически {attr} {ent_g} приходится на {val}.",
+          "mention_surface": "Фростлинье АС"
+        },
+        {
+          "template": "Отмечаем: {attr} {ent_g} — {val}.",
+          "mention_surface": "Фростлинье АС"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-023",
+      "entity": "e-sp-028",
+      "attribute": "approval_status",
+      "value_raw": "approved",
+      "value_norm": "approved",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/email/f2-selvag-approval-thread-en.eml"
+      ]
+    },
+    {
+      "id": "f-f2-024",
+      "entity": "e-sp-028",
+      "attribute": "approval_status",
+      "value_raw": "«приостановлено»",
+      "value_norm": "suspended",
+      "modality": "decision",
+      "language": "ru",
+      "docs": [
+        "docs/email/f2-selvag-soglasovanie-ru.eml"
+      ],
+      "render": [
+        {
+          "template": "Решением комиссии {attr} {ent_g} установлен как {val}.",
+          "mention_surface": "Сельвог Колд Лоджистикс"
+        },
+        {
+          "template": "Протоколом зафиксировано: {attr} {ent_g} — {val}.",
+          "mention_surface": "Сельвог Колд Лоджистикс"
+        },
+        {
+          "template": "По итогам рассмотрения {attr} {ent_g} изменён на {val}.",
+          "mention_surface": "Сельвог Колд Лоджистикс"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-025",
+      "entity": "e-sp-028",
+      "attribute": "service_class",
+      "value_raw": "reefer class A",
+      "value_norm": "reefer_class_a",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/email/f2-selvag-approval-thread-en.eml"
+      ]
+    },
+    {
+      "id": "f-f2-026",
+      "entity": "e-sp-028",
+      "attribute": "service_class",
+      "value_raw": "«класс B»",
+      "value_norm": "reefer_class_b",
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/email/f2-selvag-soglasovanie-ru.eml"
+      ],
+      "render": [
+        {
+          "template": "По приложенной справке {attr} {ent_g} — {val}.",
+          "mention_surface": "Сельвог Колд Лоджистикс"
+        },
+        {
+          "template": "{attr_cap} {ent_g}: {val}.",
+          "mention_surface": "Сельвог Колд Лоджистикс"
+        },
+        {
+          "template": "Подтверждаем: {attr} {ent_g} — {val}.",
+          "mention_surface": "Сельвог Колд Лоджистикс"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-027",
+      "entity": "e-sp-029",
+      "attribute": "approval_status",
+      "value_raw": "approved",
+      "value_norm": "approved",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/email/f2-marnes-slot-decision-en.eml"
+      ]
+    },
+    {
+      "id": "f-f2-028",
+      "entity": "e-sp-029",
+      "attribute": "approval_status",
+      "value_raw": "«отозвано»",
+      "value_norm": "withdrawn",
+      "modality": "decision",
+      "language": "ru",
+      "docs": [
+        "docs/email/f2-marnes-reshenie-po-slotam-ru.eml"
+      ],
+      "render": [
+        {
+          "template": "Решением комиссии {attr} {ent_g} установлен как {val}.",
+          "mention_surface": "Марнес Шиппинг"
+        },
+        {
+          "template": "Протоколом зафиксировано: {attr} {ent_g} — {val}.",
+          "mention_surface": "Марнес Шиппинг"
+        },
+        {
+          "template": "По итогам рассмотрения {attr} {ent_g} изменён на {val}.",
+          "mention_surface": "Марнес Шиппинг"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-029",
+      "entity": "e-sp-029",
+      "attribute": "charter_start_date",
+      "value_raw": "1 April 2026",
+      "value_norm": "2026-04-01",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/email/f2-marnes-slot-decision-en.eml"
+      ]
+    },
+    {
+      "id": "f-f2-030",
+      "entity": "e-sp-029",
+      "attribute": "charter_start_date",
+      "value_raw": "15 июля 2026",
+      "value_norm": "2026-07-15",
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/email/f2-marnes-reshenie-po-slotam-ru.eml"
+      ],
+      "render": [
+        {
+          "template": "Напоминаем требование: {attr} {ent_g} — не позднее {val}.",
+          "mention_surface": "Марнес Шиппинг"
+        },
+        {
+          "template": "По условиям договора {attr} {ent_g} — {val}.",
+          "mention_surface": "Марнес Шиппинг"
+        },
+        {
+          "template": "Требуется обеспечить {attr} {ent_g} к дате {val}.",
+          "mention_surface": "Марнес Шиппинг"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-031",
+      "entity": "e-sp-030",
+      "attribute": "approval_status",
+      "value_raw": "provisional",
+      "value_norm": "provisional",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/email/f2-tundra-survey-window-en.eml"
+      ]
+    },
+    {
+      "id": "f-f2-032",
+      "entity": "e-sp-030",
+      "attribute": "approval_status",
+      "value_raw": "«согласовано»",
+      "value_norm": "approved",
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/email/f2-tundra-okno-osvidetelstvovaniya-ru.eml"
+      ],
+      "render": [
+        {
+          "template": "По приложенной справке {attr} {ent_g} — {val}.",
+          "mention_surface": "Тундра Рифер Лайн"
+        },
+        {
+          "template": "{attr_cap} {ent_g}: {val}.",
+          "mention_surface": "Тундра Рифер Лайн"
+        },
+        {
+          "template": "Подтверждаем: {attr} {ent_g} — {val}.",
+          "mention_surface": "Тундра Рифер Лайн"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-033",
+      "entity": "e-sp-030",
+      "attribute": "decommissioning_date",
+      "value_raw": "1 May 2031",
+      "value_norm": "2031-05-01",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/email/f2-tundra-survey-window-en.eml"
+      ]
+    },
+    {
+      "id": "f-f2-034",
+      "entity": "e-sp-030",
+      "attribute": "decommissioning_date",
+      "value_raw": "1 февраля 2032",
+      "value_norm": "2032-02-01",
+      "modality": "decision",
+      "language": "ru",
+      "docs": [
+        "docs/email/f2-tundra-okno-osvidetelstvovaniya-ru.eml"
+      ],
+      "render": [
+        {
+          "template": "Решением комиссии {attr} {ent_g} перенесена на {val}.",
+          "mention_surface": "Тундра Рифер Лайн"
+        },
+        {
+          "template": "Протоколом зафиксировано: {attr} {ent_g} — {val}.",
+          "mention_surface": "Тундра Рифер Лайн"
+        },
+        {
+          "template": "По итогам совещания {attr} {ent_g} назначена на {val}.",
+          "mention_surface": "Тундра Рифер Лайн"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-035",
+      "entity": "e-sp-026",
+      "attribute": "approval_status",
+      "value_raw": "approved",
+      "value_norm": "approved",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-036",
+      "entity": "e-sp-026",
+      "attribute": "approval_status",
+      "value_raw": "«приостановлено»",
+      "value_norm": "suspended",
+      "modality": "decision",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-nordfrost-dogovor-slotov-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Решением комиссии {attr} {ent_g} установлен как {val}.",
+          "mention_surface": "Нордфрост Лайн"
+        },
+        {
+          "template": "Протоколом зафиксировано: {attr} {ent_g} — {val}.",
+          "mention_surface": "Нордфрост Лайн"
+        },
+        {
+          "template": "По итогам рассмотрения {attr} {ent_g} изменён на {val}.",
+          "mention_surface": "Нордфрост Лайн"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-037",
+      "entity": "e-sp-026",
+      "attribute": "charter_start_date",
+      "value_raw": "1 March 2026",
+      "value_norm": "2026-03-01",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-038",
+      "entity": "e-sp-026",
+      "attribute": "charter_start_date",
+      "value_raw": "10 июня 2026",
+      "value_norm": "2026-06-10",
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-nordfrost-dogovor-slotov-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Настоящим договором для {ent_g} установлено: {attr} — не позднее {val}.",
+          "mention_surface": "Нордфрост Лайн"
+        },
+        {
+          "template": "Требование договора: {attr} {ent_g} — {val}.",
+          "mention_surface": "Нордфрост Лайн"
+        },
+        {
+          "template": "Стороны согласовали, что {attr} {ent_g} наступает {val}.",
+          "mention_surface": "Нордфрост Лайн"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-039",
+      "entity": "e-sp-027",
+      "attribute": "approval_status",
+      "value_raw": "approved",
+      "value_norm": "approved",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/email/f2-selvag-approval-thread-en.eml"
+      ]
+    },
+    {
+      "id": "f-f2-040",
+      "entity": "e-sp-027",
+      "attribute": "approval_status",
+      "value_raw": "listed as provisional",
+      "value_norm": "provisional",
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-selvag-cold-store-lease-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-041",
+      "entity": "e-sp-032",
+      "attribute": "service_class",
+      "value_raw": "«класс C»",
+      "value_norm": "reefer_class_c",
+      "modality": "decision",
+      "language": "ru",
+      "docs": [
+        "docs/email/f2-havbryn-uvedomlenie-ru.eml"
+      ],
+      "render": [
+        {
+          "template": "Решением совета {attr} {ent} установлен как {val}.",
+          "mention_surface": "Альянса холодовой цепи Хавбрюн",
+          "claim_surface": "Альянс холодовой цепи Хавбрюн"
+        },
+        {
+          "template": "Протоколом зафиксировано: {attr} {ent} — {val}.",
+          "mention_surface": "Альянса холодовой цепи Хавбрюн",
+          "claim_surface": "Альянс холодовой цепи Хавбрюн"
+        },
+        {
+          "template": "По итогам рассмотрения {attr} {ent} изменён на {val}.",
+          "mention_surface": "Альянса холодовой цепи Хавбрюн",
+          "claim_surface": "Альянс холодовой цепи Хавбрюн"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-042",
+      "entity": "e-sp-032",
+      "attribute": "service_class",
+      "value_raw": "«класс A»",
+      "value_norm": "reefer_class_a",
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-marnes-dogovor-prichala-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Согласно настоящему договору, {attr} {ent} — {val}.",
+          "mention_surface": "Альянса холодовой цепи Хавбрюн",
+          "claim_surface": "Альянс холодовой цепи Хавбрюн"
+        },
+        {
+          "template": "{attr_cap} {ent}: {val}.",
+          "mention_surface": "Альянса холодовой цепи Хавбрюн",
+          "claim_surface": "Альянс холодовой цепи Хавбрюн"
+        },
+        {
+          "template": "Установлено: {attr} {ent} — {val}.",
+          "mention_surface": "Альянса холодовой цепи Хавбрюн",
+          "claim_surface": "Альянс холодовой цепи Хавбрюн"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-043",
+      "entity": "e-sp-033",
+      "attribute": "decommissioning_date",
+      "value_raw": "1 August 2030",
+      "value_norm": "2030-08-01",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/email/f2-marnes-slot-decision-en.eml"
+      ]
+    },
+    {
+      "id": "f-f2-044",
+      "entity": "e-sp-033",
+      "attribute": "decommissioning_date",
+      "value_raw": "15 January 2031",
+      "value_norm": "2031-01-15",
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-marnes-quay-service-agreement-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-045",
+      "entity": "e-sp-034",
+      "attribute": "service_class",
+      "value_raw": "reefer class B",
+      "value_norm": "reefer_class_b",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/email/f2-tundra-survey-window-en.eml"
+      ]
+    },
+    {
+      "id": "f-f2-046",
+      "entity": "e-sp-034",
+      "attribute": "service_class",
+      "value_raw": "reefer class C",
+      "value_norm": "reefer_class_c",
+      "modality": "decision",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-tundra-line-carriage-contract-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-047",
+      "entity": "e-sp-027",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "410 TEU",
+      "value_norm": {
+        "mag": 410,
+        "unit": "TEU",
+        "si": 410
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-048",
+      "entity": "e-sp-032",
+      "attribute": "cold_store_capacity",
+      "value_raw": "6 800 т",
+      "value_norm": {
+        "mag": 6800,
+        "unit": "t",
+        "si": 6800000
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-selvag-arenda-kholodilnika-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Согласно приложению к договору, {attr} {ent} — {val}.",
+          "mention_surface": "Альянса холодовой цепи Хавбрюн",
+          "claim_surface": "Альянс холодовой цепи Хавбрюн"
+        },
+        {
+          "template": "{attr_cap} {ent}: {val}.",
+          "mention_surface": "Альянса холодовой цепи Хавбрюн",
+          "claim_surface": "Альянс холодовой цепи Хавбрюн"
+        },
+        {
+          "template": "Установлено: {attr} {ent} составляет {val}.",
+          "mention_surface": "Альянса холодовой цепи Хавбрюн",
+          "claim_surface": "Альянс холодовой цепи Хавбрюн"
+        },
+        {
+          "template": "В приложении указано: {attr} {ent} — {val}.",
+          "mention_surface": "Альянса холодовой цепи Хавбрюн",
+          "claim_surface": "Альянс холодовой цепи Хавбрюн"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-049",
+      "entity": "e-sp-033",
+      "attribute": "charter_start_date",
+      "value_raw": "1 September 2026",
+      "value_norm": "2026-09-01",
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-marnes-quay-service-agreement-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-050",
+      "entity": "e-sp-034",
+      "attribute": "survey_due_date",
+      "value_raw": "18 ноября 2027",
+      "value_norm": "2027-11-18",
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/email/f2-havbryn-uvedomlenie-ru.eml"
+      ],
+      "render": [
+        {
+          "template": "По записи в реестре {attr} {ent_g} — {val}.",
+          "mention_surface": "Фростлинье АС"
+        },
+        {
+          "template": "Фактически {attr} {ent_g} приходится на {val}.",
+          "mention_surface": "Фростлинье АС"
+        },
+        {
+          "template": "Отмечаем: {attr} {ent_g} — {val}.",
+          "mention_surface": "Фростлинье АС"
+        }
+      ]
+    },
+    {
+      "id": "f-f2-051",
+      "entity": "e-sp-026",
+      "attribute": "decommissioning_date",
+      "value_raw": "31 December 2034",
+      "value_norm": "2034-12-31",
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-052",
+      "entity": "e-sp-028",
+      "attribute": "cold_store_capacity",
+      "value_raw": "11 200 т",
+      "value_norm": {
+        "mag": 11200,
+        "unit": "t",
+        "si": 11200000
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f2-selvag-arenda-kholodilnika-ru.md"
+      ]
+    },
+    {
+      "id": "f-f2-053",
+      "entity": "e-sp-029",
+      "attribute": "service_class",
+      "value_raw": "rated reefer class A",
+      "value_norm": "reefer_class_a",
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/contract/f2-marnes-quay-service-agreement-en.md"
+      ]
+    },
+    {
+      "id": "f-f2-054",
+      "entity": "e-sp-030",
+      "attribute": "cold_store_capacity",
+      "value_raw": "5 600 т",
+      "value_norm": {
+        "mag": 5600,
+        "unit": "t",
+        "si": 5600000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/email/f2-tundra-okno-osvidetelstvovaniya-ru.eml"
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "an-w001",
+      "kind": "contradiction",
+      "note": "Cross-document requirement_gap: IMCC-7 requires <= 6 h pull-down, the KV-880 datasheet specifies 8 h.",
+      "expected_tension": "requirement_gap",
+      "cross_language": false,
+      "fact_ids": [
+        "f-w010",
+        "f-w011"
+      ],
+      "docs": [
+        "docs/standard/imcc-7-reefer-integrity-en.md",
+        "docs/techdoc/kv880-datasheet-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-001",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap: the EN slot charter requires 600 TEU of reefer slot capacity from Nordfrost Line, the RU twin specifies 720 TEU.",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-001",
+        "f-f2-002"
+      ],
+      "docs": [
+        "docs/contract/f2-nordfrost-dogovor-slotov-ru.md",
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-002",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap: the EN charter requires 18,000 t of cold store for Nordfrost Line, the RU twin observes 14 500 т in service.",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-003",
+        "f-f2-004"
+      ],
+      "docs": [
+        "docs/contract/f2-nordfrost-dogovor-slotov-ru.md",
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-003",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap: the EN lease requires 480 TEU from Selvag Cold Logistics, the RU twin specifies 560 TEU.",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-005",
+        "f-f2-006"
+      ],
+      "docs": [
+        "docs/contract/f2-selvag-arenda-kholodilnika-ru.md",
+        "docs/contract/f2-selvag-cold-store-lease-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-004",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap on a date: the EN lease requires the Selvag survey by 15 March 2027, the RU twin specifies 30 июня 2027 — 107 days apart, well outside the ±30-day band.",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-007",
+        "f-f2-008"
+      ],
+      "docs": [
+        "docs/contract/f2-selvag-arenda-kholodilnika-ru.md",
+        "docs/contract/f2-selvag-cold-store-lease-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-005",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap: the EN quay agreement specifies 9,200 t of Marnes cold store, the RU twin observes 7 400 т.",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-009",
+        "f-f2-010"
+      ],
+      "docs": [
+        "docs/contract/f2-marnes-dogovor-prichala-ru.md",
+        "docs/contract/f2-marnes-quay-service-agreement-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-006",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap on a date: the EN agreement requires Marnes certification by 10 February 2026, the RU twin specifies 20 мая 2026 (99 days apart).",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-011",
+        "f-f2-012"
+      ],
+      "docs": [
+        "docs/contract/f2-marnes-dogovor-prichala-ru.md",
+        "docs/contract/f2-marnes-quay-service-agreement-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-007",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap: the EN carriage contract requires 350 TEU from Tundra Reefer Line, the RU twin observes 412 TEU actually carried.",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-013",
+        "f-f2-014"
+      ],
+      "docs": [
+        "docs/contract/f2-tundra-dogovor-perevozki-ru.md",
+        "docs/contract/f2-tundra-line-carriage-contract-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-008",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap on a date: the EN contract specifies the Tundra survey for 20 January 2027, the RU twin observes 5 апреля 2027 (75 days apart).",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-015",
+        "f-f2-016"
+      ],
+      "docs": [
+        "docs/contract/f2-tundra-dogovor-perevozki-ru.md",
+        "docs/contract/f2-tundra-line-carriage-contract-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-009",
+      "kind": "contradiction",
+      "note": "Same-language requirement_gap: the slot charter requires 12,000 t of Kaltvind Marine cold store, the cold store lease specifies 15,000 t.",
+      "expected_tension": "requirement_gap",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-017",
+        "f-f2-018"
+      ],
+      "docs": [
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md",
+        "docs/contract/f2-selvag-cold-store-lease-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-010",
+      "kind": "contradiction",
+      "note": "Same-language (RU) requirement_gap: the lease specifies 240 TEU of Brimfjord operator slot capacity, the quay agreement observes 300 TEU.",
+      "expected_tension": "requirement_gap",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-019",
+        "f-f2-020"
+      ],
+      "docs": [
+        "docs/contract/f2-marnes-dogovor-prichala-ru.md",
+        "docs/contract/f2-selvag-arenda-kholodilnika-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-011",
+      "kind": "contradiction",
+      "note": "Same-language (RU) requirement_gap on a date: the carriage contract requires the Frostlinje certification by 1 сентября 2026, the alliance notice observes 15 декабря 2026 (105 days apart).",
+      "expected_tension": "requirement_gap",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-021",
+        "f-f2-022"
+      ],
+      "docs": [
+        "docs/contract/f2-tundra-dogovor-perevozki-ru.md",
+        "docs/email/f2-havbryn-uvedomlenie-ru.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-012",
+      "kind": "contradiction",
+      "note": "Cross-language governance: the EN approval thread decides Selvag Cold Logistics is approved, the RU twin thread decides «приостановлено».",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-023",
+        "f-f2-024"
+      ],
+      "docs": [
+        "docs/email/f2-selvag-approval-thread-en.eml",
+        "docs/email/f2-selvag-soglasovanie-ru.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-013",
+      "kind": "contradiction",
+      "note": "Cross-language governance: the EN approval thread decides reefer class A for Selvag, the RU twin specifies «класс B».",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-025",
+        "f-f2-026"
+      ],
+      "docs": [
+        "docs/email/f2-selvag-approval-thread-en.eml",
+        "docs/email/f2-selvag-soglasovanie-ru.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-014",
+      "kind": "contradiction",
+      "note": "Cross-language governance: the EN slot board decides Marnes Shipping is approved, the RU twin decides «отозвано».",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-027",
+        "f-f2-028"
+      ],
+      "docs": [
+        "docs/email/f2-marnes-reshenie-po-slotam-ru.eml",
+        "docs/email/f2-marnes-slot-decision-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-015",
+      "kind": "contradiction",
+      "note": "Cross-language governance on a date: the EN slot board decides the Marnes charter starts 1 April 2026, the RU twin restates a contractual requirement of 15 июля 2026 (105 days apart).",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-029",
+        "f-f2-030"
+      ],
+      "docs": [
+        "docs/email/f2-marnes-reshenie-po-slotam-ru.eml",
+        "docs/email/f2-marnes-slot-decision-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-016",
+      "kind": "contradiction",
+      "note": "Cross-language governance: the EN survey thread decides Tundra Reefer Line is provisional, the RU twin specifies «согласовано».",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-031",
+        "f-f2-032"
+      ],
+      "docs": [
+        "docs/email/f2-tundra-okno-osvidetelstvovaniya-ru.eml",
+        "docs/email/f2-tundra-survey-window-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-017",
+      "kind": "contradiction",
+      "note": "Cross-language governance on a date: the EN survey thread decides the Tundra decommissioning for 1 May 2031, the RU twin decides 1 февраля 2032.",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-033",
+        "f-f2-034"
+      ],
+      "docs": [
+        "docs/email/f2-tundra-okno-osvidetelstvovaniya-ru.eml",
+        "docs/email/f2-tundra-survey-window-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-018",
+      "kind": "contradiction",
+      "note": "Cross-language governance: the EN slot charter records Nordfrost Line as approved, the RU twin records «приостановлено».",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-035",
+        "f-f2-036"
+      ],
+      "docs": [
+        "docs/contract/f2-nordfrost-dogovor-slotov-ru.md",
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-019",
+      "kind": "contradiction",
+      "note": "Cross-language governance on a date: the EN charter decides the Nordfrost charter starts 1 March 2026, the RU twin requires 10 июня 2026 (101 days apart).",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-037",
+        "f-f2-038"
+      ],
+      "docs": [
+        "docs/contract/f2-nordfrost-dogovor-slotov-ru.md",
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-020",
+      "kind": "contradiction",
+      "note": "Same-language governance: the approval thread decides Kaltvind Marine is approved, the cold store lease requires it to be listed as provisional.",
+      "expected_tension": "governance",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-039",
+        "f-f2-040"
+      ],
+      "docs": [
+        "docs/contract/f2-selvag-cold-store-lease-en.md",
+        "docs/email/f2-selvag-approval-thread-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-021",
+      "kind": "contradiction",
+      "note": "Same-language (RU) governance: the Havbryn alliance notice decides «класс C» for itself, the quay agreement specifies «класс A».",
+      "expected_tension": "governance",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-041",
+        "f-f2-042"
+      ],
+      "docs": [
+        "docs/contract/f2-marnes-dogovor-prichala-ru.md",
+        "docs/email/f2-havbryn-uvedomlenie-ru.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-022",
+      "kind": "contradiction",
+      "note": "Same-language governance on a date: the slot board decides the Brimfjord operator decommissioning for 1 August 2030, the quay agreement specifies 15 January 2031.",
+      "expected_tension": "governance",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-043",
+        "f-f2-044"
+      ],
+      "docs": [
+        "docs/contract/f2-marnes-quay-service-agreement-en.md",
+        "docs/email/f2-marnes-slot-decision-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f2-023",
+      "kind": "contradiction",
+      "note": "Same-language governance: the survey thread decides reefer class B for Frostlinje AS, the carriage contract decides reefer class C.",
+      "expected_tension": "governance",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-045",
+        "f-f2-046"
+      ],
+      "docs": [
+        "docs/contract/f2-tundra-line-carriage-contract-en.md",
+        "docs/email/f2-tundra-survey-window-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    }
+  ]
+}

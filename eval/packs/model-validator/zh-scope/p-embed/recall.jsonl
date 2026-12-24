@@ -1,0 +1,60 @@
+{"query_id": "q-001", "query_zh": "SHA-256 一共要做多少轮压缩？", "gold_pair_id": "zh-001", "domain": "crypto"}
+{"query_id": "q-003", "query_zh": "HMAC 里 B 和 L 分别取多少字节？", "gold_pair_id": "zh-003", "domain": "crypto"}
+{"query_id": "q-005", "query_zh": "AES 密钥越长轮数是不是越多？", "gold_pair_id": "zh-005", "domain": "crypto"}
+{"query_id": "q-007", "query_zh": "为什么新版传输层安全协议不再支持静态 RSA 密钥交换？", "gold_pair_id": "zh-007", "domain": "crypto"}
+{"query_id": "q-009", "query_zh": "认证加密里随机数重复使用会有什么后果？", "gold_pair_id": "zh-009", "domain": "crypto"}
+{"query_id": "q-011", "query_zh": "数字证书里表示起止时间的字段叫什么？", "gold_pair_id": "zh-011", "domain": "crypto"}
+{"query_id": "q-013", "query_zh": "口令哈希算法的内存开销一般设为多少？", "gold_pair_id": "zh-013", "domain": "crypto"}
+{"query_id": "q-015", "query_zh": "网际协议首部最长可以到多少字节？", "gold_pair_id": "zh-015", "domain": "network"}
+{"query_id": "q-017", "query_zh": "为什么每个分片的长度必须是 8 的倍数？", "gold_pair_id": "zh-017", "domain": "network"}
+{"query_id": "q-019", "query_zh": "巨型帧和普通帧的最大传输单元差多少？", "gold_pair_id": "zh-019", "domain": "network"}
+{"query_id": "q-021", "query_zh": "边界网关协议用哪个端口，保持计时器默认多久？", "gold_pair_id": "zh-021", "domain": "network"}
+{"query_id": "q-023", "query_zh": "域名解析响应太大时会发生什么？", "gold_pair_id": "zh-023", "domain": "network"}
+{"query_id": "q-025", "query_zh": "把多条物理链路捆在一起有什么好处？", "gold_pair_id": "zh-025", "domain": "network"}
+{"query_id": "q-027", "query_zh": "这个液化天然气项目两期加起来产能是多少？", "gold_pair_id": "zh-027", "domain": "energy"}
+{"query_id": "q-029", "query_zh": "温哥华附近那座液化厂设计产能多大？", "gold_pair_id": "zh-029", "domain": "energy"}
+{"query_id": "q-031", "query_zh": "这个气田能采多少年，储量有多少？", "gold_pair_id": "zh-031", "domain": "energy"}
+{"query_id": "q-033", "query_zh": "液化后天然气体积能缩小多少倍？", "gold_pair_id": "zh-033", "domain": "energy"}
+{"query_id": "q-035", "query_zh": "这条特高压线路能送多少兆瓦？", "gold_pair_id": "zh-035", "domain": "energy"}
+{"query_id": "q-037", "query_zh": "组件效率随温度升高会怎样变化？", "gold_pair_id": "zh-037", "domain": "energy"}
+{"query_id": "q-039", "query_zh": "北溪由几条管线组成，年输气能力多少？", "gold_pair_id": "zh-039", "domain": "energy"}
+{"query_id": "q-041", "query_zh": "自推测解码在七十亿参数模型上能快多少？", "gold_pair_id": "zh-041", "domain": "aiinference"}
+{"query_id": "q-043", "query_zh": "稀疏专家模型每个词元实际用到几个专家？", "gold_pair_id": "zh-043", "domain": "aiinference"}
+{"query_id": "q-045", "query_zh": "并发为八时每秒能解码多少词元？", "gold_pair_id": "zh-045", "domain": "aiinference"}
+{"query_id": "q-047", "query_zh": "怎样保证模型输出一定符合既定的结构？", "gold_pair_id": "zh-047", "domain": "aiinference"}
+{"query_id": "q-049", "query_zh": "检索用的向量是多少维的？", "gold_pair_id": "zh-049", "domain": "aiinference"}
+{"query_id": "q-051", "query_zh": "把多路检索结果合并时那个常数取多少？", "gold_pair_id": "zh-051", "domain": "aiinference"}
+{"query_id": "q-053", "query_zh": "把采样温度调到零就能得到完全一致的输出吗？", "gold_pair_id": "zh-053", "domain": "aiinference"}
+{"query_id": "q-055", "query_zh": "十二岁以上的人打多少剂量、含多少抗原？", "gold_pair_id": "zh-055", "domain": "medical"}
+{"query_id": "q-057", "query_zh": "两针之间最少要隔多久？", "gold_pair_id": "zh-057", "domain": "medical"}
+{"query_id": "q-059", "query_zh": "肾功能不好的病人这个药怎么调整？", "gold_pair_id": "zh-059", "domain": "medical"}
+{"query_id": "q-061", "query_zh": "这项试验的主要终点是什么？", "gold_pair_id": "zh-061", "domain": "medical"}
+{"query_id": "q-063", "query_zh": "量血压前应该先休息多久？", "gold_pair_id": "zh-063", "domain": "medical"}
+{"query_id": "q-065", "query_zh": "每组需要入组多少例才够？", "gold_pair_id": "zh-065", "domain": "medical"}
+{"query_id": "q-067", "query_zh": "标准叶轮和缩小叶轮直径分别是多少？", "gold_pair_id": "zh-067", "domain": "mechanical"}
+{"query_id": "q-069", "query_zh": "两种密封材料的耐温上限差多少？", "gold_pair_id": "zh-069", "domain": "mechanical"}
+{"query_id": "q-071", "query_zh": "轴承能用多少小时，多久补一次润滑脂？", "gold_pair_id": "zh-071", "domain": "mechanical"}
+{"query_id": "q-073", "query_zh": "焊缝按哪个标准探伤，合格到几级？", "gold_pair_id": "zh-073", "domain": "mechanical"}
+{"query_id": "q-075", "query_zh": "联轴器对中允许多大偏差？", "gold_pair_id": "zh-075", "domain": "mechanical"}
+{"query_id": "q-077", "query_zh": "淬火之后回火温度定在多少？", "gold_pair_id": "zh-077", "domain": "mechanical"}
+{"query_id": "q-079", "query_zh": "这个螺栓拧紧力矩是多少，怎么拧？", "gold_pair_id": "zh-079", "domain": "mechanical"}
+{"query_id": "q-081", "query_zh": "数据库最多能开多少条连接，工作进程占多少？", "gold_pair_id": "zh-081", "domain": "software"}
+{"query_id": "q-083", "query_zh": "全文检索是怎么处理两种语言的？", "gold_pair_id": "zh-083", "domain": "software"}
+{"query_id": "q-085", "query_zh": "多个工作进程怎样避免抢到同一条作业？", "gold_pair_id": "zh-085", "domain": "software"}
+{"query_id": "q-087", "query_zh": "分块记录的字符位置是相对哪份文本的？", "gold_pair_id": "zh-087", "domain": "software"}
+{"query_id": "q-089", "query_zh": "为什么每次测量都要绕开缓存？", "gold_pair_id": "zh-089", "domain": "software"}
+{"query_id": "q-091", "query_zh": "改了配置文件却没有生效，可能是什么原因？", "gold_pair_id": "zh-091", "domain": "software"}
+{"query_id": "q-093", "query_zh": "一次抽取请求打包几个分块？", "gold_pair_id": "zh-093", "domain": "software"}
+{"query_id": "q-095", "query_zh": "扫描件一般用多高的分辨率？", "gold_pair_id": "zh-095", "domain": "documents"}
+{"query_id": "q-097", "query_zh": "哪几类中文页面识别起来最困难？", "gold_pair_id": "zh-097", "domain": "documents"}
+{"query_id": "q-099", "query_zh": "凭什么说每条断言都是可核查的？", "gold_pair_id": "zh-099", "domain": "documents"}
+{"query_id": "q-101", "query_zh": "引号和不间断空格是在哪一步统一处理的？", "gold_pair_id": "zh-101", "domain": "documents"}
+{"query_id": "q-103", "query_zh": "规范名称用什么语言和单位制？", "gold_pair_id": "zh-103", "domain": "documents"}
+{"query_id": "q-105", "query_zh": "实体消歧时宁可拆开还是宁可合并？", "gold_pair_id": "zh-105", "domain": "documents"}
+{"query_id": "q-107", "query_zh": "这项研究的主要不足是什么？", "gold_pair_id": "zh-107", "domain": "general"}
+{"query_id": "q-109", "query_zh": "这一章的内容是怎么安排的？", "gold_pair_id": "zh-109", "domain": "general"}
+{"query_id": "q-111", "query_zh": "和以前的工作相比，最主要的区别在哪里？", "gold_pair_id": "zh-111", "domain": "general"}
+{"query_id": "q-113", "query_zh": "别人要复现这篇论文该看哪一部分？", "gold_pair_id": "zh-113", "domain": "general"}
+{"query_id": "q-115", "query_zh": "没有测量的质量说法算什么？", "gold_pair_id": "zh-115", "domain": "general"}
+{"query_id": "q-117", "query_zh": "推理会不会把内容送到外网？", "gold_pair_id": "zh-117", "domain": "general"}
+{"query_id": "q-119", "query_zh": "回归测试到底要证明什么？", "gold_pair_id": "zh-119", "domain": "general"}

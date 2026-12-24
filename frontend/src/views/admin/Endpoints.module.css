@@ -1,0 +1,281 @@
+/* Models admin tab (OI-1346). Colours come from the tokens only, so both schemes follow the app. Under 1200px
+   (the side menus take a third of it) each table row becomes a block with its column names beside the values: nothing scrolls sideways on a phone. */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.intro {
+  margin: 0;
+  max-width: 46rem;
+  color: var(--muted);
+  font-size: var(--font-size-2);
+  line-height: var(--line-height-2);
+}
+
+.h3 {
+  margin: var(--space-3) 0 0;
+  font-size: var(--font-size-3);
+}
+
+.table {
+  width: 100%;
+  table-layout: fixed;
+  font-size: var(--font-size-2);
+}
+
+.table th:nth-child(1) {
+  width: 22%;
+}
+
+.table th:nth-child(5) {
+  width: 6rem;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.name {
+  overflow-wrap: anywhere;
+}
+
+.model {
+  font-family: var(--font-mono);
+  overflow-wrap: anywhere;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  line-height: var(--line-height-1);
+}
+
+.missing {
+  color: var(--error);
+  font-weight: 600;
+}
+
+.warn {
+  border-inline-start: 2px solid var(--amber);
+  background: var(--amber-tint);
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--font-size-1);
+}
+
+.settings {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.effects {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  max-width: 30rem;
+  list-style: none;
+}
+
+.actions button {
+  margin: 0 var(--space-1) var(--space-1) 0;
+}
+
+.box {
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-panel);
+  background: var(--surface);
+  padding: var(--space-4);
+  max-width: 46rem;
+  font-size: var(--font-size-2);
+}
+
+.box .h3 {
+  margin-top: 0;
+}
+
+.details summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-size: var(--font-size-2);
+}
+
+.code {
+  background: var(--code-surface);
+  padding: var(--space-3);
+  border-radius: var(--radius-control);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-1);
+}
+
+/* --- Form --- */
+.foot {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.footButtons {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+.field > label {
+  font-weight: 600;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.form > p {
+  margin: 0;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-size: var(--font-size-2);
+  min-width: 0;
+}
+
+.details .field {
+  margin-top: var(--space-2);
+}
+
+.field input,
+.field textarea,
+.field select {
+  /* 16px at least: a phone's browser zooms the page into a smaller field */
+  font: inherit;
+  font-size: max(16px, var(--font-size-2));
+  font-weight: 400;
+  width: 100%;
+  box-sizing: border-box;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-control);
+  padding: var(--space-2);
+}
+
+.hint {
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  font-weight: 400;
+}
+
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.consequence,
+.consequenceWarn {
+  border-inline-start: 2px solid var(--verdigris);
+  background: var(--verdigris-tint);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--font-size-2);
+}
+
+.consequenceWarn {
+  border-inline-start-color: var(--amber);
+  background: var(--amber-tint);
+}
+
+.stops {
+  font-weight: 600;
+}
+
+.consequence ul,
+.consequenceWarn ul {
+  margin: var(--space-1) 0 0;
+  padding-inline-start: var(--space-4);
+}
+
+/* --- History --- */
+.history {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.history li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: var(--space-2);
+  font-size: var(--font-size-2);
+}
+
+.change,
+.sourceText {
+  overflow-wrap: anywhere;
+}
+
+.sourceText {
+  color: var(--muted);
+  font-style: italic;
+}
+
+@media (max-width: 1199px) {
+  .table,
+  .table tbody,
+  .table tr,
+  .table td {
+    display: block;
+    width: auto;
+  }
+
+  /* out of sight, still read out */
+  .table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .table tr {
+    border: 1px solid var(--rule);
+    border-radius: var(--radius-panel);
+    background: var(--surface);
+    margin-bottom: var(--space-3);
+    padding: var(--space-2) 0;
+  }
+
+  .table tbody td {
+    border-bottom: 0;
+  }
+
+  .table td[data-label]:not(:first-child)::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--muted);
+    font-size: var(--font-size-1);
+    margin-bottom: 2px;
+  }
+
+  .actions button {
+    min-height: 40px;
+  }
+}

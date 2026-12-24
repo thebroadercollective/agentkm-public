@@ -1,0 +1,27 @@
+{
+  "suite": "contradiction",
+  "version": "0.2.0-spine-generated",
+  "provenance": "synthetic",
+  "content_hash": "23febc75a202c31847758d2c86bd76a364089ca203107d1d56028cec8dd256ad",
+  "item_count": 169,
+  "strata_counts": {
+    "bounds_anomaly/false": 3,
+    "bounds_anomaly/true": 7,
+    "governance/false": 5,
+    "governance/true": 8,
+    "hard/false": 11,
+    "hard/true": 16,
+    "none/false": 5,
+    "none/true": 66,
+    "requirement_gap/false": 5,
+    "requirement_gap/true": 8,
+    "scope_mismatch/false": 15,
+    "scope_mismatch/true": 10,
+    "semantic_advisory/false": 7,
+    "semantic_advisory/true": 3
+  },
+  "annotation": {
+    "revalidation_sync": "session 58: 11 pole payloads re-derived from the leg-1-repaired passages (value_raw bound restorations propagate); pack NOT independently audited this leg (out of D-IMPL-226 leg-1 scope)"
+  },
+  "created": "2026-08-01"
+}

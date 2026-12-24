@@ -1,0 +1,152 @@
+RUNBOOK-XB2-S1 — THE MAIN RUN (S1) OF THE EXTRACTION-PROMPT TEST (xprompt): EVERY OPERATOR LINE, TYPED
+Session 146, TASKPLAN-XB2 r2 task XB2-F (section 8 = the shape; section 7 = the sizing, computed at launch by the
+tools). Operator: the controller (XB2-S1). Launcher: xb2_launch.sh beside this file (its header lists every verb and
+every door). Counts, paths, rule ids only (LANE.09, INV.06). Tier STANDARD, review XB2-RV1.
+
+PREREG REVISION 4 (controller D-1469; TASKPLAN-XB2R4 CN-15; card 4.2 row 15): THIS IS THE LEG-R-ONLY PATH. Leg S's two
+runs of record STAND from the r3 sitting (made under r3; no byte on Leg S's path differs at the r4 head), so no Leg S
+leg is launched: the launcher refuses `l5 S-T|S-X` and `leg S-T|S-X` under r4. The run root stays
+/home/user/km-runs/s146/xb2 (`spent` counts r3's sittings too); the r4 S3 door lives in $XB2/s3door-r4. S2 later reads
+r3's S-T / S-X runs of record with this sitting's T1 / X / T2.
+
+HOW TO READ IT
+- Every step is a typed line `[ID] $ <line>`, typed AS IS, in ONE bash shell, in order. Read each line's output before
+  the next (BG.13); every line captures its exit code FIRST and prints it ("<ID> rc=N"); the meaning of each code is
+  printed on the same line. A step marked "only if" runs only in that case.
+- Nothing here is typed by reference to another document (BG.17). No model id, cap or width is typed: the endpoint is
+  read from the deployed km.toml (R-146-14) and the tools size their width from the serve arrangement (PLANE.01).
+- Static check of this file (no line is run): scripts/records/runbook_lint.py; at the sitting U5 runs it with --go.
+  This file and the launcher are tool files under the PREREG's pin table (R8): after the tag a changed byte is a new
+  PREREG revision, so the shell overrides a value (as U2 says), never an edit.
+- Exit codes of the tools (TASKPLAN 3.5): 0 done, 2 refused / NO READING before any call, 3 VOID or a content STOP.
+- Stop rules: a refusal (2) before L6 = no launch, no finding (fix the cause first). A STOP at a canary (L5 or the
+  canary block of Leg R) is a READING OF THE INSTRUMENT: no re-draw, no skipped language, no edited tool (D-1349's
+  rule); it returns to the design author (EVAL.32). THE REDO (r4, card 4.2 row 15): a request lost in TRANSPORT (a
+  final gateway 408, or a connection loss with no response received, after production's own attempts) is redone
+  INSIDE the Leg R driver: the one (document, run) unit runs again, ONCE, within the rules data's per-leg redo cap;
+  the redo's calls count in the call door and the redos print per run and arm. Any other failure (a 400, any other
+  4xx / 5xx, an arm-door problem, a placement problem, a moved or unread identity), a SECOND loss of the same unit, or
+  the cap exceeded VOIDS the leg as before. A VOID leg (3) has spent its calls: before any re-run, a NEW sitting dir
+  and L4.3 + L4.4 again (the call door with what is already spent, m19).
+- The legs never write a tracked file (BG.03): everything lands under /home/user/km-runs/s146/xb2/; text only under a
+  leg's out/local-only/ (0700).
+
+=====================================================================================================================
+U   THE SHELL (once; in a NEW shell after a break: U1-U3, then U4r instead of U4)
+=====================================================================================================================
+  [U1]  $ set -a; . /etc/km/env; set +a
+  [U2]  $ M=/home/user/source/agentkm; LANE=/home/user/source/agentkm-wt/s146-xb2r4; XB2=/home/user/km-runs/s146/xb2; PY=$M/.venv/bin/python; KM=$M/.venv/bin/km; LAUNCH=$LANE/eval/tools/xprompt/launch/xb2_launch.sh; REG=/home/user/km-runs/s146/LIVE-RUNS.txt; LIVE=$M/scripts/records/check_live_runs.sh; DECISIONS=/home/user/source/agentkm-wt/s146c/eval/reports/session-146/CONTROLLER-DECISIONS-s146.txt; RULES=$LANE/eval/tools/xprompt/rules/xp-rules.json; MAN=$XB2/legr/local-only/LEGR-MANIFEST.json; LPP=$LANE/src:$LANE/eval/tools
+        (DECISIONS = the file holding XB2-T's D-row with the PREREG's sha256 (at least its first 16 hex). This file is
+        pinned by the PREREG: in a later session the operator re-assigns DECISIONS in the SHELL after U2, never here.)
+  [U3]  $ EP=$($PY -I -c 'import sys, tomllib; print(tomllib.load(open(sys.argv[1], "rb"))["extraction"]["endpoint"])' "$M/km.toml"); test -n "$EP" && echo "EP=$EP (the deployed [extraction].endpoint: read, never typed, R-146-14)"
+  [U4]  $ S=$XB2/s1-$(date -u +%Y%m%dT%H%M%SZ); mkdir -m 700 "$S" && echo "S=$S (this sitting's dir: every L-step records into it)"
+  [U4r] only in a NEW shell after U4 ran: $ S=$(ls -1d "$XB2"/s1-* | tail -n 1); echo "S=$S (the newest sitting dir: read that it is this sitting's)"
+  [U5]  $ $PY -B "$M/scripts/records/runbook_lint.py" --go --format typed "$LANE/eval/tools/xprompt/launch/RUNBOOK-XB2-S1.txt" > "$S/U5-lint.txt" 2>&1; rc=$?; tail -n 3 "$S/U5-lint.txt"; echo "U5 rc=$rc (0 = RUNBOOK-LINT-GO verdict=PASS: no step of this file is untyped; anything else: STOP, the file is not ready)"
+
+=====================================================================================================================
+L1  THE ALIAS ANSWERS (from the MAIN checkout; PLANE.18, PLANE.26, LANE.08)
+=====================================================================================================================
+  [L1]  $ cd "$M" && $PY scripts/ops/probe_endpoints.py --phase ingestion --require-served --name "$EP" > "$S/L1-probe.txt" 2>&1; rc=$?; cat "$S/L1-probe.txt"; echo "L1 rc=$rc (0 = SERVED-OK; anything else: no launch and no finding, PLANE.18)"
+
+=====================================================================================================================
+L2  THE ARRANGEMENT, THE LOAD, THE IDENTITY (PLANE.01, PLANE.15; recorded with the run)
+=====================================================================================================================
+  [L2.1] $ $KM serve-arrangement show > "$S/L2-arrangement.txt" 2>&1; rc=$?; cat "$S/L2-arrangement.txt"; echo "L2.1 rc=$rc (read: the extraction engine of EP, its stated cap and its stated_at)"
+  [L2.2] $ $KM dispatch status > "$S/L2-dispatch.txt" 2>&1; rc=$?; cat "$S/L2-dispatch.txt"; echo "L2.2 rc=$rc (read: what is in flight or queued on EP's engine now)"
+  [L2.3] $ $PY "$M/scripts/ops/kmtoml_lever.py" job-idle > "$S/L2-job-idle.txt" 2>&1; rc=$?; cat "$S/L2-job-idle.txt"; echo "L2.3 rc=$rc (0 = job-idle; 2 = load on the plane or a refusal: a drain or another eval beside the run is the controller's call, recorded BEFORE L3, CD-6; the run never starts beside it silently)"
+  [L2.4] $ bash "$LAUNCH" identity "$S/L2-identity.json" > "$S/L2-identity.txt" 2>&1; rc=$?; cat "$S/L2-identity.txt"; echo "L2.4 rc=$rc (0 = SAME as B6's reading of D-1348: go to L3; 5 = CHANGED: L2.5-L2.8 first, PLANE.15; 4 = UNREAD or 2 = refused: no launch)"
+        L2.5-L2.8 ONLY IF L2.4 read CHANGED: B6 is re-run from its tool of record (lane s146-xb1, unchanged bytes) and
+        must read B6-OK (rc 0); the identity is then compared with THAT reading.
+  [L2.5] only if L2.4 rc 5: $ bash /home/user/km-runs/s146/xb1/tools/xb1_launch.sh b6
+  [L2.6] (only if L2.4 rc 5; repeat, <= 9 min between reads, BG.07): $ B6RUN=$(ls -1d /home/user/km-runs/s146/xb1/b6-* | tail -n 1); test -e "$B6RUN/rc" && echo "B6 $B6RUN rc=$(cat "$B6RUN/rc") (0 = B6-OK; anything else: no launch)" || echo "B6 $B6RUN still running"
+  [L2.7] only if L2.4 rc 5, after B6 rc 0: $ bash "$LAUNCH" identity "$S/L2-identity-b6.json" --against "$B6RUN/out/b6.json" > "$S/L2-identity-b6.txt" 2>&1; rc=$?; cat "$S/L2-identity-b6.txt"; echo "L2.7 rc=$rc (0 = SAME as the new B6: go on; anything else: no launch)"
+  [L2.8] only if L2.4 rc 5, after B6 ended: $ bash "$LAUNCH" unregister "$B6RUN"
+
+=====================================================================================================================
+L3  THE KIT (the PINNED head read FROM the tag, TASKPLAN 3.6; the door-path check; the deployed km.toml, K-5)
+=====================================================================================================================
+  The lane is NEVER merged after the freeze (m2): every leg runs with --deployed-toml = the main checkout's km.toml.
+  L3.1 prints "KMTOML deployed=.. at_tag=.. SAME|MOVED": MOVED is K-5's values-only case only when L3.2, L3.3 and
+  L4.5 all pass under the moved file; the controller records it in a D-row. A km.toml the lane cannot load, or a
+  moved render, stops the launch: a new PREREG revision.
+  [L3.1] $ bash "$LAUNCH" check --decisions "$DECISIONS" > "$S/L3-check.txt" 2>&1; rc=$?; cat "$S/L3-check.txt"; echo "L3.1 rc=$rc (0 = PINS-OK, PREREG-DROW-OK and CHECK-OK; 2 = refused: no launch)"
+  [L3.2] $ (cd "$LANE" && KM_TOML="$M/km.toml" PYTHONPATH="$LPP" $PY -m xprompt.xp1_pins check) > "$S/L3-xp1pins.txt" 2>&1; rc=$?; cat "$S/L3-xp1pins.txt"; echo "L3.2 rc=$rc (0 = the xp1 pins hold under the deployed km.toml; anything else: no launch, K-5)"
+  [L3.3] $ (cd "$LANE" && KM_TOML="$M/km.toml" PYTHONPATH="$LPP" $PY -c 'import sys; from pathlib import Path; from xprompt.arms import load; p = load(Path(sys.argv[1])).check(Path(sys.argv[2])); print("\n".join(p) if p else "ARMS-CHECK no problem"); sys.exit(2 if p else 0)' "$LANE/eval/tools/xprompt/arms/xp1-arms.json" "$M/km.toml") > "$S/L3-arms.txt" 2>&1; rc=$?; cat "$S/L3-arms.txt"; echo "L3.3 rc=$rc (0 = each arm renders to its file's hashes under the deployed km.toml; anything else: no launch, K-5)"
+
+=====================================================================================================================
+L4  ZERO-CALL CHECKS (Leg R's sizing of record and the call door; the arm-T replay; the S3 door)
+=====================================================================================================================
+  Under r4 no Leg S leg runs, so there is no Leg S dry run here (r3's L4.1 / L4.2); Leg R's zero-call check is L4.4.
+  [L4.3] $ SPENT=$(bash "$LAUNCH" spent); echo "SPENT=$SPENT (calls this test already made under $XB2/l5-* and s1-*, a voided leg included, m19)"
+  [L4.4] $ (cd "$LANE" && KM_TOML="$M/km.toml" PYTHONPATH="$LPP" $PY -m xprompt.legr plan --manifest "$MAN" --rules "$RULES" --spent "$SPENT" --deployed-toml "$M/km.toml" --leg-r-only) > "$S/L4-plan.txt" 2>&1; rc=$?; cat "$S/L4-plan.txt"; echo "L4.4 rc=$rc (0 = Leg R's sizing of record and THE CALL DOOR of a Leg-R-only sitting: SPENT + Leg R's worst + L5-R's share under the rules data's call_ceiling.approved_calls, R-146-37 (the Leg S and L5 allowances are already inside SPENT); 2 = over or refused: the controller decides, one owner line with the computed cost only if the excess is real, OWN.01)"
+  [L4.5] $ mkdir -p -m 700 "$S/local-only" && (cd "$LANE" && PYTHONPATH="$LPP" $PY -m xprompt.replay_t run --main "$M" --deployed-toml "$M/km.toml" --arm-file "$LANE/eval/tools/xprompt/arms/xp1-arms.json" --out "$S/local-only/replay" --manifest "$MAN") > "$S/L4-replay.txt" 2>&1; rc=$?; cat "$S/L4-replay.txt"; echo "L4.5 rc=$rc (0 = EQUAL on both legs: arm T sends the main checkout's requests of this hour, XB2-A; 1 = DIFFERENT; 2 = refused: no launch either way)"
+
+  THE S3 DOOR (controller D-1443; its binding D-1449, TASKPLAN 3.9 CN-13 / 3.10 CN-14): S1's FIRST CALL refuses until
+  $XB2/s3door-r4/s3-door.txt (r4's door; r3's $XB2/s3door stays as the r3 record) reads "XP-S3-DOOR: OPEN", its STAMP names this lane head and rules file, and the file is
+  BYTE-EQUAL to the tagged evidence copy (the door of record, run by XB2-ORCH before the tag, D-1444 step 3). Here the
+  door is only READ (L4.6). Only if the file is ABSENT is it re-run (L4.7: write-once, deterministic, in a capped scope,
+  BG.19) and read again (L4.8): it must come out byte-equal to the tagged copy. A CLOSED door, or a door that is stale,
+  malformed or not the tagged copy, is an EVAL.32 STOP to the controller: no launch, never a re-run to make it open.
+  [L4.6] $ bash "$LAUNCH" s3door > "$S/L4-s3door-read.txt" 2>&1; rc=$?; cat "$S/L4-s3door-read.txt"; echo "L4.6 rc=$rc (0 = OPEN, bound and the tagged copy: go to L5; 3 = CLOSED: an EVAL.32 STOP; 2 and 'does not exist': L4.7, L4.8; 2 otherwise (stale, malformed, not the tagged copy): STOP to the controller, no launch)"
+  [L4.7] (only if L4.6 read 'does not exist'): $ (cd "$LANE" && KM_TOML="$M/km.toml" PYTHONPATH="$LPP" systemd-run --user --scope -p MemoryMax=8G -p MemorySwapMax=0 --quiet $PY -m xprompt.c3c4 s3door --plan "$XB2/x4/local-only/plan.json" --rules "$RULES" --out "$XB2/s3door-r4") > "$S/L4-s3door-run.txt" 2>&1; rc=$?; tail -n 14 "$S/L4-s3door-run.txt"; echo "L4.7 rc=$rc (0 = OPEN; 3 = CLOSED: an EVAL.32 STOP, no launch; 2 = refused (a dirty tree, a non-empty --out): no launch)"
+  [L4.8] (only after L4.7): $ bash "$LAUNCH" s3door > "$S/L4-s3door-reread.txt" 2>&1; rc=$?; cat "$S/L4-s3door-reread.txt"; echo "L4.8 rc=$rc (0 = OPEN and byte-equal to the tagged copy: go to L5; anything else: STOP to the controller, no launch)"
+
+=====================================================================================================================
+L5  LIVE TO THE FIRST CALL ON A THROWAWAY ROOT: LEG R ONLY (r4; BG.15; real calls)
+=====================================================================================================================
+  Leg R with --limit-docs 1 (its three runs). L5 runs r4's new driver wrappers LIVE (the attempt attribution, the
+  transport watch, the ledger split with an empty discard set); the redo branch itself runs live only if a loss
+  happens, and it is shown on the stub (XB2-B's stub tests, the changed criterion's C3). The throwaway root is NEVER read as data; its calls count in the call door. (r3's L5.2-L5.7 and L5.11 were
+  Leg S's; Leg S stands from r3.)
+  [L5.1]  $ T5=$XB2/l5-$(date -u +%Y%m%dT%H%M%SZ); mkdir -m 700 "$T5" && echo "T5=$T5 (throwaway: never read as data)"
+  [L5.8]  $ bash "$LAUNCH" l5 R "$T5"; echo "L5.8 rc=$? (0 = launched and registered; 2 = refused: no launch)"
+  [L5.9]  (repeat, <= 9 min between reads, BG.07): $ test -e "$T5/R/rc" && echo "l5 R rc=$(cat "$T5/R/rc") (0: go on; anything else: STOP)" || { echo "l5 R running"; bash "$LIVE" "$REG"; tail -n 3 "$T5/R/out/local-only/console.txt"; }
+  [L5.10] $ bash "$LAUNCH" unregister "$T5/R"; cat "$T5/R/stamp-end.txt"; tail -n 6 "$T5/R/out/local-only/console.txt"; bash "$LAUNCH" redo "$T5/R" > "$T5/L5-redo.txt" 2>&1; echo "L5.10 redo rc=$? (0 = the redo and long-call counts read from the L5 leg's leg.json, counts only: L6.10's read, run once before the spend, BG.17)"; cat "$T5/L5-redo.txt"
+  The structural stop rules (XB2-K (e), RS1-RS5) on Leg R's three runs: a STOP here stops the launch (a trip on X is a CONTENT STOP for the design author; on T1 / T2 a SERVE STOP, the controller reads the serve).
+  [L5.12] $ D=$(bash "$LAUNCH" rundir "$T5/R" R) && (cd "$LANE" && KM_TOML="$M/km.toml" PYTHONPATH="$LPP" $PY -m xprompt.legr canary-check --run-dir "$D" --rules "$RULES") > "$T5/canary-R.txt" 2>&1; rc=$?; cat "$T5/canary-R.txt"; echo "L5.12 rc=$rc (Leg R's LEG dir: its canary document's three runs; 0 = no structural stop; 3 = STOP; 2 = refused, or no single leg dir: STOP)"
+  Every guard, parser and read tool of the runline on that REAL output, with --not-a-reading (BG.17), outputs under
+  $T5/local-only/reads/. L5 checks that the chain RUNS END TO END, not that it reads: a step is PASS (rc 0, its output
+  written), NO-READING (its output written with the tool's NO READING word: expected on one document) or FAILED (a
+  refusal, which writes no output, a crash, a missing or unparsable output, a VOID, a line the tool no longer takes);
+  the launcher's header states the rule (controller D-1384, XB2-I F1). Under r4 the root holds Leg R alone: `reads`
+  runs Leg R's chain (derive T1 / X / T2, measures, margins, window) and prints Leg S's part (derive S-T / S-X,
+  bounds, verdict) NOT RUN; no S2 tool touches an S1 run of record here.
+  [L5.13] $ bash "$LAUNCH" reads "$T5"; echo "L5.13 rc=$? (0 = READS-OK, the NO-READING steps listed; 3 = READS-FAILED: no launch, read $T5/local-only/reads/READS.txt and the failing step's .err; 2 = refused)"
+  [L5.14] $ SPENT=$(bash "$LAUNCH" spent); echo "SPENT=$SPENT after L5 (L4.4's projection held L5; the ledger's ACTUAL count goes to S2's report, m19)"
+  L7's two reads, run once here on the throwaway legs, so neither is first executed after the spend (BG.17):
+  [L5.15] $ bash "$LAUNCH" identity "$T5/identity-l5.json" --against "$S/L2-identity.json" > "$T5/identity-l5.txt" 2>&1; rc=$?; cat "$T5/identity-l5.txt"; echo "L5.15 rc=$rc (0 = SAME as L2's read; 5 CHANGED or 4 UNREAD: the serve moved since L2: no launch, L2 again)"
+  [L5.16] $ for l in R; do a=$(sed -n 's/^lane_head //p' "$T5/$l/stamp.txt"); b=$(sed -n 's/^lane_head_end //p' "$T5/$l/stamp-end.txt"); c=$(sed -n 's/^lane_dirty_end //p' "$T5/$l/stamp-end.txt"); if test -n "$a" && test "$a" = "$b" && test "$c" = 0; then echo "l5 $l LANE-HELD head $a"; else echo "l5 $l LANE-MOVED head $a -> $b, dirty lines $c: STOP, the tree moved under a leg"; fi; done
+
+=====================================================================================================================
+L6  LAUNCH: LEG R OF RECORD AT THE FULL CAP (r4: Leg R alone; r3's L6.1-L6.6 were Leg S's), from a stamped copy in a
+    NEW leg dir of $S (BG.05, BG.07, BG.08, BG.09, BG.20); polled in the FOREGROUND; state only from check_live_runs
+    (D-1095); to stop it: the PID in its child.pid ONLY (BG.01). The run holds the extraction serve until R ends.
+=====================================================================================================================
+  [L6.7] $ bash "$LAUNCH" leg R "$S"; echo "L6.7 rc=$? (0 = launched and registered; 2 = refused: no launch)"
+  [L6.8] (repeat, <= 9 min between reads, BG.07): $ test -e "$S/R/rc" && echo "R rc=$(cat "$S/R/rc")" || { echo "R running"; bash "$LIVE" "$REG"; tail -n 3 "$S/R/out/local-only/console.txt"; }
+  [L6.9] (once the canary block has ended: legr run prints its rate and the main block's ETA before the main block): $ tail -n 30 "$S/R/out/local-only/console.txt"
+        The canary block's aggregate tokens / s and the ETA go to the owner in ONE line: INFORMATION, never a question
+        or a cap (OWN.07, R-142-194, R-144-17). A stop at the canary block (rc 3) is a reading of the instrument.
+  [L6.10] $ bash "$LAUNCH" unregister "$S/R"; cat "$S/R/stamp-end.txt"; tail -n 8 "$S/R/out/local-only/console.txt"; bash "$LAUNCH" redo "$S/R" > "$S/L6-redo.txt" 2>&1; echo "L6.10 redo rc=$? (0 = row 15 (f)'s counts from leg.json into $S/L6-redo.txt, counts only: the redos, discarded calls and window-ended calls per run and arm, the calls over 300 s per run and arm, delivered and lost; 2 = a block absent: STOP, read it)"; cat "$S/L6-redo.txt"; echo "R rc=$(cat "$S/R/rc") (0: L7, $S/L6-redo.txt's counts relayed; 3 = VOID (a non-transport failure, a unit lost twice, the redo cap exceeded) or a STOP at the canary block: L7 / L8, then the disposition list, EVAL.33; 2: refused)"
+
+=====================================================================================================================
+L7  THE IDENTITY ACROSS THE SITTING AND THE TREE UNDER EACH LEG (PLANE.24)
+=====================================================================================================================
+  Each tool asserts the engine identity at its own start and end (full field set in its run.json) and VOIDs a leg on a
+  moved or unread field. L7.1 brackets the whole sitting against L2's read; the S2 read tools refuse five runs whose
+  identities differ (TASKPLAN 3.4: r3's S-T / S-X and this sitting's T1 / X / T2). A moved field or tree = NO READING for the stage.
+  [L7.1] $ bash "$LAUNCH" identity "$S/L7-identity.json" --against "$S/L2-identity.json" > "$S/L7-identity.txt" 2>&1; rc=$?; cat "$S/L7-identity.txt"; echo "L7.1 rc=$rc (0 = SAME as L2's read; 5 = CHANGED or 4 = UNREAD: NO READING, PLANE.24)"
+  [L7.2] $ for l in R; do a=$(sed -n 's/^lane_head //p' "$S/$l/stamp.txt"); b=$(sed -n 's/^lane_head_end //p' "$S/$l/stamp-end.txt"); c=$(sed -n 's/^lane_dirty_end //p' "$S/$l/stamp-end.txt"); if test -n "$a" && test "$a" = "$b" && test "$c" = 0; then echo "$l LANE-HELD head $a"; else echo "$l LANE-MOVED head $a -> $b, dirty lines $c: the tree moved under the leg: NO READING"; fi; done
+
+=====================================================================================================================
+L8  AFTER (TST.13; BG.03; the privacy scan; a counts-only hand-back; then XB2-S2)
+=====================================================================================================================
+  [L8.1] $ bash "$LIVE" "$REG"; n=$(grep -c -F "$S/" "$REG") || n=0; echo "register lines left for this sitting: $n (0 expected; remove any with the launcher's unregister)"
+  [L8.2] $ for l in R; do echo "$l rc=$(cat "$S/$l/rc") stamp=$(sed -n 's/^prereg_sha256 //p' "$S/$l/stamp.txt" | cut -c1-16)"; done; ls -1 "$S"/*/out/local-only/*/*/run.json
+  [L8.3] $ $PY -I /home/user/km-runs/s146/privacy/scan.py "$S" > "$S/L8-privacy.txt" 2>&1; rc=$?; tail -n 5 "$S/L8-privacy.txt"; echo "L8.3 rc=$rc (read every hit: sha256 / hex40 strings in stamps are expected; anything else outside local-only/: STOP and read it)"
+  Then the hand-back: the rc and run.json of each leg quoted with their exit codes, counts only (EVAL.14), nothing
+  committed by this runline. Then XB2-S2 (the label-free read on the five runs: r3's S-T / S-X runs of record and this
+  sitting's T1 / X / T2; derive, measures, margins, bounds, the window check, verdict s2; its own steps). Card 4.2 row
+  15 clause (f): XB2-S2 STEP (7), the text-free S2 report, restates $S/L6-redo.txt's counts (the redos, discarded and
+  window-ended calls per run and arm; the calls over 300 s per run and arm, delivered and lost), and every relay of
+  the run restates them.

@@ -1,0 +1,35 @@
+# RU<->EN exonym lexicon for the cross-script entity-blocking arm (OI-71).
+#
+# HARD SCOPE RULE (enforced by tests/unit/claims/test_translit_variants.py):
+#   NAMES ONLY. Each line is  cyrillic<TAB>latin  — a generic toponym, demonym or
+#   country/adjectival name that NO romanization scheme can reach (e.g. Россия/Russia:
+#   pg_trgm similarity 0.154, below the 0.3 candidate floor). This file MUST NOT contain
+#   attribute names, values, dates, quantities, or any corpus-derived fact. It is a
+#   deterministic dictionary, never a gold-set backdoor. Keep it under ~40 pairs; if it
+#   starts growing per-document, that is the smell (see addendum D-IMPL, OI-71).
+#
+# cyrillic	latin
+Россия	Russia
+российский	Russian
+Украина	Ukraine
+украинский	Ukrainian
+Киев	Kyiv
+Киев	Kiev
+Москва	Moscow
+московский	Moscow
+Германия	Germany
+немецкий	German
+Япония	Japan
+японский	Japanese
+Китай	China
+китайский	Chinese
+Белоруссия	Belarus
+белорусский	Belarusian
+Крым	Crimea
+крымский	Crimean
+Днепр	Dnieper
+Донбасс	Donbas
+Одесса	Odesa
+Львов	Lviv
+Европа	Europe
+европейский	European

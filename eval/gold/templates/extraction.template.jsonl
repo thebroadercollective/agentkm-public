@@ -1,0 +1,4 @@
+# km-eval annotation template — suite 'extraction', item model ExtractionPassage
+# One JSON object per line (JSONL); Literal fields show their first allowed value.
+# Delete these comment lines before adding items under eval/gold/extraction/.
+{"id": "", "text": "", "doc": "", "doc_char_start": 0, "source_type": "", "language": "en", "tags": [], "entities": [{"surface": "", "entity_class": "concept", "type_guess": "", "identifiers": {}}], "relations": [{"subj_surface": "", "predicate": "implements", "obj_surface": "", "quote": ""}], "claims": [{"entity_surface": "", "attribute_surface": "", "attribute_hint": null, "value_type": "quantity", "value_raw": "", "value_norm": null, "modality": "requirement", "polarity": "affirms", "scope": {}, "source_confidence": "asserted", "span": {"quote": "?", "char_start": 0, "char_end": 1}}]}

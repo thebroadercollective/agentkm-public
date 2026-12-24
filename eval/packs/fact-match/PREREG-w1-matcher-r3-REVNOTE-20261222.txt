@@ -1,0 +1,11 @@
+REVISION NOTE 2 TO PREREG-w1-matcher-r3 (2026-12-22, session 147; controller, REV.02; the pattern of the note of 2026-11-17, whose text and pin file stay as they are)
+
+1. WHAT CHANGED. eval/tools/fact_match_c0/draw_g.py, one statement: where the draw switches the support judge off for its
+   own copy of the configuration, it now also sets [extraction].unworded_denials = "off". The shipped value is "mixed"
+   since batch 8 (OI-1255, R-147-347), and "mixed" refuses a configuration without the judge.
+2. WHY IT CHANGES NO RESULT. "off" is the behaviour the code had when r3 was drawn: the lever did not exist. The draw calls
+   no model. The population is held by three tests that ran green on the new bytes: test_the_pack_of_record_is_this_code_s_output,
+   test_the_committed_dry_run_is_this_code_s_output and test_the_draw_reads_the_frozen_suite_not_the_live_one.
+3. PIN. eval/packs/fact-match/module-pin-r3-revnote-20261222.json: draw_g.py 66bd5cc2a0c335822a35239ea048ba6a6304fe7c44ac1931d69bb42e5cc09307 ->
+   365e4570c1a7bb5d2ff465a59856fb7f73f5752163451459a843ee81593570eb; the frozen suite's four files as before. The draw's own module pin
+   (module-pin-r3.json) is unchanged and still checked first.

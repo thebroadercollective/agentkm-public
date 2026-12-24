@@ -1,0 +1,139 @@
+/* Inspector: the conversation-turn panel (session 141 UIWIRE, DESIGN §10). Tokens only (OI-787). */
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-2);
+  background: var(--surface);
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.h2 {
+  margin: 0;
+  font-size: var(--font-size-4);
+}
+
+.sub {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-size-2);
+}
+
+.sub a,
+.turns a {
+  color: var(--verdigris);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: var(--font-size-2);
+  font-weight: 600;
+}
+
+.userText {
+  margin: 0;
+  max-width: var(--measure-prose);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.kv {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  min-width: 0;
+}
+
+.kvRow {
+  display: grid;
+  grid-template-columns: minmax(8rem, 14rem) minmax(0, 1fr);
+  gap: var(--space-3);
+  font-size: var(--font-size-1);
+}
+
+.kvRow dt {
+  color: var(--muted);
+}
+
+.kvRow dd {
+  margin: 0;
+  min-width: 0;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+.table {
+  width: 100%;
+  max-width: 36rem;
+  border-collapse: collapse;
+  font-size: var(--font-size-1);
+}
+
+.table th,
+.table td {
+  padding: var(--space-1) var(--space-2);
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+}
+
+.table th {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.json {
+  margin: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: var(--font-size-1);
+  white-space: pre-wrap;
+}
+
+.list,
+.turns {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0;
+  padding-left: var(--space-5);
+  font-size: var(--font-size-2);
+}
+
+.here {
+  font-weight: 600;
+}
+
+.muted {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-size-1);
+}
+
+@media (max-width: 40rem) {
+  .kvRow {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}

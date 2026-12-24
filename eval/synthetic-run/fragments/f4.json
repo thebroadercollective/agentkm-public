@@ -1,0 +1,2647 @@
+{
+  "lane": "f4",
+  "documents": [
+    {
+      "path": "docs/email/f4-brimfjord-scope-thread-en.eml",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F4] EN scope thread between terminal operations desks — carries the EN poles of several scope traps (declared duty/power/stowage scopes).",
+      "render": {
+        "narratives": [
+          {
+            "text": "Nothing below should be read outside the scope its own line names, whether the line concerns the Vaskehavn cold terminal, the Marnes Bay terminal or another site on the Brimfjord Terminal Operators rotation.",
+            "mentions": [
+              [
+                "e-sp-033",
+                "Brimfjord Terminal Operators"
+              ],
+              [
+                "e-term-vaskehavn",
+                "Vaskehavn cold terminal"
+              ],
+              [
+                "e-sp-010",
+                "Marnes Bay terminal"
+              ]
+            ]
+          }
+        ],
+        "email": {
+          "From": "Ida Ravnsborg <i.ravnsborg@brimfjord-ops.example>",
+          "To": "Scope working group <scope-wg@brimfjord-ops.example>",
+          "Subject": "Duty-scope readings — Vaskehavn, Marnes Bay, Selvag",
+          "Date": "Tue, 17 Mar 2026 08:40:00 +0100",
+          "Message-ID": "<20260317-brimfjord-scope-01@brimfjord-ops.example>",
+          "greeting": "All,",
+          "signature": "Best,\nIda Ravnsborg\nBrimfjord Terminal Operators"
+        },
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "Headers, greeting and the opening paragraph assert no attribute value."
+        }
+      }
+    },
+    {
+      "path": "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+      "source_type": "email",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "twin_of": "docs/email/f4-brimfjord-scope-thread-en.eml",
+      "description": "[F4] RU twin of the Brimfjord scope thread — carries the RU poles of the cross-language scope traps.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Ничто из приведённого ниже не следует читать за пределами той области применения, которая указана в самой строке, — относится ли строка к терминалу Васкехавн, к терминалу Марнес-Бей или к другому объекту на маршруте службы Бримфьорд Терминал Оперейторс.",
+            "mentions": [
+              [
+                "e-sp-033",
+                "Бримфьорд Терминал Оперейторс"
+              ],
+              [
+                "e-term-vaskehavn",
+                "Васкехавн"
+              ],
+              [
+                "e-sp-010",
+                "терминалу Марнес-Бей"
+              ]
+            ]
+          }
+        ],
+        "email": {
+          "From": "Ида Равнсборг <i.ravnsborg@brimfjord-ops.example>",
+          "To": "Рабочая группа по областям применения <scope-wg@brimfjord-ops.example>",
+          "Subject": "Замеры по областям применения — Васкехавн, Марнес-Бей, Сельвог",
+          "Date": "Tue, 17 Mar 2026 08:55:00 +0100",
+          "Message-ID": "<20260317-brimfjord-oblast-01@brimfjord-ops.example>",
+          "greeting": "Коллеги,",
+          "signature": "С уважением,\nИда Равнсборг\nБримфьорд Терминал Оперейторс"
+        },
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "Заголовки, приветствие и вводный абзац не утверждают ни одного значения."
+        }
+      }
+    },
+    {
+      "path": "docs/chat/f4-quay-scope-watch-en.txt",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F4] EN quay-side scope watch transcript (tier 4) — untwinned EN; observation-side poles of the scope traps.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Quay scope watch — Selvag quay 4 and Skerry Point reefer yard rotations; picking up where the previous watch left off, nothing outstanding to hand over yet.",
+            "mentions": [
+              [
+                "e-sp-011",
+                "Selvag quay 4"
+              ],
+              [
+                "e-sp-012",
+                "Skerry Point reefer yard"
+              ]
+            ]
+          }
+        ],
+        "chat": {
+          "nicks": [
+            "k.aalborg",
+            "s.riis",
+            "m.tveit"
+          ],
+          "fillers": [
+            "ack",
+            "copy that",
+            "logged"
+          ]
+        },
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "Nicks, fillers and the opening line assert no attribute value."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f4-kv880-duty-matrix-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F4] EN duty-mode matrix — the primary scope-declaring techdoc; twinned by the RU matrix.",
+      "render": {
+        "title": "# Kaltvind KV-880 — Duty-Mode Matrix",
+        "sections": [
+          "## Scope of Application",
+          "## Duty Modes",
+          "## Stowage and Power"
+        ],
+        "narratives": [
+          {
+            "text": "Scope note for the Kaltvind KV-880 duty matrix, Vaskehavn cold terminal copy: every row below is valid only inside the scope of application printed beside it, and no row carries outside that scope.",
+            "mentions": [
+              [
+                "e-reefer-kv880",
+                "Kaltvind KV-880"
+              ],
+              [
+                "e-term-vaskehavn",
+                "Vaskehavn cold terminal"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "Title, section headings and the framing paragraph carry no value."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "twin_of": "docs/techdoc/f4-kv880-duty-matrix-en.md",
+      "description": "[F4] RU twin of the duty-mode matrix — same frames, RU poles of the cross-language scope traps.",
+      "render": {
+        "title": "# Матрица эксплуатационных режимов (Кальтвинд КВ-880)",
+        "sections": [
+          "## Область применения",
+          "## Эксплуатационные режимы",
+          "## Укладка и питание"
+        ],
+        "narratives": [
+          {
+            "text": "Пояснение к матрице эксплуатационных режимов Кальтвинд КВ-880, экземпляр терминала Васкехавн: каждая строка ниже действует только в пределах указанной рядом области применения и за её пределы не переносится.",
+            "mentions": [
+              [
+                "e-reefer-kv880",
+                "Кальтвинд КВ-880"
+              ],
+              [
+                "e-term-vaskehavn",
+                "Васкехавн"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "Заголовок, рубрики и вводный абзац не содержат значений."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F4] EN clip-on genset scope manual; twinned by the RU manual.",
+      "render": {
+        "title": "# Gelida GX-40 Clip-On Genset — Scope Manual",
+        "sections": [
+          "## Applicability",
+          "## Powered Duty Limits",
+          "## Ventilation"
+        ],
+        "narratives": [
+          {
+            "text": "Gelida GX-40 genset. For Selvag quay 4, see the Applicability section; for limits, see Powered Duty Limits.",
+            "mentions": [
+              [
+                "e-sp-021",
+                "Gelida GX-40 genset"
+              ],
+              [
+                "e-sp-011",
+                "Selvag quay 4"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "Title, section headings and the framing paragraph carry no value."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "twin_of": "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+      "description": "[F4] RU twin of the GX-40 scope manual — same frames, RU poles.",
+      "render": {
+        "title": "# Гелида ГХ-40 — руководство по областям применения",
+        "sections": [
+          "## Применимость",
+          "## Пределы при автономном питании",
+          "## Вентиляция"
+        ],
+        "narratives": [
+          {
+            "text": "Гелида ГХ-40. О причале 4 Сельвог — см. раздел «Применимость»; о пределах — см. раздел «Пределы при автономном питании».",
+            "mentions": [
+              [
+                "e-sp-021",
+                "Гелида ГХ-40"
+              ],
+              [
+                "e-sp-011",
+                "причале 4 Сельвог"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "Заголовок, рубрики и вводный абзац не содержат значений."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f4-polarwatch-scope-notes-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F4] EN Polar Watch scope notes — untwinned EN; the second EN pole source for the same-language scope traps.",
+      "render": {
+        "title": "# Polar Watch Scope Notes — Yard and Hub Duty Limits",
+        "sections": [
+          "## Reading These Notes",
+          "## Yard Limits",
+          "## Hub Limits"
+        ],
+        "narratives": [
+          {
+            "text": "These notes collect the duty limits the Polar Watch monitoring platform reports for the Skerry Point reefer yard and the Tundra Gate cold hub, each recorded against the duty mode in force at the time.",
+            "mentions": [
+              [
+                "e-sp-047",
+                "Polar Watch monitoring platform"
+              ],
+              [
+                "e-sp-012",
+                "Skerry Point reefer yard"
+              ],
+              [
+                "e-sp-013",
+                "Tundra Gate cold hub"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "Title, section headings and the framing paragraph carry no value."
+        }
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-f4-001",
+      "entity": "e-sp-058",
+      "attribute": "defrost_duration_max",
+      "value_raw": "45 min",
+      "value_norm": {
+        "mag": 45.0,
+        "unit": "min",
+        "si": 2700.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "defrost",
+        "cargo": "frozen"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-002",
+      "entity": "e-sp-058",
+      "attribute": "defrost_duration_max",
+      "value_raw": "28 min",
+      "value_norm": {
+        "mag": 28.0,
+        "unit": "min",
+        "si": 1680.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "defrost",
+        "cargo": "chilled"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-003",
+      "entity": "e-sp-058",
+      "attribute": "defrost_interval_max",
+      "value_raw": "8 h",
+      "value_norm": {
+        "mag": 8.0,
+        "unit": "h",
+        "si": 28800.0
+      },
+      "modality": "requirement",
+      "scope": {
+        "mode": "transit",
+        "leg": "ocean"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-004",
+      "entity": "e-sp-058",
+      "attribute": "defrost_interval_max",
+      "value_raw": "5 ч",
+      "value_norm": {
+        "mag": 5.0,
+        "unit": "h",
+        "si": 18000.0
+      },
+      "modality": "requirement",
+      "scope": {
+        "mode": "transit",
+        "leg": "inland"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-005",
+      "entity": "e-sp-057",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "320 m3/h",
+      "value_norm": {
+        "mag": 320.0,
+        "unit": "m3/h",
+        "si": 0.08888888888888889
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "pulldown",
+        "cargo": "chilled"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-006",
+      "entity": "e-sp-057",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "190 м³/ч",
+      "value_norm": {
+        "mag": 190.0,
+        "unit": "m3/h",
+        "si": 0.05277777777777778
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "pulldown",
+        "cargo": "frozen"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-007",
+      "entity": "e-sp-057",
+      "attribute": "door_open_time_max",
+      "value_raw": "3 min",
+      "value_norm": {
+        "mag": 3.0,
+        "unit": "min",
+        "si": 180.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "pulldown"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-008",
+      "entity": "e-sp-057",
+      "attribute": "door_open_time_max",
+      "value_raw": "9 min",
+      "value_norm": {
+        "mag": 9.0,
+        "unit": "min",
+        "si": 540.0
+      },
+      "modality": "observation",
+      "scope": {
+        "mode": "standby"
+      },
+      "language": "en",
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml"
+      ]
+    },
+    {
+      "id": "f-f4-009",
+      "entity": "e-term-vaskehavn",
+      "attribute": "door_open_time_max",
+      "value_raw": "4 min",
+      "value_norm": {
+        "mag": 4.0,
+        "unit": "min",
+        "si": 240.0
+      },
+      "modality": "requirement",
+      "scope": {
+        "stow": "deck"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-010",
+      "entity": "e-term-vaskehavn",
+      "attribute": "door_open_time_max",
+      "value_raw": "8 мин",
+      "value_norm": {
+        "mag": 8.0,
+        "unit": "min",
+        "si": 480.0
+      },
+      "modality": "observation",
+      "scope": {
+        "stow": "hold"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml"
+      ]
+    },
+    {
+      "id": "f-f4-011",
+      "entity": "e-term-vaskehavn",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "30 moves/h",
+      "value_norm": {
+        "mag": 30.0,
+        "unit": "moves/h",
+        "si": 0.008333333333333333
+      },
+      "modality": "decision",
+      "scope": {
+        "plug": "quay"
+      },
+      "language": "en",
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml"
+      ]
+    },
+    {
+      "id": "f-f4-012",
+      "entity": "e-term-vaskehavn",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "18 операций/ч",
+      "value_norm": {
+        "mag": 18.0,
+        "unit": "moves/h",
+        "si": 0.005
+      },
+      "modality": "specification",
+      "scope": {
+        "plug": "genset"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-013",
+      "entity": "e-sp-002",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "96 h",
+      "value_norm": {
+        "mag": 96.0,
+        "unit": "h",
+        "si": 345600.0
+      },
+      "modality": "specification",
+      "scope": {
+        "leg": "ocean"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-014",
+      "entity": "e-sp-002",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "14 ч",
+      "value_norm": {
+        "mag": 14.0,
+        "unit": "h",
+        "si": 50400.0
+      },
+      "modality": "specification",
+      "scope": {
+        "leg": "inland"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-015",
+      "entity": "e-sp-002",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "90 m3/h",
+      "value_norm": {
+        "mag": 90.0,
+        "unit": "m3/h",
+        "si": 0.025
+      },
+      "modality": "specification",
+      "scope": {
+        "cargo": "frozen"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-016",
+      "entity": "e-sp-002",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "260 m3/h",
+      "value_norm": {
+        "mag": 260.0,
+        "unit": "m3/h",
+        "si": 0.07222222222222222
+      },
+      "modality": "specification",
+      "scope": {
+        "cargo": "chilled"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-017",
+      "entity": "e-sp-010",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "27 moves/h",
+      "value_norm": {
+        "mag": 27.0,
+        "unit": "moves/h",
+        "si": 0.0075
+      },
+      "modality": "observation",
+      "scope": {
+        "plug": "quay",
+        "stow": "deck"
+      },
+      "language": "en",
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml"
+      ]
+    },
+    {
+      "id": "f-f4-018",
+      "entity": "e-sp-010",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "15 moves/h",
+      "value_norm": {
+        "mag": 15.0,
+        "unit": "moves/h",
+        "si": 0.004166666666666667
+      },
+      "modality": "observation",
+      "scope": {
+        "plug": "genset",
+        "stow": "deck"
+      },
+      "language": "en",
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f4-019",
+      "entity": "e-sp-010",
+      "attribute": "door_open_time_max",
+      "value_raw": "5 мин",
+      "value_norm": {
+        "mag": 5.0,
+        "unit": "min",
+        "si": 300.0
+      },
+      "modality": "requirement",
+      "scope": {
+        "mode": "transit"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-020",
+      "entity": "e-sp-010",
+      "attribute": "door_open_time_max",
+      "value_raw": "11 мин",
+      "value_norm": {
+        "mag": 11.0,
+        "unit": "min",
+        "si": 660.0
+      },
+      "modality": "observation",
+      "scope": {
+        "plug": "genset"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml"
+      ]
+    },
+    {
+      "id": "f-f4-021",
+      "entity": "e-sp-011",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "36 moves/h",
+      "value_norm": {
+        "mag": 36.0,
+        "unit": "moves/h",
+        "si": 0.01
+      },
+      "modality": "specification",
+      "scope": {
+        "stow": "deck"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-022",
+      "entity": "e-sp-011",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "20 операций/ч",
+      "value_norm": {
+        "mag": 20.0,
+        "unit": "moves/h",
+        "si": 0.005555555555555556
+      },
+      "modality": "observation",
+      "scope": {
+        "cargo": "frozen"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml"
+      ]
+    },
+    {
+      "id": "f-f4-023",
+      "entity": "e-sp-011",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "72 h",
+      "value_norm": {
+        "mag": 72.0,
+        "unit": "h",
+        "si": 259200.0
+      },
+      "modality": "specification",
+      "scope": {
+        "leg": "ocean",
+        "cargo": "frozen"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-024",
+      "entity": "e-sp-011",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "10 h",
+      "value_norm": {
+        "mag": 10.0,
+        "unit": "h",
+        "si": 36000.0
+      },
+      "modality": "observation",
+      "scope": {
+        "leg": "inland",
+        "cargo": "frozen"
+      },
+      "language": "en",
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f4-025",
+      "entity": "e-sp-012",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "6 moves/h",
+      "value_norm": {
+        "mag": 6.0,
+        "unit": "moves/h",
+        "si": 0.0016666666666666668
+      },
+      "modality": "observation",
+      "scope": {
+        "mode": "standby"
+      },
+      "language": "en",
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f4-026",
+      "entity": "e-sp-012",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "24 операции/ч",
+      "value_norm": {
+        "mag": 24.0,
+        "unit": "moves/h",
+        "si": 0.006666666666666667
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "transit"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-027",
+      "entity": "e-sp-012",
+      "attribute": "defrost_duration_max",
+      "value_raw": "50 min",
+      "value_norm": {
+        "mag": 50.0,
+        "unit": "min",
+        "si": 3000.0
+      },
+      "modality": "specification",
+      "scope": {
+        "cargo": "frozen"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-028",
+      "entity": "e-sp-012",
+      "attribute": "defrost_duration_max",
+      "value_raw": "30 min",
+      "value_norm": {
+        "mag": 30.0,
+        "unit": "min",
+        "si": 1800.0
+      },
+      "modality": "specification",
+      "scope": {
+        "cargo": "chilled"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-029",
+      "entity": "e-sp-013",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "33 операции/ч",
+      "value_norm": {
+        "mag": 33.0,
+        "unit": "moves/h",
+        "si": 0.009166666666666667
+      },
+      "modality": "decision",
+      "scope": {
+        "plug": "quay"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml"
+      ]
+    },
+    {
+      "id": "f-f4-030",
+      "entity": "e-sp-013",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "12 операций/ч",
+      "value_norm": {
+        "mag": 12.0,
+        "unit": "moves/h",
+        "si": 0.0033333333333333335
+      },
+      "modality": "specification",
+      "scope": {
+        "stow": "hold"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-031",
+      "entity": "e-sp-013",
+      "attribute": "defrost_interval_max",
+      "value_raw": "12 h",
+      "value_norm": {
+        "mag": 12.0,
+        "unit": "h",
+        "si": 43200.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "defrost",
+        "stow": "deck"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-032",
+      "entity": "e-sp-013",
+      "attribute": "defrost_interval_max",
+      "value_raw": "7 ч",
+      "value_norm": {
+        "mag": 7.0,
+        "unit": "h",
+        "si": 25200.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "defrost",
+        "stow": "hold"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-033",
+      "entity": "e-sp-021",
+      "attribute": "defrost_duration_max",
+      "value_raw": "55 min",
+      "value_norm": {
+        "mag": 55.0,
+        "unit": "min",
+        "si": 3300.0
+      },
+      "modality": "specification",
+      "scope": {
+        "plug": "genset",
+        "cargo": "frozen"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-034",
+      "entity": "e-sp-021",
+      "attribute": "defrost_duration_max",
+      "value_raw": "32 мин",
+      "value_norm": {
+        "mag": 32.0,
+        "unit": "min",
+        "si": 1920.0
+      },
+      "modality": "specification",
+      "scope": {
+        "plug": "genset",
+        "cargo": "chilled"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml"
+      ]
+    },
+    {
+      "id": "f-f4-035",
+      "entity": "e-sp-021",
+      "attribute": "defrost_interval_max",
+      "value_raw": "6 h",
+      "value_norm": {
+        "mag": 6.0,
+        "unit": "h",
+        "si": 21600.0
+      },
+      "modality": "specification",
+      "scope": {
+        "plug": "genset"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-036",
+      "entity": "e-sp-021",
+      "attribute": "defrost_interval_max",
+      "value_raw": "14 h",
+      "value_norm": {
+        "mag": 14.0,
+        "unit": "h",
+        "si": 50400.0
+      },
+      "modality": "observation",
+      "scope": {
+        "plug": "quay"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-037",
+      "entity": "e-sp-002",
+      "attribute": "defrost_interval_max",
+      "value_raw": "9 h",
+      "value_norm": {
+        "mag": 9.0,
+        "unit": "h",
+        "si": 32400.0
+      },
+      "modality": "observation",
+      "scope": {
+        "leg": "ocean",
+        "mode": "transit"
+      },
+      "language": "en",
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f4-038",
+      "entity": "e-sp-002",
+      "attribute": "defrost_interval_max",
+      "value_raw": "20 ч",
+      "value_norm": {
+        "mag": 20.0,
+        "unit": "h",
+        "si": 72000.0
+      },
+      "modality": "specification",
+      "scope": {
+        "leg": "ocean",
+        "mode": "standby"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-039",
+      "entity": "e-sp-010",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "280 м³/ч",
+      "value_norm": {
+        "mag": 280.0,
+        "unit": "m3/h",
+        "si": 0.07777777777777778
+      },
+      "modality": "specification",
+      "scope": {
+        "cargo": "chilled"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-040",
+      "entity": "e-sp-010",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "60 м³/ч",
+      "value_norm": {
+        "mag": 60.0,
+        "unit": "m3/h",
+        "si": 0.016666666666666666
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "defrost"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-041",
+      "entity": "e-term-vaskehavn",
+      "attribute": "defrost_interval_max",
+      "value_raw": "6 h",
+      "value_norm": {
+        "mag": 6.0,
+        "unit": "h",
+        "si": 21600.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "transit"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-042",
+      "entity": "e-term-vaskehavn",
+      "attribute": "defrost_interval_max",
+      "value_raw": "6,2 ч",
+      "value_norm": {
+        "mag": 6.2,
+        "unit": "h",
+        "si": 22320.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "transit"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-043",
+      "entity": "e-term-vaskehavn",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "240 m3/h",
+      "value_norm": {
+        "mag": 240.0,
+        "unit": "m3/h",
+        "si": 0.06666666666666667
+      },
+      "modality": "specification",
+      "scope": {
+        "cargo": "chilled"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-044",
+      "entity": "e-term-vaskehavn",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "245 м³/ч",
+      "value_norm": {
+        "mag": 245.0,
+        "unit": "m3/h",
+        "si": 0.06805555555555555
+      },
+      "modality": "specification",
+      "scope": {
+        "cargo": "chilled",
+        "stow": "deck"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-045",
+      "entity": "e-term-vaskehavn",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "36 h",
+      "value_norm": {
+        "mag": 36.0,
+        "unit": "h",
+        "si": 129600.0
+      },
+      "modality": "observation",
+      "scope": {
+        "leg": "inland"
+      },
+      "language": "en",
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f4-046",
+      "entity": "e-term-vaskehavn",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "37 ч",
+      "value_norm": {
+        "mag": 37.0,
+        "unit": "h",
+        "si": 133200.0
+      },
+      "modality": "observation",
+      "scope": {
+        "leg": "inland"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/chat/vakhta-reefer-ru.txt"
+      ]
+    },
+    {
+      "id": "f-f4-047",
+      "entity": "e-sp-002",
+      "attribute": "door_open_time_max",
+      "value_raw": "4 min",
+      "value_norm": {
+        "mag": 4.0,
+        "unit": "min",
+        "si": 240.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "transit"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-048",
+      "entity": "e-sp-002",
+      "attribute": "door_open_time_max",
+      "value_raw": "4.1 min",
+      "value_norm": {
+        "mag": 4.1,
+        "unit": "min",
+        "si": 245.99999999999997
+      },
+      "modality": "observation",
+      "scope": {
+        "mode": "transit",
+        "cargo": "frozen"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-049",
+      "entity": "e-sp-002",
+      "attribute": "defrost_duration_max",
+      "value_raw": "40 min",
+      "value_norm": {
+        "mag": 40.0,
+        "unit": "min",
+        "si": 2400.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "defrost"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-050",
+      "entity": "e-sp-002",
+      "attribute": "defrost_duration_max",
+      "value_raw": "41 мин",
+      "value_norm": {
+        "mag": 41.0,
+        "unit": "min",
+        "si": 2460.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "defrost"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-051",
+      "entity": "e-sp-010",
+      "attribute": "defrost_duration_max",
+      "value_raw": "35 min",
+      "value_norm": {
+        "mag": 35.0,
+        "unit": "min",
+        "si": 2100.0
+      },
+      "modality": "specification",
+      "scope": {
+        "stow": "hold"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-052",
+      "entity": "e-sp-010",
+      "attribute": "defrost_duration_max",
+      "value_raw": "34 min",
+      "value_norm": {
+        "mag": 34.0,
+        "unit": "min",
+        "si": 2040.0
+      },
+      "modality": "observation",
+      "scope": {
+        "stow": "hold"
+      },
+      "language": "en",
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f4-053",
+      "entity": "e-sp-010",
+      "attribute": "defrost_interval_max",
+      "value_raw": "7 h",
+      "value_norm": {
+        "mag": 7.0,
+        "unit": "h",
+        "si": 25200.0
+      },
+      "modality": "observation",
+      "scope": {
+        "mode": "transit"
+      },
+      "language": "en",
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml"
+      ]
+    },
+    {
+      "id": "f-f4-054",
+      "entity": "e-sp-010",
+      "attribute": "defrost_interval_max",
+      "value_raw": "7,2 ч",
+      "value_norm": {
+        "mag": 7.2,
+        "unit": "h",
+        "si": 25920.0
+      },
+      "modality": "specification",
+      "scope": {},
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-055",
+      "entity": "e-sp-011",
+      "attribute": "door_open_time_max",
+      "value_raw": "3 min",
+      "value_norm": {
+        "mag": 3.0,
+        "unit": "min",
+        "si": 180.0
+      },
+      "modality": "specification",
+      "scope": {
+        "plug": "quay"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-056",
+      "entity": "e-sp-011",
+      "attribute": "door_open_time_max",
+      "value_raw": "3,1 мин",
+      "value_norm": {
+        "mag": 3.1,
+        "unit": "min",
+        "si": 186.0
+      },
+      "modality": "observation",
+      "scope": {
+        "plug": "quay"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml"
+      ]
+    },
+    {
+      "id": "f-f4-057",
+      "entity": "e-sp-011",
+      "attribute": "defrost_interval_max",
+      "value_raw": "9 h",
+      "value_norm": {
+        "mag": 9.0,
+        "unit": "h",
+        "si": 32400.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "defrost"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-058",
+      "entity": "e-sp-011",
+      "attribute": "defrost_interval_max",
+      "value_raw": "8,7 ч",
+      "value_norm": {
+        "mag": 8.7,
+        "unit": "h",
+        "si": 31319.999999999996
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "defrost",
+        "leg": "inland"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-059",
+      "entity": "e-sp-012",
+      "attribute": "door_open_time_max",
+      "value_raw": "5 min",
+      "value_norm": {
+        "mag": 5.0,
+        "unit": "min",
+        "si": 300.0
+      },
+      "modality": "observation",
+      "scope": {
+        "cargo": "frozen"
+      },
+      "language": "en",
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f4-060",
+      "entity": "e-sp-012",
+      "attribute": "door_open_time_max",
+      "value_raw": "5.2 min",
+      "value_norm": {
+        "mag": 5.2,
+        "unit": "min",
+        "si": 312.0
+      },
+      "modality": "specification",
+      "scope": {
+        "cargo": "frozen"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-061",
+      "entity": "e-sp-012",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "180 m3/h",
+      "value_norm": {
+        "mag": 180.0,
+        "unit": "m3/h",
+        "si": 0.05
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "transit"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-062",
+      "entity": "e-sp-012",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "185 м³/ч",
+      "value_norm": {
+        "mag": 185.0,
+        "unit": "m3/h",
+        "si": 0.05138888888888889
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "transit"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-063",
+      "entity": "e-sp-013",
+      "attribute": "door_open_time_max",
+      "value_raw": "6 min",
+      "value_norm": {
+        "mag": 6.0,
+        "unit": "min",
+        "si": 360.0
+      },
+      "modality": "specification",
+      "scope": {
+        "stow": "deck"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-064",
+      "entity": "e-sp-013",
+      "attribute": "door_open_time_max",
+      "value_raw": "6,2 мин",
+      "value_norm": {
+        "mag": 6.2,
+        "unit": "min",
+        "si": 372.0
+      },
+      "modality": "observation",
+      "scope": {
+        "stow": "deck",
+        "cargo": "chilled"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml"
+      ]
+    },
+    {
+      "id": "f-f4-065",
+      "entity": "e-sp-013",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "150 m3/h",
+      "value_norm": {
+        "mag": 150.0,
+        "unit": "m3/h",
+        "si": 0.041666666666666664
+      },
+      "modality": "specification",
+      "scope": {
+        "cargo": "frozen"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-066",
+      "entity": "e-sp-013",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "152 м³/ч",
+      "value_norm": {
+        "mag": 152.0,
+        "unit": "m3/h",
+        "si": 0.042222222222222223
+      },
+      "modality": "specification",
+      "scope": {
+        "cargo": "frozen"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-067",
+      "entity": "e-sp-021",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "120 m3/h",
+      "value_norm": {
+        "mag": 120.0,
+        "unit": "m3/h",
+        "si": 0.03333333333333333
+      },
+      "modality": "specification",
+      "scope": {
+        "plug": "genset"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-068",
+      "entity": "e-sp-021",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "123 м³/ч",
+      "value_norm": {
+        "mag": 123.0,
+        "unit": "m3/h",
+        "si": 0.034166666666666665
+      },
+      "modality": "specification",
+      "scope": {
+        "plug": "genset"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-069",
+      "entity": "e-sp-021",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "48 h",
+      "value_norm": {
+        "mag": 48.0,
+        "unit": "h",
+        "si": 172800.0
+      },
+      "modality": "observation",
+      "scope": {
+        "plug": "genset"
+      },
+      "language": "en",
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml"
+      ]
+    },
+    {
+      "id": "f-f4-070",
+      "entity": "e-sp-021",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "49 h",
+      "value_norm": {
+        "mag": 49.0,
+        "unit": "h",
+        "si": 176400.0
+      },
+      "modality": "specification",
+      "scope": {
+        "plug": "genset",
+        "leg": "ocean"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-071",
+      "entity": "e-sp-057",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "18 h",
+      "value_norm": {
+        "mag": 18.0,
+        "unit": "h",
+        "si": 64800.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "pulldown"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-072",
+      "entity": "e-sp-057",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "18,5 ч",
+      "value_norm": {
+        "mag": 18.5,
+        "unit": "h",
+        "si": 66600.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "pulldown"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-073",
+      "entity": "e-sp-058",
+      "attribute": "door_open_time_max",
+      "value_raw": "12 min",
+      "value_norm": {
+        "mag": 12.0,
+        "unit": "min",
+        "si": 720.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "defrost"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-074",
+      "entity": "e-sp-058",
+      "attribute": "door_open_time_max",
+      "value_raw": "12,5 мин",
+      "value_norm": {
+        "mag": 12.5,
+        "unit": "min",
+        "si": 750.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "defrost"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-075",
+      "entity": "e-sp-058",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "90 m3/h",
+      "value_norm": {
+        "mag": 90.0,
+        "unit": "m3/h",
+        "si": 0.025
+      },
+      "modality": "observation",
+      "scope": {
+        "mode": "defrost"
+      },
+      "language": "en",
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f4-076",
+      "entity": "e-sp-058",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "92 м³/ч",
+      "value_norm": {
+        "mag": 92.0,
+        "unit": "m3/h",
+        "si": 0.025555555555555557
+      },
+      "modality": "observation",
+      "scope": {
+        "mode": "defrost",
+        "stow": "hold"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/chat/vakhta-reefer-ru.txt"
+      ]
+    },
+    {
+      "id": "f-f4-077",
+      "entity": "e-sp-011",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "210 m3/h",
+      "value_norm": {
+        "mag": 210.0,
+        "unit": "m3/h",
+        "si": 0.058333333333333334
+      },
+      "modality": "specification",
+      "scope": {
+        "leg": "ocean"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-078",
+      "entity": "e-sp-011",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "215 м³/ч",
+      "value_norm": {
+        "mag": 215.0,
+        "unit": "m3/h",
+        "si": 0.059722222222222225
+      },
+      "modality": "observation",
+      "scope": {
+        "leg": "ocean"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml"
+      ]
+    },
+    {
+      "id": "f-f4-079",
+      "entity": "e-term-vaskehavn",
+      "attribute": "defrost_duration_max",
+      "value_raw": "38 min",
+      "value_norm": {
+        "mag": 38.0,
+        "unit": "min",
+        "si": 2280.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "defrost"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-080",
+      "entity": "e-sp-002",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "26 операций/ч",
+      "value_norm": {
+        "mag": 26.0,
+        "unit": "moves/h",
+        "si": 0.007222222222222222
+      },
+      "modality": "specification",
+      "scope": {
+        "plug": "quay"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-081",
+      "entity": "e-sp-010",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "60 h",
+      "value_norm": {
+        "mag": 60.0,
+        "unit": "h",
+        "si": 216000.0
+      },
+      "modality": "specification",
+      "scope": {
+        "leg": "ocean"
+      },
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ]
+    },
+    {
+      "id": "f-f4-082",
+      "entity": "e-sp-012",
+      "attribute": "defrost_interval_max",
+      "value_raw": "10 ч",
+      "value_norm": {
+        "mag": 10.0,
+        "unit": "h",
+        "si": 36000.0
+      },
+      "modality": "specification",
+      "scope": {
+        "mode": "defrost"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ]
+    },
+    {
+      "id": "f-f4-083",
+      "entity": "e-sp-013",
+      "attribute": "defrost_duration_max",
+      "value_raw": "42 min",
+      "value_norm": {
+        "mag": 42.0,
+        "unit": "min",
+        "si": 2520.0
+      },
+      "modality": "observation",
+      "scope": {
+        "mode": "defrost"
+      },
+      "language": "en",
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml"
+      ]
+    },
+    {
+      "id": "f-f4-084",
+      "entity": "e-sp-057",
+      "attribute": "defrost_interval_max",
+      "value_raw": "11 ч",
+      "value_norm": {
+        "mag": 11.0,
+        "unit": "h",
+        "si": 39600.0
+      },
+      "modality": "observation",
+      "scope": {
+        "mode": "pulldown"
+      },
+      "language": "ru",
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml"
+      ]
+    },
+    {
+      "id": "f-w020",
+      "entity": "e-term-vaskehavn",
+      "attribute": "power_draw",
+      "value_raw": "42.0 kW",
+      "value_norm": {
+        "mag": 42.0,
+        "unit": "kW",
+        "si": 42000
+      },
+      "modality": "observation",
+      "scope": {
+        "mode": "transit"
+      },
+      "language": "en",
+      "docs": [
+        "docs/chat/reefer-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-w021",
+      "entity": "e-term-vaskehavn",
+      "attribute": "power_draw",
+      "value_raw": "43,0 кВт",
+      "value_norm": {
+        "mag": 43.0,
+        "unit": "kW",
+        "si": 43000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/chat/vakhta-reefer-ru.txt"
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "an-f4-001",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): frozen vs chilled defrost cycle length — shared key 'cargo' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-001",
+        "f-f4-002"
+      ],
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-002",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): ocean vs inland leg — shared key 'leg' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-003",
+        "f-f4-004"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-003",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): pull-down ventilation differs by cargo state — shared key 'cargo' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-005",
+        "f-f4-006"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-004",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): pull-down vs standby door discipline — shared key 'mode' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-007",
+        "f-f4-008"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-005",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): on-deck vs in-hold door limit — shared key 'stow' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-009",
+        "f-f4-010"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-006",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): quay supply vs clip-on genset move rate — shared key 'plug' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-011",
+        "f-f4-012"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-007",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): ocean vs inland leg duration — shared key 'leg' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-013",
+        "f-f4-014"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-008",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): frozen vs chilled fresh-air rate — shared key 'cargo' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-015",
+        "f-f4-016"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-009",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): two-key scopes agreeing on 'stow' but differing on 'plug' — incompatible.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-017",
+        "f-f4-018"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/email/f4-brimfjord-scope-thread-en.eml"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-010",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): DISJOINT non-empty scopes (mode vs plug) — incomparable, RU/RU.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-019",
+        "f-f4-020"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-011",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): DISJOINT non-empty scopes (stow vs cargo) — incomparable, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-021",
+        "f-f4-022"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-012",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): same cargo, different leg — shared key 'leg' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-023",
+        "f-f4-024"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-013",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): standby vs transit move rate — shared key 'mode' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-025",
+        "f-f4-026"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-014",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): frozen vs chilled defrost duration — shared key 'cargo' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-027",
+        "f-f4-028"
+      ],
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-015",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): DISJOINT non-empty scopes (plug vs stow) — incomparable, RU/RU.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-029",
+        "f-f4-030"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-016",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): same mode, different stowage — shared key 'stow' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-031",
+        "f-f4-032"
+      ],
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-017",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): same power source, different cargo state — shared key 'cargo' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-033",
+        "f-f4-034"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-018",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): genset vs quay supply defrost interval — shared key 'plug' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-035",
+        "f-f4-036"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-019",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): same leg, different duty mode — shared key 'mode' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-037",
+        "f-f4-038"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-020",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): DISJOINT non-empty scopes (cargo vs mode) — incomparable, RU/RU.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-039",
+        "f-f4-040"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-021",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, EN/RU surfaces 3.2 % apart — inside the 5 % band, mints nothing.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-041",
+        "f-f4-042"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-022",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): SUBSET scope (chilled ⊂ chilled+deck) is comparable; 2.0 % apart.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-043",
+        "f-f4-044"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-023",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, informal EN/RU watch transcripts 2.7 % apart.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-045",
+        "f-f4-046"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/chat/vakhta-reefer-ru.txt"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-024",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): SUBSET scope, spec vs observation, 2.4 % apart — no tension.",
+      "expected_tension": "none",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-047",
+        "f-f4-048"
+      ],
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-025",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 2.4 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-049",
+        "f-f4-050"
+      ],
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-026",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, techdoc vs chat, 2.9 % apart.",
+      "expected_tension": "none",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-051",
+        "f-f4-052"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-027",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): scoped vs UNSCOPED (subset) — comparable by design; 2.8 % apart, mints nothing.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-053",
+        "f-f4-054"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-028",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 3.2 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-055",
+        "f-f4-056"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-029",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): SUBSET scope, 3.3 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-057",
+        "f-f4-058"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-030",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, chat vs techdoc, 3.8 % apart.",
+      "expected_tension": "none",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-059",
+        "f-f4-060"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-031",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 2.7 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-061",
+        "f-f4-062"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-032",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): SUBSET scope, 3.2 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-063",
+        "f-f4-064"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-033",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 1.3 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-065",
+        "f-f4-066"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-034",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 2.4 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-067",
+        "f-f4-068"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-035",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): SUBSET scope, email vs techdoc, 2.0 % apart.",
+      "expected_tension": "none",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-069",
+        "f-f4-070"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-036",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 2.7 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-071",
+        "f-f4-072"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-037",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 4.0 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-073",
+        "f-f4-074"
+      ],
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-038",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): SUBSET scope, informal EN/RU watch transcripts 2.2 % apart.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-075",
+        "f-f4-076"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/chat/vakhta-reefer-ru.txt"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f4-039",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 2.3 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-077",
+        "f-f4-078"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-w011",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): cross-language terminal draw that LOOKS contradictory (42.0 kW vs 43,0 кВт, one scoped one not) but agrees within the engine's own tolerance. Must mint NOTHING.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-w020",
+        "f-w021"
+      ],
+      "docs": [
+        "docs/chat/reefer-watch-en.txt",
+        "docs/chat/vakhta-reefer-ru.txt"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    }
+  ]
+}

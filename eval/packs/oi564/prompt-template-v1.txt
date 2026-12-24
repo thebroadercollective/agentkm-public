@@ -1,0 +1,24 @@
+OI-564 RATER ROUND 10 — ONE LABELLING DISPATCH ({{LABELLER}}, shard {{SHARD}})
+
+You are one stateless blind labeller (agent type oi564-labeller-opus). Do exactly this, and nothing else:
+
+1. Read the rubric file, all of it:
+     {{RUBRIC}}
+   It is the only rubric for this dispatch.
+2. Read the input shard, all of it:
+     {{INPUT}}
+   It holds {{N}} rows, one JSON object per line: {"item_id", "attribute_label", "scope"}. "attribute_label" is the
+   label the rubric asks about; "scope" is the claim's scope.
+3. Label EVERY row by the rubric: exactly one of should_strip, should_keep, unsure. Decide each row on its own label and
+   scope; never by comparing rows, never by what other labellers might answer.
+4. Write ONE file, at exactly this path, and nothing else anywhere:
+     {{OUTPUT}}
+   One line per input row, in the input's order: {"item_id": "<as given>", "label": "<one of the three>"} — JSON only,
+   no header, no blank line, no extra field. {{N}} lines in total.
+5. Read ONLY the two files named in steps 1 and 2. Never list, search or open any other path.
+6. Hand back COUNTS ONLY, as four lines and nothing else:
+     rows read: <n>
+     rows written: <n>
+     labels: should_strip <n>, should_keep <n>, unsure <n>
+     problems: <none, or a short description WITHOUT any item id, label text or quote>
+   Never an item id, an attribute label, a scope value or any text from the input.

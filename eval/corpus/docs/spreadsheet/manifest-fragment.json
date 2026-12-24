@@ -1,0 +1,18 @@
+[
+  {
+    "path": "docs/spreadsheet/flow-test-results-en.xlsx",
+    "sha256": "7bb770d7af39e195bd7315e07db29022ac59c84c02381d4007cfe48f84bf27eb",
+    "source_type": "spreadsheet",
+    "language": "en",
+    "format": "binary",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/spreadsheet/reestr-oborudovaniya-ru.xlsx",
+    "sha256": "1be3776ed4b5f02fd8e48a80186fc1fb99b241ce19d68d87a1a8e9037047d68a",
+    "source_type": "spreadsheet",
+    "language": "ru",
+    "format": "binary",
+    "provenance": "synthetic"
+  }
+]

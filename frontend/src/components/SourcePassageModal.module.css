@@ -1,0 +1,79 @@
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-size-2);
+}
+
+.passage {
+  margin: 0;
+  max-height: min(60vh, 34rem);
+  overflow-y: auto;
+  padding-inline-end: var(--space-2);
+  font-family: var(--font-serif);
+  font-size: var(--font-size-3);
+  line-height: var(--line-height-prose);
+  color: var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.mark {
+  color: inherit;
+  background: var(--verdigris-tint-strong);
+  box-shadow: inset 0 -2px 0 var(--verdigris);
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+.pageImage {
+  max-width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-1);
+}
+
+.error {
+  margin: 0;
+  color: var(--signal-red);
+}
+
+.pageSources ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.h3 {
+  margin: 0 0 var(--space-2);
+  font-size: var(--font-size-2);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.sourceTitle {
+  margin: 0 0 var(--space-1);
+  font-weight: 500;
+}
+
+.quote {
+  margin: 0;
+  padding: var(--space-1) var(--space-3);
+  border-inline-start: 2px solid var(--verdigris);
+  font-family: var(--font-serif);
+  color: var(--ink);
+}
+
+/* Farsi DESIGN §2.1.7: rtl / unknown-direction passages and quotes take their direction from their first
+   strong character (no render strip, offsets exact); a known-ltr block is untouched. */
+.passage:not([dir="ltr"]),
+.quote:not([dir="ltr"]) {
+  unicode-bidi: plaintext;
+}

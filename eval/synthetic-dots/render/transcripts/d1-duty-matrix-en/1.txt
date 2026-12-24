@@ -1,0 +1,78 @@
+TBC Utilities — Line 4 mechanical package
+
+Pump duty matrix — Line 4
+The duty and standby operating points below are the accepted values from the
+Line 4 mechanical package. Each unit carries one duty point and one standby
+point; the two are distinguished ONLY by the spanning header above them.
+Table 1. Duty and standby operating points, Line 4 transfer pumps.
+Duty point
+
+Standby point
+
+Unit
+
+Commissioned
+Flow (m³/h)
+
+Head (m)
+
+Flow (m³/h)
+
+Head (m)
+
+P-101
+
+48.0
+
+31.5
+
+22.0
+
+34.0
+
+2024-03-11
+
+P-102
+
+51.5
+
+29.0
+
+24.5
+
+33.0
+
+2024-03-11
+
+P-103
+
+46.5
+
+33.0
+
+20.5
+
+36.5
+
+2025-01-27
+
+P-104
+
+53.0
+
+27.5
+
+26.0
+
+31.0
+
+2025-01-27
+
+Values are as accepted at commissioning. A reading quoted without its spanning header (duty or
+standby) is not a fact about the unit.
+
+Document TBC-L4-MECH-014 — uncontrolled when printed
+
+Page 1 of 1
+
+

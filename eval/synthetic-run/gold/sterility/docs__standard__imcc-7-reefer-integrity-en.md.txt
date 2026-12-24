@@ -1,0 +1,9 @@
+# IMCC-7. Reefer Integrity Requirements for Maritime Cold Chain
+
+The sections below are arranged in the order adopted for IMCC-7; headings follow the register index.
+
+## 1. Scope
+
+Scope index entries: the Kaltvind KV-880 reefer unit — see the annex table under IMCC-7.
+
+## 4. Pull-down Requirements

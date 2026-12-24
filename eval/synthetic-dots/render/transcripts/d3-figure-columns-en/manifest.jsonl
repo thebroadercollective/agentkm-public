@@ -1,0 +1,2 @@
+{"page": 1, "file": "1.txt", "provenance": "exact", "chars": 687, "tier_requested": "light", "tier_applied": "light", "degrade_retries": 0, "degrade_fallback": false, "degrade_last_error": null}
+{"page": 2, "file": "2.txt", "provenance": "exact", "chars": 947, "tier_requested": "light", "tier_applied": "light", "degrade_retries": 0, "degrade_fallback": false, "degrade_last_error": null}

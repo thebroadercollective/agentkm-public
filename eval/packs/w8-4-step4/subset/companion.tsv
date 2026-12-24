@@ -1,0 +1,33 @@
+# W8-4 step-4 subset: the CONTRADICT-WEIGHTED companion population (plan §2.1, owner ruling D3.3)
+#
+# Columns: sha256	source_type	language        (language absent in the manifest -> `null`)
+#
+# the census-max contradict document (cd11a6229b93) + a seeded draw of 7 from the other census
+# documents over 60,000 ms of contradict, seed 'w8-4-step4-companion-v1'.
+#
+# n = 8
+# source_type {'html': 8}
+# language    {'en': 4, 'ru': 4}
+#
+# RE-RUNNABLE (tests/unit/eval_tools/test_w8_4_step4_subsets.py asserts this file reproduces
+# byte for byte):   python eval/packs/w8-4-step4/build_subsets.py --write
+#
+# `source_type` is the promoted RUN manifest's (eval/real/corpus/manifest.json) — the AUTHORITY
+# under OI-66 / D-IMPL-89. `submit.sh` passes NO --source-type and asserts
+# source_type_origin = manifest on every submitted row, so a row here that disagreed with the
+# manifest is caught at submit rather than masking a manifest regression.
+#
+# The FILE PATH is deliberately absent: submit.sh resolves it from the manifest by sha256 and
+# re-hashes it on disk, so content drift under a pinned sha is caught before the arm runs.
+#
+# ⚠ The plan's §2.1 PIN for this subset, e7ef73c32606242f0aabe28859d42ff844df9e7e407bb183df7c3061cbf9e6d7, is taken over the drawn MANIFEST ROWS
+# (sha, source_type, language; an absent language rendered `None`) — NOT over this file.
+# build_subsets.py computes and asserts both.
+21eafef5ffec759112dd9c5162133080286c8775113e75ba6568d8cdcfe57634	html	en
+26c3522096c629a3d348c179cf21922fe79a0e29d732ef1d880a178dd79e63d8	html	en
+4d1c5db7a55b2f283e4be878e64e85006296ff33b12f8f7231d346cf34e78edf	html	ru
+58ac288f23aced61e274fb78b05f89e2c017321354cc481b792d03f47eb0c964	html	en
+6d2244573e6737d86c4f6e1c1add5230dfc112d67c280cc2758f817116491451	html	ru
+9db0a7ea23f6870ba9959f493a5d2b8e7843ee09be6f299918368cef6da760b4	html	ru
+cd11a6229b93eae04ee4225ccc8389241547a846d3220d5fa2b460e2b31a3519	html	ru
+fc00f8eab9efb4a047c1bf2e0785885cdc46dac3c2d97b2b3dd9e68f954fbe4d	html	en

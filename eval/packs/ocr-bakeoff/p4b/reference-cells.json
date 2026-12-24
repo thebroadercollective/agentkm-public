@@ -1,0 +1,375 @@
+{
+  "pack": "P4b",
+  "document": "c2-duty-matrix-en.pdf",
+  "trust_label": "synthetic",
+  "item_class": "C2",
+  "language": "en",
+  "source_pdf": {
+    "path": "eval/synthetic-t4/corpus/c2-duty-matrix-en.pdf",
+    "sha256": "e3a53bf6cd9e949bc49be38f562fb4fe00a171cb0ecb285e6774852896d091b9",
+    "soffice_derived": true,
+    "bytes": 33857
+  },
+  "source": {
+    "declared_by": "eval/tools/generate_t4_corpus.py",
+    "builders": [
+      "_c2_rows",
+      "build_c2.build_docx (the three merge statements)",
+      "C2_SPECS"
+    ],
+    "generator_manifest": "eval/synthetic-t4/generator-manifest.json",
+    "generator_manifest_carries": "⚠ DISCLOSED DEVIATION. D-O-5 / PREREG §3b / the task plan row 3 all say the reference is 'the cell structure declared in generator-manifest.json'. That file carries NO cell structure: for this document it holds `fact_ids`, byte/sha pins and one GFM `injected_header_lines` string ('| Unit | Supply air Supply air |  | Return air Return air |  |') which is ITSELF the flattened form the 0/24 finding is about. The structure is therefore lifted from the GENERATOR CODE — eval/tools/generate_t4_corpus.py `_c2_rows` (the grid and the planted values), `C2_SPECS` (the magnitudes) and the three `.merge()` calls in `build_c2.build_docx` — which is the same truth-by-construction the ruling means, from the only place it exists. Only the fact IDS are asserted against the manifest.",
+    "generator_manifest_sha256": "172971095b67557e67d93718fc58854107dab7d7b261e02091b22641c06c9a4b",
+    "generator_sha256": "a1b01b3fc8cd959bd47309c9509fef017dbe38f250f0c33595ffbfd223a4b1c5",
+    "ruling": "D-O-5 (D-IMPL-295), PREREG-oi11 §3b / §5.8",
+    "never": "the parsed GFM is NEVER the reference — rows_to_gfm (src/km/ingest/parse.py:252) has no span concept and html_table_to_gfm (src/km/evalx/ocr_normalize.py:46-71) repeats colspan text and drops rowspan; scoring against either would measure against the very defect the 0/24 baseline is about"
+  },
+  "grid": {
+    "rows": 4,
+    "cols": 5,
+    "header_rows": 2,
+    "declared_cells": 20,
+    "cells_on_the_page": 17,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "text": "Unit"
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "text": "Supply air"
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "text": "Supply air",
+        "covered_by": {
+          "row": 0,
+          "col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "text": "Return air"
+      },
+      {
+        "row": 0,
+        "col": 4,
+        "text": "Return air",
+        "covered_by": {
+          "row": 0,
+          "col": 3
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "text": "",
+        "covered_by": {
+          "row": 0,
+          "col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "text": "rated airflow"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "text": "differential pressure"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "text": "rated airflow"
+      },
+      {
+        "row": 1,
+        "col": 4,
+        "text": "differential pressure"
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "text": "Kelbrun AHU-14 air handler"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "text": "8200 m³/h"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "text": "410 Pa"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "text": "7600 m³/h"
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "text": "380 Pa"
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "text": "Merrow FB-3 fan box"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "text": "2650 m³/h"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "text": "175 Pa"
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "text": "2410 m³/h"
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "text": "160 Pa"
+      }
+    ]
+  },
+  "text_comparison": "⚠ THE MERGED-HEADER CELL TEXT IS NOT COMPARABLE AS WRITTEN. A cell carrying `covered_by` has no independent existence on the page, and the anchor's `text` is the label ONCE while the page renders it repeated (`rendered_text`). A T-a reading that compares a dots `<td colspan=2>` string against `merges[].text` would score a CORRECT transcription as a miss, and a reader counting `grid.cells` counts 20 where the page shows 17. Compare STRUCTURE FIRST — `merges` (anchor / rowspan / colspan), `column_semantics`, `facts[].declared_cell` — or collapse the repeated leg label before any text comparison. The DATA cells (rows 2-3) carry no merge and are comparable.",
+  "merges": [
+    {
+      "anchor_row": 0,
+      "anchor_col": 1,
+      "rowspan": 1,
+      "colspan": 2,
+      "text": "Supply air",
+      "rendered_text": "Supply air Supply air",
+      "covers": [
+        {
+          "row": 0,
+          "col": 2
+        }
+      ]
+    },
+    {
+      "anchor_row": 0,
+      "anchor_col": 3,
+      "rowspan": 1,
+      "colspan": 2,
+      "text": "Return air",
+      "rendered_text": "Return air Return air",
+      "covers": [
+        {
+          "row": 0,
+          "col": 4
+        }
+      ]
+    },
+    {
+      "anchor_row": 0,
+      "anchor_col": 0,
+      "rowspan": 2,
+      "colspan": 1,
+      "text": "Unit",
+      "rendered_text": "Unit",
+      "covers": [
+        {
+          "row": 1,
+          "col": 0
+        }
+      ]
+    }
+  ],
+  "column_semantics": [
+    {
+      "col": 1,
+      "leg": "supply",
+      "leg_label": "Supply air",
+      "parameter": "airflow",
+      "parameter_label": "rated airflow",
+      "carried_by": "the merged top header cell above the pair of parameter columns it governs — the ONLY thing distinguishing the two airflow columns"
+    },
+    {
+      "col": 2,
+      "leg": "supply",
+      "leg_label": "Supply air",
+      "parameter": "dp",
+      "parameter_label": "differential pressure",
+      "carried_by": "the merged top header cell above the pair of parameter columns it governs — the ONLY thing distinguishing the two airflow columns"
+    },
+    {
+      "col": 3,
+      "leg": "return",
+      "leg_label": "Return air",
+      "parameter": "airflow",
+      "parameter_label": "rated airflow",
+      "carried_by": "the merged top header cell above the pair of parameter columns it governs — the ONLY thing distinguishing the two airflow columns"
+    },
+    {
+      "col": 4,
+      "leg": "return",
+      "leg_label": "Return air",
+      "parameter": "dp",
+      "parameter_label": "differential pressure",
+      "carried_by": "the merged top header cell above the pair of parameter columns it governs — the ONLY thing distinguishing the two airflow columns"
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "c2-duty-matrix-en-pdf-f01",
+      "entity_code": "AHU-14",
+      "entity_canonical": "Kelbrun AHU-14 air handler",
+      "entity_aliases": [
+        "Kelbrun AHU-14 air handler",
+        "AHU-14"
+      ],
+      "parameter": "airflow",
+      "leg": "supply",
+      "declared_cell": {
+        "row": 2,
+        "col": 1
+      },
+      "value_raw": "8200 m³/h",
+      "mag": 8200.0,
+      "unit": "m³/h"
+    },
+    {
+      "fact_id": "c2-duty-matrix-en-pdf-f02",
+      "entity_code": "AHU-14",
+      "entity_canonical": "Kelbrun AHU-14 air handler",
+      "entity_aliases": [
+        "Kelbrun AHU-14 air handler",
+        "AHU-14"
+      ],
+      "parameter": "dp",
+      "leg": "supply",
+      "declared_cell": {
+        "row": 2,
+        "col": 2
+      },
+      "value_raw": "410 Pa",
+      "mag": 410.0,
+      "unit": "Pa"
+    },
+    {
+      "fact_id": "c2-duty-matrix-en-pdf-f03",
+      "entity_code": "AHU-14",
+      "entity_canonical": "Kelbrun AHU-14 air handler",
+      "entity_aliases": [
+        "Kelbrun AHU-14 air handler",
+        "AHU-14"
+      ],
+      "parameter": "airflow",
+      "leg": "return",
+      "declared_cell": {
+        "row": 2,
+        "col": 3
+      },
+      "value_raw": "7600 m³/h",
+      "mag": 7600.0,
+      "unit": "m³/h"
+    },
+    {
+      "fact_id": "c2-duty-matrix-en-pdf-f04",
+      "entity_code": "AHU-14",
+      "entity_canonical": "Kelbrun AHU-14 air handler",
+      "entity_aliases": [
+        "Kelbrun AHU-14 air handler",
+        "AHU-14"
+      ],
+      "parameter": "dp",
+      "leg": "return",
+      "declared_cell": {
+        "row": 2,
+        "col": 4
+      },
+      "value_raw": "380 Pa",
+      "mag": 380.0,
+      "unit": "Pa"
+    },
+    {
+      "fact_id": "c2-duty-matrix-en-pdf-f05",
+      "entity_code": "FB-3",
+      "entity_canonical": "Merrow FB-3 fan box",
+      "entity_aliases": [
+        "Merrow FB-3 fan box",
+        "FB-3"
+      ],
+      "parameter": "airflow",
+      "leg": "supply",
+      "declared_cell": {
+        "row": 3,
+        "col": 1
+      },
+      "value_raw": "2650 m³/h",
+      "mag": 2650.0,
+      "unit": "m³/h"
+    },
+    {
+      "fact_id": "c2-duty-matrix-en-pdf-f06",
+      "entity_code": "FB-3",
+      "entity_canonical": "Merrow FB-3 fan box",
+      "entity_aliases": [
+        "Merrow FB-3 fan box",
+        "FB-3"
+      ],
+      "parameter": "dp",
+      "leg": "supply",
+      "declared_cell": {
+        "row": 3,
+        "col": 2
+      },
+      "value_raw": "175 Pa",
+      "mag": 175.0,
+      "unit": "Pa"
+    },
+    {
+      "fact_id": "c2-duty-matrix-en-pdf-f07",
+      "entity_code": "FB-3",
+      "entity_canonical": "Merrow FB-3 fan box",
+      "entity_aliases": [
+        "Merrow FB-3 fan box",
+        "FB-3"
+      ],
+      "parameter": "airflow",
+      "leg": "return",
+      "declared_cell": {
+        "row": 3,
+        "col": 3
+      },
+      "value_raw": "2410 m³/h",
+      "mag": 2410.0,
+      "unit": "m³/h"
+    },
+    {
+      "fact_id": "c2-duty-matrix-en-pdf-f08",
+      "entity_code": "FB-3",
+      "entity_canonical": "Merrow FB-3 fan box",
+      "entity_aliases": [
+        "Merrow FB-3 fan box",
+        "FB-3"
+      ],
+      "parameter": "dp",
+      "leg": "return",
+      "declared_cell": {
+        "row": 3,
+        "col": 4
+      },
+      "value_raw": "160 Pa",
+      "mag": 160.0,
+      "unit": "Pa"
+    }
+  ],
+  "baseline_being_re_asked": "T4 / D-IMPL-229: 0/24 merged-cell recall, TOTAL loss across the three format variants of this document (eval/reports/session-59/t4-comparison.md:33). 24 = 8 facts x 3 formats; P4b carries the 8 facts of the PDF variant only.",
+  "report_only": true
+}

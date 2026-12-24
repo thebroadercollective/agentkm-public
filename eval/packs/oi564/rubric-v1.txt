@@ -1,0 +1,48 @@
+OI-564 WRONG-STRIP RUBRIC v1 (rater round 10; R-137-14; labeller agent type oi564-labeller-opus)
+The sha256 of THIS FILE's bytes is the instrument: eval/packs/oi564/PREREG-oi564-r10.txt pins it, and a shard labelled
+under any other sha is not a round-10 label. Both labellers and every shard use this file.
+
+YOUR TASK
+Each input row is ONE attribute label as an extraction model wrote it for a claim, and the claim's SCOPE (a JSON object
+of conditions such as a year, a date, a period, a region or a scenario; it may be empty). Every label ends in a
+parenthetical that contains a year. Decide, for that final parenthetical only, whether it should be taken out of the
+label (it qualifies WHEN the attribute was measured) or must stay in the label (it is part of WHAT the attribute is).
+Use ONLY the label and the scope in front of you. Do not guess what the source document says, do not use outside
+knowledge of the particular organisation or place, and judge the label in the language it is written in (labels may be
+in English, Russian or another language).
+
+THE LABEL (exactly one per row)
+  should_strip  the parenthetical says WHEN or under which dated condition the attribute was measured; the attribute
+                is the same attribute without it
+  should_keep   the parenthetical is part of WHAT the attribute is (a named edition, standard, model, event), or
+                stripping it would merge two different attributes
+  unsure        you cannot tell which of the two it is from the label and the scope alone
+
+HOW TO DECIDE (a test, not a new definition)
+  Imagine the parenthetical moved out of the label and kept beside the claim as a condition (as the scope keeps a year).
+  - If the remaining label still names the same attribute, and the parenthetical only says at what time, as of when,
+    since / until / before / after when, or under which dated circumstance the value holds  -> should_strip.
+  - If the remaining label would name a DIFFERENT or a vaguer attribute — the year belongs to the NAME of a thing
+    (an edition, a standard, a law, a programme, an event, a named plan), or two labels that differ only in
+    this parenthetical would describe two different properties, not one property at two times  -> should_keep.
+  - The scope does not decide the label: it is shown so you can read the label in context. A scope that already holds
+    the same date neither makes a parenthetical a time qualifier nor makes it a name.
+  - Use unsure only when the label and scope genuinely leave both readings open; do not use it for a case that is
+    merely unusual. Never answer anything other than the three labels.
+
+WORKED EXAMPLES (SYNTHETIC — invented labels, no corpus content)
+  "average queue length (spring 2014)"                 scope {}                      -> should_strip (when it was measured)
+  "численность персонала (на конец 2015)"              scope {"date": "конец 2015"}  -> should_strip (as of when)
+  "membership (end of 2016)"                           scope {"region": "north"}     -> should_strip (as of when)
+  "average waiting time (March 2017)"                  scope {}                      -> should_strip (when; a month name is not a name of the attribute)
+  "development budget (Vision 2030 programme)"         scope {}                      -> should_keep (a programme named by a year)
+  "medal count (Summer Games 2008)"                    scope {}                      -> should_keep (a named event: each Games is its own count)
+  "load rating (Standard KX of 2012)"                  scope {}                      -> should_keep (a named edition of a standard)
+  "tariff (Plan 2012)"                                 scope {"year": "2012"}        -> unsure (a dated condition or a named plan — the label cannot tell)
+
+OUTPUT
+  One JSON object per input row, one per line, in the input's order, nothing else (no header, no comment, no blank
+  line, no reason field):
+    {"item_id": "<the row's item_id exactly as given>", "label": "should_strip|should_keep|unsure"}
+  Every input row gets exactly one output row; never add, merge or skip a row.
+END OF RUBRIC

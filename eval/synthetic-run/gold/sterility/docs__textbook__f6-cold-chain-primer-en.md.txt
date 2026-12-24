@@ -1,0 +1,19 @@
+# A Primer on Marine Cold-Chain Practice
+
+This primer introduces the vocabulary of the marine cold chain and the reference figures a student is expected to recognise before reading a survey report.
+
+## 1. Names and Things
+
+Kryo- is a prefix, not an owner: a kryolapse excursion is a temperature event, the kryostasis principle is a rule of practice, the Kryotek KT-500 reefer unit is a machine, and Kryomix K-22 refrigerant is a fluid.
+
+Tundra names a ship, a hub, a line, a rule and a route at once: MV Tundraskaal works the tundra transit corridor for Tundra Reefer Line, calls at the Tundra Gate cold hub, and is bound by the Tundra Corridor Transit Rule TCR-8.
+
+## 2. Reference Values
+
+Frostlinje AS builds the Frostlinje FL-6 evaporator and also chairs the committee behind the Frostlinje FL-2 reefer integrity standard, so the bare word settles nothing.
+
+A student should read every such name as a question rather than an identity, and record the plane — vessel, facility, organisation, document or concept — before recording any value from the marine cold chain literature.
+
+## 3. Worked Examples
+
+Marnes Shipping AS runs MV Marnes Carrier into the Marnes Bay terminal, whose discharge window is limited by the Marnes Bay Environmental Order MEO-2.

@@ -1,0 +1,77 @@
+{
+  "bar": "claim_differential_non_regression",
+  "prereg_section": "5.3 (route 4)",
+  "kind": "incumbent ceiling",
+  "prereg_status": "report-only at the pin (OPEN-9 and OPEN-6 open). The c3 ROUTE's ceiling landed; the BAR as written in PREREG §5.3 still has no fact reference, and its arm-side reading still needs the production extractor over each arm's canon.",
+  "trust": "T2 / DIFFERENTIAL (bounded), directional only — NEVER 'recall'",
+  "admissibility_rule": {
+    "variant": "excluding_quarantined_halves, reported beside overall (both or neither)",
+    "tiers": [
+      "light",
+      "medium"
+    ],
+    "min_base_rate": 0.1,
+    "movers_held_equal": [
+      "EXTRACTOR_VERSION",
+      "scope cap (scope_states)",
+      "quarantine states",
+      "strata-gate posture"
+    ],
+    "pre_registered_in": "docs/plans/wave-8/w8-3/lane-O-plan.md §4.1b (before this script ran)"
+  },
+  "overall": {
+    "pairs": 67,
+    "denominator": 52033,
+    "matched_strict": 2780,
+    "recall_strict": 0.05342763246401322,
+    "recall_surface": 0.06987873080545039,
+    "scan_only_keys": 23516
+  },
+  "excluding_quarantined_halves": {
+    "pairs": 61,
+    "denominator": 50396,
+    "matched_strict": 2780,
+    "recall_strict": 0.05516310818318914,
+    "recall_surface": 0.07214858322089054,
+    "pairs_excluded": 6
+  },
+  "quarantined_pairs": 6,
+  "by_tier_admissible": {
+    "light": {
+      "pairs": 18,
+      "denominator": 9764,
+      "matched_strict": 1009,
+      "recall_strict": 0.10333879557558377,
+      "recall_surface": 0.13088897992625972,
+      "clears_min_base_rate": true
+    },
+    "medium": {
+      "pairs": 16,
+      "denominator": 10533,
+      "matched_strict": 611,
+      "recall_strict": 0.05800816481534226,
+      "recall_surface": 0.07974935915693535,
+      "clears_min_base_rate": false
+    }
+  },
+  "scope_states": {
+    "not_capped": 32,
+    "scoped": 35,
+    "no_claims": 2
+  },
+  "advisory_census": {
+    "digital": {
+      "claims": 101447,
+      "advisory": 78987,
+      "advisory_share": 0.7786036058237307
+    },
+    "scan": {
+      "claims": 33381,
+      "advisory": 21244,
+      "advisory_share": 0.6364099337946736
+    },
+    "note": "invariant 5: claims in a weak source_type x language stratum degrade to advisory automatically. The two halves of a differential pair are the SAME content in different source_types, so an asymmetric advisory share means the gate — not the OCR — moved the number. Counted over every pair with that half present, including pairs outside the headline."
+  },
+  "source": "F10s channels.c3_claim_differential.summary",
+  "note": "the arm-side reading still needs the production extractor over each arm's canon, so this closes the CEILING only and does not dissolve the in-window-vs-offline decision"
+}

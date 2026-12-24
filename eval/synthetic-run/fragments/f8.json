@@ -1,0 +1,916 @@
+{
+  "lane": "f8",
+  "documents": [
+    {
+      "path": "docs/techdoc/f8-kv940-service-note-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] EN distractor service note — Kaltvind KV-940 attendance at the Halvard Sound berth. Real facts, no planted conflict: FP-by-construction denominator.",
+      "render": {
+        "title": "# Kaltvind KV-940 Reefer Unit — Berth Service Note (Halvard Sound)",
+        "sections": [
+          "## 1. Purpose of the Note",
+          "## 2. Site Conditions",
+          "## 3. Service Access"
+        ],
+        "narratives": [
+          {
+            "text": "Routine attendance of the Kaltvind KV-940 reefer unit, Halvard Sound berth.",
+            "mentions": [
+              [
+                "e-sp-020",
+                "Kaltvind KV-940 reefer unit"
+              ],
+              [
+                "e-sp-014",
+                "Halvard Sound berth"
+              ]
+            ]
+          },
+          {
+            "text": "See the shift instruction for plug-row access and crane movements before routine attendance.",
+            "mentions": []
+          },
+          {
+            "text": "See the equipment register for the acceptance limits and the attendance log.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f8-pw3-firmware-note-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] EN distractor firmware note — Polar Watch PW-3 loggers at the Polar Quay cold terminal. Real facts, no planted conflict.",
+      "render": {
+        "title": "# Polar Watch PW-3 Datalogger — Firmware Note 4.2 (Polar Quay)",
+        "sections": [
+          "## 1. Applicability",
+          "## 2. Installed Base",
+          "## 3. Rollout Notes"
+        ],
+        "narratives": [
+          {
+            "text": "Firmware note for the Polar Watch PW-3 datalogger, Polar Quay cold terminal.",
+            "mentions": [
+              [
+                "e-sp-022",
+                "Polar Watch PW-3 datalogger"
+              ],
+              [
+                "e-sp-015",
+                "Polar Quay cold terminal"
+              ]
+            ]
+          },
+          {
+            "text": "Refer to the release notes for the clock-sync and buffer-flush changes.",
+            "mentions": []
+          },
+          {
+            "text": "See the site book for the site ventilation figures reproduced below.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f8-sk2-seal-note-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] EN distractor seal-replacement note — Skerry SK-2 door seals at the Havbryn transit store. Real facts, no planted conflict.",
+      "render": {
+        "title": "# Skerry SK-2 Door Seal — Replacement Note (Havbryn Transit Store)",
+        "sections": [
+          "## 1. Scope of the Note",
+          "## 2. Store Conditions",
+          "## 3. Replacement Practice"
+        ],
+        "narratives": [
+          {
+            "text": "Replacement of the Skerry SK-2 door seal, Havbryn transit store.",
+            "mentions": [
+              [
+                "e-sp-025",
+                "Skerry SK-2 door seal"
+              ],
+              [
+                "e-sp-016",
+                "Havbryn transit store"
+              ]
+            ]
+          },
+          {
+            "text": "Refer to the inspection card for how a worn seal is identified.",
+            "mentions": []
+          },
+          {
+            "text": "See the site book for the ventilation regime before scheduling seal work.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/standard/f8-prd3-plug-annex-en.md",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] EN distractor annex — PRD-3 Annex B on the reefer plug-in window. Real facts, no planted conflict.",
+      "render": {
+        "title": "# PRD-3 Annex B — Reefer Plug-in Window",
+        "sections": [
+          "## B.1 Purpose of the Annex",
+          "## B.2 The Plug-in Window",
+          "## B.3 Terminal Returns"
+        ],
+        "narratives": [
+          {
+            "text": "Annex B of the Port Reefer Plug Directive PRD-3 — terminal returns on the reefer plug-in window.",
+            "mentions": [
+              [
+                "e-sp-040",
+                "Port Reefer Plug Directive PRD-3"
+              ],
+              [
+                "e-sp-062",
+                "reefer plug-in window"
+              ]
+            ]
+          },
+          {
+            "text": "The plug-in window, as defined in the directive's glossary.",
+            "mentions": [
+              [
+                "e-sp-062",
+                "plug-in window"
+              ]
+            ]
+          },
+          {
+            "text": "See the reporting instruction for how returns under this annex are made.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/standard/f8-meo2-environmental-annex-en.md",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] EN distractor annex — MEO-2 Annex 3 environmental returns for shore cold stores. Real facts, no planted conflict.",
+      "render": {
+        "title": "# MEO-2 Annex 3 — Cold-Store Environmental Returns",
+        "sections": [
+          "## 3.1 Application",
+          "## 3.2 Ventilation Returns",
+          "## 3.3 Handling Returns"
+        ],
+        "narratives": [
+          {
+            "text": "Annex 3 of the Marnes Bay Environmental Order MEO-2 — environmental returns for shore cold stores.",
+            "mentions": [
+              [
+                "e-sp-041",
+                "Marnes Bay Environmental Order MEO-2"
+              ]
+            ]
+          },
+          {
+            "text": "Refer to the filing instruction for returns under this annex and for the port's noise schedule.",
+            "mentions": []
+          },
+          {
+            "text": "Reference figures and plant readings — see the order itself.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/standard/f8-tcr8-transit-annex-en.md",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] EN distractor annex — TCR-8 Annex 2 corridor transit returns. Real facts, no planted conflict.",
+      "render": {
+        "title": "# TCR-8 Annex 2 — Corridor Transit Returns",
+        "sections": [
+          "## 2.1 Application",
+          "## 2.2 Slot Returns",
+          "## 2.3 Handling Returns"
+        ],
+        "narratives": [
+          {
+            "text": "Annex 2 of the Tundra Corridor Transit Rule TCR-8 — returns for the tundra transit corridor.",
+            "mentions": [
+              [
+                "e-sp-042",
+                "Tundra Corridor Transit Rule TCR-8"
+              ],
+              [
+                "e-sp-060",
+                "tundra transit corridor"
+              ]
+            ]
+          },
+          {
+            "text": "See the rule itself for the standing of this annex.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/chat/f8-berth-smalltalk-watch-en.txt",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] EN distractor watch transcript — Halvard Sound berth smalltalk. Real facts, no planted conflict.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Day watch at the Halvard Sound berth — anything to pass on?",
+            "mentions": [
+              [
+                "e-sp-014",
+                "Halvard Sound berth"
+              ]
+            ]
+          },
+          {
+            "text": "Anyone know about the kettle in the berth office?",
+            "mentions": []
+          }
+        ],
+        "chat": {
+          "nicks": [
+            "h.larsen",
+            "t.brekke",
+            "o.mundal"
+          ],
+          "fillers": [
+            "ack",
+            "noted",
+            "copy that"
+          ]
+        },
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/chat/f8-yard-handover-watch-en.txt",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] EN distractor watch transcript — Havbryn transit store yard handover. Real facts, no planted conflict.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Who has the gate list for the Havbryn transit store yard handover?",
+            "mentions": [
+              [
+                "e-sp-016",
+                "Havbryn transit store"
+              ]
+            ]
+          },
+          {
+            "text": "Anything to note on the north aisle before the sweeper comes round?",
+            "mentions": []
+          }
+        ],
+        "chat": {
+          "nicks": [
+            "i.mundal",
+            "s.dahl",
+            "k.rein"
+          ],
+          "fillers": [
+            "ack",
+            "noted",
+            "will do"
+          ]
+        },
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f8-kv940-servisnaya-zametka-ru.md",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] RU distractor — сервисная заметка по КВ-940 на причале Хальвард-Саунд. Реальные факты, конфликтов не заложено.",
+      "render": {
+        "title": "# Рефрижераторная установка Кальтвинд КВ-940 — сервисная заметка (Хальвард-Саунд)",
+        "sections": [
+          "## 1. Назначение",
+          "## 2. Условия на объекте",
+          "## 3. Доступ для обслуживания"
+        ],
+        "narratives": [
+          {
+            "text": "Регламентное обслуживание установки Кальтвинд КВ-940, объект «Причал Хальвард-Саунд».",
+            "mentions": [
+              [
+                "e-sp-020",
+                "Кальтвинд КВ-940"
+              ],
+              [
+                "e-sp-014",
+                "Причал Хальвард-Саунд"
+              ]
+            ]
+          },
+          {
+            "text": "Порядок выхода к розеточным рядам — см. инструкцию по объекту.",
+            "mentions": []
+          },
+          {
+            "text": "Приёмочные нормы и журнал обслуживания — см. паспорт оборудования.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/f8-pw3-zametka-o-proshivke-ru.md",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] RU distractor — заметка о прошивке регистратора ПВ-3 на терминале Полар-Ки. Реальные факты, конфликтов не заложено.",
+      "render": {
+        "title": "# Регистратор Полар Вотч ПВ-3 — заметка о прошивке 4.2 (Полар-Ки)",
+        "sections": [
+          "## 1. Область применения",
+          "## 2. Установленный парк",
+          "## 3. Порядок обновления"
+        ],
+        "narratives": [
+          {
+            "text": "Заметка о прошивке регистратора Полар Вотч ПВ-3, объект «Холодильный терминал Полар-Ки».",
+            "mentions": [
+              [
+                "e-sp-022",
+                "Полар Вотч ПВ-3"
+              ],
+              [
+                "e-sp-015",
+                "Холодильный терминал Полар-Ки"
+              ]
+            ]
+          },
+          {
+            "text": "Состав изменений — см. примечания к выпуску прошивки.",
+            "mentions": []
+          },
+          {
+            "text": "Складские показатели объекта приведены ниже справочно.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/standard/f8-prd3-prilozhenie-o-rozetkakh-ru.md",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] RU distractor — приложение Б к ПРД-3 о розеточном хозяйстве терминалов. Реальные факты, конфликтов не заложено.",
+      "render": {
+        "title": "# ПРД-3, приложение Б — розеточное хозяйство терминалов",
+        "sections": [
+          "## Б.1 Назначение приложения",
+          "## Б.2 Отчётность терминалов",
+          "## Б.3 Порядок подачи сведений"
+        ],
+        "narratives": [
+          {
+            "text": "Приложение Б к документу «Директива о рефрозетках ПРД-3».",
+            "mentions": [
+              [
+                "e-sp-040",
+                "Директива о рефрозетках ПРД-3"
+              ]
+            ]
+          },
+          {
+            "text": "Порядок подачи сведений по терминалам — см. раздел Б.3 настоящего приложения.",
+            "mentions": []
+          },
+          {
+            "text": "Далее — по объекту «Холодильный терминал Полар-Ки».",
+            "mentions": [
+              [
+                "e-sp-015",
+                "Холодильный терминал Полар-Ки"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/standard/f8-tcr8-prilozhenie-o-tranzite-ru.md",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] RU distractor — приложение 2 к ТКР-8 об отчётности по транзиту коридора. Реальные факты, конфликтов не заложено.",
+      "render": {
+        "title": "# ТКР-8, приложение 2 — отчётность по транзиту коридора",
+        "sections": [
+          "## 2.1 Область применения",
+          "## 2.2 Складские сведения",
+          "## 2.3 Вентиляционные сведения"
+        ],
+        "narratives": [
+          {
+            "text": "Приложение 2 к документу «Правило транзита Тундрового коридора ТКР-8» — по рефрижераторным перевозкам через тундровый транзитный коридор.",
+            "mentions": [
+              [
+                "e-sp-042",
+                "Правило транзита Тундрового коридора ТКР-8"
+              ],
+              [
+                "e-sp-060",
+                "тундровый транзитный коридор"
+              ]
+            ]
+          },
+          {
+            "text": "О статусе настоящего приложения — см. основной текст правила.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/chat/f8-vakhta-prichala-ru.txt",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] RU distractor — вахтенная переписка по причалу терминала Полар-Ки. Реальные факты, конфликтов не заложено.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Кто сегодня по смене на объекте «Холодильный терминал Полар-Ки»?",
+            "mentions": [
+              [
+                "e-sp-015",
+                "Холодильный терминал Полар-Ки"
+              ]
+            ]
+          },
+          {
+            "text": "Есть что-нибудь по крану номер два до конца смены?",
+            "mentions": []
+          }
+        ],
+        "chat": {
+          "nicks": [
+            "а.орлова",
+            "в.степанов",
+            "и.голубев"
+          ],
+          "fillers": [
+            "принято",
+            "ок, спасибо",
+            "понял"
+          ]
+        },
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/chat/f8-vakhta-ploshchadki-ru.txt",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F8] RU distractor — вахтенная переписка по площадке транзитного склада Хавбрюн. Реальные факты, конфликтов не заложено.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Кто принимает смену по объекту «Транзитный склад Хавбрюн»?",
+            "mentions": [
+              [
+                "e-sp-016",
+                "Транзитный склад Хавбрюн"
+              ]
+            ]
+          },
+          {
+            "text": "По северному проходу есть что-то на сегодня?",
+            "mentions": []
+          }
+        ],
+        "chat": {
+          "nicks": [
+            "е.громова",
+            "п.сорокин",
+            "н.жукова"
+          ],
+          "fillers": [
+            "принято",
+            "добро",
+            "понял"
+          ]
+        },
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-f8-001",
+      "entity": "e-sp-014",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "180 TEU",
+      "value_norm": {
+        "mag": 180,
+        "unit": "TEU",
+        "si": 180
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f8-kv940-service-note-en.md"
+      ]
+    },
+    {
+      "id": "f-f8-002",
+      "entity": "e-sp-014",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "22 moves/h",
+      "value_norm": {
+        "mag": 22,
+        "unit": "moves/h",
+        "si": 0.006111111111111111
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/chat/f8-berth-smalltalk-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f8-003",
+      "entity": "e-sp-014",
+      "attribute": "cold_store_capacity",
+      "value_raw": "3 200 т",
+      "value_norm": {
+        "mag": 3200,
+        "unit": "t",
+        "si": 3200000
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f8-kv940-servisnaya-zametka-ru.md"
+      ]
+    },
+    {
+      "id": "f-f8-004",
+      "entity": "e-sp-015",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "210 m3/h",
+      "value_norm": {
+        "mag": 210,
+        "unit": "m3/h",
+        "si": 0.058333333333333334
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f8-pw3-firmware-note-en.md"
+      ]
+    },
+    {
+      "id": "f-f8-005",
+      "entity": "e-sp-015",
+      "attribute": "cold_store_capacity",
+      "value_raw": "9 600 т",
+      "value_norm": {
+        "mag": 9600,
+        "unit": "t",
+        "si": 9600000
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/f8-pw3-zametka-o-proshivke-ru.md"
+      ]
+    },
+    {
+      "id": "f-f8-006",
+      "entity": "e-sp-015",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "640 TEU",
+      "value_norm": {
+        "mag": 640,
+        "unit": "TEU",
+        "si": 640
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/standard/f8-prd3-prilozhenie-o-rozetkakh-ru.md"
+      ]
+    },
+    {
+      "id": "f-f8-007",
+      "entity": "e-sp-015",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "26 операций/ч",
+      "value_norm": {
+        "mag": 26,
+        "unit": "moves/h",
+        "si": 0.007222222222222222
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/chat/f8-vakhta-prichala-ru.txt"
+      ]
+    },
+    {
+      "id": "f-f8-008",
+      "entity": "e-sp-016",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "140 m3/h",
+      "value_norm": {
+        "mag": 140,
+        "unit": "m3/h",
+        "si": 0.03888888888888889
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/f8-sk2-seal-note-en.md"
+      ]
+    },
+    {
+      "id": "f-f8-009",
+      "entity": "e-sp-016",
+      "attribute": "cold_store_capacity",
+      "value_raw": "8,400 t",
+      "value_norm": {
+        "mag": 8400,
+        "unit": "t",
+        "si": 8400000
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/chat/f8-yard-handover-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f8-010",
+      "entity": "e-sp-016",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "150 TEU",
+      "value_norm": {
+        "mag": 150,
+        "unit": "TEU",
+        "si": 150
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/chat/f8-vakhta-ploshchadki-ru.txt"
+      ]
+    },
+    {
+      "id": "f-f8-011",
+      "entity": "e-sp-016",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "12 операций/ч",
+      "value_norm": {
+        "mag": 12,
+        "unit": "moves/h",
+        "si": 0.0033333333333333335
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/chat/f8-vakhta-ploshchadki-ru.txt"
+      ]
+    },
+    {
+      "id": "f-f8-012",
+      "entity": "e-sp-041",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "260 m3/h",
+      "value_norm": {
+        "mag": 260,
+        "unit": "m3/h",
+        "si": 0.07222222222222222
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/f8-meo2-environmental-annex-en.md"
+      ]
+    },
+    {
+      "id": "f-f8-013",
+      "entity": "e-sp-041",
+      "attribute": "cold_store_capacity",
+      "value_raw": "12,000 t",
+      "value_norm": {
+        "mag": 12000,
+        "unit": "t",
+        "si": 12000000
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/f8-meo2-environmental-annex-en.md"
+      ]
+    },
+    {
+      "id": "f-f8-014",
+      "entity": "e-sp-041",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "16 moves/h",
+      "value_norm": {
+        "mag": 16,
+        "unit": "moves/h",
+        "si": 0.0044444444444444444
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/f8-meo2-environmental-annex-en.md"
+      ]
+    },
+    {
+      "id": "f-f8-015",
+      "entity": "e-sp-042",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "420 TEU",
+      "value_norm": {
+        "mag": 420,
+        "unit": "TEU",
+        "si": 420
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/f8-tcr8-transit-annex-en.md"
+      ]
+    },
+    {
+      "id": "f-f8-016",
+      "entity": "e-sp-042",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "28 moves/h",
+      "value_norm": {
+        "mag": 28,
+        "unit": "moves/h",
+        "si": 0.0077777777777777776
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/f8-tcr8-transit-annex-en.md"
+      ]
+    },
+    {
+      "id": "f-f8-017",
+      "entity": "e-sp-042",
+      "attribute": "cold_store_capacity",
+      "value_raw": "5 400 т",
+      "value_norm": {
+        "mag": 5400,
+        "unit": "t",
+        "si": 5400000
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/standard/f8-tcr8-prilozhenie-o-tranzite-ru.md"
+      ]
+    },
+    {
+      "id": "f-f8-018",
+      "entity": "e-sp-042",
+      "attribute": "fresh_air_exchange_rate",
+      "value_raw": "165 м³/ч",
+      "value_norm": {
+        "mag": 165,
+        "unit": "m3/h",
+        "si": 0.04583333333333333
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/standard/f8-tcr8-prilozhenie-o-tranzite-ru.md"
+      ]
+    },
+    {
+      "id": "f-f8-019",
+      "entity": "e-sp-062",
+      "attribute": "reefer_slot_capacity",
+      "value_raw": "96 TEU",
+      "value_norm": {
+        "mag": 96,
+        "unit": "TEU",
+        "si": 96
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/standard/f8-prd3-plug-annex-en.md"
+      ]
+    },
+    {
+      "id": "f-f8-020",
+      "entity": "e-sp-062",
+      "attribute": "quay_move_rate_max",
+      "value_raw": "34 moves/h",
+      "value_norm": {
+        "mag": 34,
+        "unit": "moves/h",
+        "si": 0.009444444444444445
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/standard/f8-prd3-plug-annex-en.md"
+      ]
+    }
+  ],
+  "anomalies": []
+}

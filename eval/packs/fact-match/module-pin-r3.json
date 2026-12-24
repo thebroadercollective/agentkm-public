@@ -1,0 +1,10 @@
+{
+ "files": {
+  "src/km/claims/data/fact_match/policy.toml": "1fbefaeaa3a17bae2440da0cf32800bff55ae8da5b34730e7d6fc9ba6a9f5471",
+  "src/km/claims/data/fact_match/qualifiers.toml": "b34af725a48d0df744d9fe516007a93c3fade52bd695625c153b05b1faf71605",
+  "src/km/claims/fact_match.py": "1dbaef2b267aa23329606738e3e14e755a9c0ef36e9647d878800196cd392d75",
+  "src/km/claims/fact_match_arms.py": "f9c62d9c0a1dba2d3641aa9e42d37a2e790270ef58d0972f5d692c34ff9c352c"
+ },
+ "prereg_section": "PREREG-w1-matcher-r3.txt \u00a71 / \u00a70 G3",
+ "revision": "r3"
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AgentKM</title>
+    <script>
+      // Pre-paint theme sync (avoids a first-frame FOUC for users with an
+      // explicit light/dark override). Mirrors src/theme.ts: key "km-theme",
+      // values "light"/"dark"; "system"/unset leaves the attribute off so the
+      // prefers-color-scheme media query governs. Keep in sync with theme.ts.
+      (function () {
+        try {
+          var t = localStorage.getItem("km-theme");
+          if (t === "light" || t === "dark")
+            document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {
+          /* storage unavailable (private mode) — degrade to system */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

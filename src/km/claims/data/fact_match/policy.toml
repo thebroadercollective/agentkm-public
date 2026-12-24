@@ -1,0 +1,44 @@
+# W1 fact_match (OI-487, session 108 lane M) — per-POPULATION policies (plan row M1, F-2).
+#
+# Bands (hi/lo cosine per component) are UNPINNED here until the owner pins M4's calibration reading:
+# an absent hi/lo means tier 2 ABSTAINS (every cosine reads "middle"), so no pair can BIND or SPLIT on an
+# embedding before the pin. Calibration scripts pass explicit bands in memory; production callers read
+# this file. The sha256 of THIS FILE is recorded in every verdict (policy_sha).
+#
+# required: the components a MATCH needs (anchor, value, entity, attribute).
+# tier3_allowed: only the Fable-silver population may consult a judge (R-108-9 (b); D-5); a judge passed
+# with any other policy RAISES.
+
+[embedder]
+root = "BAAI/bge-m3"
+sentinel_tolerance = 0.001
+# [[embedder.sentinel]] a = "..." b = "..." cos = 0.0  -- pinned with the bands at M4
+
+[policy.G]
+description = "synthetic gold <-> extractor (T1 extraction instrument, W2)"
+required = ["anchor", "value", "entity", "attribute"]
+tier3_allowed = false
+value_rel_tol = 1e-6
+
+[policy.S]
+description = "Fable silver <-> extractor (silver / spot-check matcher, W3)"
+required = ["anchor", "value", "entity"]
+tier3_allowed = true
+value_rel_tol = 1e-6
+# REVISION 2 (session-117 lane R1 PLAN row R1.1; W9-A item A-11): on the TEXT value path a containment / source-overlap
+# agree stands only when the shorter normalised value covers >= this share of the longer (or the located spans' IoU
+# reaches it); otherwise "partial" (-> UNDECIDED, never NO_MATCH). Chosen on the C0 DEV half by the plan's D-1 rule
+# (ratio_0.4); pre-registered in eval/packs/fact-match/PREREG-w1-matcher-r2.txt. Absent in G / X / A = revision 1.
+value_extent_min_ratio = 0.4
+
+[policy.X]
+description = "extractor <-> extractor (re-sighting W4, saturation W6)"
+required = ["anchor", "value", "entity", "attribute"]
+tier3_allowed = false
+value_rel_tol = 1e-6
+
+[policy.A]
+description = "attribute identity, no shared span (W5)"
+required = ["entity", "attribute"]
+tier3_allowed = false
+value_rel_tol = 1e-6

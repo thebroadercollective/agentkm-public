@@ -1,0 +1,125 @@
+.stepper {
+  padding: var(--space-4) var(--space-4) var(--space-3);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-panel);
+  background: var(--surface);
+  max-width: 34rem;
+}
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.25rem auto 1fr auto;
+  align-items: baseline;
+  column-gap: var(--space-2);
+  padding: 5px 0;
+  color: var(--muted);
+}
+
+/* the connecting rule between dots */
+.step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: calc(0.625rem - 0.5px);
+  top: calc(5px + 0.95em);
+  bottom: calc(-5px + 0.2em);
+  width: 1px;
+  background: var(--rule);
+}
+
+.step.done:not(:last-child)::after {
+  background: var(--verdigris);
+}
+
+.dot {
+  justify-self: center;
+  align-self: center;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1.5px solid var(--rule-strong);
+  background: var(--surface);
+  z-index: 1;
+}
+
+.label {
+  color: inherit;
+  white-space: nowrap;
+}
+
+.detail {
+  grid-column: 3;
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.time {
+  grid-column: 4;
+  justify-self: end;
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  font-variant-numeric: tabular-nums;
+}
+
+.done .dot {
+  border-color: var(--verdigris);
+  background: var(--verdigris);
+}
+
+.done .label {
+  color: var(--ink);
+}
+
+.active .label {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.active .dot {
+  border-color: var(--verdigris);
+  background: var(--surface);
+  box-shadow: 0 0 0 3px var(--verdigris-tint-strong);
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% {
+    box-shadow: 0 0 0 5px var(--verdigris-tint);
+  }
+}
+
+.skipped .label {
+  text-decoration: line-through;
+  text-decoration-color: var(--rule-strong);
+}
+
+.skipped .dot {
+  border-style: dashed;
+}
+
+.failed .dot {
+  border-color: var(--signal-red);
+  background: var(--signal-red);
+}
+
+.failed .label {
+  color: var(--signal-red);
+}
+
+.footnote {
+  margin: var(--space-2) 0 0;
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: var(--font-size-1);
+}

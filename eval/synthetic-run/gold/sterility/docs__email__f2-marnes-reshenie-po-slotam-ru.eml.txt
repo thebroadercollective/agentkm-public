@@ -1,0 +1,16 @@
+From: Виктор Степанов <v.stepanov@marnes-shipping.example>
+To: Слот-комиссия <slots-ru@marnes-shipping.example>
+Subject: Марнес: решения слот-комиссии от 3 марта
+Date: Tue, 03 Mar 2026 12:05:00 +0100
+Message-ID: <20260303-marnes-reshenie-01@marnes-shipping.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Коллеги,
+
+Ниже приведён протокол сегодняшнего рассмотрения слотов по компании Марнес Шиппинг.
+
+С уважением,
+Виктор Степанов
+Марнес Шиппинг

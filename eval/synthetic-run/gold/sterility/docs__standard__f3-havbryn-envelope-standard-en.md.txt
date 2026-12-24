@@ -1,0 +1,9 @@
+# HE-1. Havbryn Envelope Standard
+
+HE-1 — issued text.
+
+## 1. Scope
+
+Clause 5 — Kaltvind KV-880 reefer unit; humidity envelope; HE-1 register.
+
+## 5. Envelope Limits

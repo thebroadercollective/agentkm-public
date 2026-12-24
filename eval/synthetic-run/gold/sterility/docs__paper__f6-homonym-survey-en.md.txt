@@ -1,0 +1,25 @@
+# Naming Collisions in Maritime Cold-Chain Records: A Survey
+
+Across the marine cold chain a single northern family name is reused for a ship, a component, an operator and a code of practice; this survey collects the resulting collisions and asks what they cost an automated reader.
+
+## 1. Method
+
+The clearest case is Nordfrost. MV Nordfrostr sails under charter to Nordfrost Line AS, carries a Nordfrost NF-12 genset on deck, and is surveyed against the Nordfrost Carriage Code — four records, four different things, one word.
+
+Isbryn spans three planes of one installation: the Isbryn IB-9 compressor is charged with Isbryn R-410 refrigerant and reports every reading to the Isbryn Telemetry Grid.
+
+## 2. Collisions by Family Name
+
+Vaskehavn is ambiguous in the other direction: the Vaskehavn cold terminal is a berth with reefer plugs, while the Vaskehavn Port Authority that licenses it is a public body, and daily correspondence uses the bare name for both.
+
+Selvag covers a ship, a berth, an operator and a piece of software: MV Selvag Frost berths at Selvag quay 4 in a window issued by the Selvag Slot Planner and invoiced by Selvag Cold Logistics.
+
+## 3. Monitoring Platforms and Ledgers
+
+Kaltvind names a builder and three of its products at once: the Kaltvind KV-880 reefer unit, the later Kaltvind KV-880S reefer unit and the larger Kaltvind KV-940 reefer unit all come from Kaltvind Marine AS.
+
+None of these names is a synonym. Splitting them apart is the correct outcome, and a reader that merges the Vaskehavn cold terminal with the Vaskehavn Port Authority has destroyed the distinction the records depend on.
+
+## 4. Discussion
+
+Brimfjord behaves the same way — MV Brimfjord discharges at the Brimfjord cold store, which Brimfjord Terminal Operators runs under lease — and Halvard is worse, because MV Halvard, the Halvard Sound berth and the surveyor Halvard Sund can appear in one inspection report.

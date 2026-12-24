@@ -1,0 +1,17 @@
+{
+  "suite": "crosslingual",
+  "worldspec_version": "0.2.0-spine",
+  "profile": "w2",
+  "provenance": "synthetic",
+  "run_gold": true,
+  "counts": {
+    "en_spans": 483,
+    "ru_spans": 422,
+    "twin_doc_pairs": 58,
+    "with_stage_c_tensions": 13,
+    "unlocatable_mentions": 0
+  },
+  "content_hash": "0899e739ab01c1add44b1e4ed99ae1e92cc591ed37bf9c9772ea3b66cd166a95",
+  "item_count": 24,
+  "trust_level": "T1"
+}

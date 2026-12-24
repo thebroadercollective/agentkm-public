@@ -1,0 +1,678 @@
+{
+  "suite": "sterility",
+  "worldspec_version": "0.2.0-spine",
+  "worldspec_sha256": "4e3fe340e8ec1f129dbc9d6c7d7d9298d3465cde7a29cea064b88a71f33d72d9",
+  "content_hash": "c2f1d61e6ee6fd322522fb40eb844e784c152660311f94da074fc0f98ede102a",
+  "content_hash_note": "sha256 over manifest-sibling *.txt renderings (OI-174 fix, session 58); *.jsonl-only hashing previously made this the empty-string hash",
+  "templates": [
+    {
+      "doc": "docs/chat/f4-quay-scope-watch-en.txt",
+      "rendering": "docs__chat__f4-quay-scope-watch-en.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/chat/f5-perepiska-po-nazvaniyam-ru.txt",
+      "rendering": "docs__chat__f5-perepiska-po-nazvaniyam-ru.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/chat/f5-twin-surface-watch-en.txt",
+      "rendering": "docs__chat__f5-twin-surface-watch-en.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/chat/f5-vakhta-dvukh-alfavitov-ru.txt",
+      "rendering": "docs__chat__f5-vakhta-dvukh-alfavitov-ru.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/chat/f7-vakhta-dubl-a-ru.txt",
+      "rendering": "docs__chat__f7-vakhta-dubl-a-ru.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/chat/f7-vakhta-dubl-b-ru.txt",
+      "rendering": "docs__chat__f7-vakhta-dubl-b-ru.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/chat/f8-berth-smalltalk-watch-en.txt",
+      "rendering": "docs__chat__f8-berth-smalltalk-watch-en.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/chat/f8-vakhta-ploshchadki-ru.txt",
+      "rendering": "docs__chat__f8-vakhta-ploshchadki-ru.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/chat/f8-vakhta-prichala-ru.txt",
+      "rendering": "docs__chat__f8-vakhta-prichala-ru.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/chat/f8-yard-handover-watch-en.txt",
+      "rendering": "docs__chat__f8-yard-handover-watch-en.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/chat/f9-slot-planning-watch-en.txt",
+      "rendering": "docs__chat__f9-slot-planning-watch-en.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/chat/f9-terminal-filler-watch-en.txt",
+      "rendering": "docs__chat__f9-terminal-filler-watch-en.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/chat/reefer-watch-en.txt",
+      "rendering": "docs__chat__reefer-watch-en.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/chat/vakhta-reefer-ru.txt",
+      "rendering": "docs__chat__vakhta-reefer-ru.txt.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/contract/f2-marnes-dogovor-prichala-ru.md",
+      "rendering": "docs__contract__f2-marnes-dogovor-prichala-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/contract/f2-marnes-quay-service-agreement-en.md",
+      "rendering": "docs__contract__f2-marnes-quay-service-agreement-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/contract/f2-nordfrost-dogovor-slotov-ru.md",
+      "rendering": "docs__contract__f2-nordfrost-dogovor-slotov-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/contract/f2-nordfrost-reefer-slot-charter-en.md",
+      "rendering": "docs__contract__f2-nordfrost-reefer-slot-charter-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/contract/f2-selvag-arenda-kholodilnika-ru.md",
+      "rendering": "docs__contract__f2-selvag-arenda-kholodilnika-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/contract/f2-selvag-cold-store-lease-en.md",
+      "rendering": "docs__contract__f2-selvag-cold-store-lease-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/contract/f2-tundra-dogovor-perevozki-ru.md",
+      "rendering": "docs__contract__f2-tundra-dogovor-perevozki-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/contract/f2-tundra-line-carriage-contract-en.md",
+      "rendering": "docs__contract__f2-tundra-line-carriage-contract-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/contract/f3-brimfjord-cold-charter-en.md",
+      "rendering": "docs__contract__f3-brimfjord-cold-charter-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/contract/f3-brimfjord-kholodnyi-charter-ru.md",
+      "rendering": "docs__contract__f3-brimfjord-kholodnyi-charter-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/contract/ferrymark-cold-charter-en.md",
+      "rendering": "docs__contract__ferrymark-cold-charter-en.md.txt",
+      "mode": "declared",
+      "expected_scaffold_claims": [
+        "concluded between the operator of the Vaskehavn cold terminal and the charterer of MV Nordfrostr",
+        "for reefer capacity on the northern rotation",
+        "Commissioning support for the Kaltvind KV-880 reefer unit is available",
+        "Commissioning support for the Kaltvind KV-880 reefer unit is available from the Vaskehavn cold terminal"
+      ]
+    },
+    {
+      "doc": "docs/email/f2-havbryn-uvedomlenie-ru.eml",
+      "rendering": "docs__email__f2-havbryn-uvedomlenie-ru.eml.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/email/f2-marnes-reshenie-po-slotam-ru.eml",
+      "rendering": "docs__email__f2-marnes-reshenie-po-slotam-ru.eml.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/email/f2-marnes-slot-decision-en.eml",
+      "rendering": "docs__email__f2-marnes-slot-decision-en.eml.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/email/f2-selvag-approval-thread-en.eml",
+      "rendering": "docs__email__f2-selvag-approval-thread-en.eml.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/email/f2-selvag-soglasovanie-ru.eml",
+      "rendering": "docs__email__f2-selvag-soglasovanie-ru.eml.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/email/f2-tundra-okno-osvidetelstvovaniya-ru.eml",
+      "rendering": "docs__email__f2-tundra-okno-osvidetelstvovaniya-ru.eml.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/email/f2-tundra-survey-window-en.eml",
+      "rendering": "docs__email__f2-tundra-survey-window-en.eml.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+      "rendering": "docs__email__f4-brimfjord-oblast-primeneniya-ru.eml.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/email/f4-brimfjord-scope-thread-en.eml",
+      "rendering": "docs__email__f4-brimfjord-scope-thread-en.eml.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/email/f5-alias-registry-thread-en.eml",
+      "rendering": "docs__email__f5-alias-registry-thread-en.eml.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/email/f7-slot-confirmation-a-en.eml",
+      "rendering": "docs__email__f7-slot-confirmation-a-en.eml.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/email/f7-slot-confirmation-b-en.eml",
+      "rendering": "docs__email__f7-slot-confirmation-b-en.eml.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/email/vaskehavn-pulldown-en.eml",
+      "rendering": "docs__email__vaskehavn-pulldown-en.eml.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/paper/f3-isbryn-humidity-study-en.md",
+      "rendering": "docs__paper__f3-isbryn-humidity-study-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/paper/f3-isbryn-issledovanie-vlazhnosti-ru.md",
+      "rendering": "docs__paper__f3-isbryn-issledovanie-vlazhnosti-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md",
+      "rendering": "docs__paper__f3-kryolapse-polevoe-issledovanie-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/paper/f3-tundra-obzor-perevozok-ru.md",
+      "rendering": "docs__paper__f3-tundra-obzor-perevozok-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/paper/f6-homonym-survey-en.md",
+      "rendering": "docs__paper__f6-homonym-survey-en.md.txt",
+      "mode": "declared",
+      "expected_scaffold_claims": [
+        "MV Nordfrostr sails under charter to Nordfrost Line AS",
+        "the Vaskehavn cold terminal is a berth with reefer plugs",
+        "the Vaskehavn Port Authority that licenses it is a public body",
+        "the larger Kaltvind KV-940 reefer unit",
+        "MV Brimfjord discharges at the Brimfjord cold store"
+      ]
+    },
+    {
+      "doc": "docs/paper/f6-obzor-omonimov-ru.md",
+      "rendering": "docs__paper__f6-obzor-omonimov-ru.md.txt",
+      "mode": "declared",
+      "expected_scaffold_claims": [
+        "Самый наглядный случай — Нордфрост. Судно «Нордфростр»",
+        "компании «Нордфрост Лайн»",
+        "генератор «Нордфрост НФ-12»",
+        "документу «Кодекс перевозок Нордфрост»",
+        "С Васкехавном неоднозначность обратная",
+        "Администрация порта Васкехавн",
+        "установки «Кальтвинд КВ-880»",
+        "«Кальтвинд КВ-880С»",
+        "«Кальтвинд КВ-940»",
+        "компанией «Кальтвинд Марин»",
+        "судно «Бримфьорд»",
+        "Бримфьордском холодильном складе",
+        "«Бримфьорд Терминал Оперейторс»",
+        "судно «Хальвард»",
+        "причал Хальвард-Саунд",
+        "сюрвейер Хальвард Сунд",
+        "компрессор «Исбрюн ИБ-9»",
+        "хладагентом «Исбрюн Р-410»",
+        "телеметрическую сеть Исбрюн",
+        "судно «Сельвог Фрост»",
+        "планировщиком слотов Сельвог",
+        "«Сельвог Колд Лоджистикс»"
+      ]
+    },
+    {
+      "doc": "docs/paper/kryolapse-field-study-en.md",
+      "rendering": "docs__paper__kryolapse-field-study-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f1-fl2-reefer-integrity-en.md",
+      "rendering": "docs__standard__f1-fl2-reefer-integrity-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f1-fl2-tselostnost-ru.md",
+      "rendering": "docs__standard__f1-fl2-tselostnost-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f1-nordfrost-carriage-code-en.md",
+      "rendering": "docs__standard__f1-nordfrost-carriage-code-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md",
+      "rendering": "docs__standard__f1-nordfrost-kodeks-perevozki-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md",
+      "rendering": "docs__standard__f1-skerry-pravila-osvidetelstvovaniya-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f1-skerry-survey-rules-en.md",
+      "rendering": "docs__standard__f1-skerry-survey-rules-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f3-havbryn-envelope-standard-en.md",
+      "rendering": "docs__standard__f3-havbryn-envelope-standard-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f3-havbryn-standart-obolochki-ru.md",
+      "rendering": "docs__standard__f3-havbryn-standart-obolochki-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f3-marnes-cold-store-code-en.md",
+      "rendering": "docs__standard__f3-marnes-cold-store-code-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f5-standart-registratsii-naimenovanii-ru.md",
+      "rendering": "docs__standard__f5-standart-registratsii-naimenovanii-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f5-transliteration-registry-standard-en.md",
+      "rendering": "docs__standard__f5-transliteration-registry-standard-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f7-fl2-amendment-a-en.md",
+      "rendering": "docs__standard__f7-fl2-amendment-a-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f7-fl2-amendment-b-en.md",
+      "rendering": "docs__standard__f7-fl2-amendment-b-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f7-fl2-popravka-a-ru.md",
+      "rendering": "docs__standard__f7-fl2-popravka-a-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f7-fl2-popravka-b-ru.md",
+      "rendering": "docs__standard__f7-fl2-popravka-b-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f8-meo2-environmental-annex-en.md",
+      "rendering": "docs__standard__f8-meo2-environmental-annex-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f8-prd3-plug-annex-en.md",
+      "rendering": "docs__standard__f8-prd3-plug-annex-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f8-prd3-prilozhenie-o-rozetkakh-ru.md",
+      "rendering": "docs__standard__f8-prd3-prilozhenie-o-rozetkakh-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f8-tcr8-prilozhenie-o-tranzite-ru.md",
+      "rendering": "docs__standard__f8-tcr8-prilozhenie-o-tranzite-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/f8-tcr8-transit-annex-en.md",
+      "rendering": "docs__standard__f8-tcr8-transit-annex-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/imcc-7-reefer-integrity-en.md",
+      "rendering": "docs__standard__imcc-7-reefer-integrity-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/standard/imcc-7-tselostnost-ru.md",
+      "rendering": "docs__standard__imcc-7-tselostnost-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f1-havbryn-hb2-rukovodstvo-ru.md",
+      "rendering": "docs__techdoc__f1-havbryn-hb2-rukovodstvo-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f1-havbryn-hb2-sensor-manual-en.md",
+      "rendering": "docs__techdoc__f1-havbryn-hb2-sensor-manual-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f1-kryotek-kt500-datasheet-en.md",
+      "rendering": "docs__techdoc__f1-kryotek-kt500-datasheet-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f1-kryotek-kt500-pasport-ru.md",
+      "rendering": "docs__techdoc__f1-kryotek-kt500-pasport-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f1-polarwatch-gateway-manual-en.md",
+      "rendering": "docs__techdoc__f1-polarwatch-gateway-manual-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f1-polarwatch-shlyuz-rukovodstvo-ru.md",
+      "rendering": "docs__techdoc__f1-polarwatch-shlyuz-rukovodstvo-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f1-tundra-liniya-tekhkarta-ru.md",
+      "rendering": "docs__techdoc__f1-tundra-liniya-tekhkarta-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+      "rendering": "docs__techdoc__f4-genset-gx40-rukovodstvo-rezhimov-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+      "rendering": "docs__techdoc__f4-genset-gx40-scope-manual-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f4-kv880-duty-matrix-en.md",
+      "rendering": "docs__techdoc__f4-kv880-duty-matrix-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md",
+      "rendering": "docs__techdoc__f4-kv880-matritsa-rezhimov-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f4-polarwatch-scope-notes-en.md",
+      "rendering": "docs__techdoc__f4-polarwatch-scope-notes-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f7-hb2-install-guide-a-en.md",
+      "rendering": "docs__techdoc__f7-hb2-install-guide-a-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f7-hb2-install-guide-b-en.md",
+      "rendering": "docs__techdoc__f7-hb2-install-guide-b-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f7-kt500-service-bulletin-a-en.md",
+      "rendering": "docs__techdoc__f7-kt500-service-bulletin-a-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f7-kt500-service-bulletin-b-en.md",
+      "rendering": "docs__techdoc__f7-kt500-service-bulletin-b-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f7-kt500-servisnyi-byulleten-a-ru.md",
+      "rendering": "docs__techdoc__f7-kt500-servisnyi-byulleten-a-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f7-kt500-servisnyi-byulleten-b-ru.md",
+      "rendering": "docs__techdoc__f7-kt500-servisnyi-byulleten-b-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f8-kv940-service-note-en.md",
+      "rendering": "docs__techdoc__f8-kv940-service-note-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f8-kv940-servisnaya-zametka-ru.md",
+      "rendering": "docs__techdoc__f8-kv940-servisnaya-zametka-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f8-pw3-firmware-note-en.md",
+      "rendering": "docs__techdoc__f8-pw3-firmware-note-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f8-pw3-zametka-o-proshivke-ru.md",
+      "rendering": "docs__techdoc__f8-pw3-zametka-o-proshivke-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/f8-sk2-seal-note-en.md",
+      "rendering": "docs__techdoc__f8-sk2-seal-note-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/kv880-datasheet-en.md",
+      "rendering": "docs__techdoc__kv880-datasheet-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/kv880-pasport-ru.md",
+      "rendering": "docs__techdoc__kv880-pasport-ru.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/techdoc/kv880s-datasheet-en.md",
+      "rendering": "docs__techdoc__kv880s-datasheet-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/textbook/f6-cold-chain-primer-en.md",
+      "rendering": "docs__textbook__f6-cold-chain-primer-en.md.txt",
+      "mode": "declared",
+      "expected_scaffold_claims": [
+        "Kryo- is a prefix, not an owner",
+        "a kryolapse excursion is a temperature event",
+        "the kryostasis principle is a rule of practice",
+        "the Kryotek KT-500 reefer unit is a machine",
+        "Kryomix K-22 refrigerant is a fluid",
+        "Frostlinje AS builds the Frostlinje FL-6 evaporator",
+        "chairs the committee behind the Frostlinje FL-2 reefer integrity standard",
+        "Marnes Shipping AS runs MV Marnes Carrier",
+        "whose discharge window is limited by the Marnes Bay Environmental Order MEO-2",
+        "Tundra names a ship, a hub, a line, a rule and a route at once",
+        "MV Tundraskaal works the tundra transit corridor for Tundra Reefer Line",
+        "calls at the Tundra Gate cold hub",
+        "bound by the Tundra Corridor Transit Rule TCR-8"
+      ]
+    },
+    {
+      "doc": "docs/textbook/f6-reefer-terminology-reader-en.md",
+      "rendering": "docs__textbook__f6-reefer-terminology-reader-en.md.txt",
+      "mode": "declared",
+      "expected_scaffold_claims": [
+        "MV Skerry Dawn, the Skerry Point reefer yard she works",
+        "MV Havbryn Star discharges into the Havbryn transit store",
+        "the Polar Watch PW-3 datalogger",
+        "the Polar Watch monitoring platform",
+        "Glacine GL-7 brine in the older loops",
+        "Frostgel FG-3 coolant in retrofitted ones"
+      ]
+    },
+    {
+      "doc": "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md",
+      "rendering": "docs__textbook__f6-uchebnik-kholodovoi-tsepi-ru.md.txt",
+      "mode": "declared",
+      "expected_scaffold_claims": [
+        "установка «Криотек КТ-500» — машина",
+        "хладагент «Криомикс К-22» — жидкость",
+        "направляет судно «Марнес Кэрриер» на терминал Марнес-Бей",
+        "терминал Марнес-Бей",
+        "окно выгрузки которого ограничено экологическим предписанием Марнес-Бей МЕО-2",
+        "экологическим предписанием Марнес-Бей МЕО-2",
+        "судно «Тундраскооль» работает на тундровом транзитном коридоре",
+        "в интересах «Тундра Рифер Лайн»",
+        "заходит в холодовый хаб Тундра-Гейт",
+        "подчиняется правилу транзита Тундрового коридора ТКР-8",
+        "судно «Тундраскооль»",
+        "холодовый хаб Тундра-Гейт"
+      ]
+    },
+    {
+      "doc": "docs/textbook/f9-cold-chain-workbook-en.md",
+      "rendering": "docs__textbook__f9-cold-chain-workbook-en.md.txt",
+      "mode": "sterile",
+      "expected_scaffold_claims": []
+    },
+    {
+      "doc": "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md",
+      "rendering": "docs__textbook__f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md.txt",
+      "mode": "declared",
+      "expected_scaffold_claims": [
+        "Рабочая тетрадь отрабатывает расчёты, которые диспетчер холодовой цепи выполняет до подтверждения слота на маршруте «тундровый транзитный коридор»",
+        "Задачи построены вокруг пяти дежурных",
+        "пяти дежурных — это Хальвард Сунд",
+        "дежурных — это Хальвард Сунд, Хедда Ларсен",
+        "дежурных — это Хальвард Сунд, Хедда Ларсен, Торе Брекке",
+        "дежурных — это Хальвард Сунд, Хедда Ларсен, Торе Брекке, Анна Орлова",
+        "дежурных — это Хальвард Сунд, Хедда Ларсен, Торе Брекке, Анна Орлова и Ивар Мундал",
+        "каждое значение относилось к конкретному участку, а не к коридору целиком",
+        "Если значение взято из системы «Планировщик слотов Сельвог» или с табло объекта «Бримфьордский холодильный склад», источник следует записать до начала расчёта",
+        "или с табло объекта «Бримфьордский холодильный склад», источник следует записать до начала расчёта",
+        "значение взято из системы «Планировщик слотов Сельвог»",
+        "с табло объекта «Бримфьордский холодильный склад»"
+      ]
+    }
+  ]
+}

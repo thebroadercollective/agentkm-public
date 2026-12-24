@@ -1,0 +1,42 @@
+{
+  "bar": "wer_median",
+  "prereg_section": "5.2",
+  "kind": "incumbent floor",
+  "cells": {
+    "P3/en": {
+      "n": 84,
+      "median": 0.012875478251431361,
+      "p75": 0.06793478260869565,
+      "p90": 0.08666666666666667,
+      "pack": "eval/silver/ocr-1b-lightmedium",
+      "source": "F1 pages[].wer",
+      "note": ""
+    },
+    "P3/ru": {
+      "n": 35,
+      "median": 0.029013539651837523,
+      "p75": 0.0896551724137931,
+      "p90": 0.16058394160583941,
+      "pack": "eval/silver/ocr-1b-lightmedium",
+      "source": "F1 pages[].wer",
+      "note": ""
+    },
+    "P2/ru": {
+      "n": 55,
+      "median": 0.2112676056338028,
+      "p75": 1.0,
+      "p90": 1.0,
+      "pack": "eval/silver/ocr-fable-ru",
+      "source": "F3 wer",
+      "note": ""
+    },
+    "P1": {
+      "metric": "word_accuracy",
+      "macro_page": 0.6856042317323168,
+      "source": "F10s channels.c1_cer.aggregate.macro_page.word_accuracy",
+      "pack": "eval/real/gold/ocr-differential",
+      "note": "WORD ACCURACY, not WER. The two are never rendered as one metric."
+    }
+  },
+  "token_note": "ocr_tokens / silver_tokens in F1/F3/F7 are WHITESPACE token counts feeding the WER denominator; F1r's max_tokens is the CAP. No frozen P1/P2/P3 file carries a completion-token count or a latency, so none of these may be read as a cost or throughput term."
+}

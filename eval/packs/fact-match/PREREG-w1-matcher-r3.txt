@@ -1,0 +1,332 @@
+PREREG — W1 SHARED SEMANTIC CLAIM MATCHER (km.claims.fact_match) — REVISION 3: FM-G, THE T1 MATCHER'S OWN POPULATION
+(policy G: synthetic gold <-> extractor), READ ONCE
+STATUS: REVISION 3 — DRAFT r3 (Fable r1 REDESIGN folded: eval/reports/session-136/reviews/REVIEW-trackb-fable-r1.txt,
+MAJOR-1..3 + MINOR-1..5; Fable r2 FOLDS folded: eval/reports/session-136/reviews/REVIEW-trackb-fable-r2.txt MAJOR-1..2 +
+MINOR-A..D; Fable r3: eval/reports/session-136/reviews/REVIEW-trackb-fable-r3.txt). OWNER RULED R-136-27 (option B, the
+one-sided-unit pairs graded SEPARATELY — eval/reports/session-136/owner-rulings.txt) and the registered exclusion is BUILT
+(§5 "THE REPORT-ONLY CLASS"); Fable r4 (eval/reports/session-136/reviews/REVIEW-trackb-fable-r4.txt) folded — the read
+completes on an r3 pack (executed, §5); Fable r5 GO (eval/reports/session-136/reviews/REVIEW-trackb-fable-r5.txt), its
+MINOR-1/2 folded — for the controller's merge and tag (session 136, lane TRACKB; OI-686 D1 Track B step B1). NOT
+TAGGED. The controller freezes it with an annotated, pushed tag m-prereg-w1-matcher-r3; from that tag on this file and
+eval/packs/fact-match/bars-r3-fmg.toml are never edited (a change is a new revision and a new tag). Revisions 1 and 2
+(PREREG-w1-matcher.txt, PREREG-w1-matcher-r2.txt; tags m-prereg-w1-matcher-r1 / -r2) are NOT edited; revision 2's S read
+on C1 is untouched by this revision (different population, different bars file, bars.toml byte-identical).
+Governing plan: eval/reports/session-131/d1p/PLAN-r7.txt section 7 (B1-B8) and eval/reports/session-117/lanes/r1/PLAN.txt
+row R1.2 (c). Owner rulings carried, never re-litigated: S117-Q124 (OD-R1-2 (i): a gold cell, B3 report-only for G; (ii)
+the automatic fallback if G does not pin), S117-Q125 (no gate row from a known-flawed matcher), R-108-9 (tiers 1-2 govern,
+tier 3 report-only, the rebuilt T1 governs only after the four conditions), R-109-30 (the rebuilt-T1 bar), R-116-11 (the
+M4 bars KEPT: bars.toml unchanged), R-131-28 (Track B carried to W9-G: B1-B6 there, B7/B8 in an ingestion window).
+VENUE (R-135-2 P5/P6): this is W9-G work (R-131-28). The population is the committed SYNTHETIC extraction gold and lane D's
+committed raw extractor records — NO km store is read, so R-131-4's store clause (readings on the store WITHOUT the 332)
+has nothing to bind: executed, eval/reports/session-136/lanes/trackb/run/03-store-independence.out ("STORE-INDEPENDENCE
+PASS"). Nothing here is a reading; every reading is REPORT-ONLY until the owner pins (D-IMPL-278 decision 1).
+
+=== TEST CARD ===
+C0 DECISION
+  PASS -> (B1 + B4 read over the GATED set: 320 MATCH pairs, the 9 R-136-27 report-only pairs outside it) ask the owner the ONE G-pin question (B3 of PLAN-r7 section 7); on a pin, build B4 (the W1 T1 re-scorer + the K1-K5 writer stamping matcher_prereg_sha) and assemble the R-108-9 packet (B5)
+  FAIL -> stop Track B BY RECORD under S117-Q124 (ii): W9-7 writes no governing T1 row, W9-9 records "unprovable, not proven", claim-eligible cells stay advisory "unmeasured"; nothing is asked of the owner
+  NO READING -> no pin and no stop: the controller files the named cause (a B0-unlabellable cell, labeller pooled agreement a < 0.95 so the bar would fall below 0.90 and the rule below the decisive floor, a thin arm, a draw refusal) and a revision-4 PREREG re-sizes or redesigns the G pack before any second read; the owner is told the cause in one message
+C1 IRRELEVANCE AUDIT
+  IRRELEVANT-PAIRS: every first-class gold claim against a copy changed only in irrelevant ways (U+00A0 for every ASCII space, upper-cased entity and attribute, a trailing value space) under policy G at this revision's matcher: 470 of 470 verdicts equal. Before the F-2 fold (section 8) 468 of 470 were (the 2 = a U+00A0 thousands separator in a ru quantity, read by the SI path); the scorer was FIXED, not the class excluded (R-129-13 C1), and the class has zero incidence in FM-G values (gold 0, predictions 0)
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/08-card-c1.out#C1-IRRELEVANT pairs 470 verdict_equal 470 differs 0
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/08-card-c1.out#C1-IRRELEVANT-CLASS value_nbsp_only_differs 0
+  ATTRIBUTION: every aligned non-MATCH pair of the real G predictions is UNDECIDED at tier 2 (the unpinned band abstains on a reworded attribute or entity; 3 on a partial value) — no tier-1 NO_MATCH among aligned pairs; that abstention is the B3 class this revision makes report-only (the target of B1 is MATCH precision, which tier-2 abstention cannot inflate). NOT excluded and NOT zero: finding F-1 by its predicate — value_state ignores a unit that is ABSENT on one side or that the SI table does not RECOGNISE — covers 29 (unit on one side only) and 152 (a unit the SI table cannot check) of the 1,056 real aligned MATCH pairs, 9 and 50 of the 329 drawn MATCH pairs; whether raters call such a pair SAME or PARTIAL is a rubric question, so it is a sized threat to B1 (ledger I7), reported per language in the read
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/08-card-c1.out#C1-ATTRIBUTION aligned_non_match 326
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/15b-fold-unit.out#UNIT-REAL-ALIGNED pooled
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/15b-fold-unit.out#UNIT-DRAWN-MATCH pooled
+C2 CORPUS FITNESS
+  ITEM AUDIT: the pack's extractor side is reproducible and anchored: lane T's restage precondition re-stages all 1,428 d1/suite records under the recorded pre-fix rule (archive of 3b28aeca) and every record reproduces its recorded claims (the known-worse — HEAD's staging asked to reproduce the pre-fix records — refuses); every passage text is byte-identical between the run's gold (9eb1cb4a) and HEAD's (9720f025), no record carries a store key
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/01-restage-verify-prefix.out#RESTAGE-PRECONDITION PASS reproduce 1428 of 1428 mismatch 0
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/03-store-independence.out#PASSAGE_TEXT identical_prefix_vs_head 476 of 476
+  COUNTS: the drawable supply is a CENSUS, not a sample: pooled first-class MATCH 329 (en 159, ru 117, zh 53), UNDECIDED 103, NO_MATCH 16 under the one-pair-per-unit / one-per-passage-per-stratum rule; that MATCH n carries B1 (section 5); NO_MATCH (16) only feeds report-only B2; the gold cannot supply more (470 first-class gold claims in all) — the gap is named, not closable without new gold
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/04-fmg-supply.out#FMG-SUPPLY pooled(en,ru,zh) joint_max M 329 U 103 N 16
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/05-fmg-power.out#FMG-POWER n_match_by_language
+C3 PASSABILITY
+  KNOWN-GOOD PASSES: the WHOLE B1 rule (pooled Wilson LB + every language's point check) and the B4 value arm on REAL gold rows with CONSTRUCTION labels (identical copies SAME, other-passage different-numeral value twins DIFFERENT), shipped policy G: PASS; B0 is not exercisable without labellers and says so on the line. Its weight is IDENTITY-LEVEL only (Fable r1 MINOR-1): identical copies and different-numeral twins cannot fail a matcher that reads numerals; the unit class F-1 is deliberately outside it and is sized in I7 instead. POPULATION (Fable r4 MINOR-3): 08-card-c3.out
+  runs on the PRE-RULING population (470 construction-label pairs, 329 MATCH); the registered rule now reads the GATED set
+  (320 MATCH, R-136-27), which drops 9 MATCH pairs — the direction is safe (P_PASS at 0.97 moves 0.9946 -> 0.9943, the
+  keyed EXCLUDED line). The REGISTERED READ TOOL itself (read_calibration.py with both doors, PREREG §4) completes the
+  whole rule on the dry-run pack's gated set with stratum-truth synthetic labels (the 9 PARTIAL, outside it): rc 0, pooled
+  B1 over k 320 / n 320, every language's point check, the report-only sub-cell n 9 (eval/reports/session-136/lanes/trackb/run/22-read-happy.out)
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/08-card-c3.out#C3-KNOWN-GOOD matcher=shipped policy G verdict PASS
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/22-read-happy.out#POPULATION G pooled B1 PASS: LB 0.9881 vs 0.9000 (k 320 / n 320
+  KNOWN-BAD FAILS: the same rule and pool, the registered value_blind family (policy G without its value component): FAIL (pooled LB 0.4681, every value arm corrupted 1.000)
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/08-card-c3.out#C3-KNOWN-BAD matcher=value-blind G verdict FAIL
+C4 REPEATABILITY
+  P_SAME_KNOWN_BETTER: 0.9886
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/15b-fold-unit.out#UNIT-B1-COST-EXCLUDED bar 0.9 true_rate 0.97
+  P_SAME_KNOWN_WORSE: 0.9984
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/15b-fold-unit.out#UNIT-B1-COST-EXCLUDED bar 0.9 true_rate 0.88
+  RERUN: the three replicates of REAL extractor calls (d1/suite reps 1-3, 1,428 calls) each re-scored ALONE give the same decisiveness verdict (MET at bar 0.90 in every rep, known-better at the decisive region's lower edge 0.97)
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/09-power-rep1.out#FMG-DECISIVE bar 0.9 known_better 0.97
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/09-power-rep2.out#FMG-DECISIVE bar 0.9 known_better 0.97
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/09-power-rep3.out#FMG-DECISIVE bar 0.9 known_better 0.97
+  DETERMINISTIC SCORING: the supply census re-run into a second file is byte-identical, and the seeded draw itself reproduces its pairs byte for byte on the pack-of-record path (pinned by test)
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/10-deterministic.out#DETERMINISTIC supply_json_two_runs_sha256_equal=True
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/13c-g-draw-compare.out#G-DRAW dryrun_pairs_sha256
+STAGING
+  ZERO-COST: C0-C2 (and C3/C4) were executed on committed data with ZERO model calls and no DB (every step under the network guard: net_attempts=0; the guard's known-worse refuses an HTTP connect); no pilot spends — FM-G has no model call before B7
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/04-fmg-supply.out#NOMODEL-GUARD script=fmg_supply.py rc=0 net_attempts=0
+    EVIDENCE: eval/reports/session-136/lanes/trackb/run/00-guard-known-worse.out#NOMODEL-GUARD script=selftest-bad rc=1 net_attempts=1
+END TEST CARD
+
+0. WHAT CHANGES FROM REVISION 2 (each a named departure; everything not listed is revision 1 / 2 unchanged)
+   G1 the population: G only (synthetic gold <-> extractor), cells en / ru / zh. The gold's "mixed" bucket (4 passages,
+      8 gold claims) is not a cell and is not drawn.
+   G2 the bars: eval/packs/fact-match/bars-r3-fmg.toml (sha256 14485ebe42652f6ebf7723bb1ce0b807b37ef3e261e1d32f2c2eba60fdf419f6)
+      = bars.toml with ONE change, S117-Q124 (i): B3 REPORT-ONLY for G. Executed: eval/reports/session-136/lanes/trackb/
+      run/11-bars-r3.out ("BARS-R3 only_b3_and_header_changed True"). bars.toml stays byte-identical (sha256 83b41cd6…).
+   G3 the matcher: policy G at THIS revision's commit, which carries ONE src change, the F-2 fold (Fable r1 MINOR-2;
+      src/km/claims/fact_match.py `_si` folds U+00A0 / U+202F / U+2009 to a space before the quantity parse, as numbers()
+      already did; tests/unit/claims/test_fact_match_space_fold.py; fact_match.py sha256 e6b2133a… -> 1dbaef2b…). The dry
+      draw was re-cut after it: pairs.jsonl sha256 UNCHANGED (77999566…), only the manifest's module_sha moved.
+      CONSEQUENCE FOR REVISION 2 (S, C1): revision 2 §1 pins fact_match.py at e6b2133a… and its RULE says a mismatch VOIDS
+      the pack (PREREG-w1-matcher-r2.txt §1 / §4a) — until this lane no TOOL compared it (Fable r2 MAJOR-1: only writers
+      existed). C1 (not yet drawn) therefore needs revision 2.1 naming 1dbaef2b… BEFORE its draw: DRAFTED, untagged, at
+      eval/packs/fact-match/PREREG-w1-matcher-r2.1.txt with its pin eval/packs/fact-match/module-pin-r2.1.json.
+      THE MODULE PIN IS NOW A REFUSAL (eval/tools/fact_match_c0/pins.py): this revision's pin file
+      eval/packs/fact-match/module-pin-r3.json names src/km/claims/fact_match.py, fact_match_arms.py,
+      data/fact_match/policy.toml and qualifiers.toml (run/17-module-pins.out); `draw.py --g-pack` REFUSES before writing
+      when a running file differs (draw_g.run_g, default pin = that file), and `read_calibration.py --module-pin` REFUSES
+      before the ledger when a running file OR the pack's draw-manifest module_sha differs. Executed: eval/reports/session-136/lanes/trackb/run/18-doors.out
+      ("DOOR pin_r3_vs_dryrun_manifest PASS", "DOOR pin_r2_section1_original_fact_match REFUSED"); tests
+      tests/unit/eval_tools/test_fact_match_pins_door.py and test_fact_match_g_draw.py
+      ::test_refuses_a_running_instrument_that_is_not_the_pinned_one. Policy G: required anchor / attribute / entity / value,
+      tier3_allowed false, both bands unpinned (eval/reports/session-136/lanes/trackb/run/04-fmg-supply.out "POLICY G").
+   G4 the pack: drawn from the committed synthetic gold + the re-staged predictions (section 2), not from km. ALL
+      HELD-OUT (no dev half: no band is fitted for G in this revision — an attribute-band fit would need the text embed
+      alias, a model call, and is out of scope).
+   G5 the allocation: a CENSUS of the drawable supply (section 2), not revision 2's 100 / 50 / 140 quota — the gold cannot
+      supply a quota (470 first-class gold claims in all).
+   G6 B5 does not apply: policy G REFUSES a judge (R-108-9 (b), enforced in code), so no judge pass is built.
+
+1. THE INSTRUMENT: km.claims.fact_match.match_pair / align under policy G, no embedder (an unpinned band abstains: tier 2 =
+   UNDECIDED), at the tagged commit. The four module sha256 are recorded by the draw and checked against
+   eval/packs/fact-match/module-pin-r3.json by the draw AND the read (pins.py; §0 G3).
+
+2. THE PACK (FM-G-r3)
+   SOURCES (both committed, both store-independent):
+     gold         eval/gold/extraction at content_hash 9720f0256bc4e9cc61ac029a2fe0bb3725f5afa2b70f7f015f41799de2be75f7 (HEAD's,
+                  lane T's T.2 patch included; 8 of 476 items' claim rows moved from the 9eb1cb4a gold the suite ran on —
+                  eval/reports/session-136/lanes/trackb/run/03-store-independence.out "GOLD_CLAIMS"; every passage text is identical).
+     predictions  eval/reports/session-136/lanes/trackb/run/fmg-predictions-head.jsonl (sha256
+                  616af61481b31f4542b0334a0b0cc03d835f558a4d29cf257e53bb84addfcf08): lane D's 1,428 raw d1/suite emissions
+                  (prompt a0450d6d = today's EXTRACTOR_PROMPT_SHA256) re-staged through extract_chunks at the lane's HEAD with
+                  [extraction].support_judge forced "off" in memory (eval/reports/session-136/lanes/trackb/restage_g.py,
+                  step 02). PRECONDITION (lane T §A), executed: step 01 PASS 1428 of 1428. The draw RE-RUNS the restage at the
+                  TAGGED commit (draw_g.restage_lines, the same replay) and REFUSES unless the bytes' sha256 equals the
+                  pinned G_PREDICTIONS_SHA256 (the staging code is part of the instrument's input). Executed on the
+                  pack-of-record path: eval/reports/session-136/lanes/trackb/run/13b-g-draw-record-path.out ("restage_check"
+                  "ran": true, "equal": true).
+   UNITS AND STRATA: unit = ONE first-class gold claim; a candidate = (gold claim, a re-staged pred of ANY rep) whose
+     anchor_state is "overlap" with BOTH sides built exactly as the read builds them (fact_match_c0.scoring.side: entity /
+     attribute / value_raw / quote, the quote located in the passage) — so a pair's stratum IS the read's tiers-1-2 verdict,
+     pinned by test (tests/unit/eval_tools/test_fact_match_g_draw.py::test_strata_are_the_read_s_own_verdicts); anchor-fail
+     pairs are never drawn; its state = match_pair under policy G, no embedder. At most ONE pair
+     per unit, at most ONE pair per passage per stratum. Fill order NO_MATCH, UNDECIDED, MATCH (scarcest first); units in
+     (number of states available, unit id) order; within a unit and stratum the candidate with the smallest
+     sha256("136|<pid>|<gold index>|<rep>|<pred index>") is taken (SEED 136). The census — the DRAW'S OWN OUTPUT (eval/tools/fact_match_c0/draw_g.py, pinned as
+     G_CENSUS; equal, count for count, to step 04's span-based table; a moved count REFUSES before anything is written):
+       en  MATCH 159  UNDECIDED 39  NO_MATCH 8
+       ru  MATCH 117  UNDECIDED 36  NO_MATCH 5
+       zh  MATCH  53  UNDECIDED 28  NO_MATCH 3      pooled MATCH 329 / UNDECIDED 103 / NO_MATCH 16 = 448 pairs
+     plus 10 canaries per language (5 identical = SAME; 5 foreign-document value corruptions = DIFFERENT, flagged in
+     pairs.jsonl, invisible to labellers) = 478 pairs over 426 gold passages, 8 label shards per labeller (draw.SHARD_SIZE
+     60). Executed (DRY RUN, restage off): eval/reports/session-136/lanes/trackb/run/13a-g-draw-dryrun.out ("pairs": 478,
+     "chunks": 426, "refusals": {}); the dry-run pack is committed at eval/reports/session-136/lanes/trackb/run/g-pack-dryrun/
+     (its draw-manifest says "NOT the pack of record").
+     REPORT-ONLY STAMPS (R-136-27, §5): the draw stamps extra.report_only = "unit_one_side_only" on the 9 real MATCH-stratum
+     pairs the registered predicate selects (8 ru, 1 en) and lists them in draw-manifest.json "report_only" — BEFORE any
+     label. Executed: eval/reports/session-136/lanes/trackb/run/20-report-only.out ("REPORT-ONLY-PROBE manifest rule unit_one_side_only
+     by_language {"en": 1, "ru": 8, "zh": 0} n 9", "gated_MATCH_pairs 320"); the stamps are the ONLY change from the
+     pre-ruling pack ("pairs_without_stamps_sha256 77999566… equal_pre_ruling True") and the blind label shards are
+     byte-identical to it ("label_shards 16 byte_identical_to_pre_ruling True" — the raters see nothing of the class).
+     REPRODUCIBILITY (by key): eval/reports/session-136/lanes/trackb/run/13c-g-draw-compare.out "G-DRAW dryrun_pairs_sha256
+     dcd5e9837fa2a392b3128ad9bac4f7f8d71e3e5d1b406c43624eb948e4869661 record_path_pairs_sha256 dcd5e983… pairs_equal True" —
+     the pack-of-record path (restage ON) draws the same pairs. The PACK OF RECORD is drawn at the tagged commit with
+     `PYTHONPATH=src:eval/tools python eval/tools/fact_match_c0/draw.py --g-pack
+     eval/reports/session-136/lanes/trackb/run/fmg-predictions-head.jsonl --out eval/silver/fact-match-g-r3` and is
+     accepted only if its pairs.jsonl sha256 equals dcd5e9837fa2a392…; any other value stops the act (the code, the gold or
+     the matcher moved since this revision). Tests pin the rule
+     (tests/unit/eval_tools/test_fact_match_g_draw.py: census, one-per-unit / one-per-passage-per-stratum, held-out,
+     byte-identical second run, the committed dry run's data files byte for byte, the restage slice + full re-check, every
+     refusal before a write, the CLI wiring).
+   OUTPUTS: revision 2's shape — pairs.jsonl, chunks.jsonl (the gold passages: synthetic text, committable),
+     chunk-docs.jsonl (gold doc key, for the cluster bootstrap), blind label shards for labellers A and B, draw-manifest.json
+     ("fm_g" true, "all_heldout" true, seed, census table, module_sha, policy_sha, the two source sha256), SHA256SUMS.txt;
+     committed under eval/silver/fact-match-g-r3/ BEFORE any label exists. ARMS: arms_build.py --pack <G pack> --bars
+     bars-r3-fmg.toml, the corrupted twin built on the PREDICTION side, committed beside the pack.
+   BUILT (session 136, lane TRACKB): eval/tools/fact_match_c0/draw_g.py + `draw.py --g-pack` (with `--records`, and
+     `--no-restage-dry-run` for a dry run only).
+
+3. LABELS — revision 1 §3 unchanged: two blind agent labellers A / B and a blind adjudicator, rubric c0-rubric-v1
+   (eval/tools/fact_match_c0/dispatch_label.txt / dispatch_adjudicate.txt definitions and enums), task "fact_match" only;
+   binary collapse SAME vs {DIFFERENT, PARTIAL}, CANNOT_TELL excluded; merge_labels.py. The G wave's dispatch texts are
+   eval/reports/session-136/lanes/trackb/raters/ (NOT dispatched; the controller runs them as a confined rater wave, the
+   rater agent type Read/Write-only, after the tag and the pack commit; the texts pin the pack's SHA256SUMS sha).
+   Same-family agents disclosed (B0 is an in-family agreement level). Fable 5.1+ (CLAUDE.md model floor).
+
+4. ORDER: this PREREG + bars-r3-fmg.toml + the draw (draw_g.py, built) -> Fable review (plan, card, draw) -> the annotated,
+   pushed tag m-prereg-w1-matcher-r3 -> the draw at the tagged commit (restage re-check, census check, pairs sha) -> arms ->
+   pack + arms committed -> labels (A, B, adjudication) -> ceiling.py (B0) -> bar value from the pooled agreement ->
+   read_calibration.py ONCE (--bars eval/packs/fact-match/bars-r3-fmg.toml --prereg eval/packs/fact-match/PREREG-w1-matcher-r3.txt
+   --no-cosines --all-heldout --module-pin eval/packs/fact-match/module-pin-r3.json --min-bar 0.90; no --judge-verdicts: G
+   has no tier 3) -> the report -> the owner's G pin, or Q124 (ii) by
+   record. A ledger file refuses a second read. No re-fit, no re-draw, no second read.
+   RESTAGE ALARM (Fable r1 MINOR-4, r2 MINOR-B): the three restage tests (tests/unit/eval_tools/test_fact_match_g_draw.py,
+   decorator `restage_alarm`) run in the gate UNTIL the pack of record exists, then SKIP by name — the marker is
+   eval/silver/fact-match-g-r3/draw-manifest.json, which the pack-of-record act (the controller's post-tag draw commit)
+   writes; no hand edit, no separate actor. From then on the draw's own restage refusal is the check (W9-G changes extract
+   staging, R-122-44; a frozen gate pin would redden main at the first such merge).
+
+5. BARS (bars-r3-fmg.toml; population G): B0 per language cell (kappa >= 0.60, max excluded 0.15); B1 pooled Wilson LB of
+   MATCH precision >= max(0.85, min(0.90, a - 0.05)) AND every language's point precision >= the same value (R-109-35);
+   B2 REPORT-ONLY for G (unchanged); B3 REPORT-ONLY for G (THIS revision); B4 per language cell on the five G arms
+   (value, entity, attribute, num_x10, quote_shift): corrupted MATCH rate <= 0.5 x base AND <= 0.10; a thin arm is NO
+   READING. PINNABLE POPULATION G = every language cell labellable (B0) AND pooled B1 AND every language's B1 point AND
+   every gated B4 arm in every language cell. The cluster bootstrap (revision 2 §5a, clusters = gold doc) is printed
+   beside B1, report-only.
+   THE BAR BRANCH (Fable r1 MAJOR-3 (a)): bars.toml's formula is kept (R-116-11), but this PREREG READS ONLY the bar-0.90
+     branch: if the labellers' pooled agreement a < 0.95 (bar < 0.90) the outcome is C0's NO READING with the named cause
+     "labeller agreement below the decisive bar" — never a verdict. MECHANISM (Fable r2 MINOR-A): read_calibration.py
+     --min-bar 0.90 REFUSES before the ledger when the ceiling's pooled bar_value_b1_b2 < 0.90 (eval/reports/session-136/lanes/trackb/run/18-doors.out
+     "DOOR min_bar_0.90_on_pooled_0.85 REFUSED", "… on_pooled_0.90 PASS"). Reason: at bar 0.85 a 0.88 matcher FAILS only with
+     P 0.7399 (eval/reports/session-136/lanes/trackb/run/05-fmg-power.out "FMG-DECISIVE bar 0.85 … NOT-MET"; p_same 0.6151),
+     below the ruled floor. Reading at 0.85 anyway would be an owner question, not this plan's.
+   THE REPORT-ONLY CLASS (owner R-136-27, option B; eval/tools/fact_match_c0/report_only.py): a real MATCH-stratum pair is
+     REPORT-ONLY when both value_raw carry a numeral and exactly one carries a unit ("unit_one_side_only" — fold_probes._classify's
+     predicate, pinned equal by tests/unit/eval_tools/test_fact_match_report_only.py::test_the_predicate_is_fold_probes_classify).
+     Label-free, computed by the DRAW, stamped per pair and listed in the manifest before any label (§2). The READ re-derives
+     the set from the rows and REFUSES unless the per-pair stamps and the manifest list both equal it (a hand-edited flag
+     refuses, before the ledger — tests ::test_a_hand_edited_manifest_flag_refuses, ::test_a_hand_edited_pair_flag_refuses,
+     ::test_the_read_refuses_a_hand_edited_manifest_flag_before_the_ledger), keeps the set OUT of every gated table (B1, B2,
+     B3, B4) and prints a REPORT-ONLY SUB-CELL with their grades per language — the collapsed grade AND the raw same_fact
+     distribution (SAME / PARTIAL / DIFFERENT / CANNOT_TELL) — no bar, no verdict word. The 9 labels are REQUIRED (the
+     completeness check runs over the whole pack, so the sub-cell can never read EXCL because its labels were dropped), and
+     every refusal of the label join runs BEFORE the one-read ledger (read_calibration.check_join, which also checks the
+     SHAPE of every ceiling entry the read indexes — bar_value_b1_b2 a number and labellable a boolean on each cell,
+     bar_value_b1_b2 on each POP:* — so a damaged ceiling.json refuses instead of crashing after the ledger; Fable r5
+     MINOR-1, ::test_a_damaged_ceiling_entry_refuses_before_the_ledger), so nothing after the ledger can refuse. EXECUTED on the dry-run pack with synthetic labels (eval/reports/session-136/lanes/trackb/run/22-read-happy.out,
+     byte-reproducible): "READ-HAPPY KNOWN-GOOD registered_r3_read rc 0 -> COMPLETED"; gated B1 n en 158 / ru 109 / zh 53
+     ("READ-HAPPY GATED-MATCH by_language"); "READ-HAPPY REPORT-ONLY SUB-CELL (unit_one_side_only, R-136-27; outside
+     pass/fail, no verdict): n 9"; "READ-HAPPY LEDGER report_only_pair_ids n 9 equal_manifest True"; and the known-bad
+     "READ-HAPPY KNOWN-BAD labels_without_the_9 rc 2 ledger_written False -> REFUSED". Tests
+     ::test_the_r3_read_completes_with_the_sub_cell, ::test_the_r3_read_requires_the_report_only_labels. With the r3 bars
+     — keyed on the file's sha256 14485ebe… as well as its name (::test_a_renamed_r3_bars_copy_still_needs_its_doors) —
+     the read REFUSES without --module-pin and --min-bar (::test_the_r3_read_without_its_doors_refuses_before_the_ledger).
+     WHAT IT CAN HIDE (bound, stated before any label): at most those 9 pairs — 2.7 % of the drawn MATCH pairs, 6.8 % of the ru
+     point check (8 of 117) — for ANY reason a rater might mark them (an entity or attribute error on one of them is also
+     outside pass/fail), in plain view in the sub-cell. It is NARROWER than F-1: the 50 pairs with a unit the SI table cannot
+     check stay in the gated set.
+   POWER AND THE DECISIVE REGION ON THE GATED SET (320 MATCH pairs: en 158, ru 109, zh 53; label-free arithmetic; the true
+     rates are ASSUMPTIONS): eval/reports/session-136/lanes/trackb/run/15b-fold-unit.out "UNIT-B1-COST-EXCLUDED": 0.99 P_PASS 1.0000 / 0.98 0.9993 /
+     0.97 0.9943 (p_same 0.9886, IN) / 0.96 0.9691 (p_same 0.9400, OUT) / 0.95 0.8732 / 0.92 0.1784 / 0.90 0.0178 (p_same
+     0.9649, IN) / 0.88 0.0008 (p_same 0.9984). DECISIVE for a true precision >= 0.97 or <= 0.90, not in 0.92-0.96 — the same
+     region as the full census without I7. The card's C4 pair is the gated set's 0.97 / 0.88 lines.
+   (the full-census reading below is the pre-ruling record, kept for the r1-r3 review trail)
+   POWER AND THE DECISIVE REGION (B1, label-free arithmetic on the census n; the true rates are ASSUMPTIONS — no FM-G label
+     exists, and nothing on record says the shipped G's precision on gold<->extractor pairs is high):
+     bar 0.90, per true rate (05-fmg-power.out "FMG-REGION"): 0.99 P_PASS 1.0000 / 0.98 0.9993 / 0.97 0.9946 (p_same 0.9893,
+     IN) / 0.96 0.9728 (p_same 0.9471, OUT) / 0.95 0.8889 / 0.94 0.6900 / 0.92 0.1965 / 0.90 0.0201 (p_same 0.9605, IN) /
+     0.88 0.0009. So the rule is DECISIVE (p_same >= 0.95) for a true precision >= 0.97 or <= 0.90, and NOT decisive in
+     0.92-0.96. The known-better case of this card is therefore the region's lower edge 0.97, not an assumed 0.98.
+     THREATS that move a good matcher INTO the indecisive band, sized PER LANGUAGE (Fable r2 MAJOR-2 — the rule ANDs every
+     language's point check, so a pooled share understates the cost): (i) I7, the F-1 unit class read PARTIAL by raters —
+     9 of the 329 drawn MATCH pairs, 8 of them in ru (of 117), 1 in en, 0 in zh (15b-fold-unit.out
+     "UNIT-B1-COST-PERLANG class_by_language"). A ru POINT-CHECK threat: true 0.99 -> P_PASS 0.7939; 0.98 -> 0.6595 (ru point
+     alone 0.6613); 0.97 -> 0.4988 (15b-fold-unit.out "UNIT-B1-COST-PERLANG bar 0.9 true_rate 0.98"). THE KNOWN-BETTER CASE
+     (0.97) FALLS BELOW THE DECISIVENESS FLOOR under I7 (p_same 0.5000), and so does every true rate up to 0.99 (p_same
+     0.6727). The pooled-uniform line ("UNIT-B1-COST", 0.9210 at 0.98) is a lower bound on the cost, kept and labelled so.
+     (ii) I5, the "approximately" qualifier convention — not measurable before labels.
+   OWNER QUESTION — RULED R-136-27: option (B) (owner, verbatim: "B: grade 9 separately (Rec.)"; question and options in
+     eval/reports/session-136/owner-rulings.txt). The question as drafted, for the record: (A) keep the 9 one-sided-unit pairs in the gated B1 — the test then
+     answers "does the matcher reach the bar INCLUDING its unit-blind cases" and is not decisive if raters call them PARTIAL;
+     (B) move the 9 out of the gated B1 into a REPORT-ONLY sub-cell (registered before any label, by the predicate of
+     fold_probes._classify "unit_one_side_only"), reported beside B1 — decisive again (15b-fold-unit.out
+     "UNIT-B1-COST-EXCLUDED bar 0.9 true_rate 0.97 … P_PASS 0.9943 p_same 0.9886"), and F-1 stays an open defect tracked by
+     its own row; (C) stop Track B by record under S117-Q124 (ii) until F-1 is fixed. The draft question text is in
+     eval/reports/session-136/lanes/trackb/REPORT.txt section 5. RULED (B); built as THE REPORT-ONLY CLASS above.
+     zh is the thinnest point check (n 53): P(point pass) 0.9518 at 0.95, 0.9993 at 0.98.
+   THE OTHER GATED BARS (Fable r1 MAJOR-3 (c)): the decisiveness simulation is B1-ONLY, for these stated reasons —
+     B0 cannot produce a wrong decisive verdict: an unlabellable cell is C0's NO READING (it lowers P(decisive), never
+       flips PASS / FAIL);
+     B4 is expected-CERTAIN, by an executed label-free probe on the dry-run pack (15c-fold-b4.out): over ALL base pairs,
+       every arm in every language, the shipped G MATCHes at most 6 corrupted twins (en entity 6 of 206; ru entity 4, ru
+       attribute 1, zh value 1, zh entity 1; value / num_x10 / quote_shift otherwise 0) — "B4-ARMS
+       corrupted_MATCH_max_over_all_cells_and_arms 6". B4's corrupted rate is taken over labelled-SAME base pairs, so it is
+       <= 6 / n_SAME <= 0.10 whenever a cell has >= 60 SAME pairs (en; ru >= 40, zh >= 10), and base_rate (MATCH among
+       SAME) far exceeds 2x that unless the labellers reject most MATCH pairs — in which case B1 has already FAILED. The
+       entity / attribute arms mostly read UNDECIDED (an unpinned band abstains: en entity 192 of 206 UNDECIDED).
+
+6. CONSTRUCT VALIDITY (a)-(d) PER GATED BAR
+   B1 (a) whether a gold claim and an extractor claim the matcher calls the same fact ARE the same fact, per language.
+      (b) the labellers' convention on qualifiers ("approximately 78 %" vs "78 %": PARTIAL or SAME), gold conventions (T.2),
+      the staging code (support_judge off, section 7), the census composition (MATCH-state pairs only), same-family raters,
+      the F-1 unit class (I7: a one-sided or SI-unknown unit the value rule cannot check).
+      (c) n 329 pooled / 159 / 117 / 53: min k for LB >= 0.90 is 307 of 329 (05-fmg-power.out "pooled_min_k 307"); power
+      above. (d) known-worse: the value_blind family FAILS the whole rule on real gold rows (08-card-c3.out "C3-KNOWN-BAD"),
+      the shipped G PASSES it ("C3-KNOWN-GOOD") — construction labels, B0 not exercised.
+   B4 (a) whether a corrupted twin is caught in every language. (b) arm construction, base MATCH count per language. (c) the
+      value arm on real gold rows: corrupted 0.000 under shipped G, 1.000 under value_blind (08-card-c3.out). (d) as (c).
+      (c') the four other arms, label-free on the dry-run pack: corrupted MATCH at most 6 per arm and cell (15c-fold-b4.out).
+      LIMIT (finding F-1, by its predicate): value_state reads two equal numerals as "disagree" only when BOTH sides
+      SI-parse and differ; a unit ABSENT on one side ("85 %" vs "85") or one the SI table does not RECOGNISE ("85 dB(A)" vs
+      "85 %") reads "agree" (08-card-c3.out "C3-FINDING unit_mismatch_same_numeral pairs 62 matched_by_shipped_G 50", the
+      unrecognised case). No registered arm swaps such a unit. Incidence on the pairs B1 is read on: 15b-fold-unit.out
+      "UNIT-DRAWN-MATCH pooled" (unit on one side only 9, an SI-unknown unit on a side 50, of 329) — a B1 threat (I7).
+   B0 (a) whether two blind labellers agree on the pair's meaning. (c)/(d) revision 1's; computed on the labels.
+
+7. IMPERFECTION LEDGER (each with its estimated effect on the verdict; conclusion at the end)
+   I1 staging (CORRECTED, Fable r1 MAJOR-1 — the r1 text "122 judge-eligible claims ABSENT, ~7 %" was a false code
+      claim): predictions are HEAD's deterministic staging with the OI-603 residual support judge OFF; HEAD km.toml runs
+      support_judge = "accept" (R-131-25 under R-131-18). The judge in accept mode does two things, by predicate:
+      (a) it UPGRADES a staged PARTIAL to SUPPORTED — the claim is staged either way (extract.py _stage_claim_v2: PARTIAL is
+      stored with its support record), so these claims ARE in the pack with the same seven fields: 107 PARTIAL staged, 93 of
+      them judge-eligible (15a-fold-i1.out "I1 staged 1630 by_support_verdict" and "I1
+      judge_eligible_PARTIAL_present_in_predictions 93"); (b) it can RESCUE a NO_READING of an accept-eligible reason
+      (value_text, value_text_truncated) that the off path drops — 5 + 9 = 14 instances, ABSENT from the pack (15a-fold-i1.out
+      "absent_judge_rescuable 14 of 1644 share 0.0085"). "support_judge.judged": 122 is the pre-pass CALL count over
+      eligible candidates, not an absent set. Effect: <= 14 of 1,644 (0.85 %) on coverage, none on any present claim's
+      fields; the absent 14 are value_text NO_READINGs — harder claims — so their absence can only make FM-G marginally
+      easier than B7's production staging (which would add them line-anchored).
+   I2 gold drift: HEAD's gold moved 8 items' claim rows from the gold the run was scored against; passage text identical.
+      Effect: none on precision (the pairs are re-derived on HEAD's gold); recorded.
+   I3 rater family: Fable agents label pairs Fable-family gold was not written by (the gold is synthetic, generator of
+      record); B0 is an in-family agreement — disclosed, as revisions 1-2.
+   I4 census composition: MATCH-state pairs are all MATCH-state units the gold can give; B1's n is fixed by the gold, not
+      chosen. Effect: power as section 5; no sampling error in WHICH units, only in labels.
+   I5 qualifier convention (C3 probe): same-numeral pairs differing only by "approximately" are a labeller-convention
+      class (PARTIAL under c0-rubric-v1's "the value with vs without a qualifier that changes it"); if raters call them
+      PARTIAL, B1 precision falls for a reason that is the rubric's, not the matcher's. Estimated incidence: not measured
+      here (needs labels); reported per language in the read.
+   I6 the NBSP thousands-separator class (finding F-2): FIXED in this revision's matcher (§0 G3); 0 incidence in FM-G
+      values anyway; no effect here.
+   I7 the F-1 unit class (Fable r1 MAJOR-2; sized PER LANGUAGE after Fable r2 MAJOR-2): among the 329 drawn MATCH pairs,
+      9 carry a unit on one side only (ru 8 of 117, en 1 of 159, zh 0 of 53) and 50 a unit the SI table cannot check
+      (15b-fold-unit.out "UNIT-DRAWN-MATCH pooled"). If raters read the one-sided 9 as PARTIAL the ru POINT CHECK binds: a
+      true 0.98 matcher PASSES with P 0.6595 (ru point alone 0.6613), a true 0.97 with 0.4988 (15b-fold-unit.out
+      "UNIT-B1-COST-PERLANG"); the pooled-uniform 0.9210 is a lower bound on that cost only. A rater-convention class like
+      I5 and a matcher-precision question. DISPOSED by R-136-27 (option B): the 9 are report-only (§5), so I7 no longer
+      moves the gated B1; the 50 SI-unrecognised-unit pairs stay gated and are reported per language in the read.
+   CONCLUSION (after R-136-27): the rule reads only bar 0.90 (a < 0.95 -> NO READING, enforced by --min-bar) on the GATED
+   set (320 MATCH pairs; the 9 one-sided-unit pairs report-only). There it is DECISIVE for a true MATCH precision >= 0.97
+   (P_PASS 0.9943, p_same 0.9886) or <= 0.90 (known-worse 0.88: P_PASS 0.0008, p_same 0.9984), and NOT decisive in
+   0.92-0.96. The I7 cliff (true 0.97 -> 0.4988 with the 9 gated) is removed by the ruled exclusion, whose bound (<= 9 pairs,
+   6.8 % of the ru point check, in plain view) is stated before any label. (The per-rep RERUN of C4 is on the full census
+   n; the gated set differs from it by the 9 stamped pairs only.)
+   The instrument is FAIR (one registered, label-free, owner-ruled exclusion, bounded and reported; the I1 gap is <= 0.85 % and one-directional) and
+   OBJECTIVE as a reading of policy G's MATCH precision on synthetic gold within that region; a PASS or FAIL inside the
+   indecisive band is reported to the owner with the band named.
+
+8. FINDINGS FOR THE CONTROLLER (proposals; nothing here changes the instrument — R-135-2 P3)
+   F-1 (restated by predicate, Fable r1 MAJOR-2) fact_match.value_state reads equal numerals as "agree" unless BOTH sides
+       SI-parse and differ, so a unit ABSENT on one side or UNRECOGNISED by the SI table is never checked (shared by S and X;
+       an SI-known mismatch such as "1.6 MPa" vs "1.6 kPa" IS caught). FM-G incidence: I7. Proposal (a LATER revision, after
+       revision 2's S read, never silently): extend si_recompute's unit table and/or read an unrecognised-or-absent unit
+       mismatch as "partial" (UNDECIDED, split over merge) — a unit-dimension check alone cannot act on a unit the table does
+       not know; plus a unit_swap B4 arm.
+   F-2 FIXED IN THIS REVISION (§0 G3): `_si` folds the whitespace codepoints numbers() already folds; identity's own parser
+       (cluster keys) untouched. Consequence for revision 2: §0 G3.
+
+9. OUT OF SCOPE: an attribute-band fit for G (model calls); populations S / X / A; the T1 re-scorer and K1-K5 writer (B4 of
+   PLAN-r7, built in parallel, never before a G pin is recorded); the R-108-9 packet (B5); B7 / B8 (ingestion window).

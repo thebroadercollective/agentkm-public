@@ -1,0 +1,216 @@
+/* My documents (session 142 lane E-UI, PUS-T5.2 / PUS-P5-X5). Logical properties throughout, so the screen holds
+   when a document's content (or the whole page) is right-to-left; long user-content names wrap inside their cell
+   instead of widening the row. */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 72rem;
+  min-width: 0;
+}
+
+.usage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.usageText {
+  font-size: var(--font-size-2);
+  color: var(--muted);
+}
+
+.usageText strong {
+  color: var(--ink);
+}
+
+.meter {
+  display: flex;
+  height: 8px;
+  border-radius: var(--radius-1);
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.meterUsed {
+  background: var(--verdigris);
+}
+
+.meterReserved {
+  background: var(--amber);
+}
+
+.lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.drop {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 1px dashed var(--rule-strong);
+  border-radius: var(--radius-panel);
+  background: var(--surface);
+}
+
+.dropOver {
+  border-color: var(--verdigris);
+  background: var(--verdigris-tint);
+}
+
+.dropText {
+  margin: 0;
+  font-weight: 500;
+}
+
+.dropActions,
+.selectionActions,
+.rowActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.rowActions {
+  justify-content: flex-end;
+}
+
+.selection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-panel);
+  background: var(--surface-raised);
+}
+
+.selectionText {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.h2 {
+  margin: 0;
+  font-size: var(--font-size-4);
+  line-height: var(--line-height-4);
+}
+
+.fine {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-size-2);
+  line-height: var(--line-height-2);
+  max-width: 60rem;
+}
+
+.tableWrap {
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.nameCell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  max-width: 32rem;
+}
+
+/* A user-content name: its own direction (dir="auto" on a <bdi>), wrapped anywhere so a long Persian or Han name
+   cannot push the size / status / date columns out of the row. */
+.name {
+  display: block;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  text-align: start;
+  unicode-bidi: isolate;
+}
+
+.relpath {
+  font-size: var(--font-size-1);
+  color: var(--muted);
+}
+
+.folders {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.folder {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-control);
+}
+
+.folderMeta {
+  color: var(--muted);
+  font-size: var(--font-size-2);
+  white-space: nowrap;
+}
+
+.more {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-size-2);
+}
+
+.help {
+  padding: var(--space-3) var(--space-4);
+  border-inline-start: 3px solid var(--rule-strong);
+  background: var(--surface);
+  max-width: 60rem;
+}
+
+.help p {
+  margin: var(--space-2) 0 0;
+  font-size: var(--font-size-2);
+  line-height: var(--line-height-2);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.form p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.stages {
+  margin: 0;
+  padding-inline-start: var(--space-4);
+  font-size: var(--font-size-2);
+}
+
+@media (max-width: 640px) {
+  .folder {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .folderMeta {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    white-space: normal;
+  }
+}

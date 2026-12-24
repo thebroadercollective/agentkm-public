@@ -1,0 +1,306 @@
+# OI-1148 removal card: the CARD-SIDE table expectations (lane DEL-8, session 147; r1: re-derived on main 8ae449958).
+#
+# One row per table of BOTH expected-schema files (migrations/expected-schema.txt, expected-schema-personal.txt), the
+# ten tables of migrations 0081 .. 0085 and 0088 included. tests/unit/w11del_tools pins the census.
+#
+# The card reads a store by DEFAULT-DENY: a table that is not listed here is read as class GO (no id of the removed
+# document may remain in any column). So a new table cannot hide a leftover by being unlisted; it can only be read
+# too strictly, which shows as a FAIL naming the table (then: its rule is registered and this file gains its row).
+#
+# class (per policy; `shared` and `personal`):
+#   GO        no row of the table carries a removed id in any column after the act.
+#   NONE      not document-derived: as GO, and a hit at SNAPSHOT time is NO READING (the class is wrong, card fix).
+#   KEEP      kept by ruling: every row that carried a removed id at the snapshot is still there, byte-equal.
+#   KEEP-OLD  page_revisions: as KEEP, and no CURRENT revision of any page carries a removed id.
+#   OLD-ONLY  page_revisions (personal): a removed id may remain in an OLD revision only, never in a current one.
+#   KEEP-MUT  the row is kept and its content may change by its rule only: read by REMC.<table> (which columns of
+#             which rows may move) and by its own group (TEN, REV). TBL prints no line for it.
+#   RECORD    a kept record of a machine act: rows kept by primary key; every column in `scrub` is NULL on the rows
+#             of `scrub_scope` ("residue" the rows that carried a removed id; "doc" the rows of the act's documents
+#             and of their jobs; "sha:<column>" the rows whose column holds a removed document's file hash;
+#             "entity" the rows of a retired thing).
+#   EITHER    no ruling pins it: all rows gone, or all rows kept unchanged; a row that names a removed id and was not
+#             there at the snapshot fails. With the product registry present its class must agree (REG.3).
+#   EMPTY     personal schema: the table exists, carries no grant and holds no row (CONTRACT-K3 2.2; classification
+#             GLOBAL_EMPTY_TABLES): count(*) = 0.
+#   ABSENT    the table does not exist in this policy's schema.
+# pin = the ruling, decision or contract line that fixes the class. A pinned class is the card's: the product registry
+# may not differ from it (REG.3). An unpinned class is the card author's reading and yields to a recorded line.
+# defect = the class under act "defect" (leg B) where it differs: there the document and its passages stay.
+# volatile = columns another process may rewrite between snapshot and read (left out of REMC's content hash).
+
+format = 2
+
+# ---- the document's own rows, passages, vectors (R-145-87 (1), (2); R-147-71) ----
+[tables.documents]
+shared = "GO"
+personal = "GO"
+pin = "R-147-71"
+note = "ACT-I keeps the row (DK 1.9 WHICH ACTS IT GOVERNS): its id is then not a removed id"
+[tables.chunks]
+shared = "GO"
+personal = "GO"
+pin = "R-145-87 (1), (2)"
+[tables.chunk_kw_tv]
+shared = "GO"
+personal = "GO"
+pin = "R-145-87 (1); W-r1 A1.2"
+[tables.chunk_extractions]
+shared = "GO"
+personal = "GO"
+defect = "KEEP"
+pin = "W-r1 A1.2"
+note = "leg B deletes the facts of a document that stays: its stored extraction stays with it, unchanged, and is the rebuild's input (R-1 leg B, first real run)"
+[tables.doc_regions]
+shared = "GO"
+personal = "GO"
+pin = "R-147-71 (the document's own rows; W-r1 I-1)"
+[tables.doc_links]
+shared = "GO"
+personal = "GO"
+pin = "R-147-71; CD-3 (D-2133)"
+[tables.job_holds]
+shared = "GO"
+personal = "GO"
+pin = "R-147-71 (foreign key to the documents row)"
+[tables.jobs]
+shared = "GO"
+personal = "GO"
+pin = "R-147-71 (foreign key to the documents row); CD-4 (D-2133)"
+[tables.job_llm_usage]
+shared = "RECORD"
+personal = "GO"
+scrub = ["bodies"]
+scrub_scope = "doc"
+pin = "REM-3 (D-2133; km.graph.contract.removal REM3_STATEMENT): a removed document's stored bodies go, the ledger row stays; personal: pus delete step 2"
+[tables.entity_merge_unfiled]
+shared = "GO"
+personal = "GO"
+pin = "W-r1 A1.2"
+[tables.ingest_session_metrics]
+shared = "EITHER"
+personal = "EMPTY"
+note = "numbers keyed by a document id; no ruling (the registry keeps it as a record); personal: global-empty"
+
+# ---- the claim layer (R-145-87 (3)) ----
+[tables.claims]
+shared = "GO"
+personal = "GO"
+pin = "R-145-87 (3); W-r1 A3.1"
+[tables.claim_sightings]
+shared = "GO"
+personal = "GO"
+pin = "W-r1 A3.1"
+[tables.extraction_passes]
+shared = "GO"
+personal = "GO"
+pin = "W-r1 A3.1"
+[tables.relations]
+shared = "GO"
+personal = "GO"
+pin = "R-145-87 (3); W-r1 A3.1"
+[tables.clusters]
+shared = "GO"
+personal = "GO"
+pin = "W-r1 A3.2"
+[tables.entities]
+shared = "GO"
+personal = "GO"
+note = "rows are never keyed by a document; retirement is read by RET.x (R-147-79)"
+[tables.entity_aliases]
+shared = "GO"
+personal = "GO"
+note = "the alias rows of a retired thing go (CONTRACT-K3 K3_RULES entities.standing): RET.7"
+[tables.attributes]
+shared = "NONE"
+personal = "NONE"
+[tables.tensions]
+shared = "KEEP-MUT"
+personal = "GO"
+pin = "INV.03; R-147-82; DK 1.9 (shared: never deleted, a removed pole is flagged or retracted by its rule); R-141b-17 (personal)"
+[tables.semantic_verdicts]
+shared = "EITHER"
+personal = "GO"
+note = "shared: no ruling (the registry keeps it as a record); personal: pus delete step 6"
+[tables.review_items]
+shared = "KEEP-MUT"
+personal = "GO"
+pin = "W-r1 A3.10 (shared: machine-closed, never deleted or 'decided'); pus delete step 7 (personal)"
+
+# ---- pages (R-147-73, R-147-77) ----
+[tables.pages]
+shared = "GO"
+personal = "GO"
+note = "a page row carries no document-derived id; its end state is read by PAGE.x and REMC.pages"
+[tables.page_revisions]
+shared = "KEEP-OLD"
+personal = "OLD-ONLY"
+pin = "R-147-73 (shared: old revisions kept); personal unpinned: the revisions of a deleted page go, others stay"
+
+# ---- kept by ruling (R-147-72, R-147-73) ----
+[tables.answers]
+shared = "KEEP"
+personal = "KEEP"
+pin = "R-147-72"
+[tables.answer_verifications]
+shared = "KEEP"
+personal = "EMPTY"
+pin = "R-147-72 (a past answer's own record); personal: global-empty"
+[tables.retrieval_traces]
+shared = "KEEP"
+personal = "KEEP"
+pin = "R-147-72"
+[tables.conversations]
+shared = "KEEP"
+personal = "KEEP"
+pin = "R-147-72"
+[tables.conversation_sources]
+shared = "KEEP"
+personal = "KEEP"
+pin = "R-147-72"
+[tables.saved_answers]
+shared = "KEEP"
+personal = "KEEP"
+pin = "R-147-72"
+[tables.audit_log]
+shared = "KEEP"
+personal = "KEEP"
+pin = "R-147-72 (never removed but by an age-off; none exists, DK 1.9)"
+
+# ---- records of machine decisions ----
+[tables.decide_records]
+shared = "RECORD"
+personal = "EMPTY"
+scrub = ["state"]
+scrub_scope = "sha:doc_sha256"
+pin = "REM-1 / REM-3 (D-2133; REVIEW-DEL01 m-8): the record is kept, what the model was shown (`state`) goes; personal: global-empty"
+[tables.degradations]
+shared = "EITHER"
+personal = "EITHER"
+[tables.reports]
+shared = "EITHER"
+personal = "EMPTY"
+
+# ---- not document-derived ----
+[tables.adjudication_gates]
+shared = "NONE"
+personal = "EMPTY"
+[tables.config]
+shared = "NONE"
+personal = "EMPTY"
+[tables.embed_probe]
+shared = "NONE"
+personal = "EMPTY"
+[tables.ingest_sessions]
+shared = "NONE"
+personal = "EMPTY"
+[tables.schema_migrations]
+shared = "NONE"
+personal = "NONE"
+[tables.sessions]
+shared = "NONE"
+personal = "EMPTY"
+[tables.stores]
+shared = "NONE"
+personal = "EMPTY"
+[tables.strata_gates]
+shared = "NONE"
+personal = "EMPTY"
+[tables.users]
+shared = "NONE"
+personal = "EMPTY"
+[tables.conversation_list_v]
+shared = "NONE"
+personal = "NONE"
+note = "a view (TBL line of the expected-schema files); the sweep reads base tables only"
+
+# ---- personal schema only ----
+[tables.doc_flags]
+shared = "ABSENT"
+personal = "GO"
+pin = "pus delete step 8"
+[tables.personal_folder_files]
+shared = "ABSENT"
+personal = "GO"
+pin = "pus delete step 8 (the document's folder rows)"
+[tables.personal_folders]
+shared = "ABSENT"
+personal = "NONE"
+[tables.personal_upload_session_files]
+shared = "ABSENT"
+personal = "RECORD"
+note = "the upload file record is kept; its document pointer is set NULL by its foreign key, so no id remains"
+[tables.personal_upload_sessions]
+shared = "ABSENT"
+personal = "EITHER"
+note = "the upload record is kept (it holds no content)"
+[tables.personal_doc_status_v]
+shared = "ABSENT"
+personal = "NONE"
+note = "a view (TBL line of the personal expected-schema file); the sweep reads base tables only"
+[tables.stores_mirror]
+shared = "ABSENT"
+personal = "KEEP-MUT"
+note = "its counters are recomputed by its rule: PERS.2"
+
+# ---- the ten tables of migrations 0081 .. 0085 and 0088 (CONTRACT-K3 2.1, 2.2; K3_RULES; km.graph.contract.tables) --
+[tables.entity_mentions]
+shared = "GO"
+personal = "GO"
+pin = "K3_RULES entity_mentions: the rows of the document's passages go (R-147-71)"
+[tables.admission_ledger]
+shared = "RECORD"
+personal = "GO"
+scrub = ["before_vector"]
+scrub_scope = "entity"
+pin = "K3_RULES admission_ledger; REM-1 (D-2133): kept; a before-image vector is NULLed; a new row records the retirement"
+note = "personal: a row keyed by a NAME KEY alone is not seen by the sweep (L-5): L2's own read is owed (RULE.admission_ledger)"
+[tables.link_candidates]
+shared = "GO"
+personal = "EMPTY"
+pin = "K3_RULES link_candidates: all evidence gone = deleted; some left = re-hashed over what is left (no removed id stays in the row: lane L3b's rule as built, confirmed at its merge)"
+[tables.link_decisions]
+shared = "RECORD"
+personal = "EMPTY"
+pin = "K3_RULES link_decisions; REM-1 (D-2133): kept; a mention key of a removed passage is reduced to its passage id"
+[tables.entity_distinct]
+shared = "RECORD"
+personal = "EMPTY"
+pin = "K3_RULES entity_distinct; REM-1 (D-2133): kept; a machine row grounded only in the document is evidence-lost"
+[tables.property_categories]
+shared = "NONE"
+personal = "EMPTY"
+pin = "CONTRACT-K3 2.2 (the category list is not a document's)"
+[tables.property_map]
+shared = "NONE"
+personal = "GO"
+pin = "K3_RULES property_map (a wording is not a document's); personal: rows used only by the deleted document go"
+note = "personal: the table has no id column, so the sweep reads nothing: lane L4's own read is owed (RULE.property_map)"
+[tables.property_links]
+shared = "GO"
+personal = "EMPTY"
+pin = "K3_RULES property_links: a link whose evidence is all gone is deleted (a link with evidence left keeps only what is left: lane L5's rule as built, confirmed at its merge)"
+[tables.conflict_acts]
+shared = "RECORD"
+personal = "EMPTY"
+pin = "K3_RULES conflict_acts; REM-1 (D-2133): kept (ids and enumerated values); personal: CONTRACT-K3 C-1"
+[tables.graph_replay_log]
+shared = "GO"
+personal = "EMPTY"
+pin = "K3_RULES graph_replay_log: the document's rows are deleted"
+[tables.conflict_coverage]
+shared = "RECORD"
+personal = "EMPTY"
+pin = "km.removal.census conflict_coverage (lane s147-contra, D-IMPL-454): a kept measurement per subject (ids, counts, shas, closed words), no document id; personal: GLOBAL_EMPTY (C-0, R-147-287)"
+[tables.conflict_sweeps]
+shared = "RECORD"
+personal = "EMPTY"
+pin = "km.removal.census conflict_sweeps (lane s147-p1b, D-IMPL-456): the sweep ledger (sha, reason, cursor, counts), no document id; personal: GLOBAL_EMPTY (C-0, R-147-287)"
+[tables.llm_call_journal]
+shared = "GO"
+personal = "EMPTY"
+pin = "km.removal.rules_shared.rule_llm_call_journal (lane s147-oi1323, D-IMPL-457, migration 0099): the per-job call journal's raw answers of the document's jobs are deleted; personal: GLOBAL_EMPTY (a personal job never journals)"
+[tables.llm_call_journal_inputs]
+shared = "GO"
+personal = "EMPTY"
+pin = "km.removal.rules_shared.rule_llm_call_journal (lane s147-oi1323, D-IMPL-457, migration 0099): the frozen prompt inputs of the document's jobs are deleted; personal: GLOBAL_EMPTY"

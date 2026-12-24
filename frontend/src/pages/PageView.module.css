@@ -1,0 +1,154 @@
+.page {
+  min-width: 0;
+}
+
+.empty {
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* The page body: summary in the serif prose class, headings and tables in the UI face. */
+.page .body {
+  max-width: none;
+  word-break: break-word;
+}
+
+.page .body :global(p),
+.page .body :global(li) {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-prose);
+  line-height: var(--line-height-prose);
+  max-width: var(--measure-prose);
+}
+
+.page .body :global(h2),
+.page .body :global(h3) {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-3);
+  font-weight: 600;
+  margin: var(--space-5) 0 var(--space-2);
+  padding-bottom: var(--space-1);
+  border-bottom: 1px solid var(--rule);
+}
+
+.page .body :global(table) {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--font-size-2);
+}
+
+.page .body :global(th),
+.page .body :global(td) {
+  text-align: left;
+  vertical-align: top;
+  padding: var(--space-2) var(--space-3);
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  background: transparent;
+}
+
+.page .body :global(th) {
+  color: var(--muted);
+  font-weight: 500;
+  font-size: var(--font-size-1);
+}
+
+.page .body :global(td p),
+.page .body :global(td li) {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-2);
+}
+
+.page .body :global(code) {
+  background: var(--code-bg);
+  border-radius: 3px;
+  padding: 0.05rem 0.3rem;
+  font-size: 0.85em;
+}
+
+.revHeading {
+  margin: var(--space-6) 0 var(--space-2);
+  font-size: var(--font-size-3);
+  font-weight: 600;
+  padding-bottom: var(--space-1);
+  border-bottom: 1px solid var(--rule);
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.revs {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-2);
+}
+
+.revs th,
+.revs td {
+  text-align: left;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--rule);
+  white-space: nowrap;
+}
+
+.revs th {
+  color: var(--muted);
+  font-weight: 500;
+  font-size: var(--font-size-1);
+}
+
+th.num,
+td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.current {
+  background: var(--sel-bg);
+}
+
+.hash {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-1);
+  color: var(--muted);
+}
+
+.actionCell {
+  text-align: right;
+}
+
+.difflink {
+  background: none;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+  padding: 0;
+  font: inherit;
+  text-decoration: underline;
+}
+
+/* [source] / [claim] / [n] markers: quiet verdigris text buttons, not pills. */
+.page .body button {
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-1);
+  padding: 0 2px;
+  margin: 0;
+  opacity: 1;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.page .body button:hover {
+  background: var(--verdigris-hover);
+  text-decoration: underline;
+}
+
+.page .body :global(th) {
+  white-space: nowrap;
+}

@@ -1,0 +1,13 @@
+.toggle {
+  color: var(--muted);
+  font-size: var(--font-size-1);
+}
+
+.toggle:hover:not(:disabled) {
+  color: var(--ink);
+}
+
+.compact {
+  width: 26px;
+  padding: 0;
+}

@@ -1,0 +1,3034 @@
+{
+ "version": "0.2.0-spine",
+ "profile": "w2",
+ "domain": "Fictional maritime cold-chain logistics (reefer containers, refrigeration units, vessels, port terminals, cold-chain operators, refrigerants, monitoring platforms, a fictional standards body and its regulations). FROZEN SPINE of the R14 run-corpus world W2 (plan §1.4, owner decision D-2; build brief T-W2 §6.3): all 70 entities, all 34 attributes, the (entity, attribute) pair-ownership partition, and the 62 documents no lane authors (52 authored D3/D5 binary rows + the 10 complete w2-pilot rows). The other 88 generator documents of the 150-row world — paths, source_type, language, format, owner and the 28 twin_of allocation — are PINNED in docs/plans/session-19/2026-08-01-t-w2-lane-packs.md and authored inside the lane fragments, because ws_fragment._check_collisions forbids a fragment redefining a spine document and a render-less spine row cannot pass the §2.1.1(b) sterility gate. Carries NO facts and NO anomalies — lanes F1..F9 own those. Every proper noun is invented and is verified disjoint from the real corpus by eval/tools/w2_domain_isolation.py (T-W3).",
+ "render": {
+  "scope_phrases": [
+   {
+    "key": "mode",
+    "value": "transit",
+    "en": "duty: transit",
+    "ru": "режим: транзит"
+   },
+   {
+    "key": "mode",
+    "value": "defrost",
+    "en": "duty: defrost",
+    "ru": "режим: оттайка"
+   },
+   {
+    "key": "mode",
+    "value": "pulldown",
+    "en": "duty: pull-down",
+    "ru": "режим: выход на режим"
+   },
+   {
+    "key": "mode",
+    "value": "standby",
+    "en": "duty: standby",
+    "ru": "режим: ожидание"
+   },
+   {
+    "key": "leg",
+    "value": "ocean",
+    "en": "leg: ocean",
+    "ru": "плечо: морское"
+   },
+   {
+    "key": "leg",
+    "value": "inland",
+    "en": "leg: inland",
+    "ru": "плечо: наземное"
+   },
+   {
+    "key": "stow",
+    "value": "deck",
+    "en": "stowage: on deck",
+    "ru": "укладка: на палубе"
+   },
+   {
+    "key": "stow",
+    "value": "hold",
+    "en": "stowage: in hold",
+    "ru": "укладка: в трюме"
+   },
+   {
+    "key": "plug",
+    "value": "quay",
+    "en": "power: quay supply",
+    "ru": "питание: береговое"
+   },
+   {
+    "key": "plug",
+    "value": "genset",
+    "en": "power: clip-on genset",
+    "ru": "питание: навесной генератор"
+   },
+   {
+    "key": "cargo",
+    "value": "frozen",
+    "en": "cargo: frozen",
+    "ru": "груз: замороженный"
+   },
+   {
+    "key": "cargo",
+    "value": "chilled",
+    "en": "cargo: chilled",
+    "ru": "груз: охлаждённый"
+   }
+  ],
+  "attr_concept": {
+   "defrost_duration_max": "e-sp-058",
+   "defrost_interval_max": "e-sp-058",
+   "holdover_time_min": "e-sp-056",
+   "monitoring_uptime_min": "e-sp-064",
+   "pulldown_time_max": "e-sp-057",
+   "relative_humidity_max": "e-sp-061",
+   "return_air_temp_max": "e-sp-059",
+   "setpoint_temp_max": "e-sp-059",
+   "supply_air_temp_max": "e-sp-061",
+   "transit_leg_duration_max": "e-sp-060"
+  },
+  "concept_leadins": {
+   "e-sp-056": {
+    "en": [
+     {
+      "text": "A cold-chain break is what the figures below are guarding against.",
+      "surface": "cold-chain break"
+     }
+    ],
+    "ru": [
+     {
+      "text": "Приведённые ниже значения защищают от такого события, как разрыв холодовой цепи.",
+      "surface": "разрыв холодовой цепи"
+     }
+    ]
+   },
+   "e-sp-057": {
+    "en": [
+     {
+      "text": "The pull-down curve sets the practical limit here.",
+      "surface": "pull-down curve"
+     }
+    ],
+    "ru": [
+     {
+      "text": "Ограничивающим фактором здесь выступает кривая выхода на режим.",
+      "surface": "кривая выхода на режим"
+     }
+    ]
+   },
+   "e-sp-058": {
+    "en": [
+     {
+      "text": "The defrost cycle was taken into account for this figure.",
+      "surface": "defrost cycle"
+     }
+    ],
+    "ru": [
+     {
+      "text": "При назначении этого параметра учитывался цикл оттайки.",
+      "surface": "цикл оттайки"
+     }
+    ]
+   },
+   "e-sp-059": {
+    "en": [
+     {
+      "text": "Setpoint drift was a key consideration for this unit.",
+      "surface": "Setpoint drift"
+     }
+    ],
+    "ru": [
+     {
+      "text": "Отдельное внимание уделялось такому явлению, как дрейф уставки.",
+      "surface": "дрейф уставки"
+     }
+    ]
+   },
+   "e-sp-060": {
+    "en": [
+     {
+      "text": "Figures here are quoted for the tundra transit corridor.",
+      "surface": "tundra transit corridor"
+     }
+    ],
+    "ru": [
+     {
+      "text": "Значения приводятся для тундрового транзитного коридора.",
+      "surface": "тундровый транзитный коридор"
+     }
+    ]
+   },
+   "e-sp-061": {
+    "en": [
+     {
+      "text": "The humidity envelope frames the value below.",
+      "surface": "humidity envelope"
+     }
+    ],
+    "ru": [
+     {
+      "text": "Приведённое значение задаёт влажностная оболочка.",
+      "surface": "влажностная оболочка"
+     }
+    ]
+   },
+   "e-sp-064": {
+    "en": [
+     {
+      "text": "This is a routine figure for the marine cold chain.",
+      "surface": "marine cold chain"
+     }
+    ],
+    "ru": [
+     {
+      "text": "Это обычное значение для морской холодовой цепи.",
+      "surface": "морская холодовая цепь"
+     }
+    ]
+   }
+  },
+  "instance_leadins": {
+   "en": [
+    {
+     "text": "The Kaltvind KV-880 reefer unit serves as the worked example here.",
+     "surface": "Kaltvind KV-880 reefer unit",
+     "entity": "e-reefer-kv880"
+    },
+    {
+     "text": "Figures are illustrated against the Kryotek KT-500 reefer unit.",
+     "surface": "Kryotek KT-500 reefer unit",
+     "entity": "e-sp-017"
+    }
+   ],
+   "ru": [
+    {
+     "text": "В качестве примера здесь рассматривается установка Кальтвинд КВ-880.",
+     "surface": "Кальтвинд КВ-880",
+     "entity": "e-reefer-kv880"
+    },
+    {
+     "text": "Значения показаны на примере установки Криотек КТ-500.",
+     "surface": "Криотек КТ-500",
+     "entity": "e-sp-017"
+    }
+   ]
+  },
+  "cell_renders": {
+   "contract/en": 4,
+   "contract/ru": 4,
+   "standard/en": 4,
+   "standard/ru": 4,
+   "techdoc/en": 4,
+   "techdoc/ru": 4,
+   "textbook/en": 4,
+   "textbook/ru": 4,
+   "paper/en": 4,
+   "paper/ru": 4,
+   "email/en": 4,
+   "email/ru": 4,
+   "chat/en": 4,
+   "chat/ru": 4
+  },
+  "status_frames": {
+   "requirement/en": [
+    "The {ent} shall be {val}.",
+    "Under this Agreement the {ent} is required to be {val}.",
+    "It is a condition of carriage that the {ent} is {val}."
+   ],
+   "requirement/ru": [
+    "{attr_cap} {ent} должен быть {val}.",
+    "Настоящим договором для {ent} установлено: {val}.",
+    "Требуется, чтобы {ent} был {val}."
+   ],
+   "specification/ru": [
+    "Согласно документу, {ent} — {val}.",
+    "{attr_cap} {ent}: {val}.",
+    "Установлено: {ent} — {val}."
+   ]
+  },
+  "date_frames": {
+   "decision/ru": [
+    "Решением комиссии {attr} для {ent} установлена на {val}.",
+    "Протоколом зафиксировано: {attr} для {ent} — {val}.",
+    "По итогам совещания {attr} для {ent} назначена на {val}."
+   ],
+   "observation/en": [
+    "As recorded this morning, the {attr} for the {ent} is {val}.",
+    "The log shows the {attr} for the {ent} as {val}.",
+    "We noted the {attr} for the {ent} as {val}."
+   ],
+   "observation/ru": [
+    "По записи в журнале {attr} для {ent} — {val}.",
+    "Смена зафиксировала {attr} для {ent} — {val}.",
+    "Отмечено: {attr} для {ent} — {val}."
+   ],
+   "requirement/ru": [
+    "{attr_cap} для {ent} должна быть не позднее {val}.",
+    "Настоящим договором {attr} для {ent} установлена на {val}.",
+    "Стороны согласовали {attr} для {ent} — {val}."
+   ],
+   "specification/en": [
+    "The {attr} for the {ent} is {val}.",
+    "{attr_cap} of the {ent}: {val}.",
+    "Per this document, the {attr} for the {ent} is {val}."
+   ],
+   "specification/ru": [
+    "Согласно настоящему стандарту, {attr} для {ent} — {val}.",
+    "{attr_cap} {ent} — {val}.",
+    "Установлено: {attr} для {ent} — {val}."
+   ]
+  },
+  "hedges": {
+   "en": [
+    "approximately",
+    "roughly"
+   ],
+   "ru": [
+    "примерно",
+    "ориентировочно",
+    "около"
+   ]
+  },
+  "ru_noun_by_type": {
+   "component": "установки",
+   "facility": "терминала",
+   "organisation": "компании",
+   "regulation": "регламента",
+   "standard": "стандарта",
+   "substance": "хладагента",
+   "system": "платформы",
+   "vessel": "судна"
+  }
+ },
+ "documents": [
+  {
+   "path": "docs/techdoc/kv880-datasheet-en.md",
+   "source_type": "techdoc",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] EN datasheet (tier 2) — the specification pole of the requirement_gap anomaly; twinned by the RU passport.",
+   "render": {
+    "title": "# Kaltvind KV-880 Reefer Unit — Technical Datasheet",
+    "sections": [
+     "## Overview",
+     "## Thermal Performance"
+    ],
+    "narratives": [
+     {
+      "text": "The Kaltvind KV-880 is a container-mounted reefer unit built for maritime cold-chain service.",
+      "mentions": [
+       [
+        "e-reefer-kv880",
+        "Kaltvind KV-880"
+       ]
+      ]
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile"
+    }
+   }
+  },
+  {
+   "path": "docs/techdoc/kv880s-datasheet-en.md",
+   "source_type": "techdoc",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] EN datasheet for the shallow-plenum variant — near-dupe partner of the KV-880 datasheet.",
+   "render": {
+    "title": "# Kaltvind KV-880S Reefer Unit — Technical Datasheet",
+    "sections": [
+     "## Overview",
+     "## Thermal Performance"
+    ],
+    "narratives": [
+     {
+      "text": "This datasheet is indexed under the Kaltvind KV-880S entry, filed beside the Kaltvind KV-880 reefer unit family material.",
+      "mentions": [
+       [
+        "e-reefer-kv880s",
+        "Kaltvind KV-880S"
+       ],
+       [
+        "e-reefer-kv880",
+        "Kaltvind KV-880 reefer unit"
+       ]
+      ]
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile"
+    }
+   }
+  },
+  {
+   "path": "docs/techdoc/kv880-pasport-ru.md",
+   "source_type": "techdoc",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "twin_of": "docs/techdoc/kv880-datasheet-en.md",
+   "description": "[F1] RU passport — the RU/EN twin of the KV-880 datasheet (same fact, both languages).",
+   "render": {
+    "title": "# Паспорт изделия. Рефрижераторная установка Кальтвинд КВ-880",
+    "sections": [
+     "## Общие сведения",
+     "## Тепловые характеристики"
+    ],
+    "narratives": [
+     {
+      "text": "Паспорт изделия: Кальтвинд КВ-880 (морская холодовая цепь); разделы приведены в реестровом порядке.",
+      "mentions": [
+       [
+        "e-reefer-kv880",
+        "Кальтвинд КВ-880"
+       ]
+      ]
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile"
+    }
+   }
+  },
+  {
+   "path": "docs/email/vaskehavn-pulldown-en.eml",
+   "source_type": "email",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F2] EN rotation email (tier 4).",
+   "render": {
+    "narratives": [
+     {
+      "text": "Here is the pull-down summary from this morning's rotation at the Vaskehavn cold terminal.",
+      "mentions": [
+       [
+        "e-term-vaskehavn",
+        "Vaskehavn cold terminal"
+       ]
+      ]
+     }
+    ],
+    "email": {
+     "From": "Hedda Larsen <h.larsen@vaskehavn-terminal.example>",
+     "To": "Reefer rotation group <rotation@vaskehavn-terminal.example>",
+     "Subject": "Vaskehavn rotation — pull-down and draw",
+     "Date": "Mon, 09 Mar 2026 09:20:00 +0100",
+     "Message-ID": "<20260309-vaskehavn-pulldown-01@vaskehavn-terminal.example>",
+     "greeting": "Team,",
+     "signature": "Regards,\nHedda Larsen\nVaskehavn cold terminal"
+    },
+    "scaffold_sterility": {
+     "mode": "sterile"
+    }
+   }
+  },
+  {
+   "path": "docs/contract/ferrymark-cold-charter-en.md",
+   "source_type": "contract",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F3] EN cold charter agreement (tier 1) — certification date requirement.",
+   "render": {
+    "title": "# Cold Charter Agreement",
+    "sections": [
+     "## 1. Subject of the Agreement",
+     "## 2. Certification and Acceptance"
+    ],
+    "narratives": [
+     {
+      "text": "This Cold Charter Agreement is concluded between the operator of the Vaskehavn cold terminal and the charterer of MV Nordfrostr for reefer capacity on the northern rotation.",
+      "mentions": [
+       [
+        "e-term-vaskehavn",
+        "Vaskehavn cold terminal"
+       ],
+       [
+        "e-vessel-nordfrostr",
+        "MV Nordfrostr"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "concluded between the operator of the Vaskehavn cold terminal and the charterer of MV Nordfrostr",
+        "entity_surface": "Cold Charter Agreement",
+        "attribute_surface": "parties",
+        "value_type": "text",
+        "value_raw": "operator of the Vaskehavn cold terminal and the charterer of MV Nordfrostr",
+        "value_norm": null,
+        "modality": "specification"
+       },
+       {
+        "quote": "for reefer capacity on the northern rotation",
+        "entity_surface": "Cold Charter Agreement",
+        "attribute_surface": "subject",
+        "value_type": "text",
+        "value_raw": "reefer capacity on the northern rotation",
+        "value_norm": null,
+        "modality": "specification"
+       }
+      ]
+     },
+     {
+      "text": "Commissioning support for the Kaltvind KV-880 reefer unit is available from the Vaskehavn cold terminal.",
+      "mentions": [
+       [
+        "e-reefer-kv880",
+        "Kaltvind KV-880 reefer unit"
+       ],
+       [
+        "e-term-vaskehavn",
+        "Vaskehavn cold terminal"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "Commissioning support for the Kaltvind KV-880 reefer unit is available",
+        "entity_surface": "Kaltvind KV-880 reefer unit",
+        "attribute_surface": "commissioning support",
+        "value_type": "boolean",
+        "value_raw": "Commissioning support for the Kaltvind KV-880 reefer unit is available",
+        "value_norm": "true",
+        "modality": "specification"
+       },
+       {
+        "quote": "Commissioning support for the Kaltvind KV-880 reefer unit is available from the Vaskehavn cold terminal",
+        "entity_surface": "Vaskehavn cold terminal",
+        "attribute_surface": "commissioning support",
+        "value_type": "text",
+        "value_raw": "Commissioning support for the Kaltvind KV-880 reefer unit is available",
+        "value_norm": null,
+        "modality": "specification"
+       }
+      ]
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "declared",
+     "note": "§2.1.1(b) carve-out: every scaffold assertion observed in the session-20 census (both rounds) is enumerated — the parties/subject sentences and both attribution variants of the availability sentence. Session-19's single-claim enumeration was under-declared (3 of 4 observed claims uncovered); repaired session 20."
+    }
+   }
+  },
+  {
+   "path": "docs/standard/imcc-7-reefer-integrity-en.md",
+   "source_type": "standard",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F3] EN standard (tier 1) — the requirement pole of the requirement_gap anomaly. REPAIRED HOME of the an-w003 principle pole f-w082 (brief §3, G-1).",
+   "render": {
+    "title": "# IMCC-7. Reefer Integrity Requirements for Maritime Cold Chain",
+    "sections": [
+     "## 1. Scope",
+     "## 4. Pull-down Requirements"
+    ],
+    "narratives": [
+     {
+      "text": "The sections below are arranged in the order adopted for IMCC-7; headings follow the register index.",
+      "mentions": [
+       [
+        "e-std-imcc7",
+        "IMCC-7"
+       ]
+      ]
+     },
+     {
+      "text": "Scope index entries: the Kaltvind KV-880 reefer unit — see the annex table under IMCC-7.",
+      "mentions": [
+       [
+        "e-reefer-kv880",
+        "Kaltvind KV-880 reefer unit"
+       ],
+       [
+        "e-std-imcc7",
+        "IMCC-7"
+       ]
+      ],
+      "relations": [
+       [
+        "Kaltvind KV-880 reefer unit",
+        "conforms_to",
+        "IMCC-7"
+       ]
+      ]
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile"
+    }
+   }
+  },
+  {
+   "path": "docs/standard/imcc-7-tselostnost-ru.md",
+   "source_type": "standard",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F3] RU standard (tier 1) — the RU pole of the cross-language hard contradiction.",
+   "render": {
+    "title": "# ИМКК-7. Требования к целостности рефрижераторных установок",
+    "sections": [
+     "## 1. Область применения",
+     "## 4. Требования к выходу на режим"
+    ],
+    "narratives": [
+     {
+      "text": "Разделы ниже приведены в принятом для ИМКК-7 порядке; рубрики соответствуют указателю реестра.",
+      "mentions": [
+       [
+        "e-std-imcc7",
+        "ИМКК-7"
+       ]
+      ]
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile"
+    }
+   },
+   "twin_of": "docs/standard/imcc-7-reefer-integrity-en.md"
+  },
+  {
+   "path": "docs/paper/kryolapse-field-study-en.md",
+   "source_type": "paper",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F3] EN field study (tier 3) — carries both poles of the scope_mismatch trap.",
+   "render": {
+    "title": "# Kryolapse Excursions in Maritime Reefer Rotations: A Two-Terminal Study",
+    "sections": [
+     "## Abstract",
+     "## Method",
+     "## Results"
+    ],
+    "narratives": [
+     {
+      "text": "We report field observations collected aboard MV Nordfrostr and at the Vaskehavn cold terminal.",
+      "mentions": [
+       [
+        "e-vessel-nordfrostr",
+        "MV Nordfrostr"
+       ],
+       [
+        "e-term-vaskehavn",
+        "Vaskehavn cold terminal"
+       ]
+      ]
+     },
+     {
+      "text": "The measurement series below concerns the kryolapse excursion; the definition note precedes the tables.",
+      "mentions": [
+       [
+        "e-conc-kryolapse",
+        "kryolapse excursion"
+       ]
+      ]
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile"
+    }
+   }
+  },
+  {
+   "path": "docs/chat/reefer-watch-en.txt",
+   "source_type": "chat",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F4] EN reefer watch transcript (tier 4) — the scoped pole of the 'none' scope trap.",
+   "render": {
+    "narratives": [
+     {
+      "text": "Reefer watch handover for MV Nordfrostr is done.",
+      "mentions": [
+       [
+        "e-vessel-nordfrostr",
+        "MV Nordfrostr"
+       ]
+      ]
+     }
+    ],
+    "chat": {
+     "nicks": [
+      "h.larsen",
+      "t.brekke",
+      "o.mundal"
+     ],
+     "fillers": [
+      "ack",
+      "noted",
+      "will do"
+     ]
+    },
+    "scaffold_sterility": {
+     "mode": "sterile"
+    }
+   }
+  },
+  {
+   "path": "docs/chat/vakhta-reefer-ru.txt",
+   "source_type": "chat",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F4] RU watch transcript (tier 4) — the unscoped pole of the 'none' scope trap.",
+   "render": {
+    "narratives": [
+     {
+      "text": "Как там вахта по рефрижераторам на терминале Васкехавн?",
+      "mentions": [
+       [
+        "e-term-vaskehavn",
+        "Васкехавн"
+       ]
+      ]
+     }
+    ],
+    "chat": {
+     "nicks": [
+      "а.орлова",
+      "в.степанов",
+      "и.голубев"
+     ],
+     "fillers": [
+      "принято",
+      "ок, спасибо",
+      "понял"
+     ]
+    },
+    "scaffold_sterility": {
+     "mode": "sterile"
+    }
+   },
+   "twin_of": "docs/chat/reefer-watch-en.txt"
+  },
+  {
+   "path": "docs/contract/sp-b01-selvag-lease-annex-en.docx",
+   "source_type": "contract",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 docx — Selvag lease annex."
+  },
+  {
+   "path": "docs/contract/sp-b02-marnes-prilozhenie-ru.docx",
+   "source_type": "contract",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 docx — Marnes contract annex (RU)."
+  },
+  {
+   "path": "docs/techdoc/sp-b03-kt500-service-manual-en.docx",
+   "source_type": "techdoc",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 docx — KT-500 service manual."
+  },
+  {
+   "path": "docs/techdoc/sp-b04-hb2-rukovodstvo-ru.docx",
+   "source_type": "techdoc",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 docx — HB-2 manual (RU)."
+  },
+  {
+   "path": "docs/standard/sp-b05-fl2-annex-en.docx",
+   "source_type": "standard",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 docx — FL-2 annex."
+  },
+  {
+   "path": "docs/standard/sp-b06-he1-prilozhenie-ru.docx",
+   "source_type": "standard",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 docx — HE-1 annex (RU)."
+  },
+  {
+   "path": "docs/techdoc/sp-b07-reefer-training-deck-en.pptx",
+   "source_type": "techdoc",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 pptx — reefer training deck."
+  },
+  {
+   "path": "docs/techdoc/sp-b08-obuchenie-refkonteinery-ru.pptx",
+   "source_type": "techdoc",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 pptx — reefer training deck (RU)."
+  },
+  {
+   "path": "docs/techdoc/sp-b09-terminal-ops-deck-en.pptx",
+   "source_type": "techdoc",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 pptx — terminal operations deck."
+  },
+  {
+   "path": "docs/techdoc/sp-b10-terminal-operatsii-ru.pptx",
+   "source_type": "techdoc",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 pptx — terminal operations deck (RU)."
+  },
+  {
+   "path": "docs/spreadsheet/sp-b11-reefer-slot-register-en.xlsx",
+   "source_type": "spreadsheet",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 xlsx — reefer slot register. FIX-3: dual-home every fact on a generator prose doc."
+  },
+  {
+   "path": "docs/spreadsheet/sp-b12-reestr-slotov-ru.xlsx",
+   "source_type": "spreadsheet",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 xlsx — reefer slot register (RU). FIX-3 dual-home."
+  },
+  {
+   "path": "docs/spreadsheet/sp-b13-power-draw-log-en.xlsx",
+   "source_type": "spreadsheet",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 xlsx — power-draw log. FIX-3 dual-home."
+  },
+  {
+   "path": "docs/spreadsheet/sp-b14-zhurnal-moshchnosti-ru.xlsx",
+   "source_type": "spreadsheet",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 xlsx — power-draw log (RU). FIX-3 dual-home."
+  },
+  {
+   "path": "docs/email/sp-b15-selvag-attachment-thread-en.eml",
+   "source_type": "email",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 eml — Selvag thread with attachments."
+  },
+  {
+   "path": "docs/email/sp-b16-marnes-vlozhenie-ru.eml",
+   "source_type": "email",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 eml — Marnes thread with attachments (RU)."
+  },
+  {
+   "path": "docs/email/sp-b17-tundra-slot-notice-en.eml",
+   "source_type": "email",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 eml — Tundra slot notice."
+  },
+  {
+   "path": "docs/email/sp-b18-havbryn-uvedomlenie-ru.eml",
+   "source_type": "email",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 eml — Havbryn notice (RU)."
+  },
+  {
+   "path": "docs/contract/sp-b19-nordfrost-legacy-charter-en.doc",
+   "source_type": "contract",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 legacy .doc — Nordfrost charter."
+  },
+  {
+   "path": "docs/contract/sp-b20-tundra-staryi-dogovor-ru.doc",
+   "source_type": "contract",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 legacy .doc — Tundra contract (RU)."
+  },
+  {
+   "path": "docs/code/sp-b21-reefer-telemetry-parser-en.py",
+   "source_type": "code",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 code — telemetry parser. FIX-3: dual-home every fact on a generator prose doc."
+  },
+  {
+   "path": "docs/code/sp-b22-analizator-telemetrii-ru.py",
+   "source_type": "code",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D3 code — telemetry analyser (RU). FIX-3 dual-home."
+  },
+  {
+   "path": "docs/standard/sp-s01-fl2-scan-en.pdf",
+   "source_type": "standard",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (standard/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/standard/sp-s02-he1-scan-en.pdf",
+   "source_type": "standard",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (standard/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/standard/sp-s03-skerry-rules-scan-en.pdf",
+   "source_type": "standard",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (standard/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/standard/sp-s04-nordfrost-code-scan-en.pdf",
+   "source_type": "standard",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (standard/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/standard/sp-s05-fl2-skan-ru.pdf",
+   "source_type": "standard",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (standard/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/standard/sp-s06-he1-skan-ru.pdf",
+   "source_type": "standard",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (standard/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/standard/sp-s07-skerry-pravila-skan-ru.pdf",
+   "source_type": "standard",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (standard/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/standard/sp-s08-nordfrost-kodeks-skan-ru.pdf",
+   "source_type": "standard",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (standard/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/techdoc/sp-s09-kt500-scan-en.pdf",
+   "source_type": "techdoc",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (techdoc/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/techdoc/sp-s10-hb2-scan-en.pdf",
+   "source_type": "techdoc",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (techdoc/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/techdoc/sp-s11-kv940-scan-en.pdf",
+   "source_type": "techdoc",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (techdoc/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/techdoc/sp-s12-gx40-scan-en.pdf",
+   "source_type": "techdoc",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (techdoc/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/techdoc/sp-s13-kt500-skan-ru.pdf",
+   "source_type": "techdoc",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (techdoc/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/techdoc/sp-s14-hb2-skan-ru.pdf",
+   "source_type": "techdoc",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (techdoc/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/techdoc/sp-s15-kv940-skan-ru.pdf",
+   "source_type": "techdoc",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (techdoc/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/techdoc/sp-s16-gx40-skan-ru.pdf",
+   "source_type": "techdoc",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (techdoc/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/paper/sp-s17-humidity-study-scan-en.pdf",
+   "source_type": "paper",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (paper/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/paper/sp-s18-corridor-study-scan-en.pdf",
+   "source_type": "paper",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (paper/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/paper/sp-s19-excursion-study-scan-en.pdf",
+   "source_type": "paper",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (paper/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/paper/sp-s20-issledovanie-vlazhnosti-skan-ru.pdf",
+   "source_type": "paper",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (paper/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/paper/sp-s21-issledovanie-koridora-skan-ru.pdf",
+   "source_type": "paper",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (paper/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/paper/sp-s22-issledovanie-otklonenii-skan-ru.pdf",
+   "source_type": "paper",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (paper/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/contract/sp-s23-brimfjord-charter-scan-en.pdf",
+   "source_type": "contract",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (contract/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/contract/sp-s24-selvag-lease-scan-en.pdf",
+   "source_type": "contract",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (contract/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/contract/sp-s25-brimfjord-charter-skan-ru.pdf",
+   "source_type": "contract",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (contract/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/contract/sp-s26-selvag-arenda-skan-ru.pdf",
+   "source_type": "contract",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (contract/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/textbook/sp-s27-cold-chain-primer-scan-en.pdf",
+   "source_type": "textbook",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (textbook/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/textbook/sp-s28-terminology-reader-scan-en.pdf",
+   "source_type": "textbook",
+   "language": "en",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (textbook/en) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/textbook/sp-s29-uchebnik-skan-ru.pdf",
+   "source_type": "textbook",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (textbook/ru) — T-S3 render_scan_sim target."
+  },
+  {
+   "path": "docs/textbook/sp-s30-slovar-skan-ru.pdf",
+   "source_type": "textbook",
+   "language": "ru",
+   "format": "binary",
+   "owner": "authored",
+   "description": "[F9] D5 scan render (textbook/ru) — T-S3 render_scan_sim target."
+  }
+ ],
+ "entities": [
+  {
+   "id": "e-reefer-kv880",
+   "canonical_name": "Kaltvind KV-880 reefer unit",
+   "entity_class": "instance",
+   "type": "component",
+   "ru_noun": "установки",
+   "aliases": [
+    {
+     "alias": "KV-880",
+     "language": "en"
+    },
+    {
+     "alias": "Кальтвинд КВ-880",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {
+    "model_no": "KV-880"
+   }
+  },
+  {
+   "id": "e-reefer-kv880s",
+   "canonical_name": "Kaltvind KV-880S reefer unit",
+   "entity_class": "instance",
+   "type": "component",
+   "ru_noun": "установки",
+   "aliases": [
+    {
+     "alias": "KV-880S",
+     "language": "en"
+    },
+    {
+     "alias": "Кальтвинд КВ-880С",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {
+    "model_no": "KV-880S"
+   }
+  },
+  {
+   "id": "e-term-vaskehavn",
+   "canonical_name": "Vaskehavn cold terminal",
+   "entity_class": "instance",
+   "type": "facility",
+   "ru_noun": "терминала",
+   "aliases": [
+    {
+     "alias": "Васкехавн",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-vessel-nordfrostr",
+   "canonical_name": "MV Nordfrostr",
+   "entity_class": "instance",
+   "type": "vessel",
+   "ru_noun": "судна",
+   "aliases": [
+    {
+     "alias": "Нордфростр",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-std-imcc7",
+   "canonical_name": "IMCC-7",
+   "entity_class": "instance",
+   "type": "standard",
+   "ru_noun": "стандарта",
+   "aliases": [
+    {
+     "alias": "ИМКК-7",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-conc-kryolapse",
+   "canonical_name": "kryolapse excursion",
+   "entity_class": "concept",
+   "type": "phenomenon",
+   "aliases": [
+    {
+     "alias": "криолапс",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-001",
+   "canonical_name": "MV Brimfjord",
+   "entity_class": "instance",
+   "type": "vessel",
+   "aliases": [
+    {
+     "alias": "Brimfjord",
+     "language": "en"
+    },
+    {
+     "alias": "Бримфьорд",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "судна"
+  },
+  {
+   "id": "e-sp-002",
+   "canonical_name": "MV Halvard",
+   "entity_class": "instance",
+   "type": "vessel",
+   "aliases": [
+    {
+     "alias": "Хальвард",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "судна"
+  },
+  {
+   "id": "e-sp-003",
+   "canonical_name": "MV Skerry Dawn",
+   "entity_class": "instance",
+   "type": "vessel",
+   "aliases": [
+    {
+     "alias": "Skerry Dawn",
+     "language": "en"
+    },
+    {
+     "alias": "Скерри Доон",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "судна"
+  },
+  {
+   "id": "e-sp-004",
+   "canonical_name": "MV Polar Reach",
+   "entity_class": "instance",
+   "type": "vessel",
+   "aliases": [
+    {
+     "alias": "Polar Reach",
+     "language": "en"
+    },
+    {
+     "alias": "Полар Рич",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "судна"
+  },
+  {
+   "id": "e-sp-005",
+   "canonical_name": "MV Tundraskaal",
+   "entity_class": "instance",
+   "type": "vessel",
+   "aliases": [
+    {
+     "alias": "Тундраскооль",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "судна"
+  },
+  {
+   "id": "e-sp-006",
+   "canonical_name": "MV Selvag Frost",
+   "entity_class": "instance",
+   "type": "vessel",
+   "aliases": [
+    {
+     "alias": "Сельвог Фрост",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "судна"
+  },
+  {
+   "id": "e-sp-007",
+   "canonical_name": "MV Marnes Carrier",
+   "entity_class": "instance",
+   "type": "vessel",
+   "aliases": [
+    {
+     "alias": "Марнес Кэрриер",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "судна"
+  },
+  {
+   "id": "e-sp-008",
+   "canonical_name": "MV Havbryn Star",
+   "entity_class": "instance",
+   "type": "vessel",
+   "aliases": [
+    {
+     "alias": "Хавбрюн Стар",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "судна"
+  },
+  {
+   "id": "e-sp-009",
+   "canonical_name": "Brimfjord cold store",
+   "entity_class": "instance",
+   "type": "facility",
+   "aliases": [
+    {
+     "alias": "Бримфьордский холодильный склад",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "склада"
+  },
+  {
+   "id": "e-sp-010",
+   "canonical_name": "Marnes Bay terminal",
+   "entity_class": "instance",
+   "type": "facility",
+   "aliases": [
+    {
+     "alias": "Терминал Марнес-Бей",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "терминала"
+  },
+  {
+   "id": "e-sp-011",
+   "canonical_name": "Selvag quay 4",
+   "entity_class": "instance",
+   "type": "facility",
+   "aliases": [
+    {
+     "alias": "Причал 4 Сельвог",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "причала"
+  },
+  {
+   "id": "e-sp-012",
+   "canonical_name": "Skerry Point reefer yard",
+   "entity_class": "instance",
+   "type": "facility",
+   "aliases": [
+    {
+     "alias": "Рефплощадка Скерри-Пойнт",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "площадки"
+  },
+  {
+   "id": "e-sp-013",
+   "canonical_name": "Tundra Gate cold hub",
+   "entity_class": "instance",
+   "type": "facility",
+   "aliases": [
+    {
+     "alias": "Холодовый хаб Тундра-Гейт",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "хаба"
+  },
+  {
+   "id": "e-sp-014",
+   "canonical_name": "Halvard Sound berth",
+   "entity_class": "instance",
+   "type": "facility",
+   "aliases": [
+    {
+     "alias": "Причал Хальвард-Саунд",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "причала"
+  },
+  {
+   "id": "e-sp-015",
+   "canonical_name": "Polar Quay cold terminal",
+   "entity_class": "instance",
+   "type": "facility",
+   "aliases": [
+    {
+     "alias": "Холодильный терминал Полар-Ки",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "терминала"
+  },
+  {
+   "id": "e-sp-016",
+   "canonical_name": "Havbryn transit store",
+   "entity_class": "instance",
+   "type": "facility",
+   "aliases": [
+    {
+     "alias": "Транзитный склад Хавбрюн",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "склада"
+  },
+  {
+   "id": "e-sp-017",
+   "canonical_name": "Kryotek KT-500 reefer unit",
+   "entity_class": "instance",
+   "type": "component",
+   "aliases": [
+    {
+     "alias": "KT-500",
+     "language": "en"
+    },
+    {
+     "alias": "Криотек КТ-500",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "установки"
+  },
+  {
+   "id": "e-sp-018",
+   "canonical_name": "Havbryn HB-2 sensor",
+   "entity_class": "instance",
+   "type": "component",
+   "aliases": [
+    {
+     "alias": "HB-2",
+     "language": "en"
+    },
+    {
+     "alias": "Хавбрюн ХБ-2",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "датчика"
+  },
+  {
+   "id": "e-sp-019",
+   "canonical_name": "Nordfrost NF-12 genset",
+   "entity_class": "instance",
+   "type": "component",
+   "aliases": [
+    {
+     "alias": "NF-12",
+     "language": "en"
+    },
+    {
+     "alias": "Нордфрост НФ-12",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "генератора"
+  },
+  {
+   "id": "e-sp-020",
+   "canonical_name": "Kaltvind KV-940 reefer unit",
+   "entity_class": "instance",
+   "type": "component",
+   "aliases": [
+    {
+     "alias": "KV-940",
+     "language": "en"
+    },
+    {
+     "alias": "Кальтвинд КВ-940",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "установки"
+  },
+  {
+   "id": "e-sp-021",
+   "canonical_name": "Gelida GX-40 genset",
+   "entity_class": "instance",
+   "type": "component",
+   "aliases": [
+    {
+     "alias": "GX-40",
+     "language": "en"
+    },
+    {
+     "alias": "Гелида ГХ-40",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "генератора"
+  },
+  {
+   "id": "e-sp-022",
+   "canonical_name": "Polar Watch PW-3 datalogger",
+   "entity_class": "instance",
+   "type": "component",
+   "aliases": [
+    {
+     "alias": "PW-3",
+     "language": "en"
+    },
+    {
+     "alias": "Полар Вотч ПВ-3",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "регистратора"
+  },
+  {
+   "id": "e-sp-023",
+   "canonical_name": "Isbryn IB-9 compressor",
+   "entity_class": "instance",
+   "type": "component",
+   "aliases": [
+    {
+     "alias": "IB-9",
+     "language": "en"
+    },
+    {
+     "alias": "Исбрюн ИБ-9",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "компрессора"
+  },
+  {
+   "id": "e-sp-024",
+   "canonical_name": "Frostlinje FL-6 evaporator",
+   "entity_class": "instance",
+   "type": "component",
+   "aliases": [
+    {
+     "alias": "FL-6",
+     "language": "en"
+    },
+    {
+     "alias": "Фростлинье ФЛ-6",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "испарителя"
+  },
+  {
+   "id": "e-sp-025",
+   "canonical_name": "Skerry SK-2 door seal",
+   "entity_class": "instance",
+   "type": "component",
+   "aliases": [
+    {
+     "alias": "SK-2",
+     "language": "en"
+    },
+    {
+     "alias": "Скерри СК-2",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "уплотнения"
+  },
+  {
+   "id": "e-sp-026",
+   "canonical_name": "Nordfrost Line AS",
+   "entity_class": "instance",
+   "type": "organisation",
+   "aliases": [
+    {
+     "alias": "Нордфрост Лайн",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "компании"
+  },
+  {
+   "id": "e-sp-027",
+   "canonical_name": "Kaltvind Marine AS",
+   "entity_class": "instance",
+   "type": "organisation",
+   "aliases": [
+    {
+     "alias": "Кальтвинд Марин",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "компании"
+  },
+  {
+   "id": "e-sp-028",
+   "canonical_name": "Selvag Cold Logistics",
+   "entity_class": "instance",
+   "type": "organisation",
+   "aliases": [
+    {
+     "alias": "Сельвог Колд Лоджистикс",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "компании"
+  },
+  {
+   "id": "e-sp-029",
+   "canonical_name": "Marnes Shipping AS",
+   "entity_class": "instance",
+   "type": "organisation",
+   "aliases": [
+    {
+     "alias": "Марнес Шиппинг",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "компании"
+  },
+  {
+   "id": "e-sp-030",
+   "canonical_name": "Tundra Reefer Line",
+   "entity_class": "instance",
+   "type": "organisation",
+   "aliases": [
+    {
+     "alias": "Тундра Рифер Лайн",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "компании"
+  },
+  {
+   "id": "e-sp-031",
+   "canonical_name": "Vaskehavn Port Authority",
+   "entity_class": "instance",
+   "type": "organisation",
+   "aliases": [
+    {
+     "alias": "Администрация порта Васкехавн",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "администрации"
+  },
+  {
+   "id": "e-sp-032",
+   "canonical_name": "Havbryn Cold Chain Alliance",
+   "entity_class": "instance",
+   "type": "organisation",
+   "aliases": [
+    {
+     "alias": "Альянс холодовой цепи Хавбрюн",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "альянса"
+  },
+  {
+   "id": "e-sp-033",
+   "canonical_name": "Brimfjord Terminal Operators",
+   "entity_class": "instance",
+   "type": "organisation",
+   "aliases": [
+    {
+     "alias": "Бримфьорд Терминал Оперейторс",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "оператора"
+  },
+  {
+   "id": "e-sp-034",
+   "canonical_name": "Frostlinje AS",
+   "entity_class": "instance",
+   "type": "organisation",
+   "aliases": [
+    {
+     "alias": "Фростлинье АС",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "компании"
+  },
+  {
+   "id": "e-sp-035",
+   "canonical_name": "Frostlinje FL-2 reefer integrity standard",
+   "entity_class": "instance",
+   "type": "standard",
+   "aliases": [
+    {
+     "alias": "FL-2",
+     "language": "en"
+    },
+    {
+     "alias": "Фростлинье ФЛ-2",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "стандарта"
+  },
+  {
+   "id": "e-sp-036",
+   "canonical_name": "Skerry Class Survey Rules",
+   "entity_class": "instance",
+   "type": "standard",
+   "aliases": [
+    {
+     "alias": "Правила освидетельствования Скерри",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "правил"
+  },
+  {
+   "id": "e-sp-037",
+   "canonical_name": "Nordfrost Carriage Code",
+   "entity_class": "instance",
+   "type": "standard",
+   "aliases": [
+    {
+     "alias": "Кодекс перевозок Нордфрост",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "кодекса"
+  },
+  {
+   "id": "e-sp-038",
+   "canonical_name": "Havbryn Envelope Standard HE-1",
+   "entity_class": "instance",
+   "type": "standard",
+   "aliases": [
+    {
+     "alias": "HE-1",
+     "language": "en"
+    },
+    {
+     "alias": "Стандарт оболочки Хавбрюн ХЕ-1",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "стандарта"
+  },
+  {
+   "id": "e-sp-039",
+   "canonical_name": "Cold Chain Carriage Regulation CCR-14",
+   "entity_class": "instance",
+   "type": "regulation",
+   "aliases": [
+    {
+     "alias": "CCR-14",
+     "language": "en"
+    },
+    {
+     "alias": "Регламент перевозки холодовой цепи ССР-14",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "регламента"
+  },
+  {
+   "id": "e-sp-040",
+   "canonical_name": "Port Reefer Plug Directive PRD-3",
+   "entity_class": "instance",
+   "type": "regulation",
+   "aliases": [
+    {
+     "alias": "PRD-3",
+     "language": "en"
+    },
+    {
+     "alias": "Директива о рефрозетках ПРД-3",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "директивы"
+  },
+  {
+   "id": "e-sp-041",
+   "canonical_name": "Marnes Bay Environmental Order MEO-2",
+   "entity_class": "instance",
+   "type": "regulation",
+   "aliases": [
+    {
+     "alias": "MEO-2",
+     "language": "en"
+    },
+    {
+     "alias": "Экологическое предписание Марнес-Бей МЕО-2",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "предписания"
+  },
+  {
+   "id": "e-sp-042",
+   "canonical_name": "Tundra Corridor Transit Rule TCR-8",
+   "entity_class": "instance",
+   "type": "regulation",
+   "aliases": [
+    {
+     "alias": "TCR-8",
+     "language": "en"
+    },
+    {
+     "alias": "Правило транзита Тундрового коридора ТКР-8",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "правила"
+  },
+  {
+   "id": "e-sp-043",
+   "canonical_name": "Isbryn R-410 refrigerant",
+   "entity_class": "instance",
+   "type": "substance",
+   "aliases": [
+    {
+     "alias": "R-410",
+     "language": "en"
+    },
+    {
+     "alias": "Хладагент Исбрюн Р-410",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "хладагента"
+  },
+  {
+   "id": "e-sp-044",
+   "canonical_name": "Kryomix K-22 refrigerant",
+   "entity_class": "instance",
+   "type": "substance",
+   "aliases": [
+    {
+     "alias": "K-22",
+     "language": "en"
+    },
+    {
+     "alias": "Хладагент Криомикс К-22",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "хладагента"
+  },
+  {
+   "id": "e-sp-045",
+   "canonical_name": "Glacine GL-7 brine",
+   "entity_class": "instance",
+   "type": "substance",
+   "aliases": [
+    {
+     "alias": "GL-7",
+     "language": "en"
+    },
+    {
+     "alias": "Рассол Глясин ГЛ-7",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "рассола"
+  },
+  {
+   "id": "e-sp-046",
+   "canonical_name": "Frostgel FG-3 coolant",
+   "entity_class": "instance",
+   "type": "substance",
+   "aliases": [
+    {
+     "alias": "FG-3",
+     "language": "en"
+    },
+    {
+     "alias": "Теплоноситель Фростгель ФГ-3",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "теплоносителя"
+  },
+  {
+   "id": "e-sp-047",
+   "canonical_name": "Polar Watch monitoring platform",
+   "entity_class": "instance",
+   "type": "system",
+   "aliases": [
+    {
+     "alias": "Платформа мониторинга Полар Вотч",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "платформы"
+  },
+  {
+   "id": "e-sp-048",
+   "canonical_name": "Isbryn Telemetry Grid",
+   "entity_class": "instance",
+   "type": "system",
+   "aliases": [
+    {
+     "alias": "Телеметрическая сеть Исбрюн",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "сети"
+  },
+  {
+   "id": "e-sp-049",
+   "canonical_name": "Havbryn Chain Ledger",
+   "entity_class": "instance",
+   "type": "system",
+   "aliases": [
+    {
+     "alias": "Реестр цепи Хавбрюн",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "реестра"
+  },
+  {
+   "id": "e-sp-050",
+   "canonical_name": "Selvag Slot Planner",
+   "entity_class": "instance",
+   "type": "system",
+   "aliases": [
+    {
+     "alias": "Планировщик слотов Сельвог",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {},
+   "ru_noun": "планировщика"
+  },
+  {
+   "id": "e-sp-051",
+   "canonical_name": "Halvard Sund",
+   "entity_class": "instance",
+   "type": "person",
+   "aliases": [
+    {
+     "alias": "Хальвард Сунд",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-052",
+   "canonical_name": "Hedda Larsen",
+   "entity_class": "instance",
+   "type": "person",
+   "aliases": [
+    {
+     "alias": "Хедда Ларсен",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-053",
+   "canonical_name": "Tore Brekke",
+   "entity_class": "instance",
+   "type": "person",
+   "aliases": [
+    {
+     "alias": "Торе Брекке",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-054",
+   "canonical_name": "Anna Orlova",
+   "entity_class": "instance",
+   "type": "person",
+   "aliases": [
+    {
+     "alias": "Анна Орлова",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-055",
+   "canonical_name": "Ivar Mundal",
+   "entity_class": "instance",
+   "type": "person",
+   "aliases": [
+    {
+     "alias": "Ивар Мундал",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-056",
+   "canonical_name": "cold-chain break",
+   "entity_class": "concept",
+   "type": "phenomenon",
+   "aliases": [
+    {
+     "alias": "разрыв холодовой цепи",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-057",
+   "canonical_name": "pull-down curve",
+   "entity_class": "concept",
+   "type": "process",
+   "aliases": [
+    {
+     "alias": "кривая выхода на режим",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-058",
+   "canonical_name": "defrost cycle",
+   "entity_class": "concept",
+   "type": "process",
+   "aliases": [
+    {
+     "alias": "цикл оттайки",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-059",
+   "canonical_name": "setpoint drift",
+   "entity_class": "concept",
+   "type": "phenomenon",
+   "aliases": [
+    {
+     "alias": "дрейф уставки",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-060",
+   "canonical_name": "tundra transit corridor",
+   "entity_class": "concept",
+   "type": "route",
+   "aliases": [
+    {
+     "alias": "тундровый транзитный коридор",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-061",
+   "canonical_name": "humidity envelope",
+   "entity_class": "concept",
+   "type": "metric",
+   "aliases": [
+    {
+     "alias": "влажностная оболочка",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-062",
+   "canonical_name": "reefer plug-in window",
+   "entity_class": "concept",
+   "type": "process",
+   "aliases": [
+    {
+     "alias": "окно подключения рефконтейнера",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-063",
+   "canonical_name": "kryostasis principle",
+   "entity_class": "concept",
+   "type": "principle",
+   "aliases": [
+    {
+     "alias": "принцип криостаза",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  },
+  {
+   "id": "e-sp-064",
+   "canonical_name": "marine cold chain",
+   "entity_class": "concept",
+   "type": "domain",
+   "aliases": [
+    {
+     "alias": "морская холодовая цепь",
+     "language": "ru"
+    }
+   ],
+   "identifiers": {}
+  }
+ ],
+ "attributes": [
+  {
+   "name": "setpoint_temp_max",
+   "value_type": "quantity",
+   "unit": "°C",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum set-point temperature",
+    "ru": "максимальная уставка температуры"
+   },
+   "bounds_envelope": {
+    "min": -25,
+    "max": -15
+   }
+  },
+  {
+   "name": "return_air_temp_max",
+   "value_type": "quantity",
+   "unit": "°C",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum return-air temperature",
+    "ru": "максимальная температура обратного воздуха"
+   },
+   "bounds_envelope": {
+    "min": -30,
+    "max": -18
+   }
+  },
+  {
+   "name": "supply_air_temp_max",
+   "value_type": "quantity",
+   "unit": "°C",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum supply-air temperature",
+    "ru": "максимальная температура приточного воздуха"
+   },
+   "bounds_envelope": {
+    "min": -28,
+    "max": -16
+   }
+  },
+  {
+   "name": "relative_humidity_max",
+   "value_type": "quantity",
+   "unit": "%",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum relative humidity",
+    "ru": "максимальная относительная влажность"
+   },
+   "bounds_envelope": {
+    "min": 80,
+    "max": 95
+   }
+  },
+  {
+   "name": "pulldown_time_max",
+   "value_type": "quantity",
+   "unit": "h",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum pull-down time",
+    "ru": "максимальное время выхода на режим"
+   }
+  },
+  {
+   "name": "power_draw",
+   "value_type": "quantity",
+   "unit": "kW",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "power draw",
+    "ru": "потребляемая мощность"
+   }
+  },
+  {
+   "name": "holdover_time_min",
+   "value_type": "quantity",
+   "unit": "h",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "minimum holdover time",
+    "ru": "минимальное время автономности"
+   }
+  },
+  {
+   "name": "defrost_interval_max",
+   "value_type": "quantity",
+   "unit": "h",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum defrost interval",
+    "ru": "максимальный интервал оттайки"
+   }
+  },
+  {
+   "name": "defrost_duration_max",
+   "value_type": "quantity",
+   "unit": "min",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum defrost duration",
+    "ru": "максимальная длительность оттайки"
+   }
+  },
+  {
+   "name": "fresh_air_exchange_rate",
+   "value_type": "quantity",
+   "unit": "m3/h",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "fresh-air exchange rate",
+    "ru": "кратность воздухообмена"
+   }
+  },
+  {
+   "name": "refrigerant_charge_mass",
+   "value_type": "quantity",
+   "unit": "kg",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "refrigerant charge mass",
+    "ru": "масса заправки хладагента"
+   }
+  },
+  {
+   "name": "condenser_pressure_max",
+   "value_type": "quantity",
+   "unit": "bar",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum condenser pressure",
+    "ru": "максимальное давление конденсации"
+   }
+  },
+  {
+   "name": "evaporator_pressure_min",
+   "value_type": "quantity",
+   "unit": "bar",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "minimum evaporator pressure",
+    "ru": "минимальное давление испарения"
+   }
+  },
+  {
+   "name": "compressor_speed_max",
+   "value_type": "quantity",
+   "unit": "rpm",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum compressor speed",
+    "ru": "максимальная частота вращения компрессора"
+   }
+  },
+  {
+   "name": "suction_superheat_min",
+   "value_type": "quantity",
+   "unit": "K",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "minimum suction superheat",
+    "ru": "минимальный перегрев на всасывании"
+   }
+  },
+  {
+   "name": "ambient_temp_max",
+   "value_type": "quantity",
+   "unit": "°C",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum ambient temperature",
+    "ru": "максимальная температура окружающей среды"
+   }
+  },
+  {
+   "name": "genset_autonomy_min",
+   "value_type": "quantity",
+   "unit": "h",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "minimum genset autonomy",
+    "ru": "минимальная автономность генератора"
+   }
+  },
+  {
+   "name": "reefer_slot_capacity",
+   "value_type": "quantity",
+   "unit": "TEU",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "reefer slot capacity",
+    "ru": "вместимость рефрижераторных слотов"
+   }
+  },
+  {
+   "name": "quay_move_rate_max",
+   "value_type": "quantity",
+   "unit": "moves/h",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum quay move rate",
+    "ru": "максимальная интенсивность перегрузки"
+   }
+  },
+  {
+   "name": "cold_store_capacity",
+   "value_type": "quantity",
+   "unit": "t",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "cold-store capacity",
+    "ru": "вместимость холодильного склада"
+   }
+  },
+  {
+   "name": "door_open_time_max",
+   "value_type": "quantity",
+   "unit": "min",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum door-open time",
+    "ru": "максимальное время открытия двери"
+   }
+  },
+  {
+   "name": "excursion_tolerance_band",
+   "value_type": "quantity",
+   "unit": "K",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "excursion tolerance band",
+    "ru": "допустимый диапазон отклонения"
+   }
+  },
+  {
+   "name": "annual_reefer_throughput",
+   "value_type": "quantity",
+   "unit": "TEU",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "annual reefer throughput",
+    "ru": "годовой рефрижераторный грузооборот"
+   }
+  },
+  {
+   "name": "pti_duration_max",
+   "value_type": "quantity",
+   "unit": "h",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum PTI duration",
+    "ru": "максимальная длительность предрейсовой проверки"
+   }
+  },
+  {
+   "name": "logging_interval_max",
+   "value_type": "quantity",
+   "unit": "min",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum logging interval",
+    "ru": "максимальный интервал регистрации"
+   }
+  },
+  {
+   "name": "alarm_delay_max",
+   "value_type": "quantity",
+   "unit": "min",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum alarm delay",
+    "ru": "максимальная задержка сигнализации"
+   }
+  },
+  {
+   "name": "transit_leg_duration_max",
+   "value_type": "quantity",
+   "unit": "h",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "maximum transit leg duration",
+    "ru": "максимальная длительность транзитного плеча"
+   }
+  },
+  {
+   "name": "monitoring_uptime_min",
+   "value_type": "quantity",
+   "unit": "%",
+   "tolerance": {
+    "rel": 0.05
+   },
+   "surface": {
+    "en": "minimum monitoring uptime",
+    "ru": "минимальная доступность мониторинга"
+   }
+  },
+  {
+   "name": "certification_date",
+   "value_type": "date",
+   "tolerance": {
+    "days": 30
+   },
+   "frame_family": "date",
+   "surface": {
+    "en": "certification date",
+    "ru": "дата сертификации"
+   }
+  },
+  {
+   "name": "survey_due_date",
+   "value_type": "date",
+   "tolerance": {
+    "days": 30
+   },
+   "frame_family": "date",
+   "surface": {
+    "en": "survey due date",
+    "ru": "срок очередного освидетельствования"
+   }
+  },
+  {
+   "name": "charter_start_date",
+   "value_type": "date",
+   "tolerance": {
+    "days": 30
+   },
+   "frame_family": "date",
+   "surface": {
+    "en": "charter start date",
+    "ru": "дата начала чартера"
+   }
+  },
+  {
+   "name": "decommissioning_date",
+   "value_type": "date",
+   "tolerance": {
+    "days": 30
+   },
+   "frame_family": "date",
+   "surface": {
+    "en": "decommissioning date",
+    "ru": "дата вывода из эксплуатации"
+   }
+  },
+  {
+   "name": "approval_status",
+   "value_type": "enum",
+   "tolerance": null,
+   "frame_family": "status",
+   "surface": {
+    "en": "approval status",
+    "ru": "статус согласования"
+   }
+  },
+  {
+   "name": "service_class",
+   "value_type": "enum",
+   "tolerance": null,
+   "frame_family": "status",
+   "surface": {
+    "en": "service class",
+    "ru": "класс обслуживания"
+   }
+  }
+ ],
+ "facts": [],
+ "anomalies": [],
+ "pair_ownership": {
+  "e-conc-kryolapse|alarm_delay_max": "f3",
+  "e-conc-kryolapse|ambient_temp_max": "f3",
+  "e-conc-kryolapse|excursion_tolerance_band": "f3",
+  "e-conc-kryolapse|holdover_time_min": "f3",
+  "e-conc-kryolapse|monitoring_uptime_min": "f3",
+  "e-conc-kryolapse|relative_humidity_max": "f3",
+  "e-conc-kryolapse|return_air_temp_max": "f3",
+  "e-conc-kryolapse|setpoint_temp_max": "f3",
+  "e-conc-kryolapse|supply_air_temp_max": "f3",
+  "e-reefer-kv880s|compressor_speed_max": "f1",
+  "e-reefer-kv880s|condenser_pressure_max": "f1",
+  "e-reefer-kv880s|defrost_interval_max": "f1",
+  "e-reefer-kv880s|holdover_time_min": "f1",
+  "e-reefer-kv880s|power_draw": "f1",
+  "e-reefer-kv880s|pulldown_time_max": "f1",
+  "e-reefer-kv880s|setpoint_temp_max": "f3",
+  "e-reefer-kv880|alarm_delay_max": "f3",
+  "e-reefer-kv880|ambient_temp_max": "f3",
+  "e-reefer-kv880|certification_date": "f3",
+  "e-reefer-kv880|excursion_tolerance_band": "f3",
+  "e-reefer-kv880|monitoring_uptime_min": "f3",
+  "e-reefer-kv880|power_draw": "f2",
+  "e-reefer-kv880|pulldown_time_max": "f2",
+  "e-reefer-kv880|relative_humidity_max": "f3",
+  "e-reefer-kv880|return_air_temp_max": "f3",
+  "e-reefer-kv880|setpoint_temp_max": "f3",
+  "e-reefer-kv880|supply_air_temp_max": "f3",
+  "e-sp-001|alarm_delay_max": "f3",
+  "e-sp-001|ambient_temp_max": "f3",
+  "e-sp-001|excursion_tolerance_band": "f3",
+  "e-sp-001|monitoring_uptime_min": "f3",
+  "e-sp-001|relative_humidity_max": "f3",
+  "e-sp-001|return_air_temp_max": "f3",
+  "e-sp-001|setpoint_temp_max": "f3",
+  "e-sp-001|supply_air_temp_max": "f3",
+  "e-sp-002|defrost_duration_max": "f4",
+  "e-sp-002|defrost_interval_max": "f4",
+  "e-sp-002|door_open_time_max": "f4",
+  "e-sp-002|fresh_air_exchange_rate": "f4",
+  "e-sp-002|quay_move_rate_max": "f4",
+  "e-sp-002|transit_leg_duration_max": "f4",
+  "e-sp-003|evaporator_pressure_min": "f5",
+  "e-sp-003|genset_autonomy_min": "f5",
+  "e-sp-003|refrigerant_charge_mass": "f5",
+  "e-sp-003|suction_superheat_min": "f5",
+  "e-sp-004|evaporator_pressure_min": "f5",
+  "e-sp-004|genset_autonomy_min": "f5",
+  "e-sp-004|refrigerant_charge_mass": "f5",
+  "e-sp-004|suction_superheat_min": "f5",
+  "e-sp-005|evaporator_pressure_min": "f5",
+  "e-sp-005|genset_autonomy_min": "f5",
+  "e-sp-005|refrigerant_charge_mass": "f5",
+  "e-sp-005|suction_superheat_min": "f5",
+  "e-sp-006|evaporator_pressure_min": "f5",
+  "e-sp-006|genset_autonomy_min": "f5",
+  "e-sp-006|refrigerant_charge_mass": "f5",
+  "e-sp-006|suction_superheat_min": "f5",
+  "e-sp-007|evaporator_pressure_min": "f5",
+  "e-sp-007|genset_autonomy_min": "f5",
+  "e-sp-007|refrigerant_charge_mass": "f5",
+  "e-sp-007|suction_superheat_min": "f5",
+  "e-sp-008|evaporator_pressure_min": "f5",
+  "e-sp-008|genset_autonomy_min": "f5",
+  "e-sp-008|refrigerant_charge_mass": "f5",
+  "e-sp-008|suction_superheat_min": "f5",
+  "e-sp-009|annual_reefer_throughput": "f9",
+  "e-sp-009|cold_store_capacity": "f9",
+  "e-sp-009|holdover_time_min": "f9",
+  "e-sp-009|logging_interval_max": "f9",
+  "e-sp-009|power_draw": "f9",
+  "e-sp-009|transit_leg_duration_max": "f9",
+  "e-sp-010|defrost_duration_max": "f4",
+  "e-sp-010|defrost_interval_max": "f4",
+  "e-sp-010|door_open_time_max": "f4",
+  "e-sp-010|fresh_air_exchange_rate": "f4",
+  "e-sp-010|quay_move_rate_max": "f4",
+  "e-sp-010|transit_leg_duration_max": "f4",
+  "e-sp-011|defrost_duration_max": "f4",
+  "e-sp-011|defrost_interval_max": "f4",
+  "e-sp-011|door_open_time_max": "f4",
+  "e-sp-011|fresh_air_exchange_rate": "f4",
+  "e-sp-011|quay_move_rate_max": "f4",
+  "e-sp-011|transit_leg_duration_max": "f4",
+  "e-sp-012|defrost_duration_max": "f4",
+  "e-sp-012|defrost_interval_max": "f4",
+  "e-sp-012|door_open_time_max": "f4",
+  "e-sp-012|fresh_air_exchange_rate": "f4",
+  "e-sp-012|quay_move_rate_max": "f4",
+  "e-sp-012|transit_leg_duration_max": "f4",
+  "e-sp-013|defrost_duration_max": "f4",
+  "e-sp-013|defrost_interval_max": "f4",
+  "e-sp-013|door_open_time_max": "f4",
+  "e-sp-013|fresh_air_exchange_rate": "f4",
+  "e-sp-013|quay_move_rate_max": "f4",
+  "e-sp-013|transit_leg_duration_max": "f4",
+  "e-sp-014|cold_store_capacity": "f8",
+  "e-sp-014|fresh_air_exchange_rate": "f8",
+  "e-sp-014|quay_move_rate_max": "f8",
+  "e-sp-014|reefer_slot_capacity": "f8",
+  "e-sp-015|cold_store_capacity": "f8",
+  "e-sp-015|fresh_air_exchange_rate": "f8",
+  "e-sp-015|quay_move_rate_max": "f8",
+  "e-sp-015|reefer_slot_capacity": "f8",
+  "e-sp-016|cold_store_capacity": "f8",
+  "e-sp-016|fresh_air_exchange_rate": "f8",
+  "e-sp-016|quay_move_rate_max": "f8",
+  "e-sp-016|reefer_slot_capacity": "f8",
+  "e-sp-017|compressor_speed_max": "f1",
+  "e-sp-017|condenser_pressure_max": "f1",
+  "e-sp-017|defrost_interval_max": "f1",
+  "e-sp-017|holdover_time_min": "f1",
+  "e-sp-017|power_draw": "f1",
+  "e-sp-017|pulldown_time_max": "f1",
+  "e-sp-018|compressor_speed_max": "f1",
+  "e-sp-018|condenser_pressure_max": "f1",
+  "e-sp-018|defrost_interval_max": "f1",
+  "e-sp-018|holdover_time_min": "f1",
+  "e-sp-018|power_draw": "f1",
+  "e-sp-018|pulldown_time_max": "f1",
+  "e-sp-019|charter_start_date": "f7",
+  "e-sp-019|door_open_time_max": "f7",
+  "e-sp-019|logging_interval_max": "f7",
+  "e-sp-019|pti_duration_max": "f7",
+  "e-sp-020|compressor_speed_max": "f1",
+  "e-sp-020|condenser_pressure_max": "f1",
+  "e-sp-020|defrost_interval_max": "f1",
+  "e-sp-020|holdover_time_min": "f1",
+  "e-sp-020|power_draw": "f1",
+  "e-sp-020|pulldown_time_max": "f1",
+  "e-sp-021|defrost_duration_max": "f4",
+  "e-sp-021|defrost_interval_max": "f4",
+  "e-sp-021|door_open_time_max": "f4",
+  "e-sp-021|fresh_air_exchange_rate": "f4",
+  "e-sp-021|quay_move_rate_max": "f4",
+  "e-sp-021|transit_leg_duration_max": "f4",
+  "e-sp-022|compressor_speed_max": "f1",
+  "e-sp-022|condenser_pressure_max": "f1",
+  "e-sp-022|defrost_interval_max": "f1",
+  "e-sp-022|holdover_time_min": "f1",
+  "e-sp-022|power_draw": "f1",
+  "e-sp-022|pulldown_time_max": "f1",
+  "e-sp-023|charter_start_date": "f7",
+  "e-sp-023|door_open_time_max": "f7",
+  "e-sp-023|logging_interval_max": "f7",
+  "e-sp-023|pti_duration_max": "f7",
+  "e-sp-024|compressor_speed_max": "f1",
+  "e-sp-024|condenser_pressure_max": "f1",
+  "e-sp-024|defrost_interval_max": "f1",
+  "e-sp-024|holdover_time_min": "f1",
+  "e-sp-024|power_draw": "f1",
+  "e-sp-024|pulldown_time_max": "f1",
+  "e-sp-025|charter_start_date": "f7",
+  "e-sp-025|door_open_time_max": "f7",
+  "e-sp-025|logging_interval_max": "f7",
+  "e-sp-025|pti_duration_max": "f7",
+  "e-sp-026|approval_status": "f2",
+  "e-sp-026|certification_date": "f2",
+  "e-sp-026|charter_start_date": "f2",
+  "e-sp-026|cold_store_capacity": "f2",
+  "e-sp-026|decommissioning_date": "f2",
+  "e-sp-026|reefer_slot_capacity": "f2",
+  "e-sp-026|service_class": "f2",
+  "e-sp-026|survey_due_date": "f2",
+  "e-sp-027|approval_status": "f2",
+  "e-sp-027|certification_date": "f2",
+  "e-sp-027|charter_start_date": "f2",
+  "e-sp-027|cold_store_capacity": "f2",
+  "e-sp-027|decommissioning_date": "f2",
+  "e-sp-027|reefer_slot_capacity": "f2",
+  "e-sp-027|service_class": "f2",
+  "e-sp-027|survey_due_date": "f2",
+  "e-sp-028|approval_status": "f2",
+  "e-sp-028|certification_date": "f2",
+  "e-sp-028|charter_start_date": "f2",
+  "e-sp-028|cold_store_capacity": "f2",
+  "e-sp-028|decommissioning_date": "f2",
+  "e-sp-028|reefer_slot_capacity": "f2",
+  "e-sp-028|service_class": "f2",
+  "e-sp-028|survey_due_date": "f2",
+  "e-sp-029|approval_status": "f2",
+  "e-sp-029|certification_date": "f2",
+  "e-sp-029|charter_start_date": "f2",
+  "e-sp-029|cold_store_capacity": "f2",
+  "e-sp-029|decommissioning_date": "f2",
+  "e-sp-029|reefer_slot_capacity": "f2",
+  "e-sp-029|service_class": "f2",
+  "e-sp-029|survey_due_date": "f2",
+  "e-sp-030|approval_status": "f2",
+  "e-sp-030|certification_date": "f2",
+  "e-sp-030|charter_start_date": "f2",
+  "e-sp-030|cold_store_capacity": "f2",
+  "e-sp-030|decommissioning_date": "f2",
+  "e-sp-030|reefer_slot_capacity": "f2",
+  "e-sp-030|service_class": "f2",
+  "e-sp-030|survey_due_date": "f2",
+  "e-sp-031|charter_start_date": "f7",
+  "e-sp-031|door_open_time_max": "f7",
+  "e-sp-031|logging_interval_max": "f7",
+  "e-sp-031|pti_duration_max": "f7",
+  "e-sp-032|approval_status": "f2",
+  "e-sp-032|certification_date": "f2",
+  "e-sp-032|charter_start_date": "f2",
+  "e-sp-032|cold_store_capacity": "f2",
+  "e-sp-032|decommissioning_date": "f2",
+  "e-sp-032|reefer_slot_capacity": "f2",
+  "e-sp-032|service_class": "f2",
+  "e-sp-032|survey_due_date": "f2",
+  "e-sp-033|approval_status": "f2",
+  "e-sp-033|certification_date": "f2",
+  "e-sp-033|charter_start_date": "f2",
+  "e-sp-033|cold_store_capacity": "f2",
+  "e-sp-033|decommissioning_date": "f2",
+  "e-sp-033|reefer_slot_capacity": "f2",
+  "e-sp-033|service_class": "f2",
+  "e-sp-033|survey_due_date": "f2",
+  "e-sp-034|approval_status": "f2",
+  "e-sp-034|certification_date": "f2",
+  "e-sp-034|charter_start_date": "f2",
+  "e-sp-034|cold_store_capacity": "f2",
+  "e-sp-034|decommissioning_date": "f2",
+  "e-sp-034|reefer_slot_capacity": "f2",
+  "e-sp-034|service_class": "f2",
+  "e-sp-034|survey_due_date": "f2",
+  "e-sp-035|compressor_speed_max": "f1",
+  "e-sp-035|condenser_pressure_max": "f1",
+  "e-sp-035|defrost_interval_max": "f1",
+  "e-sp-035|holdover_time_min": "f1",
+  "e-sp-035|power_draw": "f1",
+  "e-sp-035|pulldown_time_max": "f1",
+  "e-sp-036|compressor_speed_max": "f1",
+  "e-sp-036|condenser_pressure_max": "f1",
+  "e-sp-036|defrost_interval_max": "f1",
+  "e-sp-036|holdover_time_min": "f1",
+  "e-sp-036|power_draw": "f1",
+  "e-sp-036|pulldown_time_max": "f1",
+  "e-sp-037|compressor_speed_max": "f1",
+  "e-sp-037|condenser_pressure_max": "f1",
+  "e-sp-037|defrost_interval_max": "f1",
+  "e-sp-037|holdover_time_min": "f1",
+  "e-sp-037|power_draw": "f1",
+  "e-sp-037|pulldown_time_max": "f1",
+  "e-sp-038|alarm_delay_max": "f3",
+  "e-sp-038|ambient_temp_max": "f3",
+  "e-sp-038|excursion_tolerance_band": "f3",
+  "e-sp-038|monitoring_uptime_min": "f3",
+  "e-sp-038|relative_humidity_max": "f3",
+  "e-sp-038|return_air_temp_max": "f3",
+  "e-sp-038|setpoint_temp_max": "f3",
+  "e-sp-038|supply_air_temp_max": "f3",
+  "e-sp-039|charter_start_date": "f7",
+  "e-sp-039|door_open_time_max": "f7",
+  "e-sp-039|logging_interval_max": "f7",
+  "e-sp-039|pti_duration_max": "f7",
+  "e-sp-040|charter_start_date": "f7",
+  "e-sp-040|door_open_time_max": "f7",
+  "e-sp-040|logging_interval_max": "f7",
+  "e-sp-040|pti_duration_max": "f7",
+  "e-sp-041|cold_store_capacity": "f8",
+  "e-sp-041|fresh_air_exchange_rate": "f8",
+  "e-sp-041|quay_move_rate_max": "f8",
+  "e-sp-041|reefer_slot_capacity": "f8",
+  "e-sp-042|cold_store_capacity": "f8",
+  "e-sp-042|fresh_air_exchange_rate": "f8",
+  "e-sp-042|quay_move_rate_max": "f8",
+  "e-sp-042|reefer_slot_capacity": "f8",
+  "e-sp-043|alarm_delay_max": "f3",
+  "e-sp-043|ambient_temp_max": "f3",
+  "e-sp-043|excursion_tolerance_band": "f3",
+  "e-sp-043|monitoring_uptime_min": "f3",
+  "e-sp-043|relative_humidity_max": "f3",
+  "e-sp-043|return_air_temp_max": "f3",
+  "e-sp-043|setpoint_temp_max": "f3",
+  "e-sp-043|supply_air_temp_max": "f3",
+  "e-sp-044|evaporator_pressure_min": "f5",
+  "e-sp-044|genset_autonomy_min": "f5",
+  "e-sp-044|refrigerant_charge_mass": "f5",
+  "e-sp-044|suction_superheat_min": "f5",
+  "e-sp-045|genset_autonomy_min": "f6",
+  "e-sp-045|logging_interval_max": "f6",
+  "e-sp-045|pti_duration_max": "f6",
+  "e-sp-045|refrigerant_charge_mass": "f6",
+  "e-sp-046|genset_autonomy_min": "f6",
+  "e-sp-046|logging_interval_max": "f6",
+  "e-sp-046|pti_duration_max": "f6",
+  "e-sp-046|refrigerant_charge_mass": "f6",
+  "e-sp-047|genset_autonomy_min": "f6",
+  "e-sp-047|logging_interval_max": "f6",
+  "e-sp-047|pti_duration_max": "f6",
+  "e-sp-047|refrigerant_charge_mass": "f6",
+  "e-sp-048|genset_autonomy_min": "f6",
+  "e-sp-048|logging_interval_max": "f6",
+  "e-sp-048|pti_duration_max": "f6",
+  "e-sp-048|refrigerant_charge_mass": "f6",
+  "e-sp-049|genset_autonomy_min": "f6",
+  "e-sp-049|logging_interval_max": "f6",
+  "e-sp-049|pti_duration_max": "f6",
+  "e-sp-049|refrigerant_charge_mass": "f6",
+  "e-sp-050|annual_reefer_throughput": "f9",
+  "e-sp-050|cold_store_capacity": "f9",
+  "e-sp-050|holdover_time_min": "f9",
+  "e-sp-050|logging_interval_max": "f9",
+  "e-sp-050|power_draw": "f9",
+  "e-sp-050|transit_leg_duration_max": "f9",
+  "e-sp-051|annual_reefer_throughput": "f9",
+  "e-sp-051|cold_store_capacity": "f9",
+  "e-sp-051|holdover_time_min": "f9",
+  "e-sp-051|logging_interval_max": "f9",
+  "e-sp-051|power_draw": "f9",
+  "e-sp-051|transit_leg_duration_max": "f9",
+  "e-sp-052|annual_reefer_throughput": "f9",
+  "e-sp-052|cold_store_capacity": "f9",
+  "e-sp-052|holdover_time_min": "f9",
+  "e-sp-052|logging_interval_max": "f9",
+  "e-sp-052|power_draw": "f9",
+  "e-sp-052|transit_leg_duration_max": "f9",
+  "e-sp-053|annual_reefer_throughput": "f9",
+  "e-sp-053|cold_store_capacity": "f9",
+  "e-sp-053|holdover_time_min": "f9",
+  "e-sp-053|logging_interval_max": "f9",
+  "e-sp-053|power_draw": "f9",
+  "e-sp-053|transit_leg_duration_max": "f9",
+  "e-sp-054|annual_reefer_throughput": "f9",
+  "e-sp-054|cold_store_capacity": "f9",
+  "e-sp-054|holdover_time_min": "f9",
+  "e-sp-054|logging_interval_max": "f9",
+  "e-sp-054|power_draw": "f9",
+  "e-sp-054|transit_leg_duration_max": "f9",
+  "e-sp-055|annual_reefer_throughput": "f9",
+  "e-sp-055|cold_store_capacity": "f9",
+  "e-sp-055|holdover_time_min": "f9",
+  "e-sp-055|logging_interval_max": "f9",
+  "e-sp-055|power_draw": "f9",
+  "e-sp-055|transit_leg_duration_max": "f9",
+  "e-sp-056|alarm_delay_max": "f3",
+  "e-sp-056|ambient_temp_max": "f3",
+  "e-sp-056|excursion_tolerance_band": "f3",
+  "e-sp-056|monitoring_uptime_min": "f3",
+  "e-sp-056|relative_humidity_max": "f3",
+  "e-sp-056|return_air_temp_max": "f3",
+  "e-sp-056|setpoint_temp_max": "f3",
+  "e-sp-056|supply_air_temp_max": "f3",
+  "e-sp-057|defrost_duration_max": "f4",
+  "e-sp-057|defrost_interval_max": "f4",
+  "e-sp-057|door_open_time_max": "f4",
+  "e-sp-057|fresh_air_exchange_rate": "f4",
+  "e-sp-057|quay_move_rate_max": "f4",
+  "e-sp-057|transit_leg_duration_max": "f4",
+  "e-sp-058|defrost_duration_max": "f4",
+  "e-sp-058|defrost_interval_max": "f4",
+  "e-sp-058|door_open_time_max": "f4",
+  "e-sp-058|fresh_air_exchange_rate": "f4",
+  "e-sp-058|quay_move_rate_max": "f4",
+  "e-sp-058|transit_leg_duration_max": "f4",
+  "e-sp-059|alarm_delay_max": "f3",
+  "e-sp-059|ambient_temp_max": "f3",
+  "e-sp-059|excursion_tolerance_band": "f3",
+  "e-sp-059|monitoring_uptime_min": "f3",
+  "e-sp-059|relative_humidity_max": "f3",
+  "e-sp-059|return_air_temp_max": "f3",
+  "e-sp-059|setpoint_temp_max": "f3",
+  "e-sp-059|supply_air_temp_max": "f3",
+  "e-sp-060|annual_reefer_throughput": "f9",
+  "e-sp-060|cold_store_capacity": "f9",
+  "e-sp-060|holdover_time_min": "f9",
+  "e-sp-060|logging_interval_max": "f9",
+  "e-sp-060|power_draw": "f9",
+  "e-sp-060|transit_leg_duration_max": "f9",
+  "e-sp-061|alarm_delay_max": "f3",
+  "e-sp-061|ambient_temp_max": "f3",
+  "e-sp-061|excursion_tolerance_band": "f3",
+  "e-sp-061|monitoring_uptime_min": "f3",
+  "e-sp-061|relative_humidity_max": "f3",
+  "e-sp-061|return_air_temp_max": "f3",
+  "e-sp-061|setpoint_temp_max": "f3",
+  "e-sp-061|supply_air_temp_max": "f3",
+  "e-sp-062|cold_store_capacity": "f8",
+  "e-sp-062|fresh_air_exchange_rate": "f8",
+  "e-sp-062|quay_move_rate_max": "f8",
+  "e-sp-062|reefer_slot_capacity": "f8",
+  "e-sp-063|genset_autonomy_min": "f6",
+  "e-sp-063|logging_interval_max": "f6",
+  "e-sp-063|pti_duration_max": "f6",
+  "e-sp-063|refrigerant_charge_mass": "f6",
+  "e-sp-064|genset_autonomy_min": "f6",
+  "e-sp-064|logging_interval_max": "f6",
+  "e-sp-064|pti_duration_max": "f6",
+  "e-sp-064|refrigerant_charge_mass": "f6",
+  "e-std-imcc7|approval_status": "f2",
+  "e-std-imcc7|certification_date": "f2",
+  "e-std-imcc7|charter_start_date": "f2",
+  "e-std-imcc7|cold_store_capacity": "f2",
+  "e-std-imcc7|decommissioning_date": "f2",
+  "e-std-imcc7|reefer_slot_capacity": "f2",
+  "e-std-imcc7|service_class": "f2",
+  "e-std-imcc7|survey_due_date": "f2",
+  "e-term-vaskehavn|defrost_duration_max": "f4",
+  "e-term-vaskehavn|defrost_interval_max": "f4",
+  "e-term-vaskehavn|door_open_time_max": "f4",
+  "e-term-vaskehavn|fresh_air_exchange_rate": "f4",
+  "e-term-vaskehavn|power_draw": "f4",
+  "e-term-vaskehavn|quay_move_rate_max": "f4",
+  "e-term-vaskehavn|transit_leg_duration_max": "f4",
+  "e-vessel-nordfrostr|alarm_delay_max": "f3",
+  "e-vessel-nordfrostr|ambient_temp_max": "f3",
+  "e-vessel-nordfrostr|excursion_tolerance_band": "f3",
+  "e-vessel-nordfrostr|holdover_time_min": "f3",
+  "e-vessel-nordfrostr|monitoring_uptime_min": "f3",
+  "e-vessel-nordfrostr|relative_humidity_max": "f3",
+  "e-vessel-nordfrostr|return_air_temp_max": "f3",
+  "e-vessel-nordfrostr|setpoint_temp_max": "f3",
+  "e-vessel-nordfrostr|supply_air_temp_max": "f3"
+ }
+}

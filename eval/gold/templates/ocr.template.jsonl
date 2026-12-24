@@ -1,0 +1,4 @@
+# km-eval annotation template — suite 'ocr', item model OCRPage
+# One JSON object per line (JSONL); Literal fields show their first allowed value.
+# Delete these comment lines before adding items under eval/gold/ocr/.
+{"id": "", "image": "", "stratum": "en_print", "transcript": "", "tables": [], "source_doc": null}

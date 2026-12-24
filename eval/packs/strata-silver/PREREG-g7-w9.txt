@@ -1,0 +1,209 @@
+PREREG-g7-w9 — THE PER-CELL OI-52 / G.7 PARITY READING ON THE FALLBACK INSTRUMENT (Wave 9, fresh store)
+==================================================================================================================================
+STATUS: DRAFT — committed by lane D1P (session 131), NOT TAGGED. The controller cuts the annotated, pushed tag g7-prereg-w9
+after a fold-verify of this file + eval/reports/session-131/d1p/PLAN-r7.txt. FROM THE TAG ON THIS FILE IS NEVER EDITED — every
+section, §1-§11 alike; a change is a new revision with its own tag. §7 is filled (the D1B build lane's (plan step A1) tools at
+main 80ff9c954, c34bea75d); no pre-tag edit is owed. No top-up label may exist before the tag.
+GOVERNING PLAN: eval/reports/session-131/d1p/PLAN-r7.txt (sha256 e1588c6bf42dcc7f0df335cf4ed9f32c38336e538890e104a6bdbb9fdd53087a
+at the commit that last edits this file; r7 = the fold of Fable r6, eval/reports/session-131/d1p/reviews/REVIEW-d1p-r6.txt:
+MERGE WITH FIXES 0/2/4/5, all six TEST-CARD fields SHOWN). Fable r1-r6 reviews are under eval/reports/session-131/d1p/reviews/.
+If the fold-verify of r7 is the controller's (Fable credits out), the tag commit's message says so. The TEST CARD is the
+plan's; this file registers the instrument and sizes.
+RULINGS CARRIED (never re-asked): R-109-19 (each html/other cell decided on the Wave 9 G.6a silver score; checkpoint
+2027-01-06; hard date 2027-02-05), S117-Q125 (silver readings REPORT-ONLY: no gate row is written), S117-Q126 (the per-cell
+packet on the FALLBACK instrument by 2026-12-07), R-116-33 (nothing pins), R-127-8 (machine-only; the owner decides each
+consequence), R-131-4 (readings on the store without the 332).
+
+----------------------------------------------------------------------------------------------------------------------------------
+§1 QUESTION AND DECISION
+----------------------------------------------------------------------------------------------------------------------------------
+Per OI-52 first-class exempt cell with fresh-store supply: does its extraction match Fable-silver facts at PARITY with its
+first-class control under the registered silver rule? The owner rules per cell; the packet recommends:
+  PASS -> renew that cell under the exemption on this re-measurement (evidence file rewritten per the session-80 template);
+  FAIL -> end that cell's exemption at 2027-02-05 through a reviewed scope-narrowing build;
+  NO-READING -> by its registered cause (§6).
+A PASS asserts PARITY under one matcher, never extraction quality, and never releases the exemption (only human-gold does).
+
+----------------------------------------------------------------------------------------------------------------------------------
+§2 POPULATION AND CONTROLS
+----------------------------------------------------------------------------------------------------------------------------------
+Targets: html/en, html/ru, html/zh. VERDICT CELLS: html/en and html/zh. html/ru: qualified verdict ALWAYS withheld (§3.4).
+other/en (11 documents) and other/ru (1 document): NO-READING by supply; the packet carries other/en's two costed options
+(a 295-chunk census, or an R-110-5 acquisition list). Controls: the claim-eligible first-class cells of the merged pack's
+ANCHORED half only — the top-up draws html cells alone, so no top-up chunk reaches a control cell, and the control pool
+shrinks with re-anchor loss while the targets are topped up — as eval/tools/silver_strata_score.py `resolve_controls` picks
+them (matched branch: the best sibling by `_rank_key`, recall then precision; median branch otherwise).
+
+----------------------------------------------------------------------------------------------------------------------------------
+§3 THE INSTRUMENT
+----------------------------------------------------------------------------------------------------------------------------------
+§3.1 THE RULED READING, ALWAYS PRINTED FIRST: the RAW silver-matched-control-v1 verdict (the only registered silver rule,
+     km.claims.silver_promote RULES), computed DRY through the scorer's own assemble_promotion_rows with the rule's bar
+     control - 0.10 and the writer's float32 comparison; a writer skip (under-powered / unmeasured / no-control / frame-label /
+     fail-report-only) prints as "writer-skip <reason>". Both margins and their CI are printed beside it. NOTHING IS WRITTEN.
+§3.2 THE QUALIFIER (additive; can only WITHHOLD, never creates a PASS or FAIL): the same rule on three readings — raw v1,
+     formatting-blind v1 (a fact / claim counts as matched if it matches under v1 OR matches after both strings are CASEFOLDED
+     and every run of [\W_]+ is dropped — spaces, punctuation, digit-group separators, unit spacing) and S tier-1
+     (km.claims.fact_match policy S revision 2, tiers 1-2 with both bands unpinned, so tier 1 only; no embedder, no judge) —
+     each GUARDED by the inconclusive band:
+       decisive PASS iff every metric's margin >= +1.645 x SE_margin; decisive FAIL iff some metric's margin <= -1.645 x
+       SE_margin; otherwise inconclusive.
+     SE_margin = sqrt(SE_target^2 + SE_control^2); SE = document-cluster ratio-of-sums SE (delta method:
+     SE(r) = sqrt(k/(k-1) x sum_i (h_i - r n_i)^2) / sum_i n_i over the cell's k documents); matched branch: the control cell's
+     SE; median branch: max(sqrt(SE_target^2 + (1.2533 x sqrt(mean member SE^2 / k_pool))^2), the scorer's own bootstrap
+     margin_se).
+     QUALIFIED VERDICT: PASS / FAIL iff all three readings are decisive and equal; else NO-READING with ONE cause in this
+     precedence: writer > disagreement (decisive readings that differ) > inconclusive. A writer skip must be identical across
+     the three readings (asserted; a mismatch is labelled "writer").
+§3.3 PACKET ROW: "raw says X; qualified Y" or "raw says X; withheld because <cause>", per metric the margin with its 90 % CI
+     (margin +/- 1.645 x SE_margin), WHICH sibling set the bar and the margin against the other sibling, the MDE
+     (= (1.645 + 1.645) x SE_margin = 3.29 x SE_margin: the margin detectable at 95 % power by the one-sided 1.645 band), and
+     the median-pool margin (report-only).
+§3.4 html/ru POLICY: html/ru's qualified verdict is ALWAYS withheld with cause "planned by resolution" at ANY n: its row is the
+     raw v1 reading + margins + CI + MDE only. Its sample enters the other html cells' bars as a sibling and is sized for that.
+§3.5 Z = 1.645 bounds P(wrong PASS) <= 0.05 for an exactly-on-bar cell; such a cell reads FAIL with probability <= 0.0975 (0.073
+     simulated at the registered design) — a FAIL by the >= convention, disclosed in the packet.
+§3.6 Code of record: eval/tools/g7_reading.py (the A1 build lane's lift of d1p_guard.py + the median-branch max; its loose
+     reading is "v1 OR formatting-blind", which moves only control cells on the frozen pack); before the tag it must
+     reproduce d1p_guard's raw margins and verdicts on the frozen G.6a pack ON MAIN after the build lane's merge (the build
+     lane's p01 REPRO_P06 / KNOWNBAD lines re-run from the main checkout, against
+     eval/reports/session-131/d1p/probes/p06_real_guarded.out REAL2 / KNOWNBAD2).
+§3.7 THE SCORING PATH (the only one): eval/tools/g7_pack_merge.py merges the W9-8 re-anchor OUT DIR and the top-up pack(s) into
+     ONE pack — anchored chunks kept iff canon_identical / text_found AND boundaries "same" (re-keyed to the new chunk ids),
+     labels kept iff chunk_anchored, the claims of EVERY half from ONE refetch in one REPEATABLE READ, READ ONLY transaction
+     whose predicate is EVERY km.claims row on the chunk, with no status filter (the sampler's CLAIMS_SQL — the predicate the
+     G.6a pack used), every chunk's text equal to its canon slice — then g7_reading.py --pack <merged>. The re-anchor out dir
+     is NEVER scored directly: it is not scorable as written (chunk rows keep their OLD ids while labels and claims carry NEW
+     ids), whatever docs/runbooks/wave-9-opening-act.md:222 says; RUNLINE NOTE: the W9-8 runline ends at the re-anchor's
+     counts and hands its out dir to g7_pack_merge.
+§3.8 PIN ASSERTION: the A2 draw runline, any shortfall draw and the A4 reading runline each assert EVERY §7 sha256 against the
+     working tree at the tagged commit before running (a sha256sum -c over the §7 table, a mismatch refuses), and run at that
+     commit or a descendant whose §7 files are byte-equal.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§4 UNIT, SIZES AND THE DRAW (SINGLE STAGE)
+----------------------------------------------------------------------------------------------------------------------------------
+UNIT: a NON-EMPTY post-anchor chunk (>= 1 scored silver fact or >= 1 pipeline claim). ONE STAGE: no tranche, no continuation
+rule, no sizing read before the reading.
+  cell     n (non-empty, post-anchor)   drawn chunks   doc cap   drawable at the door below (p15 "scope=merged+c0")
+  html/en  320                          408            6         1,526
+  html/ru  256                          284            6         896
+  html/zh  320                          464            20        495 (margin 31)
+  Total drawn 1,156. Draw = ceil(ceil((n - anchored) / (1 - empty share)) x 1.10) with empty shares 6/32, 3/32, 9/32 and
+  anchored 20 / 23 / 18 measured on the G.6a pack. The doc cap per cell is the smallest cap the supply probe lists that is
+  feasible at the door (eval/reports/session-131/d1p/probes/p16_r7_design.out DESIGN16_CELL; mean drawn per html/zh document
+  464 / 50 = 9.3 at any cap — the cap moves only the tail).
+DRAW: eval/tools/fable_silver_strata_sample.py, seed 132, marker-free extract-eligible text/table chunks of active / degraded
+documents, km READ ONLY, three per-cell invocations (one --doc-cap each; the shuffle is keyed by (seed, cell)) with
+`--exclude-packs eval/silver/strata-w8-5 eval/silver/fact-match-c0 eval/silver/fact-match-c0-calib eval/silver/fact-match-c0-judge`
+and `--min-claims 0`, so the sampler's claim stopping rule never grows a registered draw.
+THE DOOR names exactly what needs protecting:
+  - strata-w8-5, for UNIT DISJOINTNESS with the pack this reading MERGES (by chunk id and verbatim text);
+  - fact-match-c0 / -c0-calib / -c0-judge, the S matcher's DESIGN data: S tier-1 is one of the three readings the qualifier
+    requires to agree and its one tuned scalar was fit on c0 pairs, so a c0 text here is a one-directional leakage path (S agrees
+    more often -> fewer withholds), sized at ~0.008 on html/zh's S recall reading had it stayed; excluding it costs supply only.
+  Not named: other instruments' packs — the answer-bearing ones (retrieval, surge, spot-check, fable-real) because excluding
+  them would distort representativeness (the full eval/silver door removes 25 % of html/en and 39 % of html/ru), the seeded
+  random older strata packs because nothing needs protecting there (raters are stateless; the cost would be supply only), and
+  the C1 held-out pack because this reading neither reads nor writes its pairs or labels and fits no S band.
+The sampler itself draws SHORT at rc 0 and records supply_exhausted (eval/reports/session-131/d1p/probes/p18_a2_rehearsal.out
+REFUSAL line); the A2 runline and any shortfall-draw runline carry the p18 GUARD — refuse unless tool rc = 0, chunks_drawn = the
+registered draw, supply_exhausted false and drawable_at_doc_cap >= the draw — and print the excluded count. The drawn set (chunk ids + document
+sha256s, no text) is committed as an OPEN-ACT POPULATION that C2 and every later re-extract / re-chunk / re-clean intersects
+before it runs.
+LABELS: the G.6a protocol — Fable pass-1, pass-2 blind audit, pass-3 additions, merge; counts-only hand-backs — with the THREE
+G.6a rubric files pinned in §7 given to the top-up lanes AS THEIR PROMPT FILES (the file path is the prompt; the bytes are the
+pinned ones), so both halves of the merged pack are labelled under byte-identical instructions; committed under
+eval/silver/strata-w9-g7topup/.
+READING: after C1 + C2 and the last re-extract: W9-8 re-anchor of eval/silver/strata-w8-5 (silver-final.jsonl) with
+eval/reports/session-118/w9b/t14-w91/g6a-anchors.json; then the §3.7 scoring path (g7_pack_merge -> g7_reading).
+
+----------------------------------------------------------------------------------------------------------------------------------
+§5 THE 0.96 FLOOR, THE POWER CHECK AND THE SHORTFALL DRAW
+----------------------------------------------------------------------------------------------------------------------------------
+How the sizes were chosen, stated as it happened: the joint simulation (eval/reports/session-131/d1p/probes/p13_joint_design.out)
+ran a 0.95 rule and printed (320, 256, 256) with html/zh at 0.950; the selection (p14_r4_design.out) was then TIGHTENED to
+P(PASS | parity) >= 0.96 for both verdict cells — post hoc, in the conservative direction — and an independent re-run at
+B = 1000 (eval/reports/session-131/d1p/reviews/r4/rv7_sim.out) confirmed it (excluded point 0.924-0.932; design 0.968-0.978).
+The same rule re-applied on the door-scoped supply (p16_r7_design.out) selects the same sizes. The door itself was chosen in
+r6 by cap-16 feasibility and re-decided in r7 on construct grounds before feasibility was read (PLAN-r7 section 5).
+THE REGISTERED RULE: the sizes above are FIXED. POWER CHECK at the reading: html/en >= 320, html/ru >= 256, html/zh >= 320
+non-empty post-anchor chunks and >= 150 facts and claims per cell; NO decisive reading is ever reported below them.
+SHORTFALL DRAW (the only top-up after C2; "prefix of the same seed" is struck — after C2 the supply changes, so no prefix
+property holds): seed 132 on the post-C2 supply with the §4 door PLUS eval/silver/strata-w9-g7topup (no labelled chunk is
+re-drawn), sized by the §4 draw formula to restore the registered n, labelled under the §7 rubrics, merged by g7_pack_merge as
+an ADDITIONAL top-up half (disjointness asserted across every half). g7_pack_merge must accept more than one top-up pack before
+the tag; if it does not, a shortfall needs a new revision of this file.
+RE-SIZING (changing the sizes) is NOT permitted under this tag; a new revision that re-sizes uses the pinned p13 machinery with
+its pinned inputs — p13's CHUNK_UNITS rates (the E-final proxy rates of the frozen G.6a pack), B >= 300, seed 1315, document
+clusters 1 / 2 / 8 — and the selection rule of p14 / p16 (BOTH verdict cells P(PASS | parity) >= 0.96, P(FAIL | KW .50) >=
+0.95, max P(wrong decisive) <= 0.05; the cheapest supply-feasible combination; the smallest feasible listed cap). Fresh-store
+rates may be used only in that revision, with the reason written.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§6 NO-READING CAUSES AND ACTIONS
+----------------------------------------------------------------------------------------------------------------------------------
+  writer / power      -> the §5 shortfall draw before the packet;
+  inconclusive        -> the packet states the point margin with its 90 % CI and that the cell sits below this instrument's
+                         resolution (its MDE: 0.075 html/en, 0.077 html/zh at the design), and returns it at 2027-01-06 UNMEASURED;
+  disagreement        -> the packet shows the three readings and the cause classes; no top-up;
+  planned by resolution (html/ru) -> raw reading + CI + MDE only;
+  supply (other/en, other/ru) -> other/en's two costed options; other/ru recorded.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§7 FROZEN INPUTS (sha256 at the commit that last edits this file; asserted before every run, §3.8)
+----------------------------------------------------------------------------------------------------------------------------------
+  eval/silver/strata-w8-5/silver-final.jsonl            a3079a37657347efc24a654eac28dcc219e9dfb872573b9e78fbab0e5dca9f8e
+  eval/silver/strata-w8-5/sample-chunks.jsonl           d7ee2e562dc55a58cd05bff632fdcb684419a6e7a63c7fff567f3afd9b678f0b
+  eval/silver/strata-w8-5/LANE-RUBRIC-pass1.md          244ee73d89eb49c0e70e136f799aa693179aab9401bfc3e121117b7a904e5206
+  eval/silver/strata-w8-5/LANE-RUBRIC-pass2.md          c1ce0c9bbe142cc2e68ed4c208eab0bb41aee204a56e80fede197caf8c985a01
+  eval/silver/strata-w8-5/LANE-RUBRIC-pass3-w85.md      eff4d3912742b9183e3dce6d1bfa68adbb1c1a48bc77b8bea50c033d5e95956d
+  eval/reports/session-118/w9b/t14-w91/g6a-anchors.json 09cde74c095a99e68b44cb7ef3d9e5cc9977b358d50c16b6f9fa432b49d278d7
+  eval/tools/silver_strata_score.py                     4d94bec8f3d4e546134993948f903427c35e7dd6bd8114419d5dfaea96f4b93d
+  eval/tools/silver_reanchor.py                         4e51ccf437af4f92a0eaab087c1583f2386289e8b6c05af59c742fbf6fd659be
+  eval/tools/fable_silver_leg2_pipeline.py              ccd3b73921789be03019cdbc3f2401acf2c7a843eb3ba73079ae05fcb33f1e27
+  eval/tools/fact_match_c1_export.py                    f6adbe3cd64ffb29bc1b679804b7fafe16efce67a448d113cfdf0b96ab8d4a66
+  src/km/claims/silver_promote.py                       a2a0c3e729e92f214adce7b932b9ae8b86ab36477b47e449adf5cc8ef149376a
+  src/km/claims/fact_match.py                           e6b2133ab6188cbedd952089db9cd484b7217368512c8f9fd422469dd80a1174
+  src/km/claims/data/fact_match/policy.toml             1fbefaeaa3a17bae2440da0cf32800bff55ae8da5b34730e7d6fc9ba6a9f5471
+  eval/reports/session-131/d1p/probes/d1p_guard.py      38002e9fdf17dc307aeca085afe348d7dd4d0c7f3908d8ad8c39937b7c79931b
+  eval/reports/session-131/d1p/probes/d1p_lib.py        cde09a3e14318876100dd1989891ab5b4e0805865249b9b0b14f571c949fbb29
+  eval/reports/session-131/d1p/probes/p13_joint_design.py   770770811733de34ebdaaca127fa98570816e13a9944896b0cd0101953632461
+  eval/reports/session-131/d1p/probes/p13_joint_design.out  4681b00a2af8179a2e2191d095586955eefc45bf67e1bbdd58b9f93b72f7d4be
+  eval/reports/session-131/d1p/probes/p14_r4_design.py      0d56ba92f9f8054ce55875bbb6ab9b5728989ef073e2ade972f78e82e731caff
+  eval/reports/session-131/d1p/probes/p14_r4_design.out     61813fc9b092ff09844f005dec855522c9842f82501e43a9e2695e2c29fbc43d
+  eval/reports/session-131/d1p/probes/p15_door_supply.out   62309cd744275ab25eb37c6c76f6834ff69c03b7cf2b738f008d22895cf90dcf
+  eval/reports/session-131/d1p/probes/p16_r7_design.py      9fa62720923acb37b58aa8348682f2c3d1f748929ca947f5966c7c0c0a8093fc
+  eval/reports/session-131/d1p/probes/p16_r7_design.out     43825ca6c769d5d0136340d5b2ede00959d899b017bf4218fa05294d366e7687
+  eval/tools/g7_reading.py                              759168e660e96f32fcc918a7638a801d7cd8f73b39a10aa4f2c70a984da2e0f1
+  eval/tools/g7_pack_merge.py                           abec809a0f7765f590bc706c171131e660a7c6e9cacdccf49195c4abfc0c307c
+  eval/tools/fable_silver_strata_sample.py              b1ed1a0b8a6dd6c554b08add720f4ec01e36c83eb70681c289e4f6407176c596
+  The three lines above are the A1 build lane's tools at main 80ff9c954 (the D1B merge, gate 18 green); fact_match_c1_export.py
+  above re-verified equal at 80ff9c954 (the sampler imports it).
+
+----------------------------------------------------------------------------------------------------------------------------------
+§8 REPORT-ONLY
+----------------------------------------------------------------------------------------------------------------------------------
+No km.strata_gates row is written by this reading (S117-Q125); G.6d is recorded EXECUTED REPORT-ONLY with 0 rows; v1
+write-gates is never run. No reading switches a lever (R-127-8). Zero local model calls throughout.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§9 THE TAG LINE (the spend statement shown to the owner — a statement, not a question)
+----------------------------------------------------------------------------------------------------------------------------------
+"g7-prereg-w9: one Fable labelling round of 1,156 drawn chunks (2.87 x the G.6a round), zero local model calls. What it buys,
+on E-final-rate expectations: html/en 408 -> its own verdict (P(decisive) 0.953); html/ru 284 + html/zh's first 366 -> the
+siblings html/en needs to read decisively (without them html/en falls to 0.73); html/zh's last 98 -> html/zh's own verdict
+status (P(decisive) 0.123, 0.24 rounds). html/ru: raw reading + CI + MDE only, by design. other/en, other/ru: no reading."
+
+----------------------------------------------------------------------------------------------------------------------------------
+§10 RIDERS READ AT THE READING (plan §10)
+----------------------------------------------------------------------------------------------------------------------------------
+OI-192 (the G.6a score + the E-52 parity wording on every PASS), OI-383 (the powered non-exempt first-class cell count),
+OI-213 (the two-sided reading inside G.6d), OI-177 / OI-206 triggers (expected NOT FIRED: neither score_run_gold nor
+scope_ab_score is used).
+
+----------------------------------------------------------------------------------------------------------------------------------
+§11 OUT OF SCOPE
+----------------------------------------------------------------------------------------------------------------------------------
+The rebuilt T1 / W9-7 write (Track B; R-108-9), silver v2 registration (R-109-31; needs an S pin), any gate-row write, the
+html/ru 128-224 sibling-size region (a possible ~100-chunk saving, recorded, not pursued).

@@ -1,0 +1,13 @@
+/* Use sparingly: hairline rules divide most regions. A Card is for a genuinely
+   separate object (a stat, a self-contained block), never a wall of boxes. */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-panel);
+  padding: var(--space-4);
+}
+
+.none {
+  padding: 0;
+  overflow: hidden;
+}

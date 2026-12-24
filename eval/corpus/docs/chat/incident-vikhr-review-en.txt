@@ -1,0 +1,19 @@
+Channel: #ops-pumps
+Topic: Vikhr-120 overload incident review — slurry loop B
+
+[2025-05-14 08:47] m.okafor: Morning all. Picking up the night-shift handover. Short version: the Vikhr-120 tripped on overload at 03:12, the drive breaker opened cleanly, and the unit has been isolated since. First walk-down showed no visible damage.
+[2025-05-14 08:49] j.lindqvist: Pulling the drive log now. Peak draw reached 39 kW immediately before the trip. For peak mode that is higher than anything we have logged on this unit this quarter.
+[2025-05-14 08:51] m.okafor: Agreed, that number is the headline. Anything on the suction side?
+[2025-05-14 08:54] j.lindqvist: Suction looked marginal during the restart test. With the rig instrumentation connected we measured NPSH required at 4.3 m for the Vikhr-120 in its current condition.
+[2025-05-14 08:56] r.beaumont: That would fit the noise the night crew reported before the trip — intermittent crackling from the wet end, classic incipient cavitation. It is in their handover notes.
+[2025-05-14 08:58] m.okafor: OK. So working theory: partially blocked strainer raised the suction losses, the pump ran rough, load climbed, and the overload protection did its job.
+[2025-05-14 09:01] r.beaumont: Strainer basket was about a third full of scale flakes when we opened it. Cleaned and reinstalled at 06:40.
+[2025-05-14 09:03] m.okafor: Good. Paulina, can you confirm the controller profile was not a factor? There was a config push scheduled last week.
+[2025-05-14 09:05] p.varga: Config side is clean. I re-verified the loop B controller profile with the Atlas configuration tool, version 7.0.3, before we attempted the restart. Zero drift against the approved baseline — every register matched.
+[2025-05-14 09:07] j.lindqvist: Thanks. So we can rule out a bad setpoint push. That leaves hydraulics as the primary cause.
+[2025-05-14 09:10] m.okafor: Restart test itself: motor current stable, vibration within the usual band, no recurrence of the crackling after the strainer clean. We held it at duty point for forty minutes.
+[2025-05-14 09:12] r.beaumont: I would still like a follow-up suction pressure survey next week. If the measured 4.3 m is the new normal for this unit, we are eating into our margin and should schedule a wet-end inspection.
+[2025-05-14 09:14] m.okafor: Noted as action item 1, owner Rémi, due Friday.
+[2025-05-14 09:16] p.varga: Action item 2 for me: attach the Atlas 7.0.3 verification report to the incident record so nobody reopens the config question later.
+[2025-05-14 09:18] j.lindqvist: Action item 3: I will trend the peak-mode power draw for the next ten shifts. If we approach 39 kW again I will flag it before the protection has to.
+[2025-05-14 09:21] m.okafor: Summary for the record. Event: Vikhr-120 tripped on overload at 03:12. Probable cause: fouled suction strainer, elevated suction losses, load excursion in peak mode. Config verified clean. Three action items assigned. Closing the review — thanks everyone.

@@ -1,0 +1,87 @@
+"""P4 p04b: diagnose relation quotes that p04 found NOT exactly in their chunk. Per document (chunks streamed in
+(doc_id, seq) order), each relation quote is re-tested: exact in own chunk; after stripping code unit markers
+([[u<k>]], unit_extract.MARK) -> exact / normalised; normalised (p04's nrm) in own chunk; contains an ellipsis;
+exact or normalised in ANOTHER chunk of the same document (an attribution to the wrong chunk of a 4-chunk batch);
+else unexplained. Counts only, per chunk language."""
+import collections
+import re
+import unicodedata
+
+from p4db import ro
+
+_WS = re.compile(r"\s+")
+MARK = re.compile(r"\[\[u\d+\]\]\s?")
+FA = str.maketrans({"ي": "ی", "ى": "ی", "ك": "ک", "‌": " ", "‍": "", "ـ": ""})
+
+
+def nrm(s):
+    return _WS.sub(" ", unicodedata.normalize("NFKC", s or "").casefold().translate(FA)).strip()
+
+
+def pct(a, b):
+    return f"{(100.0 * a / b):.1f}%" if b else "n/a"
+
+
+def classify(q, own, own_n, others, others_n):
+    if not q:
+        return "empty"
+    if q in own:
+        return "exact_own_chunk"
+    qm = MARK.sub("", q)
+    has_mark = qm != q
+    if has_mark and qm in own:
+        return "exact_after_marker_strip"
+    nq = nrm(qm)
+    if nq and nq in own_n:
+        return "normalised_own_chunk" + ("_after_marker_strip" if has_mark else "")
+    if any(qm in t for t in others):
+        return "exact_in_OTHER_chunk_same_doc"
+    if nq and any(nq in t for t in others_n):
+        return "normalised_in_OTHER_chunk_same_doc"
+    if "..." in q or "…" in q:
+        return "has_ellipsis_unlocated"
+    return "unexplained"
+
+
+def main():
+    with ro(300) as c:
+        rels = collections.defaultdict(list)
+        for cid, did, q in c.execute("select chunk_id, doc_id, quote from km.relations").fetchall():
+            rels[did].append((cid, q))
+        cls = collections.Counter(); bylang = collections.Counter(); langs = collections.Counter()
+        cur_doc = None; texts = {}; lang_of = {}
+
+        def flush():
+            if cur_doc is None or cur_doc not in rels:
+                return
+            ntexts = {k: nrm(t) for k, t in texts.items()}
+            for cid, q in rels[cur_doc]:
+                own = texts.get(cid, ""); own_n = ntexts.get(cid, "")
+                others = [t for k, t in texts.items() if k != cid]
+                others_n = [t for k, t in ntexts.items() if k != cid]
+                k = classify(q, own, own_n, others, others_n)
+                lg = lang_of.get(cid, "?")
+                cls[k] += 1; bylang[(lg, k)] += 1; langs[lg] += 1
+
+        with c.cursor(name="ch") as cur:
+            cur.itersize = 500
+            cur.execute("select doc_id, chunk_id, text, language from km.chunks where doc_id = any(%s) order by doc_id, seq",
+                        (list(rels.keys()),))
+            for did, cid, text, lang in cur:
+                if did != cur_doc:
+                    flush(); cur_doc = did; texts = {}; lang_of = {}
+                texts[cid] = text or ""; lang_of[cid] = lang
+            flush()
+    T = sum(cls.values())
+    print(f"## relation quotes re-classified (relations {T})")
+    for k, n in cls.most_common():
+        print(f"   {k}|{n}|{pct(n, T)}")
+    keys = [k for k, _ in cls.most_common()]
+    print("## by chunk language (languages with >= 2000 relations): " + "|".join(keys))
+    for lg, n in langs.most_common():
+        if n >= 2000:
+            print(f"   {lg}|{n}|" + "|".join(f"{pct(bylang[(lg, k)], n)}" for k in keys))
+
+
+if __name__ == "__main__":
+    main()

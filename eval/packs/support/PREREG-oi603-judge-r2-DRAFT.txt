@@ -1,0 +1,83 @@
+PREREG — OI-603 residual judge, REVISION 2 (DRAFT, UNTAGGED) — THE RE-PIN OI-681 OWES BEFORE THE NEXT READING, AND THE
+VALIDATION'S SIZING ON THE REBALANCED CORPUS (lane L4 s143-draincards, session 143, 2026-11-24; plan r4 P4
+"AR-05 / OI-681's validation card sized (OI-681's PREREG sha re-pin first)")
+
+SUPERSEDED IN DESIGN 2026-11-28 by eval/packs/support/PREREG-oi603-judge-r3-DRAFT.txt (owner R-143-87, R-143-89,
+R-143-90, R-143-91, R-143-93, R-143-98, R-143-102; lane s143-judgecard): the SIZING section below is not executed.
+This file STAYS the pin record: its re-pin block and its re-read trigger are carried by revision 3 unchanged
+(tests/unit/claims/test_oi681_judge_repin.py reads them here).
+
+STATUS: a DRAFT. Nothing here is tagged or signed. The tag (and every "BOUND AT THE TAG" value) is the controller's
+records act after review. The committed revision 1, eval/packs/support/PREREG-oi603-judge.txt (tag oi603-judge-tag1,
+sha256 91280a4870fa090a674c830f5334f029b4d9f86ef8020a68942678ed8ebe41db), is a RECORD and is not edited (OI-681
+2026-11-11 note: "a NEW revision of the pre-registration that pins the files as they then stand").
+
+WHAT REVISION 2 CHANGES: the PINNED BYTES of exactly the four tracked files that moved since TAG 1; everything else of
+revision 1 (the rule, R-131-14's 3-in-10 line, the bars, the fitness design, the frame and NO READING rules, the other
+40 tracked pins and the 3 local-only pins) is carried UNCHANGED by reference.
+  Executed read: eval/reports/session-143/lanes/s143-draincards/probes/oi681_pins.out
+    "OI681-PINS-SUMMARY tracked_same 40 tracked_moved 4 local_only 3" (head c78a61da5, files only).
+
+RE-PINNED (sha256 at head c78a61da5, the support_folds.py line at s143-faground's head (OI-1037); TAG 1's pin -> now; why each moved — all by a committed, reviewed change):
+  src/km/claims/support.py                 0dbf888e016b30fe115ed097570ec10b2af846c3109bede6b362fd40a0505210
+  src/km/claims/support_folds.py           5cb2500352f6a54e9471c8738a13f044595ae73a85ff05311866d096e6f8a4b7
+  src/km/claims/support_judge.py           79f2f89388ea298ed8800f453f161fe886d257e0d646d5238a0e08b80e5193e3
+  scripts/oi603/card/rater_kit.py          91a18d2ee3032612286bf39ba5f21e4cbdd9c156f31052eda8292d8bfffb59f2
+  why: support.py — the Persian negation cues (fa-neg, R-142-77) and the C2b Farsi matcher (pre-store-p bb513474f);
+       support_folds.py — the Farsi folds F8 (fa-ground), FA-GUARD-B (R-142-71), fa-neg, the C2b matcher, and session
+       143's s143-farsi OI-940 / R5d guard (2ae708cef, a7d1e4f73), then s143-faground's OI-1037 fa-only PDF
+       glyph-junk drop and its T4 heh / ezafe fold (re-pinned by that lane, RE-READ TRIGGER);
+       support_judge.py — the R-131-18 owner-override build (8c32a637b, f7532b421) and fa-neg;
+       rater_kit.py — classify_calls treats the advisor's server_tool_use as out of bounds (59f9df68d, D-139).
+  None of them changes the judge's prompt (prompts/support_judge/v1.md is SAME) or the rubric (SAME).
+
+RE-READ TRIGGER (when this re-pin goes stale): any later change to one of the four files, or to any of revision 1's 40
+SAME tracked pins, before the judge reading. tests/unit/claims/test_oi681_judge_repin.py reds on it, naming the file:
+the change's own lane then re-pins this draft (or the controller does at the tag). Known candidates in session 143:
+T-B1 lanes touching src/km/claims/support*.py (Farsi language work, plan 4.6 L10 / L11). The tag is cut only after the
+last T-B1 merge (P3), so the pin the reading uses is the deployed code's.
+
+====================================================================================================================
+SIZING ON THE REBALANCED CORPUS
+TEST CARD: NOT AN EVALUATION — this section sizes revision 1's own frame rule on the 6a9110da list; the judge reading's card is revision 1's, unchanged; the projection moves no lever and feeds Q10 only
+====================================================================================================================
+THE RULE BEING SIZED (revision 1 + OI-681's 2026-11-11 note, by reference): the pre-tag re-simulation registers only on
+a frame of at least about 100 rated-not-S accept-eligible items over at least about 36 documents; below it the card is
+NO READING and goes to the owner (G1 remedy: enlarge by capture-on extraction, label under a NEW PREREG, re-simulate).
+WHERE IT IS READ: AR-05's validation is the e-Final's (plan 7.2: capture ON at BOTH resets, validation R2). The e-Smoke
+(151 documents, capture ON) only shows the judge is reached (P0b R-SUPPORT) — and, NEW here, MEASURES the frame's yield.
+WHY THE TAG-1 FRAME FAILED (revision 1's FILLED block, by key): "rated-not-S 17 over 12 documents" (NO_READING) +
+  "rated-not-S 25 over 16 documents" (PARTIAL) = 42 rated-not-S where the plan expected 114; not-S share of the
+  labelled accept-eligible items 42 / 480 = 0.0875 (147 + 17 + 291 + 25 = 480).
+THE PROJECTION (computed at the e-Smoke drain end, before reset 2, zero model calls; counts only):
+  c_e   = the e-Smoke's accept-eligible NO_READING + PARTIAL candidates (claims-store read, capture ON), and d_e the
+          documents carrying one;
+  c_F   = SUM over the draw's groups g of c_e,g x (N_g / n_g), and d_F the same over d_e,g — the e-Final's expected
+          candidates and documents, PROJECTED PER GROUP (review REVIEW-draincards-fable finding 10: a flat 1,068 / 151 weights
+          every document alike, but the draw is stratified, D-560). g = the manifest `language` field of the document's
+          list row, grouped en, ru, fa, es, zh, other (every other value, null included); N_g / n_g = the 6a9110da
+          list's rows / the e-Smoke sample's rows of that group, read from the two pinned local-only files (counts
+          only). Read at this draft (list 1,059 rows, sample 150; the attachment children add 9 / 1 and are projected
+          with their parent's group): en 161/20 = 8.05, ru 222/28 = 7.93, fa 134/15 = 8.93, es 152/20 = 7.60,
+          zh 115/17 = 6.76, other 275/50 = 5.50 (flat 7.06; the same manifest field on BOTH sides — the sample's own
+          `cell` label differs from it on 9 rows, so it is not used). The reviewer's figures (en 8.54 ... other 4.05)
+          used another grouping; the projection uses THIS definition, fixed here before any yield is read. A ratio
+          estimate per group, its error stated, not a bound;
+  nS_F  = c_F x 0.0875 — expected rated-not-S, at TAG 1's share (a different corpus: a stated assumption);
+  REGISTERS-LIKELY  if nS_F >= 100 and d_F >= 36 (and the not-S items spread over >= 36 documents — read on the label
+                    wave, not projectable);
+  NO-READING-LIKELY otherwise.
+DECISION THE PROJECTION FEEDS (C0-shaped, three different actions; the owner decides consequences, EVAL.10):
+  REGISTERS-LIKELY  -> the e-Final runs the validation as revision 1 says (label wave sized to c_F, Opus raters,
+                       LANE.16), the label-wave cost priced at Q10 with reset 2's GO;
+  NO-READING-LIKELY -> Q10 carries it to the owner BEFORE reset 2 by name, with the G1 remedy priced (EVAL.32: not a
+                       caveat); no judge call is spent on a frame that cannot register;
+  NO READING (the e-Smoke capture missing, or c_e unreadable) -> R-SUPPORT's own DEFECT path (P0b); the projection is
+                       re-taken on the e-Final store at its drain end, before any label wave.
+LIMITS: the share 0.0875 comes from TAG 1's store and frame (16 documents) — a different corpus and code; the per-group
+  projection removes the draw's group weighting (D-560) but not within-group variation (a group's yield is read on few
+  documents where n_g is small); the decision is "likely",
+  never a reading; the registration itself is read on the e-Final's own labels.
+COST: zero model calls (a counts read on the claim store); the label wave is priced separately at Q10.
+OWED BEFORE THE TAG (the controller's, after review): the tag; the BOUND-AT-THE-TAG values of revision 1 re-bound under
+  this revision; the Fable pre-execution review revision 1 names.

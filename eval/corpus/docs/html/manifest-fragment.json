@@ -1,0 +1,18 @@
+[
+  {
+    "path": "docs/html/mercury-hydraulics-catalog-en.html",
+    "sha256": "fa7d543da272e1542376f4536e21880e167d51b67c9ec287ace1381ce4b89177",
+    "source_type": "html",
+    "language": "en",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/html/portal-obyavleniya-ru.html",
+    "sha256": "ec78d6c9cf58db9e053364421019412d43d217eec03d20d52859137226274dc9",
+    "source_type": "html",
+    "language": "ru",
+    "format": "text",
+    "provenance": "synthetic"
+  }
+]

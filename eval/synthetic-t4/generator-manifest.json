@@ -1,0 +1,1346 @@
+{
+ "byte_pin": {
+  "own_writer_byte_pinned": [
+   "c1-reestr-ru.docx",
+   "c1-reestr-ru.html",
+   "c1-register-en.docx",
+   "c1-register-en.html",
+   "c1-register-en.xlsx",
+   "c2-duty-matrix-en.docx",
+   "c2-duty-matrix-en.html",
+   "c3-intervaly-ru.docx",
+   "c3-intervaly-ru.html",
+   "c3-service-intervals-en.docx",
+   "c3-service-intervals-en.html",
+   "c4-nameplate-deck-en.pptx",
+   "c4-nameplate-survey-en.docx",
+   "c5-plant-schematic-en.pdf",
+   "c6-airflow-report-en.docx",
+   "c6-airflow-report-en.pdf",
+   "c7-commissioning-two-column-en.pdf",
+   "c8-dp-log-en.docx",
+   "c8-dp-log-en.html",
+   "c8-zhurnal-ru.docx",
+   "c8-zhurnal-ru.html"
+  ],
+  "rule": "delta 5 — own-writer outputs (repacked OOXML with pinned zip dates and core properties, PyMuPDF PDFs with dropped XMP + blanked Info dict + pinned trailer /ID, HTML, PIL PNGs) are byte-pinned. MEASURED IMPROVEMENT on delta 5's minimum: the two soffice-derived PDFs are re-emitted through the same PyMuPDF pinning, which makes them byte-reproducible too (verified: two consecutive full builds are byte-identical across the whole tree). They are still recorded here as soffice-derived, and `--check` skips them with a warning when soffice is absent, since they cannot be rebuilt at all without it.",
+  "soffice_derived": [
+   "c2-duty-matrix-en.pdf",
+   "c6-dp-chart-en.pdf"
+  ]
+ },
+ "c1_data_rows": {
+  "en": 96,
+  "ru": 96
+ },
+ "document_count": 23,
+ "fact_count": 103,
+ "facts_per_channel": {
+  "chart": 12,
+  "image": 6,
+  "layout": 2,
+  "scope": 16,
+  "table": 64,
+  "vector": 3
+ },
+ "files": [
+  {
+   "bytes": 38609,
+   "fact_ids": [
+    "c1-reestr-ru-docx-f01",
+    "c1-reestr-ru-docx-f02",
+    "c1-reestr-ru-docx-f03",
+    "c1-reestr-ru-docx-f04"
+   ],
+   "format": "docx",
+   "injected_header_lines": [
+    "| Запись | Оборудование | Параметр | Значение | Зона | Примечания |"
+   ],
+   "item_class": "C1",
+   "language": "ru",
+   "notes": {
+    "data_rows": 96
+   },
+   "path": "eval/synthetic-t4/corpus/c1-reestr-ru.docx",
+   "sha256": "e3395aa94319465651871383caada5bc0d9bb7b811b3cbafc2d41928465f3470",
+   "soffice_derived": false,
+   "source_type": "techdoc",
+   "source_type_rationale": "equipment register issued as maintenance documentation; DOCX prose+table"
+  },
+  {
+   "bytes": 22595,
+   "fact_ids": [
+    "c1-reestr-ru-html-f01",
+    "c1-reestr-ru-html-f02",
+    "c1-reestr-ru-html-f03",
+    "c1-reestr-ru-html-f04"
+   ],
+   "format": "html",
+   "injected_header_lines": [
+    "| Запись | Оборудование | Параметр | Значение | Зона | Примечания |"
+   ],
+   "item_class": "C1",
+   "language": "ru",
+   "notes": {
+    "data_rows": 96
+   },
+   "path": "eval/synthetic-t4/corpus/c1-reestr-ru.html",
+   "sha256": "a3791e55ddd7b6211a82380c6c67149d4b010a663f199c7641d852ec3715e946",
+   "soffice_derived": false,
+   "source_type": "html",
+   "source_type_rationale": "web-published register page; `html` is the format's own enum"
+  },
+  {
+   "bytes": 38265,
+   "fact_ids": [
+    "c1-register-en-docx-f01",
+    "c1-register-en-docx-f02",
+    "c1-register-en-docx-f03",
+    "c1-register-en-docx-f04"
+   ],
+   "format": "docx",
+   "injected_header_lines": [
+    "| Record | Unit | Parameter | Value | Zone | Notes |"
+   ],
+   "item_class": "C1",
+   "language": "en",
+   "notes": {
+    "data_rows": 96
+   },
+   "path": "eval/synthetic-t4/corpus/c1-register-en.docx",
+   "sha256": "b2a3081022968d74ebb69009292cce7eddf89aa8a779753a9369334e6155e2f1",
+   "soffice_derived": false,
+   "source_type": "techdoc",
+   "source_type_rationale": "equipment register issued as maintenance documentation; DOCX prose+table"
+  },
+  {
+   "bytes": 15446,
+   "fact_ids": [
+    "c1-register-en-html-f01",
+    "c1-register-en-html-f02",
+    "c1-register-en-html-f03",
+    "c1-register-en-html-f04"
+   ],
+   "format": "html",
+   "injected_header_lines": [
+    "| Record | Unit | Parameter | Value | Zone | Notes |"
+   ],
+   "item_class": "C1",
+   "language": "en",
+   "notes": {
+    "data_rows": 96
+   },
+   "path": "eval/synthetic-t4/corpus/c1-register-en.html",
+   "sha256": "c0bf1ba07493e254885532312bb4f26490fdb7bfbd485458c8058724b3b839f9",
+   "soffice_derived": false,
+   "source_type": "html",
+   "source_type_rationale": "web-published register page; `html` is the format's own enum"
+  },
+  {
+   "bytes": 8089,
+   "fact_ids": [
+    "c1-register-en-xlsx-f01",
+    "c1-register-en-xlsx-f02",
+    "c1-register-en-xlsx-f03",
+    "c1-register-en-xlsx-f04"
+   ],
+   "format": "xlsx",
+   "injected_header_lines": [
+    "| Record | Unit | Parameter | Value | Zone | Notes |"
+   ],
+   "item_class": "C1",
+   "language": "en",
+   "notes": {
+    "data_rows": 96
+   },
+   "path": "eval/synthetic-t4/corpus/c1-register-en.xlsx",
+   "sha256": "5be7dbad7d9803ff66b4f13fd73e8e231cf6f39ee6d65071140b1d953997e592",
+   "soffice_derived": false,
+   "source_type": "spreadsheet",
+   "source_type_rationale": "a workbook IS a spreadsheet; per BINDING delta 1 `spreadsheet` is in km.claims.extract.INELIGIBLE_SOURCE_TYPES, so this doc ships for the chunk/embed census only and its facts are expected-lost"
+  },
+  {
+   "bytes": 37093,
+   "fact_ids": [
+    "c2-duty-matrix-en-docx-f01",
+    "c2-duty-matrix-en-docx-f02",
+    "c2-duty-matrix-en-docx-f03",
+    "c2-duty-matrix-en-docx-f04",
+    "c2-duty-matrix-en-docx-f05",
+    "c2-duty-matrix-en-docx-f06",
+    "c2-duty-matrix-en-docx-f07",
+    "c2-duty-matrix-en-docx-f08"
+   ],
+   "format": "docx",
+   "injected_header_lines": [
+    "| Unit | Supply air Supply air | Supply air Supply air | Return air Return air | Return air Return air |"
+   ],
+   "item_class": "C2",
+   "language": "en",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c2-duty-matrix-en.docx",
+   "sha256": "95a3fc4021d1ae6c97b8acc961922a472b4ada6d0f4252811b56349096805db6",
+   "soffice_derived": false,
+   "source_type": "techdoc",
+   "source_type_rationale": "commissioning duty matrix; DOCX with merged header cells"
+  },
+  {
+   "bytes": 833,
+   "fact_ids": [
+    "c2-duty-matrix-en-html-f01",
+    "c2-duty-matrix-en-html-f02",
+    "c2-duty-matrix-en-html-f03",
+    "c2-duty-matrix-en-html-f04",
+    "c2-duty-matrix-en-html-f05",
+    "c2-duty-matrix-en-html-f06",
+    "c2-duty-matrix-en-html-f07",
+    "c2-duty-matrix-en-html-f08"
+   ],
+   "format": "html",
+   "injected_header_lines": [
+    "| Unit | Supply air | Return air |  |  |"
+   ],
+   "item_class": "C2",
+   "language": "en",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c2-duty-matrix-en.html",
+   "sha256": "3990f979452a67b2cb57465d2b73a6fd124ff12572437fb7c1e4afbdcbad9280",
+   "soffice_derived": false,
+   "source_type": "html",
+   "source_type_rationale": "same matrix published as HTML with colspan/rowspan header cells"
+  },
+  {
+   "bytes": 33857,
+   "fact_ids": [
+    "c2-duty-matrix-en-pdf-f01",
+    "c2-duty-matrix-en-pdf-f02",
+    "c2-duty-matrix-en-pdf-f03",
+    "c2-duty-matrix-en-pdf-f04",
+    "c2-duty-matrix-en-pdf-f05",
+    "c2-duty-matrix-en-pdf-f06",
+    "c2-duty-matrix-en-pdf-f07",
+    "c2-duty-matrix-en-pdf-f08"
+   ],
+   "format": "pdf",
+   "injected_header_lines": [
+    "| Unit | Supply air Supply air |  | Return air Return air |  |"
+   ],
+   "item_class": "C2",
+   "language": "en",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c2-duty-matrix-en.pdf",
+   "sha256": "e3a53bf6cd9e949bc49be38f562fb4fe00a171cb0ecb285e6774852896d091b9",
+   "soffice_derived": true,
+   "source_type": "techdoc",
+   "source_type_rationale": "the same duty matrix as a distributed PDF (soffice render)"
+  },
+  {
+   "bytes": 37200,
+   "fact_ids": [
+    "c3-intervaly-ru-docx-f01",
+    "c3-intervaly-ru-docx-f02",
+    "c3-intervaly-ru-docx-f03",
+    "c3-intervaly-ru-docx-f04"
+   ],
+   "format": "docx",
+   "injected_header_lines": [
+    "| Оборудование | Параметр | Значение |",
+    "| Оборудование | Параметр | Значение |"
+   ],
+   "item_class": "C3",
+   "language": "ru",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c3-intervaly-ru.docx",
+   "sha256": "6b421b00e5ecae36ae8a23238e9e5035850282a9070714350e9021a1f4088663",
+   "soffice_derived": false,
+   "source_type": "standard",
+   "source_type_rationale": "normative service-interval schedule issued as a standard; DOCX"
+  },
+  {
+   "bytes": 1588,
+   "fact_ids": [
+    "c3-intervaly-ru-html-f01",
+    "c3-intervaly-ru-html-f02",
+    "c3-intervaly-ru-html-f03",
+    "c3-intervaly-ru-html-f04"
+   ],
+   "format": "html",
+   "injected_header_lines": [
+    "| Оборудование | Параметр | Значение |",
+    "| Оборудование | Параметр | Значение |"
+   ],
+   "item_class": "C3",
+   "language": "ru",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c3-intervaly-ru.html",
+   "sha256": "b9813dd80b6c8f127dde3ab043f48d44a18ae01bf10a2aa0916289328df266b3",
+   "soffice_derived": false,
+   "source_type": "html",
+   "source_type_rationale": "the same schedule published as an HTML page"
+  },
+  {
+   "bytes": 37024,
+   "fact_ids": [
+    "c3-service-intervals-en-docx-f01",
+    "c3-service-intervals-en-docx-f02",
+    "c3-service-intervals-en-docx-f03",
+    "c3-service-intervals-en-docx-f04"
+   ],
+   "format": "docx",
+   "injected_header_lines": [
+    "| Unit | Parameter | Value |",
+    "| Unit | Parameter | Value |"
+   ],
+   "item_class": "C3",
+   "language": "en",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c3-service-intervals-en.docx",
+   "sha256": "85368fdbf790354d93fa2f519f3cb38d2146ccae3d29d3f1ced81e675c42af87",
+   "soffice_derived": false,
+   "source_type": "standard",
+   "source_type_rationale": "normative service-interval schedule issued as a standard; DOCX"
+  },
+  {
+   "bytes": 1023,
+   "fact_ids": [
+    "c3-service-intervals-en-html-f01",
+    "c3-service-intervals-en-html-f02",
+    "c3-service-intervals-en-html-f03",
+    "c3-service-intervals-en-html-f04"
+   ],
+   "format": "html",
+   "injected_header_lines": [
+    "| Unit | Parameter | Value |",
+    "| Unit | Parameter | Value |"
+   ],
+   "item_class": "C3",
+   "language": "en",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c3-service-intervals-en.html",
+   "sha256": "196eed4711b5c1063551c6c93f24323a7fd6d6a1d3ecb254140dbbfcaef508d4",
+   "soffice_derived": false,
+   "source_type": "html",
+   "source_type_rationale": "the same schedule published as an HTML page"
+  },
+  {
+   "bytes": 47811,
+   "fact_ids": [
+    "c4-nameplate-deck-en-pptx-f01",
+    "c4-nameplate-deck-en-pptx-f02",
+    "c4-nameplate-deck-en-pptx-f03"
+   ],
+   "format": "pptx",
+   "injected_header_lines": [],
+   "item_class": "C4",
+   "language": "en",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c4-nameplate-deck-en.pptx",
+   "sha256": "4a82899c2c372edc647f832914a2e38a148b112dad639650d0c461a4e797b827",
+   "soffice_derived": false,
+   "source_type": "techdoc",
+   "source_type_rationale": "the same survey as a briefing deck; PPTX picture slide"
+  },
+  {
+   "bytes": 55543,
+   "fact_ids": [
+    "c4-nameplate-survey-en-docx-f01",
+    "c4-nameplate-survey-en-docx-f02",
+    "c4-nameplate-survey-en-docx-f03"
+   ],
+   "format": "docx",
+   "injected_header_lines": [],
+   "item_class": "C4",
+   "language": "en",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c4-nameplate-survey-en.docx",
+   "sha256": "2e3d281bd9f88bfb6bef6dbf65382f2e2d71e6a0a862cb85b4a442cd2c1482df",
+   "soffice_derived": false,
+   "source_type": "techdoc",
+   "source_type_rationale": "field survey record with an embedded nameplate photo; DOCX"
+  },
+  {
+   "bytes": 4493,
+   "fact_ids": [
+    "c5-plant-schematic-en-pdf-f01",
+    "c5-plant-schematic-en-pdf-f02",
+    "c5-plant-schematic-en-pdf-f03"
+   ],
+   "format": "pdf",
+   "injected_header_lines": [
+    "| AHU-14 |  | AF-220 |  | FB-3 |"
+   ],
+   "item_class": "C5",
+   "language": "en",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c5-plant-schematic-en.pdf",
+   "sha256": "5540498a5315a784f8d21a1fd364bb266178ada2c1a13098c8be2f3a0384bcfc",
+   "soffice_derived": false,
+   "source_type": "techdoc",
+   "source_type_rationale": "plant schematic sheet; native-text PDF with vector edges"
+  },
+  {
+   "bytes": 46590,
+   "fact_ids": [
+    "c6-airflow-report-en-docx-f01",
+    "c6-airflow-report-en-docx-f02",
+    "c6-airflow-report-en-docx-f03",
+    "c6-airflow-report-en-docx-f04"
+   ],
+   "format": "docx",
+   "injected_header_lines": [],
+   "item_class": "C6",
+   "language": "en",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c6-airflow-report-en.docx",
+   "sha256": "5fe54fb43fedd8338e841c9a8439af569b515b92dc7db30ce6fb7b862c4b6b8d",
+   "soffice_derived": false,
+   "source_type": "techdoc",
+   "source_type_rationale": "periodic engineering report; DOCX with a raster chart"
+  },
+  {
+   "bytes": 18736,
+   "fact_ids": [
+    "c6-airflow-report-en-pdf-f01",
+    "c6-airflow-report-en-pdf-f02",
+    "c6-airflow-report-en-pdf-f03",
+    "c6-airflow-report-en-pdf-f04"
+   ],
+   "format": "pdf",
+   "injected_header_lines": [],
+   "item_class": "C6",
+   "language": "en",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c6-airflow-report-en.pdf",
+   "sha256": "0ae376d7372c99738dc71ba6d7dba11e9d495af448d144ad0369936a812fe71b",
+   "soffice_derived": false,
+   "source_type": "techdoc",
+   "source_type_rationale": "the same report as a distributed PDF with a raster chart"
+  },
+  {
+   "bytes": 28737,
+   "fact_ids": [
+    "c6-dp-chart-en-pdf-f01",
+    "c6-dp-chart-en-pdf-f02",
+    "c6-dp-chart-en-pdf-f03",
+    "c6-dp-chart-en-pdf-f04"
+   ],
+   "format": "pdf",
+   "injected_header_lines": [],
+   "item_class": "C6",
+   "language": "en",
+   "notes": {
+    "vector_chart_variant": "soffice-xlsx-chart"
+   },
+   "path": "eval/synthetic-t4/corpus/c6-dp-chart-en.pdf",
+   "sha256": "c3195cd4aa2f11f03dfdfc0bbaff0016d59751f400385d0082dbfc86315fabdb",
+   "soffice_derived": true,
+   "source_type": "techdoc",
+   "source_type_rationale": "quarterly differential-pressure chart sheet; vector PDF"
+  },
+  {
+   "bytes": 2822,
+   "fact_ids": [
+    "c7-commissioning-two-column-en-pdf-f01",
+    "c7-commissioning-two-column-en-pdf-f02"
+   ],
+   "format": "pdf",
+   "injected_header_lines": [],
+   "item_class": "C7",
+   "language": "en",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c7-commissioning-two-column-en.pdf",
+   "sha256": "1c29a04caa949015a266028e9505f2c8ed1516d2f6fae3569ecea8814cf88efc",
+   "soffice_derived": false,
+   "source_type": "techdoc",
+   "source_type_rationale": "commissioning record sheet; native-text two-column PDF"
+  },
+  {
+   "bytes": 37034,
+   "fact_ids": [
+    "c8-dp-log-en-docx-f01",
+    "c8-dp-log-en-docx-f02",
+    "c8-dp-log-en-docx-f03",
+    "c8-dp-log-en-docx-f04",
+    "c8-dp-log-en-docx-f05"
+   ],
+   "format": "docx",
+   "injected_header_lines": [
+    "| Record | Unit | Parameter | Value |"
+   ],
+   "item_class": "C8",
+   "language": "en",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c8-dp-log-en.docx",
+   "sha256": "0be4e4e493cff480d20c4ad94a9f25ba085ce242e3d7c0646b0e3856c9bab101",
+   "soffice_derived": false,
+   "source_type": "techdoc",
+   "source_type_rationale": "maintenance log sheet; DOCX table"
+  },
+  {
+   "bytes": 953,
+   "fact_ids": [
+    "c8-dp-log-en-html-f01",
+    "c8-dp-log-en-html-f02",
+    "c8-dp-log-en-html-f03",
+    "c8-dp-log-en-html-f04",
+    "c8-dp-log-en-html-f05"
+   ],
+   "format": "html",
+   "injected_header_lines": [
+    "| Record | Unit | Parameter | Value |"
+   ],
+   "item_class": "C8",
+   "language": "en",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c8-dp-log-en.html",
+   "sha256": "6ab9d8b6474113ec90761d23dd29c3ff469498dccc5d62790b02261ff4869f0a",
+   "soffice_derived": false,
+   "source_type": "html",
+   "source_type_rationale": "the same log published as an HTML page"
+  },
+  {
+   "bytes": 37199,
+   "fact_ids": [
+    "c8-zhurnal-ru-docx-f01",
+    "c8-zhurnal-ru-docx-f02",
+    "c8-zhurnal-ru-docx-f03",
+    "c8-zhurnal-ru-docx-f04",
+    "c8-zhurnal-ru-docx-f05"
+   ],
+   "format": "docx",
+   "injected_header_lines": [
+    "| Запись | Оборудование | Параметр | Значение |"
+   ],
+   "item_class": "C8",
+   "language": "ru",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c8-zhurnal-ru.docx",
+   "sha256": "25550ff063b6251b49c3c926a9f664ab971764d16008fdffb40af9b96e0d20e4",
+   "soffice_derived": false,
+   "source_type": "techdoc",
+   "source_type_rationale": "maintenance log sheet; DOCX table"
+  },
+  {
+   "bytes": 1349,
+   "fact_ids": [
+    "c8-zhurnal-ru-html-f01",
+    "c8-zhurnal-ru-html-f02",
+    "c8-zhurnal-ru-html-f03",
+    "c8-zhurnal-ru-html-f04",
+    "c8-zhurnal-ru-html-f05"
+   ],
+   "format": "html",
+   "injected_header_lines": [
+    "| Запись | Оборудование | Параметр | Значение |"
+   ],
+   "item_class": "C8",
+   "language": "ru",
+   "notes": {},
+   "path": "eval/synthetic-t4/corpus/c8-zhurnal-ru.html",
+   "sha256": "5dd9dd88473ce76b357327679349e1d16ebb1ffcb801d0fbaf0c8b093c0934fe",
+   "soffice_derived": false,
+   "source_type": "html",
+   "source_type_rationale": "the same log published as an HTML page"
+  }
+ ],
+ "generated_for": "E5 / T4 build leg, session 59",
+ "generator": "eval/tools/generate_t4_corpus.py",
+ "plan": "docs/plans/evolution-2/t4-build-leg-plan.md §1 (+ BINDING §7 deltas 1, 5, 10)",
+ "seed": 20260830,
+ "trust_label": "synthetic",
+ "verification": {
+  "c1-reestr-ru.docx": {
+   "canon_chars": 10973,
+   "chunks": 6,
+   "facts": {
+    "c1-reestr-ru-docx-f01": {
+     "channel": "table",
+     "row_group": 3,
+     "table_run": 1
+    },
+    "c1-reestr-ru-docx-f02": {
+     "channel": "table",
+     "row_group": 4,
+     "table_run": 1
+    },
+    "c1-reestr-ru-docx-f03": {
+     "channel": "table",
+     "row_group": 4,
+     "table_run": 1
+    },
+    "c1-reestr-ru-docx-f04": {
+     "channel": "table",
+     "row_group": 5,
+     "table_run": 1
+    }
+   },
+   "injected_header_lines": [
+    "| Запись | Оборудование | Параметр | Значение | Зона | Примечания |"
+   ],
+   "row_group_runs": [
+    5
+   ],
+   "table_chunks": 5
+  },
+  "c1-reestr-ru.html": {
+   "canon_chars": 10973,
+   "chunks": 6,
+   "facts": {
+    "c1-reestr-ru-html-f01": {
+     "channel": "table",
+     "row_group": 3,
+     "table_run": 1
+    },
+    "c1-reestr-ru-html-f02": {
+     "channel": "table",
+     "row_group": 4,
+     "table_run": 1
+    },
+    "c1-reestr-ru-html-f03": {
+     "channel": "table",
+     "row_group": 4,
+     "table_run": 1
+    },
+    "c1-reestr-ru-html-f04": {
+     "channel": "table",
+     "row_group": 5,
+     "table_run": 1
+    }
+   },
+   "injected_header_lines": [
+    "| Запись | Оборудование | Параметр | Значение | Зона | Примечания |"
+   ],
+   "row_group_runs": [
+    5
+   ],
+   "table_chunks": 5
+  },
+  "c1-register-en.docx": {
+   "canon_chars": 10795,
+   "chunks": 6,
+   "facts": {
+    "c1-register-en-docx-f01": {
+     "channel": "table",
+     "row_group": 3,
+     "table_run": 1
+    },
+    "c1-register-en-docx-f02": {
+     "channel": "table",
+     "row_group": 3,
+     "table_run": 1
+    },
+    "c1-register-en-docx-f03": {
+     "channel": "table",
+     "row_group": 4,
+     "table_run": 1
+    },
+    "c1-register-en-docx-f04": {
+     "channel": "table",
+     "row_group": 5,
+     "table_run": 1
+    }
+   },
+   "injected_header_lines": [
+    "| Record | Unit | Parameter | Value | Zone | Notes |"
+   ],
+   "row_group_runs": [
+    5
+   ],
+   "table_chunks": 5
+  },
+  "c1-register-en.html": {
+   "canon_chars": 10795,
+   "chunks": 6,
+   "facts": {
+    "c1-register-en-html-f01": {
+     "channel": "table",
+     "row_group": 3,
+     "table_run": 1
+    },
+    "c1-register-en-html-f02": {
+     "channel": "table",
+     "row_group": 3,
+     "table_run": 1
+    },
+    "c1-register-en-html-f03": {
+     "channel": "table",
+     "row_group": 4,
+     "table_run": 1
+    },
+    "c1-register-en-html-f04": {
+     "channel": "table",
+     "row_group": 5,
+     "table_run": 1
+    }
+   },
+   "injected_header_lines": [
+    "| Record | Unit | Parameter | Value | Zone | Notes |"
+   ],
+   "row_group_runs": [
+    5
+   ],
+   "table_chunks": 5
+  },
+  "c1-register-en.xlsx": {
+   "canon_chars": 10672,
+   "chunks": 6,
+   "facts": {
+    "c1-register-en-xlsx-f01": {
+     "channel": "table",
+     "row_group": 3,
+     "table_run": 1
+    },
+    "c1-register-en-xlsx-f02": {
+     "channel": "table",
+     "row_group": 3,
+     "table_run": 1
+    },
+    "c1-register-en-xlsx-f03": {
+     "channel": "table",
+     "row_group": 4,
+     "table_run": 1
+    },
+    "c1-register-en-xlsx-f04": {
+     "channel": "table",
+     "row_group": 5,
+     "table_run": 1
+    }
+   },
+   "injected_header_lines": [
+    "| Record | Unit | Parameter | Value | Zone | Notes |"
+   ],
+   "row_group_runs": [
+    5
+   ],
+   "table_chunks": 5
+  },
+  "c2-duty-matrix-en.docx": {
+   "canon_chars": 541,
+   "chunks": 2,
+   "facts": {
+    "c2-duty-matrix-en-docx-f01": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-docx-f02": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-docx-f03": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-docx-f04": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-docx-f05": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-docx-f06": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-docx-f07": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-docx-f08": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    }
+   },
+   "injected_header_lines": [
+    "| Unit | Supply air Supply air | Supply air Supply air | Return air Return air | Return air Return air |"
+   ],
+   "row_group_runs": [
+    1
+   ],
+   "table_chunks": 1
+  },
+  "c2-duty-matrix-en.html": {
+   "canon_chars": 473,
+   "chunks": 2,
+   "facts": {
+    "c2-duty-matrix-en-html-f01": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-html-f02": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-html-f03": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-html-f04": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-html-f05": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-html-f06": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-html-f07": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-html-f08": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    }
+   },
+   "injected_header_lines": [
+    "| Unit | Supply air | Return air |  |  |"
+   ],
+   "row_group_runs": [
+    1
+   ],
+   "table_chunks": 1
+  },
+  "c2-duty-matrix-en.pdf": {
+   "canon_chars": 493,
+   "chunks": 2,
+   "facts": {
+    "c2-duty-matrix-en-pdf-f01": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-pdf-f02": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-pdf-f03": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-pdf-f04": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-pdf-f05": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-pdf-f06": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-pdf-f07": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c2-duty-matrix-en-pdf-f08": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    }
+   },
+   "injected_header_lines": [
+    "| Unit | Supply air Supply air |  | Return air Return air |  |"
+   ],
+   "row_group_runs": [
+    1
+   ],
+   "table_chunks": 1
+  },
+  "c3-intervaly-ru.docx": {
+   "canon_chars": 680,
+   "chunks": 5,
+   "facts": {
+    "c3-intervaly-ru-docx-f01": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c3-intervaly-ru-docx-f02": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c3-intervaly-ru-docx-f03": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 2
+    },
+    "c3-intervaly-ru-docx-f04": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 2
+    }
+   },
+   "injected_header_lines": [
+    "| Оборудование | Параметр | Значение |",
+    "| Оборудование | Параметр | Значение |"
+   ],
+   "row_group_runs": [
+    1,
+    1
+   ],
+   "table_chunks": 2
+  },
+  "c3-intervaly-ru.html": {
+   "canon_chars": 680,
+   "chunks": 5,
+   "facts": {
+    "c3-intervaly-ru-html-f01": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c3-intervaly-ru-html-f02": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c3-intervaly-ru-html-f03": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 2
+    },
+    "c3-intervaly-ru-html-f04": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 2
+    }
+   },
+   "injected_header_lines": [
+    "| Оборудование | Параметр | Значение |",
+    "| Оборудование | Параметр | Значение |"
+   ],
+   "row_group_runs": [
+    1,
+    1
+   ],
+   "table_chunks": 2
+  },
+  "c3-service-intervals-en.docx": {
+   "canon_chars": 626,
+   "chunks": 5,
+   "facts": {
+    "c3-service-intervals-en-docx-f01": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c3-service-intervals-en-docx-f02": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c3-service-intervals-en-docx-f03": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 2
+    },
+    "c3-service-intervals-en-docx-f04": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 2
+    }
+   },
+   "injected_header_lines": [
+    "| Unit | Parameter | Value |",
+    "| Unit | Parameter | Value |"
+   ],
+   "row_group_runs": [
+    1,
+    1
+   ],
+   "table_chunks": 2
+  },
+  "c3-service-intervals-en.html": {
+   "canon_chars": 626,
+   "chunks": 5,
+   "facts": {
+    "c3-service-intervals-en-html-f01": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c3-service-intervals-en-html-f02": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c3-service-intervals-en-html-f03": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 2
+    },
+    "c3-service-intervals-en-html-f04": {
+     "channel": "scope",
+     "row_group": 1,
+     "table_run": 2
+    }
+   },
+   "injected_header_lines": [
+    "| Unit | Parameter | Value |",
+    "| Unit | Parameter | Value |"
+   ],
+   "row_group_runs": [
+    1,
+    1
+   ],
+   "table_chunks": 2
+  },
+  "c4-nameplate-deck-en.pptx": {
+   "canon_chars": 199,
+   "chunks": 2,
+   "facts": {
+    "c4-nameplate-deck-en-pptx-f01": {
+     "absent_from_canon": true,
+     "channel": "image"
+    },
+    "c4-nameplate-deck-en-pptx-f02": {
+     "absent_from_canon": true,
+     "channel": "image"
+    },
+    "c4-nameplate-deck-en-pptx-f03": {
+     "absent_from_canon": true,
+     "channel": "image"
+    }
+   },
+   "injected_header_lines": [],
+   "row_group_runs": [],
+   "table_chunks": 0
+  },
+  "c4-nameplate-survey-en.docx": {
+   "canon_chars": 331,
+   "chunks": 1,
+   "facts": {
+    "c4-nameplate-survey-en-docx-f01": {
+     "absent_from_canon": true,
+     "channel": "image"
+    },
+    "c4-nameplate-survey-en-docx-f02": {
+     "absent_from_canon": true,
+     "channel": "image"
+    },
+    "c4-nameplate-survey-en-docx-f03": {
+     "absent_from_canon": true,
+     "channel": "image"
+    }
+   },
+   "injected_header_lines": [],
+   "row_group_runs": [],
+   "table_chunks": 0
+  },
+  "c5-plant-schematic-en.pdf": {
+   "canon_chars": 771,
+   "chunks": 3,
+   "facts": {
+    "c5-plant-schematic-en-pdf-f01": {
+     "channel": "vector",
+     "node_labels_present_as_text": [
+      "AHU-14",
+      "AF-220"
+     ],
+     "relation_absent_from_canon": true
+    },
+    "c5-plant-schematic-en-pdf-f02": {
+     "channel": "vector",
+     "node_labels_present_as_text": [
+      "AF-220",
+      "FB-3"
+     ],
+     "relation_absent_from_canon": true
+    },
+    "c5-plant-schematic-en-pdf-f03": {
+     "channel": "vector",
+     "node_labels_present_as_text": [
+      "AF-220",
+      "DH-9"
+     ],
+     "relation_absent_from_canon": true
+    }
+   },
+   "injected_header_lines": [
+    "| AHU-14 |  | AF-220 |  | FB-3 |"
+   ],
+   "row_group_runs": [
+    1
+   ],
+   "table_chunks": 1
+  },
+  "c6-airflow-report-en.docx": {
+   "canon_chars": 217,
+   "chunks": 1,
+   "facts": {
+    "c6-airflow-report-en-docx-f01": {
+     "absent_from_canon": true,
+     "channel": "chart"
+    },
+    "c6-airflow-report-en-docx-f02": {
+     "absent_from_canon": true,
+     "channel": "chart"
+    },
+    "c6-airflow-report-en-docx-f03": {
+     "absent_from_canon": true,
+     "channel": "chart"
+    },
+    "c6-airflow-report-en-docx-f04": {
+     "absent_from_canon": true,
+     "channel": "chart"
+    }
+   },
+   "injected_header_lines": [],
+   "row_group_runs": [],
+   "table_chunks": 0
+  },
+  "c6-airflow-report-en.pdf": {
+   "canon_chars": 888,
+   "chunks": 3,
+   "facts": {
+    "c6-airflow-report-en-pdf-f01": {
+     "absent_from_canon": true,
+     "channel": "chart"
+    },
+    "c6-airflow-report-en-pdf-f02": {
+     "absent_from_canon": true,
+     "channel": "chart"
+    },
+    "c6-airflow-report-en-pdf-f03": {
+     "absent_from_canon": true,
+     "channel": "chart"
+    },
+    "c6-airflow-report-en-pdf-f04": {
+     "absent_from_canon": true,
+     "channel": "chart"
+    }
+   },
+   "injected_header_lines": [],
+   "row_group_runs": [],
+   "table_chunks": 0
+  },
+  "c6-dp-chart-en.pdf": {
+   "canon_chars": 745,
+   "chunks": 1,
+   "facts": {
+    "c6-dp-chart-en-pdf-f01": {
+     "absent_from_canon": true,
+     "channel": "chart"
+    },
+    "c6-dp-chart-en-pdf-f02": {
+     "absent_from_canon": true,
+     "channel": "chart"
+    },
+    "c6-dp-chart-en-pdf-f03": {
+     "absent_from_canon": true,
+     "channel": "chart"
+    },
+    "c6-dp-chart-en-pdf-f04": {
+     "absent_from_canon": true,
+     "channel": "chart"
+    }
+   },
+   "injected_header_lines": [],
+   "row_group_runs": [],
+   "table_chunks": 0
+  },
+  "c7-commissioning-two-column-en.pdf": {
+   "canon_chars": 1228,
+   "chunks": 1,
+   "facts": {
+    "c7-commissioning-two-column-en-pdf-f01": {
+     "channel": "layout",
+     "governing_adjacent": false,
+     "governing_sentence_found": true,
+     "sentence_survives": true,
+     "text_between_governing_and_fact": "All readings recorded in this column were taken at\nthe design fan speed."
+    },
+    "c7-commissioning-two-column-en-pdf-f02": {
+     "channel": "layout",
+     "governing_adjacent": false,
+     "governing_sentence_found": true,
+     "sentence_survives": true,
+     "text_between_governing_and_fact": "The measured rated airflow of the Kelbrun\nAHU-14 air handler is 7400 m³/h."
+    }
+   },
+   "injected_header_lines": [],
+   "row_group_runs": [],
+   "table_chunks": 0
+  },
+  "c8-dp-log-en.docx": {
+   "canon_chars": 564,
+   "chunks": 2,
+   "facts": {
+    "c8-dp-log-en-docx-f01": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-dp-log-en-docx-f02": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-dp-log-en-docx-f03": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-dp-log-en-docx-f04": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-dp-log-en-docx-f05": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    }
+   },
+   "injected_header_lines": [
+    "| Record | Unit | Parameter | Value |"
+   ],
+   "row_group_runs": [
+    1
+   ],
+   "table_chunks": 1
+  },
+  "c8-dp-log-en.html": {
+   "canon_chars": 564,
+   "chunks": 2,
+   "facts": {
+    "c8-dp-log-en-html-f01": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-dp-log-en-html-f02": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-dp-log-en-html-f03": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-dp-log-en-html-f04": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-dp-log-en-html-f05": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    }
+   },
+   "injected_header_lines": [
+    "| Record | Unit | Parameter | Value |"
+   ],
+   "row_group_runs": [
+    1
+   ],
+   "table_chunks": 1
+  },
+  "c8-zhurnal-ru.docx": {
+   "canon_chars": 559,
+   "chunks": 2,
+   "facts": {
+    "c8-zhurnal-ru-docx-f01": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-zhurnal-ru-docx-f02": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-zhurnal-ru-docx-f03": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-zhurnal-ru-docx-f04": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-zhurnal-ru-docx-f05": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    }
+   },
+   "injected_header_lines": [
+    "| Запись | Оборудование | Параметр | Значение |"
+   ],
+   "row_group_runs": [
+    1
+   ],
+   "table_chunks": 1
+  },
+  "c8-zhurnal-ru.html": {
+   "canon_chars": 559,
+   "chunks": 2,
+   "facts": {
+    "c8-zhurnal-ru-html-f01": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-zhurnal-ru-html-f02": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-zhurnal-ru-html-f03": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-zhurnal-ru-html-f04": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    },
+    "c8-zhurnal-ru-html-f05": {
+     "channel": "table",
+     "row_group": 1,
+     "table_run": 1
+    }
+   },
+   "injected_header_lines": [
+    "| Запись | Оборудование | Параметр | Значение |"
+   ],
+   "row_group_runs": [
+    1
+   ],
+   "table_chunks": 1
+  }
+ }
+}

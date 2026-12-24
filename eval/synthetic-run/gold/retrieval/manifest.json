@@ -1,0 +1,19 @@
+{
+  "suite": "retrieval",
+  "version": "1.1.0-w2",
+  "provenance": "synthetic",
+  "content_hash": "6e455e4d28143e4ecc7e17694d26aca5d8caccf012e0c2eadcd13118b89c374f",
+  "item_count": 340,
+  "strata_counts": {
+    "en-en": 85,
+    "en-ru": 85,
+    "ru-en": 85,
+    "ru-ru": 85
+  },
+  "annotation": {
+    "trust_level": "T1",
+    "mechanism": "a-synthetic-by-construction",
+    "note": "R14 machine gold; recall/scores on W2 are an UPPER BOUND on real-corpus values, never an estimate of them (trust.json standing limit)."
+  },
+  "created": "2026-08-17"
+}

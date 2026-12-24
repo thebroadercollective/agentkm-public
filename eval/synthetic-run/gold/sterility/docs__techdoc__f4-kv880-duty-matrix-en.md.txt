@@ -1,0 +1,9 @@
+# Kaltvind KV-880 — Duty-Mode Matrix
+
+Scope note for the Kaltvind KV-880 duty matrix, Vaskehavn cold terminal copy: every row below is valid only inside the scope of application printed beside it, and no row carries outside that scope.
+
+## Scope of Application
+
+## Duty Modes
+
+## Stowage and Power

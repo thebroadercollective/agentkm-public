@@ -1,0 +1,42 @@
+/* A global [n] outside the answer prose (session 141 UIWIRE): the answer mark's look, tokens only (OI-787). */
+.mark {
+  display: inline-block;
+  min-width: 1.35em;
+  margin: 0 0.1em;
+  padding: 0.12em 0.3em 0.1em;
+  border: 0;
+  border-radius: 0.5em;
+  color: var(--verdigris);
+  background: var(--verdigris-tint);
+  font-family: var(--font-sans);
+  font-size: max(0.8em, var(--font-size-1));
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  vertical-align: baseline;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.mark:hover,
+.hover {
+  background: var(--verdigris-tint-strong);
+  box-shadow: 0 0 0 1.5px var(--verdigris);
+}
+
+.active,
+.active:hover {
+  color: var(--on-accent);
+  background: var(--verdigris);
+  box-shadow: none;
+}
+
+.mark:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}

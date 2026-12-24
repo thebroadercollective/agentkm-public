@@ -1,0 +1,27 @@
+{
+ "frozen_sample_manifest_sha256": "dd8c8d392c4a9dcf724fcdb0e95b16421412a0380c93a5999bef449dc00ea65f",
+ "p06_sha256": "9aead0d63004464357d819232061e625639c66348d7e02634fcc6564dc178e4a",
+ "p06b_listing_sha256": "98a7a73b869f7de1c1174342d0c77fcec63d8b550db8e3054495e8207641cc8f",
+ "prompt_sha256": {
+  "v1": "ec042942d88621f0d361970911deb9bdadd04d258d6195d8638a88fb10ae479a",
+  "v2": "60e301cecfcaa065453f4f4784679f3fdeb50fee5e8e4ff40cebf292112a8f4c"
+ },
+ "sample_rows": 85,
+ "serve_identity": {
+  "alias": "km-ocr",
+  "block_size": "16",
+  "cache_dtype": "fp8",
+  "enable_prefix_caching": "True",
+  "engine": "http://gpu-node-3.local:8005",
+  "max_model_len": 32768,
+  "root": "Qwen/Qwen3-VL-8B-Instruct",
+  "served_id": "km-ocr",
+  "vllm_version": "0.1.dev21553+gab86b7073.d20261001"
+ },
+ "source": {
+  "frozen_sample_manifest_sha256": "lane FC2 probe p01",
+  "pinned-targets.json": "lane FC2 probe p02 v2_target_by_path",
+  "prompt_sha256": "lane FC2 probe p01",
+  "serve_identity": "lane FC2 probe p03 (engine_serve_identity read 2026-10-02)"
+ }
+}

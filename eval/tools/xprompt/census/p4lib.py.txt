@@ -1,0 +1,359 @@
+"""P4 deterministic tests (stated in REPORT.txt section 0). Pure functions; no DB, no model.
+
+Surface tests (item 3). Each returns bool. `norm` = NFKC + casefold + whitespace collapse + strip of surrounding
+punctuation/quotes. Language-aware where case matters: the lowercase test runs only on surfaces whose letters are all in a
+CASED script (Latin, Cyrillic, Greek); Han / Arabic-script surfaces are 'untestable' for it.
+"""
+from __future__ import annotations
+
+import re
+import unicodedata
+
+# ---------------------------------------------------------------------------------------------------------------
+# normalisation helpers
+_PUNCT_EDGE = "\"'`«»“”„‘’‚‹›()[]{}<>.,;:!?*#•·-–—_/\\|" + "،؛؟۔" + "，。：；！？、（）《》「」『』【】"
+_WS = re.compile(r"\s+")
+
+
+def norm(s: str | None) -> str:
+    if not s:
+        return ""
+    t = unicodedata.normalize("NFKC", s).casefold()
+    t = t.replace("‌", " ").replace("‍", "")  # fa ZWNJ -> space (for token tests), ZWJ dropped
+    t = _WS.sub(" ", t).strip()
+    return t.strip(_PUNCT_EDGE + " ").strip()
+
+
+def script_of(ch: str) -> str:
+    o = ord(ch)
+    if 0x4E00 <= o <= 0x9FFF or 0x3400 <= o <= 0x4DBF or 0xF900 <= o <= 0xFAFF or 0x20000 <= o <= 0x2FFFF:
+        return "han"
+    if 0x0600 <= o <= 0x06FF or 0x0750 <= o <= 0x077F or 0xFB50 <= o <= 0xFDFF or 0xFE70 <= o <= 0xFEFF:
+        return "arabic"
+    if 0x0400 <= o <= 0x052F:
+        return "cyrillic"
+    if 0x0370 <= o <= 0x03FF:
+        return "greek"
+    if ch.isalpha() and o < 0x0250 or 0x1E00 <= o <= 0x1EFF:
+        return "latin"
+    if ch.isalpha():
+        return "other_alpha"
+    return "nonalpha"
+
+
+def scripts(s: str) -> set[str]:
+    return {script_of(ch) for ch in s if ch.isalpha()}
+
+
+CASED = {"latin", "cyrillic", "greek"}
+
+# ---------------------------------------------------------------------------------------------------------------
+# T-PRON: the whole normalised surface (optionally after a leading article) is a pronoun / demonstrative / generic
+# anaphor from a closed per-language list.
+PRONOUNS = set(
+    """i me my mine you your yours he him his she her hers it its we us our ours they them their theirs this that these
+    those who whom whose which what one ones itself themselves himself herself ourselves yourself someone something
+    anyone anything everyone everything nobody nothing each both all other others another such former latter
+    the former the latter the same said party
+    я меня мне мной ты тебя тебе он его ему им нём нем она её ее ей ней оно мы нас нам вы вас вам они их ним них это
+    этот эта эти этого этой этих тот та те то того той тех который которая которое которые кто что сам сама само сами
+    свой своя своё свое свои себя данный данная данное данные последний последняя последнее последние весь вся всё все
+    каждый каждая другой другая другие такой такая такие
+    我 你 您 他 她 它 我们 你们 他们 她们 它们 这 那 这个 那个 这些 那些 此 其 该 本 之 自己 彼 此类 大家 对方 双方 上述 前者 后者
+    من تو او وی ما شما آنها ایشان آنان این آن اینها همین همان خود خودش خودشان که چه کسی چیزی هر دیگری یکدیگر""".split()
+)
+PRONOUNS |= {"آن ها", "این ها", "the former", "the latter", "the same"}
+_ART = re.compile(r"^(the|a|an)\s+")
+
+
+def t_pronoun(s: str) -> bool:
+    n = norm(s)
+    if not n:
+        return False
+    if n in PRONOUNS:
+        return True
+    n2 = _ART.sub("", n)
+    return n2 in PRONOUNS
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# T-LOWER: generic lowercase noun phrase. Applies only when every letter is in a cased script (Latin/Cyrillic/Greek);
+# TRUE when the surface has >= 1 letter, NO uppercase letter, NO digit, and is not a pronoun (pronouns are their own
+# class). Returns None when untestable (a Han / Arabic-script / other letter present, or no letter).
+_DIGIT = re.compile(r"\d")
+
+
+def t_lower(s: str) -> bool | None:
+    raw = unicodedata.normalize("NFKC", s or "").strip()
+    sc = scripts(raw)
+    if not sc or not sc <= CASED:
+        return None
+    if any(ch.isupper() for ch in raw):
+        return False
+    if _DIGIT.search(raw):
+        return False
+    return not t_pronoun(raw)
+
+
+def t_sentence_case(s: str) -> bool | None:
+    """Looser companion of T-LOWER (reported separately, never in the low-value union): cased script, >= 2 words,
+    only the FIRST letter uppercase, no digit."""
+    raw = unicodedata.normalize("NFKC", s or "").strip()
+    sc = scripts(raw)
+    if not sc or not sc <= CASED:
+        return None
+    if len(raw.split()) < 2 or _DIGIT.search(raw):
+        return False
+    ups = [i for i, ch in enumerate(raw) if ch.isupper()]
+    first_letter = next((i for i, ch in enumerate(raw) if ch.isalpha()), None)
+    return ups == [first_letter]
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# T-HEAD: the surface equals one element of a section_path (elements split on ' > '), both normalised and with a
+# leading section number ("1.", "1.2.3", "a)", "IV.", "§ 3") stripped from both.
+_SECNUM = re.compile(r"^(§\s*)?((\d+|[ivxlc]+|[a-zа-я])[.)]\s*)+(\d+\s+)?|^\d+(\.\d+)+\s*")
+
+
+def head_norm(s: str) -> str:
+    n = norm(s)
+    n = _SECNUM.sub("", n).strip()
+    return n.strip(_PUNCT_EDGE + " ").strip()
+
+
+def section_elems(section_path: str | None) -> set[str]:
+    if not section_path:
+        return set()
+    out = set()
+    for el in section_path.split(" > "):
+        h = head_norm(el)
+        if h:
+            out.add(h)
+    return out
+
+
+def t_heading(s: str, elems: set[str]) -> bool:
+    h = head_norm(s)
+    return bool(h) and h in elems
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# T-TITLE: document-title-like. The filename stem (extension removed) is normalised with [_-.+~]+ -> space. TRUE when
+# norm(surface) == stem, or the surface is the stem plus a file extension, or the stem starts with the surface at a word
+# boundary AND the surface has >= 2 tokens (>= 4 characters when it carries Han). Short one-word prefixes are excluded
+# (a file named after its subject would otherwise flag every subject).
+_EXT = re.compile(r"\.(pdf|docx?|xlsx?|pptx?|html?|txt|md|rtf|odt|csv|eml|msg|epub|djvu|jpe?g|png|tiff?)$", re.I)
+_STEMSEP = re.compile(r"[\s_\-.+~]+")
+
+
+def stem_norm(filename: str) -> str:
+    base = filename.rsplit("/", 1)[-1]
+    base = _EXT.sub("", base)
+    return _STEMSEP.sub(" ", norm(base)).strip()
+
+
+def t_title(s: str, stem: str) -> bool:
+    if not stem:
+        return False
+    raw = unicodedata.normalize("NFKC", s or "").strip()
+    if _EXT.search(raw.casefold()):
+        return True
+    n = _STEMSEP.sub(" ", norm(raw)).strip()
+    if not n:
+        return False
+    if n == stem:
+        return True
+    has_han = "han" in scripts(n)
+    multi = (len(n) >= 4) if has_han else (len(n.split()) >= 2)
+    return multi and stem.startswith(n) and (has_han or len(stem) == len(n) or stem[len(n)] == " ")
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# T-NUM: numeric / date-only. TRUE when the surface carries no letter at all (digits, punctuation, symbols), or is a
+# date expression: optional day + month name + year (en/ru/fa month names), a bare year with an optional year word, or
+# a zh date (YYYY年[MM月[DD日]]).
+_MONTHS = (
+    "january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|"
+    "aug|sep|sept|oct|nov|dec|январ\\w*|феврал\\w*|март\\w*|апрел\\w*|ма[йя]|июн\\w*|июл\\w*|август\\w*|сентябр\\w*|"
+    "октябр\\w*|ноябр\\w*|декабр\\w*|ژانویه|فوریه|مارس|آوریل|مه|ژوئن|ژوئیه|اوت|سپتامبر|اکتبر|نوامبر|دسامبر|فروردین|"
+    "اردیبهشت|خرداد|تیر|مرداد|شهریور|مهر|آبان|آذر|دی|بهمن|اسفند"
+)
+_DATE = re.compile(
+    rf"^((\d{{1,2}}(st|nd|rd|th)?\s+)?({_MONTHS})\.?(\s+\d{{1,2}}(st|nd|rd|th)?,?)?(\s+\d{{2,4}})?\s*(г\.?|года?)?"
+    rf"|\d{{4}}\s*(г\.?|года?|год|year|years|сал|سال)?"
+    rf"|(سال\s*)?\d{{4}}"
+    rf"|\d{{4}}\s*年(\s*\d{{1,2}}\s*月(\s*\d{{1,2}}\s*日)?)?|\d{{1,2}}\s*月(\s*\d{{1,2}}\s*日)?)$"
+)
+
+
+def t_numeric(s: str) -> bool:
+    n = norm(s)
+    if not n:
+        return True  # empty after normalisation: punctuation-only
+    if not any(ch.isalpha() for ch in n):
+        return True
+    return bool(_DATE.match(n))
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# T-LONG: > 8 whitespace tokens; a surface with Han characters and fewer than 2 spaces counts Han characters, > 16.
+def t_long(s: str) -> bool:
+    n = norm(s)
+    toks = n.split()
+    if "han" in scripts(n) and len(toks) < 3:
+        return sum(1 for ch in n if script_of(ch) == "han") > 16
+    return len(toks) > 8
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# T-SHORT: single character / short symbol (cf. OI-1074, 1-3 characters): <= 3 non-space characters, or exactly 1 Han
+# character for a surface that carries Han. (2-3 Han characters are ordinary words / names and are NOT flagged.)
+def t_short(s: str) -> bool:
+    n = norm(s)
+    compact = n.replace(" ", "")
+    if "han" in scripts(compact):
+        return len(compact) <= 1
+    return len(compact) <= 3
+
+
+def short_kind(s: str) -> str:
+    """Sub-split of T-SHORT: 'len1' / 'len2' / 'len3_acronym' (3 characters, letters all uppercase in the raw surface) /
+    'len3_other'. The low-value UNION counts len1, len2 and len3_other only (a 3-letter acronym is an identity risk,
+    OI-1074, not necessarily a non-entity)."""
+    raw = unicodedata.normalize("NFKC", s or "").strip()
+    n = norm(s).replace(" ", "")
+    if "han" in scripts(n):
+        return "len1"
+    if len(n) <= 1:
+        return "len1"
+    if len(n) == 2:
+        return "len2"
+    letters = [ch for ch in raw if ch.isalpha()]
+    if letters and all(ch.isupper() for ch in letters) and scripts(raw) <= CASED:
+        return "len3_acronym"
+    return "len3_other"
+
+
+CLASSES = ("pronoun", "lower_generic", "heading", "doc_title", "numeric_date", "long_gt8", "short_le3")
+
+
+def surface_flags(surface: str, elems: set[str], stem: str) -> dict:
+    lw = t_lower(surface)
+    return {
+        "pronoun": t_pronoun(surface),
+        "lower_generic": bool(lw),
+        "lower_untestable": lw is None,
+        "sentence_case": bool(t_sentence_case(surface)),
+        "heading": t_heading(surface, elems),
+        "doc_title": t_title(surface, stem),
+        "numeric_date": t_numeric(surface),
+        "long_gt8": t_long(surface),
+        "short_le3": t_short(surface),
+    }
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# TYPE STRINGS (item 2)
+_TSEP = re.compile(r"[\s_\-/.,;:()\[\]{}|+&]+")
+
+
+def type_norm1(t: str) -> str:
+    """case + surrounding-space fold."""
+    return unicodedata.normalize("NFKC", t or "").casefold().strip()
+
+
+def type_norm2(t: str) -> str:
+    """+ space / underscore / hyphen / punctuation unified to one space."""
+    return _TSEP.sub(" ", type_norm1(t)).strip()
+
+
+_NO_SING = {"news", "series", "species", "status", "physics", "economics", "mathematics", "logistics", "electronics",
+            "aerospace", "gas", "bus", "lens", "chassis", "analysis", "basis", "thesis", "ethics", "politics", "means",
+            "headquarters", "process", "address", "business", "class", "glass", "mass", "access", "virus", "campus"}
+
+
+def _sing(w: str) -> str:
+    if len(w) <= 3 or not w.isascii() or w in _NO_SING:
+        return w
+    if w.endswith("ies") and len(w) > 4:
+        return w[:-3] + "y"
+    if w.endswith(("sses", "xes", "ches", "shes", "zes")):
+        return w[:-2]
+    if w.endswith("s") and not w.endswith(("ss", "us", "is", "os")):
+        return w[:-1]
+    return w
+
+
+def type_norm3(t: str) -> str:
+    """+ English plural -> singular per token (ASCII tokens only)."""
+    return " ".join(_sing(w) for w in type_norm2(t).split())
+
+
+COARSE = [
+    ("unknown", None),
+    ("concept", None),
+    ("person", "person people individual author researcher scientist engineer employee staff ceo director manager officer "
+     "president professor expert scholar politician official leader founder writer character human member worker "
+     "physician doctor student scientist artist actor player journalist minister chairman head contact speaker "
+     "человек персона личность автор 人物 人 作者 شخص فرد نویسنده"),
+    ("organization", "organization organisation company corporation firm agency institution institute university government "
+     "ministry department committee association party bank vendor manufacturer supplier enterprise business team "
+     "council commission union foundation school college laboratory lab startup ngo authority regulator court army "
+     "military publisher operator provider brand subsidiary consortium org body club community "
+     "организация компания предприятие учреждение ведомство 组织 公司 机构 企业 部门 سازمان شرکت نهاد موسسه"),
+    ("place", "location place country city region state province area site building address river mountain district town "
+     "village territory continent airport port geographic geography geo location landmark sea island lake capital "
+     "место город страна регион 地点 地方 国家 城市 地区 مکان شهر کشور منطقه"),
+    ("document_work", "document article publication paper report book title journal news newspaper magazine website webpage "
+     "page chapter section contract agreement manual guide letter email memo presentation thesis study file record "
+     "form patent film movie song album work blog post issue volume edition series headline citation reference "
+     "документ статья отчет отчёт книга 文件 文档 文章 报告 书 سند مقاله گزارش کتاب"),
+    ("standard_legal", "standard specification spec protocol regulation law act directive norm rule certification guideline "
+     "convention treaty policy legislation statute decree requirement clause "
+     "стандарт закон норматив 标准 规范 法规 法律 استاندارد قانون"),
+    ("event_time", "event conference meeting date time period year era war election incident accident campaign program "
+     "programme project initiative mission operation festival ceremony season day month quarter century "
+     "событие 事件 会议 رویداد"),
+    ("quantity_metric", "metric parameter measurement quantity value property attribute indicator rate index variable "
+     "statistic price cost currency number percentage ratio amount figure score unit dimension frequency voltage "
+     "temperature size weight capacity specification_value "
+     "показатель параметр 参数 指标 数值 پارامتر شاخص"),
+    ("product_device_material", "product device equipment component hardware machine instrument tool vehicle aircraft ship "
+     "weapon part sensor chip processor module material substance chemical compound drug medication medicine food "
+     "element mineral gas fuel battery engine motor car satellite rocket robot "
+     "устройство продукт оборудование материал 设备 产品 材料 器件 دستگاه محصول تجهیزات ماده"),
+    ("system_software_tech", "system software technology application app platform program service network algorithm framework "
+     "library database model architecture infrastructure interface api tool_kit toolkit language code os firmware "
+     "система технология 系统 技术 软件 平台 سیستم فناوری نرم افزار"),
+    ("abstract_method", "method process technique procedure approach theory principle phenomenon field discipline topic "
+     "activity function feature concept_type idea issue problem condition state disease role task capability "
+     "metodology methodology strategy practice mechanism effect "
+     "метод процесс 方法 过程 概念 روش فرآیند مفهوم"),
+]
+_COARSE_KW = [(name, set(kw.split()) if kw else set()) for name, kw in COARSE]
+GENERIC_VOCAB = set().union(*[kw for _, kw in _COARSE_KW]) | {"unknown", "concept"}
+
+
+def coarse_class(t: str) -> str:
+    n3 = type_norm3(t)
+    if n3 in ("", "unknown", "none", "null", "n a", "other", "unspecified"):
+        return "unknown"
+    if n3 == "concept":
+        return "concept"
+    toks = set(n3.split())
+    # whole-string check first for multi-token keywords written without separators
+    for name, kw in _COARSE_KW[2:]:
+        if toks & kw or n3 in kw:
+            return name
+    # Han / Arabic-script types: substring match against that class's non-ASCII keywords
+    for name, kw in _COARSE_KW[2:]:
+        for k in kw:
+            if not k.isascii() and len(k) >= 2 and k in n3:
+                return name
+    return "other"
+
+
+def is_generic_type(t: str) -> bool:
+    """A type string printable in the committed report: every token is in the coarse vocabulary."""
+    n3 = type_norm3(t)
+    return bool(n3) and all(w in GENERIC_VOCAB for w in n3.split())

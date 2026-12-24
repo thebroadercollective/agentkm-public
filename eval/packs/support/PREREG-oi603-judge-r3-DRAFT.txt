@@ -1,0 +1,648 @@
+PREREG — OI-681 support-judge validation, REVISION 3 (DRAFT, UNTAGGED) — THE LIVE JUDGE AND d3 SCORED PER LANGUAGE ON
+ONE SET OF LABELS, REPORT-ONLY (lane s143-judgecard, session 143, 2026-11-28)
+
+STATUS: a DRAFT. Nothing here is tagged or signed; no model was called and no rater dispatched. The tag is the
+controller's records act. The card is
+eval/reports/session-143/lanes/s143-judgecard/CARD-OI-681-judge-validation-r3.txt.
+THE KIT IS BUILT (scripts/oi681/) AND THE ZERO-COST STAGING READ HAS RUN: its results are section 12. The limits of
+3.6 (0.02) and of section 4 (0.05) were committed and pushed (d44cde9d5) before that read.
+REVIEWED: Fable 5.2, FULL tier, PASS with 13 MINOR and 5 NIT
+(/home/user/km-runs/s143/reset2/review/REVIEW-JUDGECARD-R3-fable.txt, on 05b6b0a7d). THIS TEXT IS THE FOLD of that
+review (m1-m13, n1-n5), of the owner's answers R-143-105 and R-143-106, of the controller's decisions D-779 and
+D-782, and of the Opus 5.5 kit review and attestation (/home/user/km-runs/s143/reset2/review/REVIEW-JUDGEKIT-opus.txt, on ef15c0c85: both PASS; K1-K4
+and its nits are folded here and in the kit).
+CITE BASE: R-143-* = origin/s143-controller:eval/reports/session-143/owner-rulings.txt at that id; D-768, D-770, D-779,
+D-782, D-788 =
+origin/s143-controller:eval/reports/session-143/CONTROLLER-DECISIONS-20261123-wave10.txt at that id (neither file is on
+main). "d3agree (6)" = origin/s143-d3agree ffc621599:eval/reports/session-143/lanes/s143-d3agree/REPORT.txt section 6
+SUPPORT, with its two reviews /home/user/km-runs/s143/reset2/review/REVIEW-D3AGREE-opus.txt and
+REVIEW-D3AGREE-FOLD-opus.txt. Code cites are at main df6ec5f38. Probe lines are cited by key ("JC3 ...") from
+eval/reports/session-143/lanes/s143-judgecard/probes/judgecard_sizing.out
+(sha256 e9220328e0a34d0e75e70b2fcb816cf74abaa65f8d9d919203e2103617fee404; two runs byte-identical).
+
+====================================================================================================================
+0. WHAT REVISION 3 CHANGES (what is retired, what is kept)
+====================================================================================================================
+Revision 1 (PREREG-oi603-judge.txt, tag oi603-judge-tag1) is a record. Revision 2's draft
+(PREREG-oi603-judge-r2-DRAFT.txt) stays in place as the PIN RECORD: tests/unit/claims/test_oi681_judge_repin.py reads
+its re-pin block. Revision 3 replaces the DESIGN; it edits neither file's pins.
+RETIRED (not applied to any reading of this check):
+  - revision 1's VERDICT RULE and every bar in it (rec, wrong, alt_hard, alt_soft, hard_case, the n-minima), its RELAY
+    BAND and DECISIVENESS block: R-143-98 allows figures and ranges only;
+  - R-131-14's 3-in-10 line and R-131-18's "a failing validation switches the judge off and reverts its rescued
+    facts": by R-143-105 neither acts on this check. It reports figures and ranges for the judge and d3 per language;
+    nothing switches off or reverts automatically; the owner then decides keep / hand to d3 / off. The 3-in-10 line
+    is printed NOWHERE, neither as a pass line nor as a reference (R-143-98; D-779 (1));
+  - the PRE-TAG RE-SIMULATION (REGISTER / REFUSE) and revision 2's REGISTERS-LIKELY projection from the e-Smoke: there
+    is no verdict to register, and the frame is no longer a capture sample (section 3);
+  - the altered legs as gated arms (ALT-HARD, ALT-SOFT, HARD-CASE, the redraw), the 680-call budget, the two tie-break
+    reads on disputed rescues, the cosine comparator;
+  - Fable raters (LANE.16: all labelling is Opus 5.5) and revision 1's derived per-call timeout (ING.14, ING.23).
+KEPT, by reference to revision 1 (same text, same code):
+  - THE JUDGE CALL (one guided-JSON call per chunk group, at most 16 claims, enum verdict, integer line index,
+    thinking off, temperature 0, cache busted, gateway only, the NO-ANSWER rule, the L4 blank-line rule);
+  - THE NON-MODEL POST-CHECK and DISPOSITIONS as the production module km.claims.support_judge decides them;
+  - the label instrument: eval/packs/support/rubric-v1.txt
+    sha256 63c881d7524b02b1cc15b0be664c7fdea6b5a47413a09733c69d626212ae24aa (section 4 says when PART N gets an
+    addendum), the confined rater kit's rules, label resolution on S-ness with a third read;
+  - revision 2's re-pin block and its re-read trigger (the four moved files; the pin test).
+NEW: d3 beside the judge (R-143-87 (2)); four first-class languages, 100 NEW not-supported labels in each (R-143-90,
+R-143-93, R-143-106); ONE draw, which the d3 prompt trial consumes (R-143-102, D-779 (2); section 3 is the one
+specification, LANE.06) through a units file this kit writes (D-782; 3.12); figures and ranges only (R-143-98).
+
+====================================================================================================================
+1. WHAT IS MEASURED
+====================================================================================================================
+Two models answer one question about one claim and its passage: "is the claim fully supported by text within the
+chunk?" (R-122-14; the rubric's question). Each is scored against the same labels, per language, on its own
+(R-143-38: no cross-language comparison).
+  THE JUDGE  the production residual judge: prompts/support_judge/v1.md
+             (sha256 088270481ade82111652159b67d951ad32ce4c05d4640998285e328235347ff5) on km-extract. Two answers
+             per item are scored, never mixed:
+               verdict  "says supported" iff the judge's verdict is SUPPORTED (PARTIAL and UNSUPPORTED = not);
+               acted    "stored as supported" iff production's judge_acted is true AND floored is false (the code's
+                        reader rule, src/km/decide/sites.py; floored is false on every frame row today and the kit
+                        asserts it). It is the verdict, then the non-model post-check and the two production
+                        refusals: what the store holds.
+  d3         the decision model on km-decide, question support.verdict.v2
+             (question_sha256 ff29ada81368605ec9b56960ad1fac2bdfbdb2c035129aafa6ea3681427cf6d2; pin digest
+             0e68ee28a8a3c4df; "JC3 SUPPLY export question_ids"): "says supported" iff p >= 0.5
+             (km.decide.state.read_answer). d3 gives no line, so it has no "acted" answer.
+  THE TRUTH  the rubric label: S = supported; P and U = NOT supported; J (vacuous) EXCLUDED for both models
+             (D-768 n2). One map for both models, both parts and the trial.
+
+====================================================================================================================
+2. THE TWO PARTS (reported apart; R-143-89, R-143-90, R-143-106, D-768)
+====================================================================================================================
+PART N (NEW; THE FIGURES OF RECORD)
+                 this run's judge cases, drawn from the d3-recorded support rows (section 3), labelled by two Opus 5.5
+                 reads (section 4), in en, ru, zh and fa, 100 new not-supported labels in each. Both models' answers
+                 are ALREADY RECORDED on every item (the export's production_outcome / production_detail and answer /
+                 p): ZERO model calls.
+PART R (REUSED; A SIDE CHECK, R-143-106)
+                 the OI-603 support set, en and ru only: 815 real items with Fable-silver labels ("JC3 REUSED en all",
+                 "JC3 REUSED ru all"): en S 574 / not-S 49 / J 19; ru S 132 / not-S 33 / J 8. Neither model has a
+                 recorded answer on them under today's prompts: both are run LIVE (section 8).
+                 d3 is scored on the OI-603 TEST split; the dev split is printed apart (D-768 n4: session 141 chose a
+                 d3 phrasing on that dev split; if the trial lane's reviewed code reading shows the recorded question
+                 was never one of those phrasings, the controller may lift the restriction). Test split: en S 446 /
+                 not-S 40; ru S 96 / not-S 23 ("JC3 REUSED en test", "JC3 REUSED ru test").
+                 WHAT PART R CAN GIVE THE JUDGE (review m10): only 23 (en) and 17 (ru) of its not-S items were drawn
+                 from a judge frame; 26 and 16 come from the general sample only ("JC3 REUSED en notS_usable
+                 by_wave"). Its lines of record: the STORED figure on the items today's deterministic check would
+                 send to the judge (the eligible items; their not-S count per language is printed as soon as the
+                 zero-cost check of section 8 has run); the VERDICT lines, and the paired comparison, on all items,
+                 the not-eligible ones flagged.
+The parts are never pooled: there is NO mixed line (R-143-106). They differ in frame (the judge's own cases of this
+store / a general claim sample of the pre-reset store), in label source (Opus 5.5 two reads / Fable 5.1, 212 of the
+815 items on a single read: "JC3 REUSED en label_source", "JC3 REUSED ru label_source") and in how the answers
+exist (recorded in production / re-run).
+
+====================================================================================================================
+3. THE DRAW SPEC (standalone; OWNED HERE; ONE draw, D-779 (2): lane s143-d3prompt consumes it and defines none)
+====================================================================================================================
+3.1 SOURCE. The e-Final d3 record export, local-only:
+      eval/reports/session-143/storep/run-1/wake-r2/local-only/decide-records.jsonl (.done marker required)
+      sha256 65bb1b4a2544941e7507c13a7d10ca1ffd748f9102050b35fad1122ccb5d59d7; site support, outcome recorded:
+      38,333 rows over 860 documents ("JC3 SUPPLY export support recorded_rows").
+    The document's language and source type and each kept claim's stored 'from' verdict are read from km READ ONLY by
+      the kit itself (MIG.06, MIG.12). The kit must reproduce 3.4's eight digests; if it does not, it STOPS and
+      reports by cause; the digests are never re-pinned to a new read.
+3.2 FRAME AND STRATA. One stratum per first-class language: the document's km.documents.language in en, ru, zh, fa.
+    No other stratum; no source-type quota (source type is printed, not drawn on).
+    A recorded row is IN the frame when production's final disposition is
+      kept, and the stored claim's judge record says the judge was asked from an accept-eligible verdict:
+        PARTIAL not missing polarity, or NO_READING(value_text | value_text_truncated); or
+      grounding_failure (a NO_READING the judge did not rescue; its accept-eligibility is read from the capture at
+        staging, 3.6).
+    OUTSIDE the frame, counted per language ("JC3 SUPPLY <lang> outside_frame"): overlap_dropped rows (a duplicate of
+      a kept claim), kept rows of the report-only classes (PARTIAL missing polarity, value_boolean_paraphrase) or with
+      no stored judge record, and the 2,439 dropped_thinned rows (no d3 answer).
+3.3 DEDUP FIRST. Rows in record_id order; a row whose subject_key or claim_id was already taken is dropped (one row
+    per claim, the lowest record_id). Removed: en 371, ru 437, zh 322, fa 319.
+    Frame after dedup ("JC3 SUPPLY <lang> recorded_rows"):
+      en 4,942 rows (4,577 kept + 365 grounding_failure) in 127 documents
+      ru 7,525 rows (6,796 + 729) in 198 documents
+      zh 4,489 rows (3,717 + 772) in 117 documents
+      fa 5,470 rows (4,377 + 1,093) in 129 documents
+3.4 SEED AND ORDER. SEED = "oi681-judge-r3-draw-v1" (a string, used for nothing else). h() = km.decide.sites.unit_hash.
+    Within a document, items are ranked by h(SEED, "item", subject_key) (ties by subject_key) and cut at 40 per
+    document. The language's ORDER is every kept item sorted by
+      (rank in its document, h(SEED, "doc", doc_sha256), h(SEED, "item", subject_key)).
+    So the order is DOCUMENT-FIRST and UNENRICHED: one item of every document, then a second of every document, and
+    so on. Units available at 40 per document: en 3,853, ru 5,973, zh 3,605, fa 4,271 (17,702 in all); after
+    3.6's skips en 3,764, ru 5,898, zh 3,504, fa 4,142 are staged (section 12).
+    Order digests (sha256 over the subject keys in order, first 16 hex; "JC3 DRAW <lang> order_digest"):
+      en first 400 d11da7523ff38d6c, full d78822a193541138     ru first 400 d15e9d6123625172, full 5f1fde10050e20fb
+      zh first 400 57f927bb2b17087d, full 5d7b602a0ee36e85     fa first 400 7f35d4f985be312f, full f41ff4367ebd852d
+3.5 TRANCHES. A tranche is a PREFIX BLOCK of a language's order. Nothing is ever drawn out of order.
+    TRANCHE 1 = the first 400 units of each language: THE UNENRICHED RATE TRANCHE. It covers every document of the
+      frame (en 127, ru 198, zh 117, fa 129) with at most 4 items of one document ("JC3 SUPPLY <lang>
+      first_400_units"). It is part of the round, not a pilot (R-143-52): its labels count toward the total.
+    LATER TRANCHES = the next blocks of the same order; each block's size is fixed at its staging, before any of its
+      labels exists (section 7).
+    THE SNAPSHOT. The store moves (the ingestion window re-extracts and re-processes documents; adjudication runs).
+      So at the FIRST staging every unit of the WHOLE order (17,702) is read once and written local-only with
+      checksums: the claim fields, the chunk text and section, the capture record of a dropped claim, the rebuilt
+      state and its flag, and the sources of the known-answer units. Every later tranche is staged from the
+      snapshot alone; the store is not read again.
+3.6 STAGING SKIPS (in place; a skipped unit is never replaced and the order is never re-drawn), printed by frame
+    class (kept / grounding_failure) and by cause:
+      not_eligible   a grounding_failure row whose capture verdict is not accept-eligible (the mirror of the kept
+                     rows left outside the frame in 3.2);
+      unreadable     a row whose claim or chunk can no longer be read: a kept row whose km.claims or km.chunks row is
+                     gone; a grounding_failure row no capture record reproduces;
+      oversize       a rendered unit over the shard byte budget (LANE.14).
+    THE ONE PATH FROM THE JUDGE'S ANSWER INTO SELECTION (review m7) is "unreadable": only a claim the judge did not
+    rescue is read from the capture. Registered before the read: READABLE YIELD = 1 - unreadable / frame units, per
+    language and frame class; if the two classes' readable yields differ by more than 0.02 in a language, the
+    JUDGE's lines of that language are NO READING until the cause is filed and the staging re-run.
+3.7 THE STATE-MATCH FLAG. Each unit is rebuilt into d3's state {claim, section, lines}
+    (km.decide.state.SUPPORT_STATE_KEYS) with production's own functions (km.claims.support.build_view and lines,
+    km.claims.support_judge.display_lines, km.decide.sites.canonical_json and strip_nul); state_match = (sha256 of
+    its canonical JSON == the row's state_sha256). The flag is computed at the snapshot, at zero cost, for every
+    unit. It NEVER gates the frame, the labelling or the judge's scoring (review M1 (iv)); it gates only d3's
+    scoring and the paired comparison (section 5). A matched unit is shown to the readers with the matched state's
+    claim fields; an unmatched kept unit with the stored fields, flagged.
+    ONE READ, ONE FLOOR (D-779 (3)): the rebuild is run once, here, for both lanes; the trial's units file holds
+    the state-matched units only (3.12). The yield is printed by language x source type x frame class, and by the judge's recorded group
+    (A = judge not supported; B = judge supported, non-model post-check failed; C = judge supported, post-check
+    passed; a count beside the flag, never beside a label). A language whose yield over its whole order is under
+    0.90 is a renderer finding: d3's lines and the paired comparison of that language are NO READING until it is
+    resolved; nothing is engineered around it.
+3.8 WHAT SELECTION MAY DEPEND ON. The seeded order, and nothing else. Never a model's answer, never the judge's
+    verdict, never d3's p. The stop rule (section 7) reads LABEL COUNTS only. So per-class recall is unbiased for
+    both models on every prefix.
+    NO SCORING BEFORE THE STOP (review m9): no model answer is joined to a label of a language before that
+    language has stopped (the scorer refuses a language with no stop record). Raising a language's target later is
+    a recorded controller decision made on label counts alone.
+3.9 THE d3 PROMPT TRIAL CONSUMES THIS DRAW (R-143-102; D-779 (2); D-782). The trial labels nothing, draws nothing
+    and selects nothing. It asks its four questions on EVERY staged, state-matched unit of the tranches staged so
+    far, read from the units file this kit writes (3.12); its d3 calls read no label and may run from the staging
+    on. IT IS SCORED PER LANGUAGE ONLY AFTER THAT LANGUAGE'S LABEL ROUND HAS STOPPED (D-782), on that language's
+    labelled units: 3.8 holds for the trial with no exception, and the label file it reads (3.12) holds no language
+    without a stop record. Its A / B / C split (3.7's groups) is a printed by-product: the groups travel in the
+    units file, never in a rater file and never in a label file. The trial asks d3 again with other wordings; it
+    changes no recorded answer and no label, so no figure of this check moves when it runs. One d3 driver serves
+    both lanes (D-779 (3); owed with the first live d3 leg, section 8).
+3.10 STRATUM E (enrichment before labelling) IS OFF. It is a recorded fallback only. If a controller decision ever
+    switches it on, it must FIRST be re-specified here to the trial's three groups (A, B, C) with recorded inclusion
+    probabilities, be labelled blind in the same round, and stay out of every figure and every rate of this check.
+3.11 THE LABEL FILE (local-only: <run root>/local-only/labels/labels-<lang>.jsonl, written by `jc_kit.py
+    resolve`). One line per RESOLVED unit: unit (the recorded row's record id, as a string) and resolved (S | P | U
+    | J); beside them the language; position in the order; doc_sha256; subject_key; record_id; frame class; source
+    type; state_match; the claim weight; the reads by slot; label (the same value as resolved); how it was resolved
+    (agree | third); whether the first two reads agreed. A unit that is not in the file is unread or still owes its
+    third read. ENFORCED AT THE STOP (review K2): `stop` refuses unless every staged shard of the language is read
+    and audited in both slots, every staged unit has both reads, no third read is owed, the last resolve reported
+    no problem in the language (per language, D-788 (b)), nothing of the language was staged, read or audited
+    after that resolve (the kit recounts its staging, its reads and its audits at the stop), the label file is the
+    one that resolve wrote, and the language's instrument state is PASS and not INTERIM (section 6; D-788 (a)); so
+    at its stop every staged unit of its tranches is in the file.
+    The stop record (labels/stop-<lang>.json) stamps the file's sha256. It carries no model answer: the scorer joins
+    answers by record_id after the tag and after the stop (EVAL.14, 3.8).
+3.12 THE d3 PROMPT TRIAL'S TWO FILES (D-782: this kit writes both; local-only, under <run root>/local-only/trial/).
+    THE UNITS FILE  units-t<N>.jsonl, written by `jc_kit.py trial-units` once tranche N is staged: ONE LINE PER
+      STAGED, STATE-MATCHED UNIT of tranches 1..N of every language. No selection: only a unit skipped under 3.6 or
+      unmatched under 3.7 is left out, and both are counted. Lines are in the order (position in the draw, then en,
+      ru, zh, fa), so every prefix holds the four languages about equally. Keys, exactly these, in this order:
+        unit          the recorded row's record id, as a string: the join key of the label file
+        lang, doc     the language; the document's doc_sha256
+        state         {claim, section, lines}: the state d3 was shown, rebuilt from the snapshot
+        state_sha256  the RECORDED row's hash. A line is written only when the sha256 of state's canonical JSON
+                      equals it; a state-matched unit that does not rebuild stops the step and nothing is written
+        recorded_p    the recorded row's p for support.verdict.v2, a number in [0, 1]
+        group         A | B | C of 3.7, from the recorded row's production fields alone: A = production_outcome is
+                      not judge:SUPPORTED (a judge that returned no verdict is in A and is counted); B =
+                      judge:SUPPORTED and production_detail.post_check is not "pass"; C = judge:SUPPORTED and
+                      post_check is "pass"
+        w             the unit's claim weight of 5.6 (0.0 for a unit of a document with no stored judged claim)
+        judge_S       true when production_outcome is judge:SUPPORTED
+      Nothing is defaulted: a row without a usable p, or a unit without a weight, refuses the step. A later tranche
+      gives a NEW file units-t<N>.jsonl over tranches 1..N; an existing file is never replaced by other bytes.
+      ITS SHA256 IS STAMPED in counts/trial-units-t<N>.json and on the "JCU t<N> FILE" line of
+      counts/trial-units-t<N>.out, both committed in this lane's counts directory; the trial binds that sha at its
+      own tag. The file carries model answers (recorded_p, group, judge_S): it is never an input of a rater shard,
+      of a label file or of this check's stop rule, and no step of this kit joins it to a label.
+    THE LABEL FILE  labels.jsonl, written by `jc_kit.py trial-labels`: one line per resolved unit of every language
+      THAT HAS A STOP RECORD and of no other language; keys exactly unit, lang, resolved (S | P | U | J). A
+      language's lines are its label file of 3.11 at its stop record's sha (the step refuses a file changed after
+      the stop). No model answer. Its sha256 is stamped in counts/trial-labels.json with the languages it holds and
+      those it does not; a later stop gives the file again with one more language and a new stamp.
+      THIS FILE IS THE ONLY LABEL PATH THE TRIAL READS: a label file of 3.11 exists before its language's stop and
+      is never the trial's input.
+    A LANGUAGE THAT ENDS WITHOUT LABELS (section 6: its instrument state is not PASS, or its read set is NO READING)
+      never gets a stop record, so it would leave the trial waiting. It is recorded by `jc_kit.py end --lang <lang>
+      --decision <the recorded controller decision's id>`, which writes labels/end-<lang>.json FROM THE LAST
+      RESOLVE'S RECORDED STATE: the reason class is derived by the kit, never typed, and the act is refused for a
+      language whose recorded state gives no reason. That resolve must be CURRENT (round-2 review E1): the kit
+      recounts the language's staging, reads and audits and refuses ("resolve again") when any of them moved. `trial-labels` then writes the stamp even when no language
+      has stopped, and names such languages in counts/trial-labels.json:
+        "ended_without_labels": a list, in the order en, ru, zh, fa, empty when there is none, of
+            {"lang": <language>, "reason": "guard_fail" | "g2_fail_after_audit" | "no_reading",
+             "guards_missed": [of "G1_planted_catch", "G2_control_S", "G3_agreement"], "gross_stop": true | false,
+             "decision": <the id>}
+          A guard MISSES when it does not hold on at least 5 reads, and for G1 and G3 only when that guard's own
+          gross stop fired or the language's state is not INTERIM (section 6: on an interim state only the gross
+          stop and the G2 pause act; FAIL is read at the end). guard_fail = G1 or G3 misses in that sense.
+          g2_fail_after_audit = only G2 misses and the audit's recorded finding is over-strict readers, given as
+          `--g2-audit over-strict`; without it a language paused on G2 is refused (section 6: unsound controls are
+          not an end). no_reading = no guard misses in that sense, but at the current resolve a shard of the
+          language has no clean audit or a structural fault. Section 6 lists NO READING as a run-level refusal:
+          the `end` act records it for the LANGUAGE whose shard caused it and for no other, and the recorded
+          decision carries what the kit does not know, that the shard was refused twice (EVAL.33).
+        "languages_stopped": {<language>: {"rows", "labels_sha256"}} (their lines are in labels.jsonl);
+        "languages_open": [the languages with neither record].
+      The three sets are disjoint and cover the four languages. An ended language's labels are in no file the
+      trial reads and are never scored; it is never stopped and gets no further tranche.
+    TRANCHE 1 (section 12): units-t1.jsonl has 1,569 lines, sha256
+      772d1b1ab48df8c3705fe396d9547c6803060940f78ceaa2faa0a59eae6abccb.
+
+====================================================================================================================
+4. LABELS (Opus 5.5 only; LANE.16, R-142-242; under the tag)
+====================================================================================================================
+  READS       every unit is read by two Opus 5.5 agents with separate contexts (slots A and B), blind to both models'
+              answers and to each other; a transcript audit of every rater (LANE.04). The agent type is an Opus 5.5
+              fork of oi603-rater, body unchanged except the round and the model (the round-7 fork is the
+              precedent); its install is owed (section 11).
+  RESOLUTION  S-ness first: both reads S, or both not S -> agreed; a split -> a THIRD Opus read decides. Then, among
+              the not-S: J iff at least two reads say J; a J-against-P/U split with no third read gets one; no
+              majority -> UNRESOLVED (excluded, counted). P against U does not matter to any figure of record.
+              With its third read in, the rule always gives a label: UNRESOLVED names only a unit whose third
+              read is still owed, which is in no label file and holds its language's stop (3.11).
+  KNOWN-ANSWER UNITS, per language, built by code and hidden in the shards at seeded positions (half of them in
+              the language's first block, tranche 1, and the rest in its SECOND block, whatever that tranche's
+              number: a language may sit a tranche out). Their sources are claims of that language the deterministic check stores as supported in
+              this store, with no judge record.
+                40 PLANTED    revision 1's A10 text-value swap (scripts/oi603/card/build_pack.py `alter`): the true
+                              label is not-S of the GROSS kind (U). They feed guard G1.
+                40 CONTROLS   other such claims, unaltered: expected S by construction of the deterministic check,
+                              which is not a label. They feed guard G2.
+                20 SOFT       planted units of the PARTLY-supported kind (review m1): a unit swap (A6), a scope year
+                              moved by one (A7), the adjacent table cell's value (A8); where a language cannot
+                              supply 20 of those, a far-entity swap (A5) fills the rest. Their catch is PRINTED per
+                              language and operator and GATES NOTHING (no reader has been measured on them, least
+                              of all in zh and fa). The built counts by operator and language are printed at
+                              staging; an operator that cannot be built in a language is named there.
+              BUILD GUARDS: an alteration is kept only when the altered value is absent from the chunk under the
+              pack's own construction view AND under the production fold rules of the chunk's language (a moved
+              scope year is checked the same way, so a Persian-digit year in the passage counts, review K1; a
+              unit swap needs no absence); an alteration
+              that would change the digit script of a value is refused. A source claim with a boolean value, or
+              whose value only repeats its entity, is never used: the rubric calls that vacuous, whatever the
+              deterministic check stored.
+              BUILT (section 12): in each of the four languages 40 planted, 40 controls and 20 soft units = 7
+              column, 7 scope-year and 6 unit alterations; no far-entity fill was needed in any language. The soft
+              units' truth is the operator pack's construction, not a label: it gates nothing.
+  SHARDS      sized by measured bytes with headroom, the first shard of each language and slot is the canary
+              (LANE.14); zh and fa have never been rated on this rubric, so their canaries carry enough planted and
+              control units to read G1 and G2 and are read before any further zh / fa shard is dispatched.
+  THE RUBRIC IN CHINESE AND FARSI (review m8). rubric-v1 was written for English and Russian and has no rule for a
+              value or a name given in another script than the passage (digits of another script, a transliterated
+              name). Registered before the count: at the snapshot the kit counts, per language, the units whose
+              value or whose entity has letters of a script, or digits of a digit family, that the passage does not
+              contain at all. If that share is above 0.05 of a language's units for either field, PART N gets a
+              short rubric ADDENDUM before the tag (a new rubric sha for PART N; PART R keeps v1); at or under 0.05
+              the rubric stays as pinned and the count is printed as a limit.
+
+====================================================================================================================
+5. SCORING (deterministic; no free text is compared, EVAL.12; the join is by record_id)
+====================================================================================================================
+5.1 MAP. Label S -> supported; P, U -> not supported; J and UNRESOLVED -> excluded for both models.
+5.2 EVERY OUTCOME CLASS HAS A DISPOSITION (EVAL.33):
+      judge verdict SUPPORTED -> says supported; PARTIAL, UNSUPPORTED -> says not supported;
+      judge "none" / NO-ANSWER -> says not supported (production leaves the claim as it was), counted, and every
+        figure is printed a second time with those items left out;
+      judge acted (and not floored) -> stored as supported; else not (whatever the verdict);
+      d3 recorded answer yes / no -> as recorded (p >= 0.5); a unit with state_match false -> excluded from d3's
+        figures and from the paired set, counted by language, source type and frame class; never excluded from the
+        judge's;
+      PART R live: a judge timeout or transport error is a plane failure (re-queued, never an answer); a d3 call that
+        ends void or with an error is re-sent once, then excluded and counted; an item today's deterministic check
+        would never send to the judge is still asked (section 8) and flagged not_eligible.
+5.3 FIGURES, per model, per language, per part: the counts n_S and n_notS; RECALL ON S = share of label-S items the
+    model says supported; RECALL ON NOT-S = share of label-not-S items the model says not supported; BALANCED
+    ACCURACY = their mean. Each with TWO intervals: the interval of record, a percentile bootstrap over DOCUMENTS
+    (5,000 resamples, seed "oi681-r3-boot"; PART R has no document id, its clusters are chunks), and the row-level
+    Wilson interval printed beside it and named as too narrow.
+5.4 PAIRED, d3 against the judge's verdict: on the units both models answered (PART N: state_match true; PART R:
+    the test split), the difference d3 minus judge in each recall and in balanced accuracy, with the same document
+    bootstrap, and the two discordant counts on each class. THE JUDGE IS ALSO PRINTED ON THE PAIRED SET (review m6):
+    if its recalls there differ from those on all units, the rebuild loss is not random, and the line shows it.
+5.5 WHAT THE STORE HOLDS (the judge's acted answer; PART N, and PART R on judge-eligible items only): of label-not-S
+    items, the share stored as supported; of the items the judge acted on, the share whose label is S. Beside the
+    first, the same share on the judge's VERDICT (1 minus the verdict's recall on not-S: the judge says SUPPORTED on
+    a not-S item, whether or not production then stores it). Intervals as 5.3. No line is printed beside either.
+5.6 WEIGHTING. The figure of record is on the DRAWN units as they stand: document-first, so every document counts
+    about equally and large documents are under-weighted against the claim population. Beside it, ALWAYS relayed
+    with it, the same figure CLAIM-WEIGHTED: each unit weighted by its document's stored judged claims over its drawn
+    units. For 5.5's store share the claim-weighted line is the one that describes the store. The weights are
+    approximate (dropped judged claims are not stored) and concentrated: the ten largest documents hold 0.27 to 0.51
+    of a language's judged claims, an effective 28 to 74 documents ("JC3 SUPPLY <lang> claim_weights"), so the
+    weighted range is wide and is shown with it. A document with NO stored judged claim (every judge case of it
+    was dropped) weighs 0: its units count in the figure of record and for nothing in the claim-weighted line
+    (ru 6 units in 3 documents, zh 1 unit in 1 document, all in tranche 1; "JCS <lang> ZERO-WEIGHT").
+    THE INPUT IS PINNED (review K4): the stored judged claims per document are read from
+    eval/reports/session-143/storep/run-1/wake-r2/local-only/d3agree/perdoc_judged.json, sha256
+    94a91f01de693d837bdeb849cb013a25dbf1f14014876beae12167a955571eea (853 documents, none listed with 0); the
+    snapshot refuses another file. ABSENT IS NOT ZERO: a document missing from that file is taken as "no stored
+    judged claim" only when every frame row of it is a dropped claim (the 4 documents above); a kept row is a stored
+    judged claim, so a kept row whose document is missing, or an entry that is not a positive count, stops the
+    snapshot with nothing written.
+5.7 PRINTED BESIDE, report-only:
+      - the split of not-S into P and U; the figures by frame class (kept NO_READING, kept PARTIAL,
+        grounding_failure) and by source type;
+      - d3 at other cut-offs of p (0.8, 0.9, 0.95) and its area under the curve, named as not the production
+        reading; and (review m5) d3's recall on not-S AT THE CUT WHERE ITS RECALL ON S EQUALS THE JUDGE'S, the cut
+        fitted on one half of the documents and read on the other, both ways (the halves by a seeded hash of the
+        document): the line that says whether d3 separates the two classes better or worse than the judge on the
+        same claims, whatever its bare 0.5 cut does;
+      - the readers (review m13): S-ness agreement overall and ON THE NOT-S CLASS, the share of resolved not-S
+        labels that needed the third read, and each model's recalls on the units both first reads agreed on;
+      - the soft planted units' catch per language and operator; the planted and control shares of G1 and G2;
+      - the state-match yield tables of 3.7 and the skips of 3.6;
+      - the label not-S rate per language with its interval: the TRANCHE-1 rate is the one quoted (review m12); the
+        rate over a count-stopped prefix is printed beside it and named as such;
+      - PART R: its planted items caught by each model, by operator; the not_eligible split; the repeat readings of
+        section 8.
+5.8 NO BAND, NO WORD, NO LINE. No threshold is put on any figure, no outcome word on a model, and no reference line
+    beside any figure (R-143-98, R-143-105).
+5.9 THE SCORER is the kit's `score` step (scripts/oi681/): it reads the frozen label file and the answers and writes
+    one counts file; it refuses a language with no stop record (3.8); two runs must be byte-identical
+    ("JC3 C4 DETERMINISTIC score_twice" shows it for the reference functions).
+
+====================================================================================================================
+6. THE INSTRUMENT'S STATE (the only PASS / FAIL in this check; PER LANGUAGE; about the LABELS, never about a model)
+====================================================================================================================
+Per language, on the reads collected so far (read at the canary, at every tranche boundary and at the end). Until
+all 80 planted and 80 control reads of a language are in, the kit prints its state as INTERIM: only the gross stop
+and the G2 pause act on an interim state, and AN INTERIM STATE REFUSES THE LANGUAGE'S STOP (a language's labels
+cannot be final before its own guards are complete; the second half of its known-answer units rides in its
+second block, so no language stops on tranche 1 alone). A language that ends without labels is recorded by the kit's
+`end` act (3.12).
+  G1  planted catch: share of the reads of the 40 value-swap units that say not-S   >= 0.80   (80 reads at full size)
+  G2  control reads: share of the reads of control units that say S                 >= 0.70   (80 reads)
+  G3  S-ness agreement of slots A and B on the language's own units                >= 0.78   (revision 1's floor)
+  GROSS STOP (revision 1's): at the canary and after every sub-wave, stop the language's dispatch when G1, G2 or G3,
+      read on at least 5, has a one-sided Wilson upper-95 bound below its floor.
+  PASS (the labels of that language may be used)      every guard holds at the end.
+  FAIL (the labels of that language are not used)      G1 or G3 fails, or G2 fails and its audit finds over-strict
+      readers (below): the language's labels are discarded and its figures are not relayed; the controller stops that
+      language's spend and applies the rule for a miss: a slip is recorded; a planted unit all three reads call S is
+      audited as a build flaw first; a rubric clause read another way is a PREREG revision with a new rubric sha, a
+      scoped review and a new tag.
+  G2 IS STAGED (D-779 (4)). The canary and tranche 1 read the controls first. A G2 miss PAUSES the language: no
+      label is discarded yet. The control units both reads called not-S get ONE Fable 5.2 read as a review of a BUILD
+      ARTEFACT (it labels nothing and enters no figure; LANE.16 is about labels). Two registered outcomes: the
+      controls are unsound -> they are rebuilt and only they are re-read, the language resumes; the readers are
+      over-strict -> FAIL.
+      THE "UNSOUND" OUTCOME HAS NO ACT IN THIS KIT (D-788 (c), on round-2 review E2): rebuilding and
+      re-reading a language's controls is a recorded KIT REVISION UNDER A NEW RUN ROOT for that language, with its
+      own scoped review; inside this run root a paused language stays paused (its stop is refused, its next
+      tranche needs a decision), and `end` refuses it unless the audit's recorded finding is over-strict readers
+      (D-788 (d)).
+  A LANGUAGE WHOSE STATE IS FAIL AND NOT INTERIM (G1 or G3 misses with all of its known-answer units read) GETS NO
+      FURTHER TRANCHE (D-788 (e)): `stage` refuses it and no --decision overrides that; its way out is `end`.
+      INTERIM is about the known-answer reads alone, so a G3 miss at any boundary after the language's second block
+      holds it in the same way. `end` is recorded only after the rule for a miss above has been applied; if that
+      audit finds a BUILD FLAW (a planted unit that is in truth supported), the kit has no act that takes the
+      unit out of G1 inside this run root: like unsound controls, that is a kit revision under a new run root.
+  NO READING (a run-level refusal)                     a digest of 3.4 not reproduced, a pin or sha mismatch, a failed
+      transcript audit, a shard quarantined twice, a readable-yield gap over 0.02 between the frame classes (the
+      judge's lines, 3.6), a state-match yield under 0.90 (d3's lines and the paired comparison, 3.7), a live leg
+      voided by a serve change, a decide pin digest other than section 1's (d3's PART R leg only).
+WHAT THE GUARDS ARE WORTH, exact, per language ("JC3 C4 ..." lines): a careful pair (0.93 of planted reads caught,
+0.90 agreement: the session-131 rounds' rates; 0.95 of control reads right: ASSUMED) holds with 1.0000; with a catch
+of 0.90 with 0.998, of 0.88 with 0.987. A pair catching 0.70 of planted reads is refused with 0.970; a pair reading
+0.60 of controls as S with 0.958. G1's floor is 0.80 on 80 reads per language, not revision 1's 0.85 on 100 pooled
+reads: at 0.85 a careful pair catching 0.90 would hold in a language with only 0.946 (all four: 0.80).
+G2 is NEW and its truth is unmeasured: how often a careful reader calls a deterministically-supported claim S is not
+known, least of all in zh and fa; a careful pair holds with 0.9998 / 0.989 / 0.876 if 0.85 / 0.80 / 0.75 of control
+reads say S. That is why a G2 miss pauses and is audited before anything is discarded.
+G3 only catches gross disagreement (review m13): two readers labelling independently at a not-S rate of 0.0875 agree
+on 0.84 of units ("JC3 STATE G3 chance_agreement"). It is kept, and 5.7's reader lines are printed beside it.
+WHAT THE GUARDS DO NOT COVER is section 10, L8.
+
+====================================================================================================================
+7. SIZING AND THE STOP (per language; R-143-93, R-143-106, D-768, D-779 (5))
+====================================================================================================================
+TARGET K = 100 resolved NEW not-S labels (P or U; J excluded) in PART N, in EVERY language (R-143-106).
+THE RATE is unknown per language. The only label-based figure is the session-131 judge frame's 42 of 480 = 0.0875
+    (another store, no zh, no fa): a stated prior. The judge's own not-S shares are verdicts, not labels.
+PLAN SIZE (95 % assurance, exact binomial; "JC3 SIZE units_for_P(notS>=100)", "JC3 SIZE PLAN K_100_per_language"):
+      per language    2,331 units at a rate of 0.05;   1,328 at 0.0875;   771 at 0.15
+      four languages  9,324;   5,312;   3,084
+    Reads = 2 per unit, a third read on about one unit in ten, and 800 reads of known-answer units (100 units per
+    language read twice): 11,955 reads at the prior; 20,380 at 0.05; 7,276 at 0.15. Supply covers each case in every
+    language. Stop condition (b) needs the target among state-matched units: about 1 / yield more units (1,398 per
+    language at the prior and a yield of 0.95; "JC3 SIZE state_match_yield").
+AFTER TRANCHE 1 (400 units per language less its staging skips; about 3,200 reads and the canaries): the language's
+    resolved not-S count k1 on its n1 STAGED units gives its rate and its plan size N = the smallest total with
+    P(not-S >= K) >= 0.95 under the beta-binomial predictive of the Jeffreys posterior Beta(k1 + 0.5, n1 - k1 + 0.5),
+    divided by the language's state-match yield; the kit computes it in one step, with k1 = the units that are BOTH
+    not-S and state-matched over all n1 labelled units, which carries the yield and the J share and gives the same
+    sizes; the rate's own uncertainty is counted once
+    ("JC3 TRANCHE1 n1_400 observed_notS"): k1 20 (0.05) -> N 2,804; k1 24 -> 2,247; k1 35 (0.0875) -> 1,432; k1 60
+    (0.15) -> 760. N prices the round; it does not end it.
+THE SPEND CHECKPOINT (review m3; D-779 (5)). The relayed range ends at the rate-0.05 plan: 2,331 units per language.
+    When a language's re-sized plan N passes 2,331 units, NO further tranche of that language is staged until the
+    controller has recorded a decision — continue toward the supply, or stop with the counts reached — and has told
+    the owner the measured rate and the cost as information (never a run-length question). ENFORCED AT THE
+    STAGING (review K3): `stage` for a later tranche refuses a language whose read set is not whole or whose last
+    resolve is older than a staging, a read or an audit (so a plan from before the latest tranche was read holds
+    nothing), or whose state is FAIL and not INTERIM (section 6; D-788 (e)): no decision overrides these. It refuses,
+    without --decision <the recorded decision's id>, a language past the checkpoint, paused on G2 or gross-stopped;
+    the decision's id and what held the language are stamped in that staging's manifest and counts; a language
+    with a stop record gets no further tranche. A stop below 100 narrows
+    R-143-106, so it is never automatic. Without a checkpoint the stop rule would drain the supply: 17,702 units,
+    about 38,000 reads ("JC3 CHECKPOINT").
+THE STOP (labels only, read at tranche boundaries): a language stops at the first boundary where
+      (a) resolved not-S >= 100, counted on ALL labelled units (the judge's frame), and
+      (b) resolved not-S among state-matched units >= 100 (d3's paired count), and
+      (c) the not-S units sit in at least 36 documents (revision 2's spread condition, per language; D-768 n3),
+    and where its instrument state is PASS and not INTERIM (section 6) on a whole, audited read set (3.11). So the
+    earliest stop is the boundary after the language's second block. A stop the controller decides at a checkpoint
+    after tranche 1 still needs that second block (it may be short; staged with --decision), because it carries
+    the rest of the language's known-answer units. A language's next block starts where ITS last block ended.
+    Otherwise the next block is staged, sized to the predictive N re-computed on all labels so far, subject to the
+    checkpoint. A language that reaches its 40-per-document supply short of (a)-(c), or is stopped at a checkpoint,
+    has its figures relayed with their counts and the line "target not reached", never withheld for that reason.
+DOCUMENT SPREAD of PART R is not readable (no document id): its not-S items sit in 24 (en) and 19 (ru) chunks, 20
+    and 15 on the test split ("JC3 REUSED en all", "JC3 REUSED ru all").
+WHAT A COUNT BUYS (95 % half-widths, no clustering, "JC3 WIDTH ..."): recall on not-S at n 100: 0.07 to 0.10; the
+    paired difference at n 100: 0.11 to 0.13; recall on S at n 600 or more: about 0.02 or less. PART R (en 40, ru 23
+    for d3): 0.11 to 0.15 and 0.14 to 0.19 for a recall. Document clustering widens each by about a fifth at a
+    design effect of 1.5.
+
+====================================================================================================================
+8. THE LIVE LEGS (PART R only, the side check; after the tag; EVAL.18, EVAL.25, EVAL.20)
+====================================================================================================================
+  JUDGE LEG (needs km-extract served, i.e. the ingestion window): the production module's prompt, schema and parser,
+    one call per chunk group of at most 16 claims, real items and planted items in separate calls: 239 + 106 = 345
+    calls; a 20 % repeat slice re-sent twice over (claim order reversed; the chunk's no-break-space twin; revision
+    1's C1 LIVE TWIN and RERUN, now printed as agreement figures with their intervals, never a gate): about 140;
+    3 checkable-answer probes and a 5-call rehearsal. CALL CAP 500 judge calls on the extract engines.
+    Today's deterministic check is run on every item first (zero cost): an item it would not send to the judge is
+    still asked, through the same render and parse functions with the eligibility refusal bypassed in the driver, and
+    flagged not_eligible. The acted answer exists for eligible items only (section 2).
+  d3 LEG (needs km-decide served; read at the point of use, PLANE rules): one unit per item, the production state
+    {claim, section, lines} built by the same functions the recorder used, question support.verdict.v2: 815 real +
+    198 planted = 1,013 calls, and a 20 % repeat slice: CALL CAP 1,250. Refused unless the question sha and the
+    decide pin digest equal section 1's, so both of d3's parts are one instrument. ONE d3 driver serves this leg and
+    the prompt trial (D-779 (3)).
+  BOTH: --adapter live asserted in the report header; the response cache busted on every call; gateway only (INV.06);
+    thinking stated off in code; client timeout = gateway + 100 s (ING.14, ING.23); every request through
+    km-dispatch /acquire; serve identity by the upstream served name at the start and end of each leg, a change
+    voids the leg; latency and call counts from the gateway ledger.
+  THE DRIVERS ARE OWED BEFORE THESE LEGS, NOT BEFORE THE TAG (review n5): revision 1's gateway transport was never
+    built (scripts/oi603/judge/card.py refuses `drive --transport gateway`). They are FULL-tier builds with their own
+    code review (REV.01), pinned by a leg record. PART N waits for none of it (R-143-52).
+
+====================================================================================================================
+9. SCHEDULE, BY SERVE
+====================================================================================================================
+  NOW, no serve needed:      the kit (scripts/oi681/: draw, snapshot, staging, known-answer units, shards, scorer);
+                             the zero-cost staging reads; the Opus fork's install; the pins and the tag; then ALL of
+                             PART N: tranche 1 and its canaries, the rate reading, the later tranches, the
+                             instrument state, and the scoring of BOTH models in all four languages on their
+                             recorded answers. The trial's units file exists from each staging (3.12); the
+                             trial's figures of a language follow that language's stop (D-782).
+  WHEN km-decide IS SERVED:  d3 on PART R (1,013 calls); the trial's own d3 calls, on its lane's budget, from the
+                             staging on. D-770 records km-decide served in the retrieval phase too;
+                             the driver reads the serve at the point of use and assumes no layout.
+  IN THE INGESTION WINDOW:   the judge on PART R (km-extract; up to 500 calls), one item of R-143-88's one window.
+  The PART N figures do not wait for the window. PART R is a side check and needs both live legs.
+
+====================================================================================================================
+10. LIMITS (the imperfection ledger; each is relayed with the figures)
+====================================================================================================================
+  L1  PART N's frame is the judge's own cases: the residual of the deterministic check. Its figures say nothing about
+      support in general, and nothing about claims the deterministic check settles.
+  L2  The recorded rows are at most 64 per document, chosen by a seeded hash, and the draw is document-first: the
+      figure of record weights documents about equally; the claim-weighted figure is always relayed beside it (5.6).
+  L3  The judge was asked in chunk groups of up to 16 claims and d3 one claim at a time; each model is scored as
+      production ran it.
+  L4  The recorded answers are one run on one serve. The only repeat evidence is the 1,065 subjects recorded twice or
+      more: d3's answer was the same in 1,065, the judge's in 1,033 ("JC3 RERUN natural_repeats").
+  L5  d3 cannot replace the judge as built: an upgrade needs the judge's line for the post-check. A d3 figure bears
+      on a re-design, not on a switch. d3's bare 0.5 cut was never fitted; 5.7's matched-recall line is the fairer
+      comparison of the two models' separation.
+  L6  PART R: labels are Fable 5.1 silver, 212 of 815 on a single read; the items are from the pre-reset store; only
+      23 (en) and 17 (ru) of the not-S items came from a judge frame; the language field is by script, not the
+      document's; no document id; no unit field on any item ("JC3 REUSED claim_fields_present"); the judge is asked
+      about claims production would never send it.
+  L7  The controls are supported by construction of the deterministic check, not by a label; G2's own share is
+      printed and a miss is audited before any label is discarded.
+  L8  WHAT THE HIDDEN UNITS GUARD (review m1). G1's planted units are value swaps: they catch readers who are GROSSLY
+      lenient. G2's controls catch readers who are grossly over-strict. Neither catches a pair that is lenient on
+      PARTIAL binding (reads a partly-supported claim as supported): it would catch every value swap, call every
+      control S and agree with itself. Yet most not-S labels are of the partly kind (the reused set: P 34 / U 15 in
+      en, P 31 / U 2 in ru). Such a lean would mean fewer not-S labels, of the easy kind: both models' recall on
+      not-S overstated and the store's not-supported share understated. What makes it visible, without gating: the
+      soft planted units' catch per language and the split of not-S into P and U (5.7).
+  L9  The label not-S rate may differ between a document's first items and its later ones; the stop is by count, so
+      this moves the cost, not the figures. The rate over a count-stopped prefix is not the tranche-1 rate.
+  L10 The 2,439 thinned rows and the overlap_dropped rows are outside the frame (d3agree (4): thinning shows no bias
+      on the judge's outcome).
+  L11 READER ERROR (review m13). Two reads by one model can share a lean, and G3 sits near chance at this
+      prevalence. With plausible reader error, 3 to 13 in 100 resolved not-S labels can be truly S: that pulls both
+      models' recall on not-S down and the store's not-supported share up. 5.7's reader lines show its size.
+  L12 THE RUBRIC IN zh AND fa (review m8): section 4's count and, where it applies, the addendum.
+
+====================================================================================================================
+11. OWED BEFORE THE TAG (in order; the review's section 7)
+====================================================================================================================
+  O1  DONE: the owner's answers (R-143-105, R-143-106) and the shared draw contract (D-779; 3.9, 3.10).
+  O2  BUILT AND REVIEWED (Opus 5.5 code review, PASS with 4 MINOR and 7 NIT, with the production read checked;
+      /home/user/km-runs/s143/reset2/review/REVIEW-JUDGEKIT-opus.txt; K1-K4 and nits n1-n5 folded; n7 and the INTERIM
+      state are lines of the dispatch list; n6 needs no action; its ROUND 2 on dd807b3bb PASS, E1 / E2 folded).
+      STILL OWED BEFORE THE TAG (D-788): a scoped Opus read of the kit bytes changed after dd807b3bb (the one
+      recount behind stop, end and the later-tranche check; end's basis and its --g2-audit; the --end parser; the
+      FAIL-and-not-INTERIM hold).
+      The kit: scripts/oi681/ (jc_lib.py, jc_kit.py, the agent fork) with
+      tests/unit/scripts/test_oi681_kit.py: the draw with the eight digests reproduced; the snapshot and staging
+      with 3.6's skips and 3.7's flag; the known-answer, soft and control units for four languages; shards by
+      measured bytes; the third reads; the labels, guards, plan and checkpoint; the scorer with 5.4's and 5.7's
+      lines; the trial's units file and label file of 3.12. It reuses scripts/oi603/card/build_pack.py (imported)
+      and scripts/fa/gold/round_audit.py, and is patterned on the round-7 Opus kit. A kit change after a staging means `stage --restage` (possible only
+      while no read is collected); after the first read is collected a kit change needs a new run root.
+  O3  DONE (section 12): capture eligibility and readable yield of the grounding_failure rows by class (3.6); the
+      state-match yield by language x source type x frame class and by group (3.7); the item audit; section 4's
+      script count.
+  O4  The Opus 5.5 rater fork's install and the agent-registry notice (LANE.05); the zh and fa canaries planned to
+      read G1 and G2 before any further zh / fa shard.
+  O5  The pins bound at the tag: revision 2's re-pin block as it then stands, the rubric (and its addendum, if
+      section 4 calls for one), the judge prompt, the question sha, the pin digest, the export sha, the
+      per-document input of 5.6 (perdoc_judged.json, sha256
+      94a91f01de693d837bdeb849cb013a25dbf1f14014876beae12167a955571eea), the kit and scorer bytes, this file.
+  O6  The tracked per-field review file the card lint reads: an Opus >= 5.5 pass scoped to the fold diff and O3's
+      outputs attests SHOWN on the card's final bytes (REV.01: a revision); then test_card_lint --require-review;
+      then the tag. The attestation was issued (PASS, all six fields SHOWN) on the card as of ef15c0c85; that fold
+      changed the card's cite base and evidence keys, so the six lines were RE-ISSUED in the review's ROUND 2 on the
+      card's final bytes, sha256 b1fa6054bca67e94a35e808360351fa76a0d45edcb0c963b7bb60b958cae96a4 (all six SHOWN).
+      Round 2's own fold changes the kit and this file, not the card, so those lines stand.
+  NOT before the tag (review n5): the PART R live drivers and their FULL review; the unit-field check of L6 against
+      the OI-603 kit sources. They are owed before the PART R legs.
+
+====================================================================================================================
+12. THE ZERO-COST STAGING READ (2026-11-28; counts only; zero model calls; km read in one READ ONLY transaction)
+====================================================================================================================
+Run root /home/user/km-runs/s143/judgecard/run-1 (outside every checkout; text only under its local-only/). The counts
+are committed under eval/reports/session-143/lanes/s143-judgecard/counts/ (snapshot.json, snapshot.out "JCS ..." lines,
+stage-t1.json, stage-t1.out "JCT ..." lines, DISPATCH-t1.txt, trial-units-t1.json, trial-units-t1.out "JCU ..."
+lines). The store was read four times within 63 minutes (21:35Z, 21:46Z, 21:57Z while the kit was finished; 22:37Z
+with the kit as reviewed and folded, which is the read of record): the snapshot's SHA256SUMS is identical in the
+first, third and fourth reads, whose records are kept (the second read's record was overwritten by the third).
+The snapshot of record was read by the kit as reviewed and folded (kit_sha256 db9d1884a2ba339b). Tranche 1 was then
+staged once more by the final kit (kit_sha256 3782c925e901ea76), which differs in refusals, one act and the
+per-language blocks, none of it in the snapshot code (km was not read again): a stop, an end or a later tranche is
+refused on a resolve older than a staging, a read or an audit; a stop is refused on an INTERIM state; a later
+tranche is refused for a language in state FAIL and not INTERIM; the `end` act
+and the stamp of 3.12; a language's next block starts at its own last end and its second block carries the rest of
+its known-answer units. The Opus review's second round (/home/user/km-runs/s143/reset2/review/REVIEW-JUDGEKIT-opus.txt, ROUND 2, on dd807b3bb: code and text PASS, the six
+field lines SHOWN on the card's bytes, which this fold does not touch) is folded in the kit and in 3.11, 3.12, 6
+and 7. Where the card says the fourth read is "the reviewed kit's", the kit meant is db9d1884a2ba339b: the
+review's first fold, not the bytes the review read (2148d7d927904760).
+  DIGESTS (3.1)          all eight reproduced from the kit's own read of km ("JCS <lang> DIGESTS").
+  THE CAPTURE            571 of 571 frame documents have a capture; 682 run files.
+  SKIPS (3.6)            not_eligible: en 89, ru 75, zh 101, fa 129, every one a dropped claim the judge was asked
+                         about from NO_READING(value_boolean_paraphrase), the report-only class that is also outside
+                         the frame on the kept side. unreadable: 0 in every language and both classes. oversize: 0.
+  READABLE YIELD (3.6)   kept 1.0 and grounding_failure 1.0 in every language: gap 0.0 (limit 0.02): HOLDS.
+  STAGED UNITS           en 3,764 / ru 5,898 / zh 3,504 / fa 4,142 (above the 2,331 checkpoint size in each);
+                         tranche 1: en 392 / ru 396 / zh 395 / fa 395, every document of each frame.
+  STATE MATCH (3.7)      whole order: en 3,752 of 3,764 (0.9968); ru 5,871 of 5,898 (0.9954); zh 3,502 of 3,504
+                         (0.9994); fa 4,134 of 4,142 (0.9981); tranche 1: 0.9974 / 0.9899 / 0.9975 / 0.9924. Floor
+                         0.90: HOLDS in every language. Every unmatched unit is a KEPT claim whose stored fields no
+                         longer rebuild the recorded state (49 in all); a dropped claim is identified THROUGH its
+                         state hash, so its match is by construction and its evidence is "unreadable 0".
+                         By the judge's group the yield is 0.993 to 1.0 in every cell (A / B / C; "JCS <lang> ORDER
+                         STATE-MATCH"), and 0.9889 or more in every source type with 100 or more units (the lowest
+                         is ru paper, 806 of 815): the loss is small and not concentrated, which answers review m6
+                         before any spend. Why the 49 kept claims no longer rebuild is not diagnosed here.
+                         Of the kept claims that are also in the capture (780), the stored fields equal the captured
+                         raw claim in 772: the database form is the recorder's form.
+  THE SCRIPT COUNT (4)   value: en 3, ru 17, zh 1, fa 3 units; entity: en 4, ru 0, zh 0, fa 2 (shares 0.0000 to
+                         0.0029; level 0.05): THE RUBRIC STAYS AS PINNED; no addendum.
+  KNOWN-ANSWER UNITS     sources: about 3,400 deterministic-supported claims per language from 117 to 120
+                         documents; built in each language: 40 planted (A10), 40 controls, 20 soft (A8 7, A7 7,
+                         A6 6), over 67 to 73 documents ("JCT t1 <lang> KNOWN-BUILT"). After review K1 two fa
+                         scope-year units were replaced (both in the tranche-2 half; tranche 1's shards are
+                         unchanged in every language); on the built units a moved year present in its passage under
+                         the production fold: 0 of 7 in each language; an A10 / A8 altered value present: 0.
+  TRANCHE 1 STAGED       (no dispatch) per language 24 to 26 shards (12 or 13 groups in two slots; the first group
+                         of each language is the canary: 15 units of the draw, 6 planted, 6 controls, 3 soft), 884 to
+                         892 reads, the largest shard 159,267 bytes of a 160,000 budget; 3,556 reads in all.
+  ZERO CLAIM WEIGHT (5.6) ru 6 staged units in 3 documents, zh 1 in 1, en 0, fa 0: dropped claims of documents with
+                         no stored judged claim; no kept claim among them.
+  THE TRIAL'S UNITS FILE (3.12) units-t1.jsonl: 1,569 lines = every staged, state-matched unit of tranche 1 (en 391,
+                         ru 392, zh 394, fa 392; 9 staged units are unmatched and left out); every line passes the
+                         trial tool's own entry rule (the recorder's three state keys; the state hashes to the
+                         recorded state_sha256). By group: A 36 / 47 / 32 / 44; B 138 / 94 / 180 / 133; C 217 / 251 /
+                         182 / 215 (en / ru / zh / fa); the judge returned no verdict on 2 (en 1, fa 1), in A.
+                         sha256 772d1b1ab48df8c3705fe396d9547c6803060940f78ceaa2faa0a59eae6abccb.
+                         No label file for the trial exists: no language has a stop record.
+                         Written again by the reviewed kit after the restage: byte-identical, the same sha256.
+                         LATER TRANCHES: the same rebuild was run over the WHOLE order (no file written): 17,259 of
+                         17,259 staged, state-matched units rebuild to their recorded hash and none is refused (en
+                         3,752, ru 5,871, zh 3,502, fa 4,134), so a later units file cannot stop on a unit.

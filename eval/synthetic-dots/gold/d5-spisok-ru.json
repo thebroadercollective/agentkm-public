@@ -1,0 +1,67 @@
+{
+ "doc": "d5-spisok-ru",
+ "language": "ru",
+ "list_entry_count_total": 24,
+ "page_count": 2,
+ "pages": [
+  {
+   "facts": [],
+   "furniture": {
+    "footer": "Приложение В — реестр источников — при печати не контролируется",
+    "header": "ТБЦ Инженерные системы — механический пакет Линии 4",
+    "page_number": "Стр. 1 из 2"
+   },
+   "list_entries": [
+    "1. Абрамов, В. И. (2019). Приёмочные испытания центробежных насосов. Рев. 2, 14 с.",
+    "2. Baker, T. (2020). Pump test-bed instrumentation. Fluid Handling 22(3).",
+    "3. Воронин, А. С. (2018). Пределы вибрации блочных установок. Заметка ISO 7.",
+    "4. Dutton, M. (2021). NPSH margin tables for hot service. Pump Review 33.",
+    "5. Егорова, Л. П. (2017). Выбор системы уплотнений. Сервис и ремонт 4(2).",
+    "6. Foster, R. (2022). Vibration monitoring procedures. Instruction TBC-L4-07.",
+    "7. Гаврилов, Н. Н. (2016). Кавитационный запас при переменной частоте. Насосы 31.",
+    "8. Hollis, P. (2019). Ultrasonic flow measurement in field service. Metrology 9.",
+    "9. Дмитриева, О. В. (2023). Пусконаладочные записи как доказательство. Аудит 12(1).",
+    "10. Ingram, S. (2018). Equipment datasheet requirements. Standards Digest, 22 pp.",
+    "11. Жуков, Р. А. (2015). Тренд температуры подшипников. Надёжность 5.",
+    "12. Kowalski, A. (2024). Acceptance method for pump units. TBC, 38 pp."
+   ],
+   "list_entry_count": 12,
+   "page": 1,
+   "targets": [
+    "dense_list",
+    "furniture"
+   ]
+  },
+  {
+   "facts": [],
+   "furniture": {
+    "footer": "Приложение В — реестр источников — при печати не контролируется",
+    "header": "ТБЦ Инженерные системы — механический пакет Линии 4",
+    "page_number": "Стр. 2 из 2"
+   },
+   "list_entries": [
+    "13. Зайцев, М. Ю. (2020). Допуски центровки валов. Механика Севера 8.",
+    "14. Larsen, E. (2017). Seal failure analysis. Maintenance Practice 3.",
+    "15. Иванова, С. К. (2021). Логика переключения рабочий/резерв. Автоматика 19(4).",
+    "16. Marchetti, G. (2023). Energy efficiency of transfer duties. Energy 2, pp. 7–19.",
+    "17. Кириллов, Д. Е. (2018). Перепад давления на фильтрах. Заметка по гидравлике 11.",
+    "18. Nyberg, H. (2016). Pipeline hydraulic calculations. MEI Press, 144 pp.",
+    "19. Лебедев, П. П. (2022). Приёмка восстановленных рабочих колёс. Роторное об. 27.",
+    "20. Ortega, J. (2019). Rolling-bearing diagnostics. Vibration Diagnostics 6.",
+    "21. Мельников, А. Ф. (2015). Полевая проверка расхода. Измерения 44(9).",
+    "22. Pavlík, J. (2021). Commissioning checklist. TBC-L4-09.",
+    "23. Никитина, Г. Л. (2020). Классификация кавитационных повреждений. Износ 18.",
+    "24. Розенберг, К. П. (2024). Журнал наработки насосов. Внутренний отчёт, 12 с."
+   ],
+   "list_entry_count": 12,
+   "page": 2,
+   "targets": [
+    "dense_list",
+    "furniture"
+   ]
+  }
+ ],
+ "pdf": "eval/synthetic-dots/corpus/d5-spisok-ru.pdf",
+ "sha256": "b00c2bb0512b2769e5e79966581b795235c0a76c1dc1407036a79c89869e5fce",
+ "source_type": "techdoc"
+}

@@ -1,0 +1,9 @@
+{
+  "_split": "adjudication gold-2026-08",
+  "dev": 216,
+  "half": "dev",
+  "holdout": 54,
+  "seed": "s41-holdout-v1",
+  "source_gold": "eval/gold/resolution/adjudication/gold-2026-08",
+  "total": 270
+}

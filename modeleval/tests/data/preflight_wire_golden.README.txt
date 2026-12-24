@@ -1,0 +1,17 @@
+preflight_wire_golden.json — the kmeval preflight's request bodies (OI-799, lane s143-oi799k)
+===========================================================================================
+
+Every POST body kmeval's preflight (modeleval/kmeval/preflight/core.py) sends to the local fake endpoint of
+tests/test_preflight_checks.py, under six feature mixes, in send order, key order kept. It was captured from the
+preflight BEFORE its reasoning fields were moved onto km's one-place profile table (captured_from names the commit), and
+tests/test_reasoning_profile.py requires the preflight as it now stands — under the code-default table and under the
+repository km.toml — to send the same bytes.
+
+It moves when a preflight probe's own prompt / max_tokens / extra fields change. Regenerate it then (never together
+with a change to how the reasoning fields are rendered):
+
+    PYTHONPATH=modeleval:src .venv/bin/python \
+      eval/reports/session-143/lanes/s143-oi799k/probes/p1_preflight_wire_identity.py --base <commit> --write
+
+where <commit> is the commit whose preflight the golden should freeze (the probe loads that commit's core.py with
+git show, never the working tree's).

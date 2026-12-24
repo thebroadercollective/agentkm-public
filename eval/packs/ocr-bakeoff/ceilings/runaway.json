@@ -1,0 +1,97 @@
+{
+  "bar": "runaway_rate",
+  "prereg_section": "5.4",
+  "kind": "incumbent floor",
+  "vocabulary": [
+    "repetition_detected",
+    "incrementing_drift",
+    "length",
+    "repetition",
+    "low-entropy"
+  ],
+  "cells": {
+    "P3/gated": {
+      "n": 119,
+      "flag_source": "F1 pages[]: runaway_reason / near_blank / empty_output / escalated / finish_reason",
+      "denominator": "the gated (clean, non-figure) population of the round-1b pack",
+      "pack": "eval/silver/ocr-1b-lightmedium",
+      "runaway_reason": {
+        "None": 119
+      },
+      "finish_reason": {
+        "stop": 119
+      },
+      "near_blank_pages": 0,
+      "empty_output_pages": 0,
+      "escalated_pages": 1,
+      "note": "ZERO FLOOR: the incumbent shows no runaway, no near-blank and no empty output on this population, so no TOLERANCE is derivable from the incumbent side. Escalation is a max_tokens_escalate retry, reported separately and never gated."
+    },
+    "P3/declared": {
+      "en": {
+        "near_blank_pages": 0,
+        "runaway_pages": 0,
+        "escalated_pages": 0,
+        "empty_output_pages": 0,
+        "pages": 84
+      },
+      "ru": {
+        "near_blank_pages": 0,
+        "runaway_pages": 0,
+        "escalated_pages": 1,
+        "empty_output_pages": 0,
+        "pages": 35
+      }
+    },
+    "P2/leg_sample": {
+      "n": 58,
+      "flag_source": "F2 pages[]: near_blank / runaway_reason (pack == ocr-fable-ru)",
+      "denominator": "the 58-page SAMPLE",
+      "pack": "eval/silver/ocr-fable-ru",
+      "near_blank_pages": 16,
+      "runaway_reason": {
+        "None": 47,
+        "repetition_detected": 9,
+        "length": 2
+      },
+      "finish_reason": {
+        "stop": 47,
+        "repetition": 9,
+        "length": 2
+      }
+    },
+    "P2/pack_population": {
+      "n": 125,
+      "flag_source": "F4 inventory: ocr_abstained / ocr_near_blank / ocr_runaway_reason",
+      "denominator": "the 125-page POPULATION",
+      "pack": "eval/silver/ocr-fable-ru",
+      "ocr_abstained": 16,
+      "ocr_near_blank": 0,
+      "ocr_runaway_reason": {
+        "None": 115,
+        "repetition_detected": 6,
+        "length": 3,
+        "low-entropy": 1
+      },
+      "note": "DIFFERENT FILE, DIFFERENT FLAG NAMES, DIFFERENT DENOMINATOR from P2/leg_sample. The two are reported side by side and are NEVER pooled or reconciled into one rate."
+    },
+    "P1": {
+      "n_pages": 910,
+      "n_scored": 860,
+      "n_quarantined": 50,
+      "flag_source": "F10s channels.c1_cer.pages[].ocr_runaway / ocr_runaway_reason",
+      "pack": "eval/real/gold/ocr-differential",
+      "ocr_runaway_pages": 40,
+      "ocr_runaway_reason": {
+        "repetition_detected": 31,
+        "incrementing_drift": 3,
+        "length": 6
+      },
+      "by_tier": {
+        "heavy": 197,
+        "severe": 208,
+        "light": 231,
+        "medium": 274
+      }
+    }
+  }
+}

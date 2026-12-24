@@ -1,0 +1,215 @@
+PREREG-g7-w9 REVISION 2 — THE PER-CELL OI-52 / G.7 PARITY READING, RULE B ("KEEP TODAY'S RULE", R-142-230; OI-680)
+==================================================================================================================================
+STATUS: r2 (folded: REVIEW-r2-opus.txt M1 + m1-m7 + n1-n3, FOLD-r2.txt; scoped re-review REVIEW-r2b-opus.txt PASS, its minors folded; all under eval/reports/session-142/w9close/oi680-r2/), written by the controller lane (session 142, s142-controller) for the owner's ruling R-142-230
+(eval/reports/session-142/owner-rulings.txt, R-142-230; card eval/reports/session-142/w9close/cards/04-C14-OI-680-html-parity-rule.txt,
+option B). Takes effect at its LOCAL annotated lane tag s142-g7-prereg-r2-lane (D-301 (1): a Wave 9 PREREG tag is a local lane
+tag, re-cut on main's squash at the Wave 10 opening, never pushed), after its scoped review (REV.01: a revision, Opus 5.5) and
+fold. FROM THE TAG ON THIS FILE IS NEVER EDITED; a change is r3 with its own tag. No top-up label may exist before the tag, and
+none before the §5-r2 PRECONDITION reads LABEL (below).
+BASE: eval/packs/strata-silver/PREREG-g7-w9.txt ("r1"), tag g7-prereg-w9, sha256
+12227fd66841699c200e4df26dca833b4116e5169c6fac56488d88973e87fe73 (re-hashed equal at this revision's base:
+eval/reports/session-142/w9close/oi680-r2/probes/p03_pins_at_head.out#P03 r1). r1 is NOT edited. EVERY r1 SECTION GOVERNS
+UNCHANGED except where a section below says "REPLACES r1 §n" or "ADDS TO r1 §n". Superseded as drafts, never adopted:
+eval/reports/session-142/lanes/h-ruled/oi680/PREREG-g7-w9-r2-DRAFT.txt (option A; R-142-230 chose B).
+RULINGS CARRIED (never re-asked): all of r1's, plus R-142-230 (below). The store the reading is of is NOT decided here (plan
+step B8, docs/plans/session-142/wave-9-remainder-plan.md; R-142-230 bullet 3).
+
+----------------------------------------------------------------------------------------------------------------------------------
+REVISION BLOCK — what r2 changes, each line mapped to R-142-230
+----------------------------------------------------------------------------------------------------------------------------------
+R-142-230, as recorded: owner chose B, "keep today's rule". (1) "At parity" = match today's single comparison cell (the meaning
+shown in October). (2) Chinese is decided at a doubled sample; English's shortfall is stated in the checkpoint packet. (3) The
+store question (B8) stays open for the checkpoint packet. (4) The chances are recomputed on the chosen store before any labelling.
+  RB-1 <- (1)  THE RULE IS UNCHANGED: r1 §2 / §3 govern as tagged. On the matched branch the bar-setter is ONE sibling, the best
+               by `_rank_key` (recall then precision), both metrics barred against it (silver-matched-control-v1; in the
+               simulation tool this is control rule `v1_setter`). No max-per-metric (option A) and no pooled control (option C).
+               Code of record for the reading stays eval/tools/g7_reading.py (r1 §3.6, §7 sha unchanged).
+  RB-2 <- (2)  SIZES: r1 §4's single-stage sizes are REPLACED by the doubled sample (§4-r2). html/zh is the cell the size is chosen
+               for; html/en is NOT required to reach the floor (r1 §5's "BOTH verdict cells" selection condition is superseded
+               for html/en only) and its shortfall is a stated packet line (§3.3-r2).
+  RB-3 <- (3)  NO STORE IS CHOSEN HERE: every size and chance in this file is a STORE-W / session-131-rate figure until the
+               §5-r2 precondition is run on the store fixed under B8 (§5-r2 WHEN; the live store, the dated STORE-W dump,
+               R-142-158, or the Wave 10 store). Who fixes it is B8's: the owner where a store question arises.
+  RB-4 <- (4)  A REFUSING PRECONDITION before any labelling (§5-r2): supply by counts, then the chances recomputed on the chosen
+               store; three different actions.
+  RB-5 (instrument hygiene, not a ruling) §7-r2 re-pins two r1 §7 files that changed after the r1 tag, and pins the simulation
+               tool and its inputs (reasons in §7-r2).
+  Not changed: the raw reading printed first; δ = 0.10; Z = 1.645 and the band; the three readings; the qualifier and its
+  causes; html/ru's resolution policy (r1 §3.4); the median branch; the matchers; the door (r1 §4 DOOR); the labelling protocol
+  and rubrics; §3.7 scoring path; §6 causes (one cause added, §6-r2); §8 report-only; §10 riders; §11.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§3.3-r2  ADDS TO r1 §3.3 — THE html/en SHORTFALL LINE (RB-2)
+----------------------------------------------------------------------------------------------------------------------------------
+The html/en packet row carries, beside its raw and qualified reading, this stated line: "html/en is read at the sample sized for
+html/zh. At parity with today's comparison cell it reaches a decisive reading about <100 x P_en> times in 100 at this size (the floor
+is 96); a NO-READING (inconclusive) for html/en at parity is expected about <100 - 100 x P_en> times in 100. A decisive html/en
+reading keeps r1's error bound (P(wrong decisive) <= 0.05)." <P_en> is the §5-r2 recomputed figure, never the STORE-W one.
+On STORE-W rates at the doubled sample P_en = 0.811 (eval/reports/session-142/lanes/h-ruled/probes/p16_fold_oi680_same_arm_table.out:8,
+"P16 html/en x2.0 rule=v1_setter PARITY P=0.811"); 0.867 at x3.0 (same file :11). html/en's wrong-decision arms at x2.0: ZERO
+PASS 0.004, PARITY FAIL 0.000 (:8). A decisive html/en PASS or FAIL is therefore reported as a reading; only its decisiveness is
+short.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§4-r2  REPLACES r1 §4's UNIT-SIZE TABLE AND DRAW SIZE (unit, door, sampler, seed, labels, reading text otherwise as r1 §4)
+----------------------------------------------------------------------------------------------------------------------------------
+"THE DOUBLED SAMPLE" (R-142-230 (2)) is defined in the measure the owner's chance figure was computed in, and its cost in the
+measure the owner's cost figure was computed in; they are different measures and both are stated:
+  CHANCE MEASURE: size factor f = 2.0 of g7_reading_r2.simulate (`_draw`: every html cell resampled at f x its DOCUMENT count in
+    the rate tallies, all html cells together) — the table card 04 heard. Base document counts (session-131 run1-tallies):
+    html/en 257, html/ru 155, html/zh 49 (eval/reports/session-142/w9close/oi680-r2/probes/p02_v1_real_verdicts.out#P02 CELLSIZE).
+    At f = 2.0: 514 / 310 / 98 html DOCUMENTS.
+  COST MEASURE (card 04 COST): 2 x r1's drawn chunks = 816 / 568 / 928, 2,312 drawn in all (1,156 more on top of the labelled
+    1,156 where October's labels carry over).
+  THE REGISTERED DRAW (only under §5-r2 LABEL, so f = 2.0): per html cell c, with B_c = the document count of the tallies §5-r2
+    S2 simulates (257 / 155 / 49 for run1-tallies), drawn_c = r1's drawn chunks (408 / 284 / 464) and base_c = r1's base
+    documents (257 / 155 / 49), computed in integers: draw_c = ceil(2 x B_c x drawn_c / base_c) - the chunks of cell c already
+    labelled on the named store (on STORE-W the re-anchored session-131 labels, carried by the W9-8 re-anchor and g7_pack_merge,
+    r1 §3.7; 0 on a store without labels). At the base counts the ceil term is 816 / 568 / 928 (the cost measure above);
+    draw_c is 408 / 284 / 464 on STORE-W with full carry-over. The sampler runs with --chunks-per-cell draw_c, r1's doc cap
+    (6 / 6 / 20) and seed 132, through r1 §5's SHORTFALL door (r1 §4's door PLUS eval/silver/strata-w9-g7topup), so no labelled
+    chunk is re-drawn. r1's p18 GUARD applies with "the registered draw" = draw_c. A second assertion: the post-anchor tally document count of cell c in
+    the merged pack (the count `_draw` would resample) is >= 2.0 x B_c; else the cell reads NO-READING cause "writer"/power (r1 §6), never a
+    smaller-sample verdict. The reading is taken once.
+  SUPPLY ON RECORD (read before writing this, not a measurement of either candidate store). Every html cell binds (§5-r2 S1:
+    f* is the minimum over the three cells), so the doubled sample needs 514 en, 310 ru and 98 zh html documents.
+    Session-131 store (eval/reports/session-131/d1p/probes/p15_door_supply.out): html/en 312 documents (:3), 307 after the door
+    (:5), f_en about 1.19; html/ru 163 (:9), 161 after the door (:11), f_ru about 1.04; html/zh 50 (:15), 50 after the door
+    (:17), f_zh about 1.02; f* about 1.02. By chunks html/zh is short too: after October's 464 drawn chunks about 31 remain
+    drawable at cap 20 (495 at the door, :17) against 464 more needed. Approved Wave 10 list (card 04 COST paragraph): html
+    source_type documents en 62, ru 85, zh 24, f* about 0.24 (en binds). On the supply on record NO html cell reaches the
+    doubled sample: about 200 en + 150 ru + 50 zh documents (about 400) short on the session-131 store's counts, about
+    450 + 225 + 75 (about 750) on the Wave 10 list. This is why §5-r2 reads supply FIRST.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§5-r2  REPLACES r1 §5's SIZING RULE AND RE-SIZING CLAUSE — THE REFUSING PRECONDITION BEFORE ANY LABELLING (RB-3, RB-4)
+----------------------------------------------------------------------------------------------------------------------------------
+WHEN: once the store is fixed under B8 (named in the 2026-12-08 statement when no store question arises — e.g. the checkpoint
+falls before the reset and the live store is read; otherwise the owner's answer to the B8 store question, asked before any
+labelling (R-142-230 bullets 3 + 4 read together)), and before any top-up chunk is drawn for labelling. Counts only; zero model
+calls; km READ ONLY or the dump's clone; outputs counts-only and committed.
+STEP S1 — SUPPLY (counts): per html cell (en, ru, zh), the documents with >= 1 drawable chunk at r1 §5's SHORTFALL door (the door
+  the §4-r2 draw runs through) and r1's doc cap on the named store, and their drawable chunks at that door and cap. f_c = that document count / B_c, the document count of the cell in
+  the tallies S2 simulates (257 / 155 / 49 for run1-tallies; fewer for re-anchored STORE-W tallies), so f* x B_c is the document
+  count `_draw` simulates.
+  f* = min(2.0, f_en, f_ru, f_zh) (every html cell grows together, as the simulation assumes; html/en is html/zh's bar-setter on
+  the session-131 tallies, eval/reports/session-142/lanes/h-ruled/probes/p04_oi680_sim_B1000.out:8 "ctl=0.5495(html/en)", so its size
+  matters to html/zh).
+STEP S2 — CHANCES (recompute): g7_reading_r2.simulate with rules=("v1_setter",), arms PARITY, ZERO, KW0.50 (and the other two
+  printed), B = 10,000, seed 680, n_factor = f*, targets html/zh and html/en. Rates: the chosen store's own counts-only tallies when
+  it holds labels (STORE-W: the re-anchored session-131 labels); otherwise the session-131 run1-tallies (sha256 §7-r2), with that
+  stated — no store holds labels for the Wave 10 documents before labelling. No credit is taken for more chunks per document:
+  `_draw` does not model it.
+THE BAR (html/zh only): P(PASS | PARITY) >= 0.96 (r1 §5's floor, kept; card 04's "about 96 in 100") AND P(FAIL | KW0.50) >= 0.95
+  AND max(P(PASS | ZERO), P(FAIL | PARITY)) <= 0.05 (r1 §5's other two conditions). B = 10,000 because 0.963 at B = 1,000
+  (p16:20) carries a Monte-Carlo SE of about 0.006, the size of its margin over 0.96 (at B = 2,000 still about 0.004, a
+  one-in-four chance of reading below the bar at a true 0.963); at B = 10,000 the SE is about 0.002 (about 4-5 min per target at
+  p01's timing). Seed 680 repeats p16's first draws; that is stated, not avoided. The point estimate is compared with the bar as
+  printed (no band); the packet prints it with its Monte-Carlo SE.
+ACTIONS (pairwise different, EVAL.02):
+  LABEL     f* = 2.0 AND drawable chunks at the shortfall door >= draw_c for every cell AND html/zh meets THE BAR at f* -> the top-up is drawn and labelled at the registered draw (§4-r2); the
+            packet carries html/en's §3.3-r2 line with the S2 figure.
+  SUPPLY    f* < 2.0, or some cell's drawable chunks < draw_c (the doubled sample cannot be drawn on the named store) -> NO labelling. html/zh and html/en read
+            NO-READING cause "supply" in the checkpoint packet (§6-r2) with the S1 counts, the S2 chances at f*, and what a
+            reachable reading would need (documents to add per cell). The owner decides any consequence (r1 RULINGS: R-127-8).
+  OWNER     f* = 2.0 but html/zh misses THE BAR -> NO labelling; the S2 table goes back to the owner as a sizing question (a size
+            beyond the ruled doubled sample changes the cost he was shown). Nothing is drawn before his answer.
+SUPERSEDED IN r1 §5 (each with its reason): (a) "the sizes above are FIXED" — replaced by §4-r2 per R-142-230 (2). (b) The
+  re-sizing method "the pinned p13 machinery ... CHUNK_UNITS rates, B >= 300, seed 1315, clusters 1 / 2 / 8" — replaced by
+  g7_reading_r2.simulate: the OI-680 defect (the single setter flipping under document resampling) is a property of document-
+  cluster resampling of the real tallies that p13's fixed-unit synthetic-cluster simulation did not show (r1's design 0.968-0.978
+  against 0.606 / 0.778 at the registered parity, p16:2, :14; method note in
+  eval/reports/session-142/lanes/h-ruled/probes/p17_fold_oi680_method_reconcile.out), and it is the method of the figures the
+  owner heard. (c) "BOTH verdict cells P(PASS | parity) >= 0.96" — html/zh only (R-142-230 (2)); html/en per §3.3-r2.
+  (d) r1's shortfall draw stays, sized to restore draw_c and the 2.0 x B_c documents (§4-r2).
+  (e) r1 §4's "ONE STAGE ... no sizing read before the reading": §5-r2 is a counts-only sizing read BEFORE LABELLING; it reads no
+  label of the top-up and no reading. (f) r1 §5 POWER CHECK chunk floors (320 / 256 / 320): replaced by §4-r2's two assertions;
+  the ">= 150 facts and claims per cell" floor STAYS. (g) r1 §6's MDE "0.075 html/en, 0.077 html/zh at the design": at the r2
+  design (x2.0, v1_setter) p16 gives mde_median_raw 0.075 html/en (:8) and 0.083 html/zh (:20); the packet prints the realised
+  MDE.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§6-r2  ADDS TO r1 §6
+----------------------------------------------------------------------------------------------------------------------------------
+  supply (html cells, §5-r2 SUPPLY) -> the packet states the S1 counts, the S2 chances at f* and the documents a reading needs;
+                                       the cell returns at 2027-01-06 UNMEASURED on this instrument; no labelling was spent.
+
+----------------------------------------------------------------------------------------------------------------------------------
+§7-r2  REPLACES r1 §7's TABLE FOR THE FILES BELOW (every other r1 §7 line unchanged and still asserted, r1 §3.8)
+----------------------------------------------------------------------------------------------------------------------------------
+Re-pinned (changed after the r1 tag; eval/reports/session-142/w9close/oi680-r2/probes/p03_pins_at_head.out#P03 DRIFT):
+  eval/tools/silver_strata_score.py   92c513c69ef709381a8eee556c527b2314979065520491c365414c633ef07c6f
+      83d34a18a (OI-570): three lines inside cmd_write_gates (driver_dsn before make_engine). A path this reading never runs
+      (r1 §8: write-gates is never run); no reading moves.
+  src/km/claims/fact_match.py         1dbaef2b267aa23329606738e3e14e755a9c0ef36e9647d878800196cd392d75
+      e252acc24 (TRACKB F-2): `_si` folds the same whitespace codepoints `numbers()` folds (U+00A0 / U+202F / U+2009 ...)
+      before the quantity parse. It moves S tier-1 only, and only on quantities written with such separators, which now
+      read as the ASCII form would: a C1 irrelevance fix (EVAL.03). On the two committed packs (strata-w9-g7topup,
+      strata-w8-5) S tier-1 tallies are identical under the r1 bytes and these (review REVIEW-r2-opus.txt, re-executed by
+      the reviewer; not a committed probe). Re-pinned at HEAD rather than held at the r1 bytes, because the
+      reading is not yet taken and the fix is reviewed production code.
+Added (the §5-r2 machinery):
+  eval/tools/g7_reading_r2.py                                           d74c429dc4e8dca66b5bf54325d5bebee11fc33799c50e038861a33723a04cdf
+  eval/reports/session-131/d1r/reading/run1-tallies.json                271a341a44ada83f2748161210d4f6726c0a79dfffab45427470b6c045aeeaf6
+  eval/reports/session-142/lanes/h-ruled/probes/p16_fold_oi680_same_arm_table.py.txt  afe41a7fcf78413aa13ca59282440b9a7502a44be109efa1ee23464efa723dc0
+  eval/reports/session-142/lanes/h-ruled/probes/p16_fold_oi680_same_arm_table.out     b936ca3982d8dfa97f7afa51e80d60a893a129e553c6b1c5b760c2613083e516
+(sha256 at the commit that adds this file; p03_pins_at_head.out#P03 HEAD_SHA.) The v1_setter rows of p16 re-run at this
+revision's base reproduce byte-for-byte (eval/reports/session-142/w9close/oi680-r2/probes/p01_v1_rows_rerun.out#P01 V1_ROWS_EQUAL_P16).
+
+----------------------------------------------------------------------------------------------------------------------------------
+§9-r2  REPLACES r1 §9 — THE TAG LINE (a statement, not a question)
+----------------------------------------------------------------------------------------------------------------------------------
+"s142-g7-prereg-r2-lane: rule B (R-142-230) — today's single comparison cell; html/zh sized at the doubled sample; html/en's
+shortfall stated; no store chosen (B8). Nothing is labelled until the §5-r2 precondition reads LABEL on the named store. On
+STORE-W rates the doubled sample decides html/zh about 96 in 100 and html/en about 81 in 100. Every html cell must reach about
+twice its October documents (514 en / 310 ru / 98 zh); on the supply on record none does (about 400 documents short on the
+session-131 store's counts, about 750 on the Wave 10 list), so SUPPLY is the expected outcome unless html pages are added. Zero
+local model calls."
+
+=== TEST CARD ===
+C0 DECISION
+  (the instrument = r1's per-cell G.7 parity reading under rule B, sized by §4-r2 / §5-r2; report-only by S117-Q125; the decision = the owner's per-cell ruling at the 2027-01-06 OI-52 checkpoint, html/zh first)
+  PASS -> the checkpoint packet recommends RENEWING that html cell under the exemption on this re-measurement (evidence file rewritten per the session-80 template); html/en's row carries the §3.3-r2 shortfall line
+  FAIL -> the checkpoint packet recommends ENDING that cell's exemption at 2027-02-05 through a reviewed scope-narrowing build, for the owner's ruling
+  NO READING -> by its registered cause: supply (§5-r2 SUPPLY: no labelling, the cell returns UNMEASURED with the counts and what a reading needs); writer/power -> the r1 shortfall draw before the packet; inconclusive -> margins with CI and MDE, returned UNMEASURED
+C1 IRRELEVANCE AUDIT
+  IRRELEVANT-PAIRS: unchanged by this revision (matchers, readings and rule are r1's; the fact_match re-pin is itself a whitespace-codepoint irrelevance fix): claims perturbed only in irrelevant ways score byte-identically on every cell
+    EVIDENCE: eval/reports/session-131/d1p/probes/p03_frozen_reading.out#IRRELEVANT_PAIRS case_space_dup_order cells_identical=True
+  ATTRIBUTION: unchanged by this revision: unmatched silver facts are attributed by cause per cell under the registered rule
+    EVIDENCE: eval/reports/session-131/d1p/probes/p03_frozen_reading.out#ATTRIBUTION_RULE registered
+C2 CORPUS FITNESS
+  ITEM AUDIT: unchanged by this revision (the G.6a pack's item audit of record)
+    EVIDENCE: eval/reports/session-131/d1p/probes/p05_corpus_fitness.out#ITEM_AUDIT_TOTAL facts=4465
+  COUNTS: the base document counts the doubled sample multiplies (html/en 257, html/ru 155, html/zh 49); the named store's own counts are §5-r2 S1, read before any labelling
+    EVIDENCE: eval/reports/session-142/w9close/oi680-r2/probes/p02_v1_real_verdicts.out#P02 CELLSIZE html/zh docs=49
+C3 PASSABILITY
+  KNOWN-GOOD PASSES: the whole rule-B reading (control rule v1_setter = the pinned g7_reading behaviour) on REAL data, the committed session-131 tallies: html/en as read is PASS raw and PASS qualified
+    EVIDENCE: eval/reports/session-142/w9close/oi680-r2/probes/p02_v1_real_verdicts.out#P02 KNOWNGOOD_REAL html/en rule=v1_setter final=PASS
+  KNOWN-BAD FAILS: the same real tallies with 60 % of html/en's matches removed (seeded, every reading) read FAIL raw and FAIL qualified; the 60 % level was added AFTER p08's 50 % level read raw FAIL, qualified NO-READING inconclusive at the session-131 sample (the case the doubled sample is for: KW0.50 FAIL 1.000 at x2.0 for html/zh, p16:20); no real-data known-good exists for html/zh (as read it is NO-READING inconclusive, p04:8), so html/zh's C3 rests on the simulation arms
+    EVIDENCE: eval/reports/session-142/w9close/oi680-r2/probes/p02_v1_real_verdicts.out#P02 KNOWNBAD_REAL html/en matches_kept=0.4 rule=v1_setter final=FAIL
+C4 REPEATABILITY
+  P_SAME_KNOWN_BETTER: 0.963 (html/zh, rule v1_setter, arm PARITY, x2.0, STORE-W rates; recomputed at B = 10,000 on the named store by §5-r2; html/en is NOT claimed: 0.811, the stated shortfall)
+    EVIDENCE: eval/reports/session-142/w9close/oi680-r2/probes/p01_v1_rows_rerun.out#P16 html/zh x2.0 rule=v1_setter
+  P_SAME_KNOWN_WORSE: 1.000 (html/zh, rule v1_setter, arm KW0.50 FAIL, x2.0; the h-ruled p16 line, which p01 reproduces byte-for-byte)
+    EVIDENCE: eval/reports/session-142/lanes/h-ruled/probes/p16_fold_oi680_same_arm_table.out#P16 html/zh x2.0 rule=v1_setter
+  RERUN: raw-to-raw, unchanged by this revision (the raw v1 reading is the registered one): an independent labelling run of the same store re-scored to the same raw verdict
+    EVIDENCE: eval/reports/session-131/d1p/probes/p06_real_guarded.out#RERUN2_RAW_TO_RAW html/en independent_efinal_raw_v1=PASS
+  DETERMINISTIC SCORING: two runs of the rule-B reading are byte-identical (sha256 of the canonical JSON); the simulation is seeded and its v1 rows re-ran byte-identical
+    EVIDENCE: eval/reports/session-142/w9close/oi680-r2/probes/p02_v1_real_verdicts.out#P02 DETERMINISM html/zh two_runs_sha256_equal=True
+STAGING
+  ZERO-COST: the reading and its sizing ran on committed counts-only data with every socket connect denied and no model client
+    EVIDENCE: eval/reports/session-142/w9close/oi680-r2/probes/p02_v1_real_verdicts.out#P02 ZERO_PLANE socket_connect_attempts=0
+END TEST CARD
+
+IMPERFECTION LEDGER (EVAL.09; stated, not fixed here)
+  1. The chance measure (documents x f) and the cost measure (chunks x 2) are different; the registered draw follows the chance
+     measure (§4-r2); card 04's cost figures are therefore approximate for that draw.
+  2. All figures in this file are STORE-W / session-131-rate figures; none is a reading of the store the checkpoint will read.
+  3. Card 04 told the owner "On the saved copy ... a doubled sample can be drawn". The session-131 supply on record (p15) does
+     not support that for any html cell by documents, nor for html/zh by chunks (§4-r2 SUPPLY ON RECORD); §5-r2 S1 decides it on
+     the named store. Raised to the controller (review CN1).
+  4. The session-131 figure for v1 at x1.0 (html/en 0.780, html/zh 0.873;
+     eval/reports/session-131/d1r/probes/p06_fresh_sim_B1000.out) is on another method (p17); r2 uses the p16 method throughout.
+  5. The store question (B8) must be answered before labelling (§5-r2 WHEN; R-142-230 bullets 3 + 4 read together): a change of
+     when an owner question is asked, so the controller puts this sequencing to the owner (OWN.01 / REV.08), with ledger item 3,
+     before 2026-12-08.

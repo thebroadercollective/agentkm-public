@@ -1,0 +1,32 @@
+{
+  "seed": 20260737,
+  "page_cap": 20,
+  "dpi_range": [
+    200,
+    300
+  ],
+  "generated_by": "eval/tools/render_scan_sim.py",
+  "documents": [
+    {
+      "source_basename": "c2-duty-matrix-en.pdf",
+      "source_ext": "pdf",
+      "output_filename": "c2-duty-matrix-en.pdf",
+      "output_kind": "pdf",
+      "dpi": 245,
+      "degradation_tier": "light",
+      "native_page_count": 1,
+      "pages_emitted": 1,
+      "capped": false,
+      "seed": 20260737,
+      "single_page_reason": null,
+      "output_sha256": "068bcf50a926959f7604d2b4aada3b6414502efd1bfb64437768b74e8ba882e4",
+      "scan_of_sha256": "e3a53bf6cd9e949bc49be38f562fb4fe00a171cb0ecb285e6774852896d091b9",
+      "page_images": [
+        "../pages/c2-duty-matrix-en/1.png"
+      ],
+      "tier_applied": "light",
+      "degrade_fallback_pages": [],
+      "degrade_retries_total": 0
+    }
+  ]
+}

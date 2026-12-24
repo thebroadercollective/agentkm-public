@@ -1,0 +1,76 @@
+{"id": "ext-0210", "path": "entities[1].surface", "old": "тундровый транзитный коридор", "new": "тундрового транзитного коридора"}
+{"id": "ext-0254", "path": "claims[0].value_raw", "old": "10 February 2026", "new": "no later than 10 February 2026"}
+{"id": "ext-0260", "path": "claims[0].value_raw", "old": "10 июня 2026", "new": "не позднее 10 июня 2026"}
+{"id": "ext-0338", "path": "claims[0].value_raw", "old": "15 March 2027", "new": "no later than 15 March 2027"}
+{"id": "ext-0340", "path": "claims[0].value_raw", "old": "1 сентября 2026", "new": "не позднее 1 сентября 2026"}
+{"id": "ext-0364", "path": "claims[0].value_norm.si", "old": 99, "new": 0.99}
+{"id": "ext-0366", "path": "claims[0].value_norm.si", "old": 99, "new": 0.99}
+{"id": "ext-0369", "path": "claims[0].value_norm.si", "old": 99, "new": 0.99}
+{"id": "ext-0372", "path": "claims[0].value_norm.si", "old": 99, "new": 0.99}
+{"id": "ext-0374", "path": "claims[0].value_norm.si", "old": 99, "new": 0.99}
+{"id": "ext-0376", "path": "claims[0].value_norm.si", "old": 99, "new": 0.99}
+{"id": "ext-0377", "path": "claims[0].value_norm.si", "old": 99, "new": 0.99}
+{"id": "ext-0381", "path": "claims[0].value_norm.si", "old": 99, "new": 0.99}
+{"id": "ext-0381", "path": "entities[1].surface", "old": "морская холодовая цепь", "new": "морской холодовой цепи"}
+{"id": "ext-0387", "path": "claims[0].value_raw", "old": "30 September 2026", "new": "no later than 30 September 2026"}
+{"id": "ext-0392", "path": "entities[0].surface", "old": "Альянс холодовой цепи Хавбрюн", "new": "Альянса холодовой цепи Хавбрюн"}
+{"id": "ext-0404", "path": "claims[0].value_raw", "old": "15 июля 2026", "new": "к дате 15 июля 2026"}
+{"id": "ext-0406", "path": "claims[0].value_raw", "old": "15 июля 2026", "new": "не позднее 15 июля 2026"}
+{"id": "ext-0582", "path": "claims[0].value_raw", "old": "1 May 2026", "new": "no later than 1 May 2026"}
+{"id": "ext-0595", "path": "claims[0].value_raw", "old": "1 May 2026", "new": "no later than 1 May 2026"}
+{"id": "ext-0606", "path": "claims[0].value_norm.si", "old": 95, "new": 0.9500000000000001}
+{"id": "ext-0610", "path": "claims[0].value_norm.si", "old": 72, "new": 0.72}
+{"id": "ext-0621", "path": "claims[0].value_norm.si", "old": 95, "new": 0.9500000000000001}
+{"id": "ext-0630", "path": "claims[0].value_norm.si", "old": 72, "new": 0.72}
+{"id": "ext-0632", "path": "claims[0].value_norm.si", "old": 72, "new": 0.72}
+{"id": "ext-0637", "path": "claims[0].value_norm.si", "old": 95, "new": 0.9500000000000001}
+{"id": "ext-0645", "path": "claims[0].value_norm.si", "old": 98, "new": 0.98}
+{"id": "ext-0647", "path": "claims[0].value_norm.si", "old": 98, "new": 0.98}
+{"id": "ext-0648", "path": "claims[0].value_norm.si", "old": 98, "new": 0.98}
+{"id": "ext-0658", "path": "claims[0].value_norm.si", "old": 98, "new": 0.98}
+{"id": "ext-0663", "path": "claims[0].value_norm.si", "old": 88, "new": 0.88}
+{"id": "ext-0672", "path": "claims[0].value_norm.si", "old": 88, "new": 0.88}
+{"id": "ext-0675", "path": "claims[0].value_norm.si", "old": 88, "new": 0.88}
+{"id": "ext-0677", "path": "claims[0].value_norm.si", "old": 88, "new": 0.88}
+{"id": "ext-0746", "path": "claims[2].entity_surface", "old": "Исбрюн", "new": "телеметрическую сеть Исбрюн"}
+{"id": "ext-0753", "path": "claims[0].entity_surface", "old": "Васкехавн", "new": "холодильный терминал Васкехавн"}
+{"id": "ext-0754", "path": "claims[1].entity_surface", "old": "Сельвог", "new": "планировщиком слотов Сельвог"}
+{"id": "ext-0781", "path": "claims[0].value_norm.si", "old": 80, "new": 0.8}
+{"id": "ext-0786", "path": "claims[0].value_norm.si", "old": 98, "new": 0.98}
+{"id": "ext-0787", "path": "claims[0].value_norm.si", "old": 80, "new": 0.8}
+{"id": "ext-0790", "path": "claims[0].value_norm.si", "old": 98, "new": 0.98}
+{"id": "ext-0796", "path": "claims[0].value_norm.si", "old": 98, "new": 0.98}
+{"id": "ext-0807", "path": "claims[0].value_norm.si", "old": 80, "new": 0.8}
+{"id": "ext-0970", "path": "claims[0].value_norm.si", "old": 90, "new": 0.9}
+{"id": "ext-0971", "path": "claims[0].value_norm.si", "old": 90, "new": 0.9}
+{"id": "ext-0972", "path": "claims[0].value_norm.si", "old": 97, "new": 0.97}
+{"id": "ext-0973", "path": "claims[0].value_norm.si", "old": 90, "new": 0.9}
+{"id": "ext-0974", "path": "claims[0].value_norm.si", "old": 97, "new": 0.97}
+{"id": "ext-0979", "path": "claims[0].value_norm.si", "old": 97, "new": 0.97}
+{"id": "ext-0980", "path": "claims[0].value_norm.si", "old": 90, "new": 0.9}
+{"id": "ext-0981", "path": "claims[0].value_norm.si", "old": 97, "new": 0.97}
+{"id": "ext-0984", "path": "claims[0].value_norm.si", "old": 88, "new": 0.88}
+{"id": "ext-0985", "path": "claims[0].value_norm.si", "old": 97, "new": 0.97}
+{"id": "ext-0986", "path": "claims[0].value_norm.si", "old": 97, "new": 0.97}
+{"id": "ext-0987", "path": "claims[0].value_norm.si", "old": 97, "new": 0.97}
+{"id": "ext-0988", "path": "claims[0].value_norm.si", "old": 97, "new": 0.97}
+{"id": "ext-0988", "path": "entities[1].surface", "old": "морская холодовая цепь", "new": "морской холодовой цепи"}
+{"id": "ext-0991", "path": "claims[0].value_norm.si", "old": 88, "new": 0.88}
+{"id": "ext-0992", "path": "claims[0].value_norm.si", "old": 88, "new": 0.88}
+{"id": "ext-0993", "path": "claims[0].value_norm.si", "old": 88, "new": 0.88}
+{"id": "ext-1092", "path": "relations[0].predicate", "old": "uses", "new": "conforms_to"}
+{"id": "ext-1112", "path": "relations[0].predicate", "old": "uses", "new": "conforms_to"}
+{"id": "ext-1133", "path": "claims[0].value_raw", "old": "1 мая 2026 г.", "new": "не позднее 1 мая 2026 г."}
+{"id": "ext-1151", "path": "claims[0].value_raw", "old": "1 мая 2026 г.", "new": "не позднее 1 мая 2026 г."}
+{"id": "ext-1223", "path": "claims[0].value_norm.si", "old": 96, "new": 0.96}
+{"id": "ext-1225", "path": "claims[0].value_norm.si", "old": 96, "new": 0.96}
+{"id": "ext-1231", "path": "claims[0].value_norm.si", "old": 96, "new": 0.96}
+{"id": "ext-1232", "path": "claims[0].value_norm.si", "old": 96, "new": 0.96}
+{"id": "ext-1236", "path": "claims[0].value_norm.si", "old": 96, "new": 0.96}
+{"id": "ext-1236", "path": "entities[1].surface", "old": "морская холодовая цепь", "new": "морской холодовой цепи"}
+{"id": "ext-1237", "path": "claims[0].value_norm.si", "old": 96, "new": 0.96}
+{"id": "ext-1244", "path": "claims[0].value_norm.si", "old": 96, "new": 0.96}
+{"id": "ext-1245", "path": "claims[0].value_norm.si", "old": 96, "new": 0.96}
+{"id": "ext-1428", "path": "entities[1].surface", "old": "тундровый транзитный коридор", "new": "тундрового транзитного коридора"}
+{"id": "ext-1738", "path": "claims[0].value_raw", "old": "1 March 2026", "new": "no later than 1 March 2026"}
+{"id": "ext-2000", "path": "entities[1].surface", "old": "тундровый транзитный коридор", "new": "тундрового транзитного коридора"}

@@ -1,0 +1,16 @@
+From: Ida Ravnsborg <i.ravnsborg@brimfjord-ops.example>
+To: Scope working group <scope-wg@brimfjord-ops.example>
+Subject: Duty-scope readings — Vaskehavn, Marnes Bay, Selvag
+Date: Tue, 17 Mar 2026 08:40:00 +0100
+Message-ID: <20260317-brimfjord-scope-01@brimfjord-ops.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+All,
+
+Nothing below should be read outside the scope its own line names, whether the line concerns the Vaskehavn cold terminal, the Marnes Bay terminal or another site on the Brimfjord Terminal Operators rotation.
+
+Best,
+Ida Ravnsborg
+Brimfjord Terminal Operators

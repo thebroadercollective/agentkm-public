@@ -1,0 +1,192 @@
+{
+ "counts": {
+  "by_format": {
+   "html": 5,
+   "pdf": 15
+  },
+  "by_tier": {
+   "heavy": 6,
+   "light": 6,
+   "medium": 4,
+   "severe": 4
+  },
+  "sources": 20
+ },
+ "ledger_sha256": "887325e1b5597a80d80db1bf0f8235559e30384f638893bd77b895ece6c029be",
+ "pack": "fa-scan",
+ "rule": {
+  "html_per_tier": {
+   "heavy": 1,
+   "light": 1,
+   "medium": 1,
+   "severe": 2
+  },
+  "html_rank": "highest ledger arabic_ratio first, then sha256",
+  "min_arabic_ratio": 0.3,
+  "pdf": "every downloaded Farsi PDF of the ledger",
+  "tier": "renderer assign_tier(sha256, seed)"
+ },
+ "seed": 20260715,
+ "sources": [
+  {
+   "arabic_ratio": 0.942,
+   "dpi": 207,
+   "sha256": "0f9d09945d1a291f910fcf6537a362abd2e3ae797d8241b0fcb38b1a91f6cffc",
+   "source_format": "pdf",
+   "tier": "heavy",
+   "track": "track2-native"
+  },
+  {
+   "arabic_ratio": 0.973,
+   "dpi": 256,
+   "sha256": "137e97b917392964949df39df6aac6891cafa08bc8a397c0c4f6297e7669c1cd",
+   "source_format": "pdf",
+   "tier": "heavy",
+   "track": "track2-native"
+  },
+  {
+   "arabic_ratio": 0.962,
+   "dpi": 292,
+   "sha256": "1964b1fba180e50907ce862bee61e89b7bc8cf2d73965652609d99e9f2298a46",
+   "source_format": "pdf",
+   "tier": "heavy",
+   "track": "track1-parallel"
+  },
+  {
+   "arabic_ratio": 0.951,
+   "dpi": 295,
+   "sha256": "20e95aad13e8262f1b556d95f0f94512ef3c54ef3ef6930eca3e001ddc4ea406",
+   "source_format": "pdf",
+   "tier": "medium",
+   "track": "track1-parallel"
+  },
+  {
+   "arabic_ratio": 0.855,
+   "dpi": 243,
+   "sha256": "2d50560b6d2266dd1a5afac5ceacc5cc20c6e55fc72fd3a8a66f0e53ba9b2856",
+   "source_format": "pdf",
+   "tier": "medium",
+   "track": "track1-parallel"
+  },
+  {
+   "arabic_ratio": 1.0,
+   "dpi": 218,
+   "sha256": "4232fd1589fb2e9e47ebd5e90a252d8e589b8300c539f7182dfdacbf7ca2ff3a",
+   "source_format": "pdf",
+   "tier": "light",
+   "track": "track1-parallel"
+  },
+  {
+   "arabic_ratio": 0.941,
+   "dpi": 299,
+   "sha256": "4b01fa069276130dd9ae383897467c910feffd03cd8bd6ad360e04fbba339716",
+   "source_format": "pdf",
+   "tier": "light",
+   "track": "track1-parallel"
+  },
+  {
+   "arabic_ratio": 0.942,
+   "dpi": 294,
+   "sha256": "500aa0ae4d641c5a28a55c2c21d041ba81e9e3c67ead456e6fd95cfe274bdf0e",
+   "source_format": "pdf",
+   "tier": "severe",
+   "track": "track1-parallel"
+  },
+  {
+   "arabic_ratio": 0.949,
+   "dpi": 258,
+   "sha256": "5a40f82ff86f411bed15fd5ff9f53db3511a988a7bcfa23711058c16a4e5b29f",
+   "source_format": "pdf",
+   "tier": "light",
+   "track": "track2-native"
+  },
+  {
+   "arabic_ratio": 0.943,
+   "dpi": 234,
+   "sha256": "5c5bbb6a77287d87d958db481b6c6606bcb73a2d306740fc5d8f7d3388e06ee8",
+   "source_format": "pdf",
+   "tier": "heavy",
+   "track": "track2-native"
+  },
+  {
+   "arabic_ratio": 0.977,
+   "dpi": 289,
+   "sha256": "8ae2cbd0e0a8690de4d8a5d00806ca323af76664d6e2a96b7916bd81bbe58ad0",
+   "source_format": "pdf",
+   "tier": "heavy",
+   "track": "track1-parallel"
+  },
+  {
+   "arabic_ratio": 0.964,
+   "dpi": 259,
+   "sha256": "a4a3e08378fa9d3c2c4c110bf42e8d2861134f9636f950095bbef950a346ec43",
+   "source_format": "pdf",
+   "tier": "severe",
+   "track": "track2-native"
+  },
+  {
+   "arabic_ratio": 0.952,
+   "dpi": 289,
+   "sha256": "cd09191b42d150a20a7962ee5d7690d0c7a879807e4d86812e74552ac1c7946f",
+   "source_format": "pdf",
+   "tier": "medium",
+   "track": "track1-parallel"
+  },
+  {
+   "arabic_ratio": 0.938,
+   "dpi": 255,
+   "sha256": "f0ca873cda188087692b6e928605ea0a951afd44d8c1503eb8ed49d7f8af9525",
+   "source_format": "pdf",
+   "tier": "light",
+   "track": "track2-native"
+  },
+  {
+   "arabic_ratio": 0.952,
+   "dpi": 241,
+   "sha256": "f35fcb85231df29e0aa620d4bf62ec276ee91859769c4035db48e6a997013284",
+   "source_format": "pdf",
+   "tier": "light",
+   "track": "track1-parallel"
+  },
+  {
+   "arabic_ratio": 0.988,
+   "dpi": 241,
+   "sha256": "20b8386ad9f5e33dc21d3e0bcadf998514756576bfd3e06c9a802827625c8521",
+   "source_format": "html",
+   "tier": "heavy",
+   "track": "track2-native"
+  },
+  {
+   "arabic_ratio": 0.998,
+   "dpi": 261,
+   "sha256": "99fda97dcbb653d30d351a3aa662c7ce581f3e236ee71e5350b5569ab0e230e6",
+   "source_format": "html",
+   "tier": "severe",
+   "track": "track2-native"
+  },
+  {
+   "arabic_ratio": 0.963,
+   "dpi": 288,
+   "sha256": "adb9336ff12ad5aba98bc9628414ee6516cc22e7f27749e1dd85a7df3f877ec2",
+   "source_format": "html",
+   "tier": "light",
+   "track": "track2-native"
+  },
+  {
+   "arabic_ratio": 0.981,
+   "dpi": 253,
+   "sha256": "b3f121b388bc4f06c8c73b817bc67316cb2b18d9779d8cbcbbf5b5f66dac54de",
+   "source_format": "html",
+   "tier": "severe",
+   "track": "track2-native"
+  },
+  {
+   "arabic_ratio": 0.849,
+   "dpi": 269,
+   "sha256": "f646789902b8da2ac3825b97f7eaf9da51f2b54daadbfbb7e553233584a45b2f",
+   "source_format": "html",
+   "tier": "medium",
+   "track": "track2-native"
+  }
+ ]
+}

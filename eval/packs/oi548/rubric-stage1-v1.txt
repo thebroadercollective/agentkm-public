@@ -1,0 +1,36 @@
+OI-548 STAGE-1 RATER RUBRIC v1 — does a SURFACE in its context refer to a CANDIDATE entity?
+(PREREG eval/packs/oi548/PREREG-oi548-stage1.txt; the PREREG pins this file's sha256.)
+
+INPUT: one JSON object per line with EXACTLY these keys:
+  item       an opaque id (copy it to your output line unchanged; it carries no meaning)
+  surface    the words a document used
+  context    the document text around that surface (it may be cut mid-sentence at either end)
+  candidate  an entity record: name, type, aliases (a list), description, quotes (up to 3 short sentences from documents
+             that the knowledge base already attached to this entity)
+
+QUESTION: in THIS context, does the surface refer to the SAME real-world thing as the candidate entity?
+
+LABELS (choose exactly one):
+  SAME       the surface names the candidate entity itself
+  DIFFERENT  the surface names something else
+  UNSURE     the context and the candidate record do not let you decide
+
+REASON (exactly one, from the closed list for your label):
+  SAME:       same-referent
+  DIFFERENT:  homonym             (same or similar name, unrelated thing)
+              part-whole          (one is a part, member or component of the other)
+              hypernym-hyponym    (one is a kind / category of the other)
+              different-instance  (same kind of thing, a different individual, edition, version or year)
+              other-different     (different for another reason)
+  UNSURE:     insufficient-context
+              ambiguous-candidate (the candidate record itself is unclear or self-contradictory)
+
+RULES
+  1. Judge MEANING, not spelling: case, whitespace, transliteration, abbreviation and word order do not make two things
+     different; the same name does not make them the same.
+  2. Use only the input line. Do not use outside knowledge to override what the context says.
+  3. Formatting of the context (where it starts or ends, spacing, line breaks) never changes your answer.
+  4. Prefer UNSURE over a guess.
+
+OUTPUT: one JSON object per input line, in any order, keys EXACTLY {"item", "label", "reason"}; label one of SAME,
+DIFFERENT, UNSURE; reason one of the closed-list values for that label. JSONL only: no markdown, no code fence, no other text.

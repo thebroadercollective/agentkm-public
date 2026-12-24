@@ -1,0 +1,29 @@
+{
+  "_note": "A cut-down f-scorecard.json carrying the two stage sets and their real shapes: `rows[F.7].measured.stage_wall_clock_ms` with STRING numbers and the two tails present, and `rows[P1].measured.per_stage` WITHOUT them. Values are trimmed, not real E-final numbers — the point of the fixture is the SHAPE the key-path guard reads.",
+  "generated_at": "2026-09-17T00:00:00Z",
+  "rows": [
+    {
+      "id": "P1",
+      "measured": {
+        "N": 3,
+        "per_stage": {"identify": 3, "parse": 3, "extract": 3, "resolve": 3},
+        "unexplained": 0
+      }
+    },
+    {
+      "id": "F.7",
+      "measured": {
+        "claims_total": 100,
+        "stage_wall_clock_ms": [
+          {"stage": "identify", "n": 3, "avg_ms": "10", "max_ms": "20"},
+          {"stage": "parse", "n": 3, "avg_ms": "100", "max_ms": "200"},
+          {"stage": "extract", "n": 3, "avg_ms": "1000", "max_ms": "5000"},
+          {"stage": "resolve", "n": 3, "avg_ms": "50", "max_ms": "90"},
+          {"stage": "ocr", "n": 1, "avg_ms": "700", "max_ms": "700"},
+          {"stage": "contradict", "n": 3, "avg_ms": "80", "max_ms": "900"},
+          {"stage": "regen_pages", "n": 1200, "avg_ms": "8", "max_ms": "40"}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+ "d1-duty-matrix-en": {
+  "dpi": 284,
+  "seed": 20260921,
+  "tier": "light"
+ },
+ "d2-references-en": {
+  "dpi": 241,
+  "seed": 20260919,
+  "tier": "light"
+ },
+ "d3-figure-columns-en": {
+  "dpi": 281,
+  "seed": 20260923,
+  "tier": "light"
+ },
+ "d4-matritsa-ru": {
+  "dpi": 262,
+  "seed": 20260919,
+  "tier": "light"
+ },
+ "d5-spisok-ru": {
+  "dpi": 238,
+  "seed": 20260925,
+  "tier": "light"
+ },
+ "d6-shema-ru": {
+  "dpi": 224,
+  "seed": 20260927,
+  "tier": "light"
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "suite": "ocr",
+  "version": "1.0.0-synthetic",
+  "provenance": "synthetic",
+  "content_hash": "2407e27760203013a50ae9f942de9598b229623c8c333682daa681122d8b433d",
+  "item_count": 67,
+  "strata_counts": {
+    "en_print": 12,
+    "ru_print": 12,
+    "mixed": 10,
+    "tables": 11,
+    "figures": 10,
+    "degraded": 12
+  },
+  "annotation": {},
+  "created": "2026-07-06"
+}

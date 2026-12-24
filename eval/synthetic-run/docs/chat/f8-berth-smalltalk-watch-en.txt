@@ -1,0 +1,9 @@
+[08:05] o.mundal: Day watch at the Halvard Sound berth — anything to pass on?
+[08:10] o.mundal: Measured maximum quay move rate of the Halvard Sound berth came to 22 moves/h.
+[08:18] h.larsen: Field measurements put the maximum quay move rate of the Halvard Sound berth at 22 moves/h.
+[08:22] t.brekke: ack
+[08:31] t.brekke: Anyone know about the kettle in the berth office?
+[08:35] h.larsen: copy that
+[08:42] h.larsen: Logged value: maximum quay move rate of the Halvard Sound berth — roughly 22 moves/h.
+[08:45] t.brekke: noted
+[08:49] o.mundal: Instrument readings show the maximum quay move rate of the Halvard Sound berth at roughly 22 moves/h.

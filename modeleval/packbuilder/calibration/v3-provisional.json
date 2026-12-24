@@ -1,0 +1,48 @@
+{
+ "extract": {
+  "noise_floor": {
+   "all": 3.4066,
+   "en": 8.2968,
+   "ru": 5.9004,
+   "zh": 5.9004
+  },
+  "issue_thresholds": {},
+  "threshold_rules": [],
+  "threshold_basis": {},
+  "mdd_note": "not calibrated: a replicate SD is judge noise, not a between-model SD (p6 MAJOR-5)",
+  "provenance": "session-147-opus56:rep-extract.json+issues-table:c5b7a06edb3c4ddb,1bb9c558d0494729;judge=km-verify=anthropic/claude-opus-5-6; one pair of November runs of km-extract on the version 1 pack (km 363fe5dac522, the old extraction method), graded by Opus 5.6; reviewed: eval/reports/session-147/CONTROLLER-DECISIONS-s147.txt D-3621, D-3622",
+  "noise_floor_provisional": true,
+  "by_language_calibrated": false,
+  "detects_note": "no figure: the planted-drop test (6.7) was read under Opus 5.5 on the old extraction method",
+  "test_card_review": "docs/plans/session-140/model-eval/TEST-CARD-extract.md+eval/reports/session-140/model-eval/reviews/review-s140-judge-headline.txt"
+ },
+ "generate": {
+  "noise_floor": {
+   "all": 4.472,
+   "en": 9.5833,
+   "ru": 8.7753,
+   "zh": 7.7457
+  },
+  "issue_thresholds": {
+   "G-FAB": {
+    "count": 22
+   }
+  },
+  "threshold_rules": [
+   "G-FAB: pooled 29/180 = 0.1611; fires when count > 22 of 90 (Binomial 97.5%); counted on the version 1 pack's answers"
+  ],
+  "threshold_basis": {
+   "G-FAB": {
+    "hits": 29,
+    "n": 180,
+    "n_pack": 90
+   }
+  },
+  "mdd_note": "not calibrated: a replicate SD is judge noise, not a between-model SD (p6 MAJOR-5)",
+  "provenance": "carried from the version 2 pack, whose answers were written by the single-question composer: overall floor kept at session 139's 4.47 (Opus 5.5) by ruling D-3622; measured under Opus 5.6: 3.05, judge only (both runs hold the same answers), one pair, resting on one answer (0.52 without it); per language the larger of the two readings; session-147-opus56:rep-generate.json+issues-table:d07a988de4b443b8,7445d07642174812;judge=km-verify=anthropic/claude-opus-5-6; reviewed: eval/reports/session-147/CONTROLLER-DECISIONS-s147.txt D-3621, D-3622",
+  "noise_floor_provisional": true,
+  "by_language_calibrated": false,
+  "detects_note": "no figure: the planted-drop test (14.2) was read under Opus 5.5",
+  "test_card_review": "eval/reports/session-139/model-eval/reviews/review-p6r3-card-generate.txt"
+ }
+}

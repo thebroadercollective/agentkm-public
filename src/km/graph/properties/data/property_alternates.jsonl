@@ -1,0 +1,590 @@
+{"id": "name", "alternates": {"ru": ["наименование", "имя"], "zh": ["名字"], "fa": ["اسم"]}}
+{"id": "official_name", "alternates": {"en": ["legal name", "registered name"], "ru": ["официальное наименование"]}}
+{"id": "alternative_name", "alternates": {"en": ["also known as", "alias", "other name"], "ru": ["альтернативное название", "также известен как"], "zh": ["又名", "又称"]}}
+{"id": "former_name", "alternates": {"en": ["previous name", "old name"], "ru": ["бывшее название", "старое название"], "zh": ["旧称", "旧名"], "fa": ["نام قبلی", "نام سابق"]}}
+{"id": "abbreviation", "alternates": {"en": ["acronym", "short form"], "ru": ["аббревиатура", "сокращённое название"], "zh": ["简称", "缩略语"], "fa": ["نام اختصاری", "سرواژه"]}}
+{"id": "scientific_name", "alternates": {"en": ["Latin name", "binomial name"], "ru": ["латинское название"], "zh": ["拉丁学名"]}}
+{"id": "trade_name", "alternates": {"en": ["brand name", "brand"], "ru": ["торговая марка", "торговое наименование"], "zh": ["品牌", "品牌名称"], "fa": ["برند"]}}
+{"id": "generic_drug_name", "alternates": {"en": ["international nonproprietary name"], "zh": ["通用名称"], "fa": ["نام ژنریک"]}}
+{"id": "pseudonym", "alternates": {"en": ["pen name", "stage name"], "zh": ["笔名", "艺名"], "fa": ["نام هنری"]}}
+{"id": "name_origin", "alternates": {"en": ["etymology", "named after"], "ru": ["этимология", "назван в честь"], "zh": ["词源", "得名由来"], "fa": ["ریشه نام", "ریشه‌شناسی"]}}
+{"id": "pronunciation", "alternates": {"zh": ["读音"]}}
+{"id": "model_designation", "alternates": {"en": ["model designation", "model"], "ru": ["номер модели", "модель"], "zh": ["产品型号"], "fa": ["مدل"]}}
+{"id": "serial_number", "alternates": {"ru": ["заводской номер"], "zh": ["出厂编号"]}}
+{"id": "part_number", "alternates": {"zh": ["部件号", "零件编号"], "fa": ["کد قطعه"]}}
+{"id": "article_number", "alternates": {"en": ["catalogue number", "product code", "item code"], "ru": ["код товара", "номер по каталогу"], "zh": ["商品编码", "产品编号"]}}
+{"id": "batch_number", "alternates": {"en": ["lot number"], "zh": ["生产批号"], "fa": ["شماره بچ"]}}
+{"id": "registration_number", "alternates": {"ru": ["номер регистрации"], "zh": ["登记号", "注册编号"]}}
+{"id": "licence_number", "alternates": {"en": ["license number", "permit number"], "ru": ["номер разрешения"], "zh": ["许可证编号"], "fa": ["شماره مجوز"]}}
+{"id": "personal_identification_number", "alternates": {"en": ["personal identification number", "national ID number"], "ru": ["персональный идентификационный номер"], "zh": ["身份证号码", "公民身份号码"], "fa": ["شماره ملی"]}}
+{"id": "contract_number", "alternates": {"ru": ["номер контракта"], "zh": ["合同号"]}}
+{"id": "case_number", "alternates": {"en": ["docket number", "file number"], "zh": ["案件编号"]}}
+{"id": "document_number", "alternates": {"ru": ["регистрационный номер документа"], "zh": ["文号", "文件号"]}}
+{"id": "version", "alternates": {"en": ["version number", "release number"], "ru": ["номер версии"], "zh": ["版本"], "fa": ["نسخه"]}}
+{"id": "classification_code", "alternates": {"ru": ["код по классификатору"], "zh": ["分类号"]}}
+{"id": "postal_code", "alternates": {"en": ["postcode", "zip code"], "zh": ["邮编"]}}
+{"id": "telephone_number", "alternates": {"en": ["phone number", "telephone", "phone"], "ru": ["телефон"], "zh": ["电话", "联系电话"], "fa": ["تلفن"]}}
+{"id": "email_address", "alternates": {"en": ["email", "e-mail address", "e-mail"], "ru": ["электронная почта"], "zh": ["电子邮件地址", "邮箱"], "fa": ["ایمیل", "آدرس ایمیل", "رایانامه"]}}
+{"id": "web_address", "alternates": {"en": ["website", "URL"], "ru": ["веб-сайт", "сайт"], "zh": ["网站", "官方网站"], "fa": ["وب‌سایت", "وبگاه", "آدرس وب‌سایت"]}}
+{"id": "type", "alternates": {"en": ["kind"], "ru": ["вид"], "zh": ["种类"]}}
+{"id": "classification", "alternates": {"ru": ["классификационная группа"], "zh": ["所属类别"], "fa": ["رده‌بندی"]}}
+{"id": "biological_species", "alternates": {"zh": ["生物种"]}}
+{"id": "taxonomic_position", "alternates": {"en": ["biological classification", "taxonomic position"], "ru": ["таксономическое положение"], "zh": ["分类地位"], "fa": ["رده‌بندی زیستی"]}}
+{"id": "sex", "alternates": {"en": ["gender"]}}
+{"id": "legal_form", "alternates": {"en": ["legal structure", "company type"], "zh": ["企业类型"], "fa": ["نوع شرکت"]}}
+{"id": "document_type", "alternates": {"ru": ["тип документа"], "zh": ["文献类型"]}}
+{"id": "genre", "alternates": {"fa": ["گونه هنری"]}}
+{"id": "artistic_style", "alternates": {"en": ["architectural style"], "ru": ["архитектурный стиль"], "zh": ["建筑风格"], "fa": ["سبک معماری"]}}
+{"id": "language", "alternates": {"zh": ["语种"]}}
+{"id": "hazard_class", "alternates": {"en": ["danger class"], "zh": ["危险等级", "危险性类别"], "fa": ["کلاس خطر"]}}
+{"id": "material_grade", "alternates": {"en": ["steel grade", "alloy grade"], "ru": ["марка стали"], "zh": ["牌号"], "fa": ["گرید"]}}
+{"id": "file_format", "alternates": {"en": ["file type"], "ru": ["тип файла"], "fa": ["قالب فایل"]}}
+{"id": "fuel_type", "alternates": {"ru": ["топливо", "тип топлива"], "zh": ["燃料"], "fa": ["سوخت"]}}
+{"id": "climate", "alternates": {"en": ["climate type"], "ru": ["тип климата"], "zh": ["气候类型"], "fa": ["اقلیم"]}}
+{"id": "definition", "alternates": {"en": ["meaning"], "ru": ["значение термина"], "zh": ["含义", "释义"], "fa": ["معنا", "معنی"]}}
+{"id": "translation", "alternates": {"en": ["translated name"], "zh": ["译名"], "fa": ["معادل در زبان دیگر"]}}
+{"id": "abbreviation_expansion", "alternates": {"en": ["expansion"], "ru": ["расшифровка"], "zh": ["全称"], "fa": ["شکل کامل"]}}
+{"id": "interpretation", "alternates": {"ru": ["интерпретация", "трактовка"], "zh": ["诠释"]}}
+{"id": "function", "alternates": {"en": ["purpose", "intended purpose"], "ru": ["функция", "функциональное назначение"], "fa": ["عملکرد"]}}
+{"id": "objective", "alternates": {"en": ["goal", "aim"], "zh": ["目的", "宗旨"], "fa": ["مقصود"]}}
+{"id": "remit", "alternates": {"en": ["remit", "duties"], "ru": ["сфера ответственности", "должностные обязанности"], "zh": ["工作职责"], "fa": ["شرح وظایف"]}}
+{"id": "application", "alternates": {"en": ["use", "uses"], "ru": ["применение", "сфера применения"], "zh": ["用途", "应用"]}}
+{"id": "scope_of_application", "alternates": {"en": ["scope"], "ru": ["область действия"], "zh": ["适用对象"], "fa": ["دامنه کاربرد", "محدوده اعمال"]}}
+{"id": "intended_users", "alternates": {"en": ["intended users", "target group"], "ru": ["целевая группа"], "zh": ["目标用户", "受众"], "fa": ["گروه هدف", "کاربران هدف"]}}
+{"id": "operating_environment", "alternates": {"en": ["ambient conditions", "service conditions"], "zh": ["工作环境"], "fa": ["شرایط محیطی کار"]}}
+{"id": "land_use", "alternates": {"en": ["zoning"], "ru": ["разрешённое использование земли"], "zh": ["土地利用类型"]}}
+{"id": "capabilities", "alternates": {"en": ["functionality", "supported functions"], "ru": ["возможности"], "zh": ["能力"], "fa": ["توانایی‌ها"]}}
+{"id": "compatibility", "alternates": {"en": ["compatible with"], "ru": ["совместим с"], "fa": ["سازگار با"]}}
+{"id": "services_offered", "alternates": {"en": ["services offered"], "ru": ["предоставляемые услуги"], "zh": ["服务内容"], "fa": ["خدمات ارائه‌شده"]}}
+{"id": "products_offered", "alternates": {"en": ["product range", "products offered"], "ru": ["ассортимент"], "zh": ["主要产品"], "fa": ["سبد محصولات"]}}
+{"id": "safety_devices", "alternates": {"en": ["safety devices", "protective functions"], "ru": ["защитные устройства"], "fa": ["امکانات ایمنی"]}}
+{"id": "security_features", "alternates": {"en": ["security measures"], "zh": ["安全防护机制"], "fa": ["تدابیر امنیتی"]}}
+{"id": "accessibility", "alternates": {"en": ["disabled access"], "ru": ["безбарьерная среда"], "zh": ["无障碍设施"], "fa": ["دسترسی معلولان"]}}
+{"id": "water_resistance", "alternates": {"en": ["waterproofness"], "ru": ["водонепроницаемость"], "zh": ["防水性能"], "fa": ["ضدآب بودن"]}}
+{"id": "fire_resistance", "alternates": {"en": ["fire rating"], "ru": ["предел огнестойкости"], "zh": ["耐火性能", "耐火极限"]}}
+{"id": "corrosion_resistance", "alternates": {"ru": ["стойкость к коррозии"], "zh": ["耐蚀性"], "fa": ["مقاومت در برابر خوردگی"]}}
+{"id": "flammability", "alternates": {"en": ["combustibility"], "ru": ["воспламеняемость"], "zh": ["易燃性"], "fa": ["قابلیت اشتعال"]}}
+{"id": "skills", "alternates": {"en": ["abilities"], "ru": ["умения"], "zh": ["专长"], "fa": ["توانمندی‌ها"]}}
+{"id": "method", "alternates": {"en": ["approach", "technique"], "ru": ["способ", "подход"], "zh": ["做法"], "fa": ["شیوه"]}}
+{"id": "operating_principle", "alternates": {"en": ["working principle", "principle of operation"], "ru": ["принцип работы"], "fa": ["اصل کار", "نحوه عملکرد"]}}
+{"id": "mechanism_of_action", "alternates": {"en": ["mechanism"], "ru": ["механизм"], "zh": ["机制", "作用机理"], "fa": ["مکانیسم اثر"]}}
+{"id": "manufacturing_process", "alternates": {"en": ["production process", "production method"], "ru": ["технология производства", "способ производства"], "zh": ["生产工艺"], "fa": ["روش تولید", "فرایند تولید"]}}
+{"id": "preparation_method", "alternates": {"en": ["preparation"], "ru": ["приготовление"], "zh": ["配制方法", "制作方法"], "fa": ["طرز تهیه"]}}
+{"id": "installation_procedure", "alternates": {"en": ["installation", "mounting instructions"], "ru": ["монтаж"], "zh": ["安装步骤"], "fa": ["نحوه نصب"]}}
+{"id": "operating_procedure", "alternates": {"en": ["operating instructions", "instructions for use"], "ru": ["инструкция по эксплуатации", "порядок действий"], "zh": ["操作规程", "使用方法"], "fa": ["دستورالعمل کار", "طرز استفاده"]}}
+{"id": "maintenance_procedure", "alternates": {"en": ["maintenance procedure", "servicing"], "ru": ["порядок технического обслуживания"], "zh": ["维护方法", "保养方法"], "fa": ["روش نگهداری"]}}
+{"id": "measurement_method", "alternates": {"en": ["measuring method"], "ru": ["методика измерений"], "zh": ["测定方法"]}}
+{"id": "calculation_method", "alternates": {"en": ["method of calculation"], "ru": ["порядок расчёта", "метод расчёта"], "zh": ["计算方式"], "fa": ["نحوه محاسبه"]}}
+{"id": "test_method", "alternates": {"en": ["testing method"], "ru": ["методика испытаний"], "zh": ["检测方法", "测试方法"], "fa": ["روش آزمایش"]}}
+{"id": "analysis_method", "alternates": {"en": ["statistical method", "analytical method"], "ru": ["методика анализа"], "zh": ["统计方法"], "fa": ["روش تجزیه‌وتحلیل"]}}
+{"id": "sampling_method", "alternates": {"en": ["sampling procedure"], "ru": ["метод выборки", "способ отбора проб"], "zh": ["取样方法", "采样方法"], "fa": ["روش نمونه‌برداری"]}}
+{"id": "study_design", "alternates": {"en": ["research design"], "ru": ["тип исследования"], "zh": ["研究类型"], "fa": ["طرح پژوهش", "نوع مطالعه"]}}
+{"id": "disposal_method", "alternates": {"en": ["disposal", "waste disposal"], "ru": ["утилизация"], "zh": ["废弃处置"], "fa": ["روش امحا"]}}
+{"id": "selection_procedure", "alternates": {"en": ["method of election", "appointment procedure"], "ru": ["порядок назначения", "процедура отбора"], "zh": ["产生方式", "选举方式"], "fa": ["نحوه انتصاب"]}}
+{"id": "application_procedure", "alternates": {"en": ["how to apply"], "ru": ["порядок обращения"], "zh": ["申请流程", "办理流程"], "fa": ["مراحل ثبت درخواست"]}}
+{"id": "transmission_route", "alternates": {"en": ["mode of transmission"], "ru": ["механизм передачи инфекции"], "zh": ["传播方式"], "fa": ["راه سرایت"]}}
+{"id": "line_of_business", "alternates": {"en": ["line of business", "business activity"], "ru": ["сфера деятельности"], "zh": ["经营范围", "主营业务"], "fa": ["حوزه فعالیت"]}}
+{"id": "research_area", "alternates": {"en": ["research field", "research interests"], "ru": ["научные интересы", "направление исследований"], "zh": ["研究方向"], "fa": ["زمینه پژوهشی"]}}
+{"id": "discovery", "alternates": {"en": ["discoveries"], "zh": ["科学发现"], "fa": ["اکتشاف"]}}
+{"id": "invention", "alternates": {"en": ["inventions"], "ru": ["изобретения"], "zh": ["发明创造"]}}
+{"id": "decision_taken", "alternates": {"en": ["decision taken", "resolution adopted"], "ru": ["постановление"], "zh": ["决议"], "fa": ["مصوبه"]}}
+{"id": "measures_taken", "alternates": {"en": ["measures taken", "response action"], "ru": ["предпринятые действия"], "zh": ["处理措施"], "fa": ["اقدامات صورت‌گرفته"]}}
+{"id": "event_participation", "alternates": {"en": ["events taken part in", "took part in"], "zh": ["参加的活动"]}}
+{"id": "notable_works", "alternates": {"en": ["major works", "known for"], "ru": ["основные произведения"], "zh": ["代表作品", "主要作品"], "fa": ["آثار برجسته"]}}
+{"id": "behaviour", "alternates": {"en": ["behavior"], "ru": ["особенности поведения"], "zh": ["习性", "行为特征"], "fa": ["الگوی رفتاری"]}}
+{"id": "input", "alternates": {"en": ["inputs"], "ru": ["вход"]}}
+{"id": "output", "alternates": {"en": ["outputs"], "ru": ["выход"]}}
+{"id": "parameters", "alternates": {"en": ["options"], "ru": ["аргументы"], "zh": ["参数设置"], "fa": ["آرگومان‌ها"]}}
+{"id": "communication_protocol", "alternates": {"en": ["protocol"], "ru": ["протокол связи", "протокол"], "zh": ["协议"], "fa": ["پروتکل"]}}
+{"id": "raw_materials", "alternates": {"en": ["feedstock", "raw material"], "ru": ["исходные материалы"], "zh": ["原料"], "fa": ["مواد خام"]}}
+{"id": "waste_generated", "alternates": {"en": ["waste generated"], "ru": ["образующиеся отходы"], "zh": ["产生的废物"], "fa": ["ضایعات"]}}
+{"id": "pollutant_emissions", "alternates": {"en": ["emissions"], "ru": ["выбросы"], "zh": ["排放物"], "fa": ["آلاینده‌های خروجی"]}}
+{"id": "power_supply", "alternates": {"en": ["power source"], "ru": ["источник питания"], "zh": ["电源"], "fa": ["تغذیه برق"]}}
+{"id": "material", "alternates": {"en": ["made of", "construction material"], "ru": ["материал изготовления", "изготовлен из"], "zh": ["材质"], "fa": ["ماده سازنده"]}}
+{"id": "composition", "alternates": {"en": ["ingredients", "chemical composition"], "ru": ["химический состав", "ингредиенты"], "zh": ["组成", "配料", "化学成分"], "fa": ["ترکیبات", "ترکیب شیمیایی", "مواد تشکیل‌دهنده"]}}
+{"id": "components", "alternates": {"en": ["parts", "consists of"], "ru": ["компоненты", "состоит из"], "zh": ["组件", "构成"], "fa": ["اجزای تشکیل‌دهنده", "قطعات"]}}
+{"id": "active_ingredient", "alternates": {"en": ["active substance"], "ru": ["активное вещество"], "zh": ["活性成分"], "fa": ["ماده فعال"]}}
+{"id": "nutritional_value", "alternates": {"en": ["nutrients", "nutrition facts"], "ru": ["питательные вещества"], "zh": ["营养价值"], "fa": ["مواد مغذی"]}}
+{"id": "equipment_fitted", "alternates": {"en": ["equipped with", "equipment fitted"], "ru": ["оборудование", "оснащён"], "zh": ["装备"], "fa": ["تجهیز شده با"]}}
+{"id": "delivery_contents", "alternates": {"en": ["package contents", "included in delivery"], "ru": ["комплектация"], "zh": ["包装清单", "装箱清单"], "fa": ["اقلام همراه"]}}
+{"id": "packaging", "alternates": {"en": ["packing"], "ru": ["вид упаковки"], "zh": ["包装方式"], "fa": ["نوع بسته‌بندی"]}}
+{"id": "members", "alternates": {"en": ["membership list", "team members"], "ru": ["участники", "состав участников"], "zh": ["会员", "成员名单"], "fa": ["ترکیب اعضا"]}}
+{"id": "cast", "alternates": {"en": ["starring"], "ru": ["актёрский состав"], "zh": ["主演", "演员"]}}
+{"id": "administrative_divisions", "alternates": {"en": ["administrative subdivisions"], "ru": ["административно-территориальное деление"], "zh": ["下辖行政区"], "fa": ["تقسیمات اداری"]}}
+{"id": "subsidiaries", "alternates": {"en": ["subsidiary companies", "branches"], "ru": ["дочерние предприятия", "филиалы"], "zh": ["下属公司"], "fa": ["زیرمجموعه‌ها"]}}
+{"id": "concentration", "alternates": {"en": ["content of substance"], "ru": ["содержание вещества"], "zh": ["含量"], "fa": ["میزان ماده"]}}
+{"id": "purity", "alternates": {"ru": ["степень чистоты"], "fa": ["درجه خلوص"]}}
+{"id": "acidity", "alternates": {"en": ["pH", "pH value", "acidity"], "ru": ["кислотность", "уровень pH"], "zh": ["酸碱度", "pH值"], "fa": ["اسیدیته", "مقدار pH"]}}
+{"id": "construction", "alternates": {"en": ["design", "structure"], "ru": ["устройство", "строение"], "zh": ["构造", "设计"], "fa": ["سازه", "طراحی"]}}
+{"id": "shape", "alternates": {"en": ["form"], "ru": ["геометрическая форма"], "zh": ["外形"], "fa": ["فرم ظاهری"]}}
+{"id": "colour", "alternates": {"en": ["color"], "ru": ["окраска"], "zh": ["色泽"]}}
+{"id": "appearance", "alternates": {"en": ["external appearance"], "ru": ["облик"], "zh": ["外貌", "外观特征"], "fa": ["شکل ظاهری"]}}
+{"id": "texture", "alternates": {"ru": ["фактура"], "zh": ["纹理"], "fa": ["بافت سطح"]}}
+{"id": "surface_finish", "alternates": {"en": ["surface treatment", "finish"], "ru": ["отделка поверхности"], "zh": ["表面加工"], "fa": ["عملیات سطحی"]}}
+{"id": "layout", "alternates": {"en": ["floor plan", "arrangement"], "ru": ["расположение элементов", "компоновка"], "zh": ["平面布置"], "fa": ["نقشه داخلی"]}}
+{"id": "system_architecture", "alternates": {"en": ["architecture", "software architecture"], "ru": ["программная архитектура"], "zh": ["架构", "体系结构"], "fa": ["معماری سیستم"]}}
+{"id": "configuration", "alternates": {"en": ["setup"], "ru": ["настройка системы"], "zh": ["系统配置"]}}
+{"id": "connection_type", "alternates": {"en": ["type of joint"], "ru": ["способ соединения"], "zh": ["接头形式"], "fa": ["شیوه اتصال"]}}
+{"id": "anatomy", "alternates": {"en": ["anatomical structure", "morphology"], "ru": ["морфология", "анатомия"], "zh": ["形态结构", "形态特征"], "fa": ["آناتومی", "ریخت‌شناسی"]}}
+{"id": "terrain", "alternates": {"en": ["relief", "topography"], "ru": ["рельеф местности"], "zh": ["地貌", "地势"], "fa": ["پستی‌وبلندی", "توپوگرافی"]}}
+{"id": "organisational_structure", "alternates": {"en": ["organizational structure", "organisation chart"], "ru": ["структура организации"], "zh": ["组织架构", "机构设置"], "fa": ["چارت سازمانی"]}}
+{"id": "form_of_government", "alternates": {"en": ["political system", "government type"], "ru": ["политический строй", "государственный строй"], "zh": ["政治制度"], "fa": ["شکل حکومت"]}}
+{"id": "part_of", "alternates": {"en": ["belongs to"], "ru": ["является частью"], "zh": ["属于"], "fa": ["جزئی از"]}}
+{"id": "parent_organisation", "alternates": {"en": ["parent company", "parent organization"], "ru": ["материнская компания", "вышестоящая организация"], "zh": ["母公司", "上级单位"], "fa": ["شرکت مادر"]}}
+{"id": "organisation_membership", "alternates": {"en": ["member of", "memberships"], "ru": ["является членом"], "zh": ["加入的组织"], "fa": ["عضو"]}}
+{"id": "political_party", "alternates": {"en": ["party affiliation", "party"], "ru": ["партийная принадлежность", "партия"], "zh": ["政党", "党派"], "fa": ["حزب"]}}
+{"id": "sports_club", "alternates": {"en": ["team"], "ru": ["клуб", "команда"], "zh": ["效力球队", "所属球队"], "fa": ["تیم"]}}
+{"id": "nationality", "alternates": {"en": ["citizenship"], "ru": ["национальная принадлежность"], "fa": ["ملیت"]}}
+{"id": "ethnicity", "alternates": {"en": ["ethnic group", "ethnic origin"], "ru": ["национальность"], "zh": ["民族"], "fa": ["تبار"]}}
+{"id": "religion", "alternates": {"en": ["religious affiliation", "faith"], "ru": ["религия", "конфессия"], "zh": ["宗教"], "fa": ["مذهب"]}}
+{"id": "industry_sector", "alternates": {"en": ["sector", "economic sector"], "ru": ["отрасль экономики", "сектор экономики"], "zh": ["行业", "产业"]}}
+{"id": "academic_discipline", "alternates": {"en": ["discipline", "field of science"], "ru": ["область науки", "область знаний"], "zh": ["学科领域"], "fa": ["حوزه علمی"]}}
+{"id": "product_series", "alternates": {"en": ["product line", "product family"], "ru": ["модельный ряд", "линейка продукции"], "zh": ["系列"], "fa": ["خانواده محصول"]}}
+{"id": "collection", "alternates": {"en": ["held in collection"], "ru": ["собрание"], "zh": ["馆藏"], "fa": ["کلکسیون"]}}
+{"id": "length", "alternates": {"ru": ["протяжённость"], "zh": ["全长"], "fa": ["درازا"]}}
+{"id": "width", "alternates": {"en": ["breadth"], "zh": ["宽"], "fa": ["پهنا"]}}
+{"id": "height", "alternates": {"zh": ["高"], "fa": ["بلندی"]}}
+{"id": "depth", "alternates": {"zh": ["深"], "fa": ["ژرفا"]}}
+{"id": "thickness", "alternates": {"en": ["wall thickness"], "ru": ["толщина слоя"], "zh": ["壁厚"], "fa": ["کلفتی"]}}
+{"id": "diameter", "alternates": {"zh": ["口径"], "fa": ["قطر دایره"]}}
+{"id": "overall_dimensions", "alternates": {"en": ["overall dimensions"], "ru": ["размеры", "габариты"], "zh": ["尺寸"], "fa": ["اندازه"]}}
+{"id": "size_designation", "alternates": {"en": ["nominal size", "standard size"], "ru": ["условный размер"], "zh": ["尺码", "型号规格"], "fa": ["اندازه استاندارد"]}}
+{"id": "distance", "alternates": {"en": ["distance from"], "ru": ["удалённость"], "zh": ["间隔距离"], "fa": ["مسافت"]}}
+{"id": "elevation", "alternates": {"en": ["altitude", "elevation"], "ru": ["абсолютная высота"], "zh": ["海拔高度"]}}
+{"id": "range_distance", "alternates": {"en": ["operating range distance", "travel range"], "ru": ["дальность", "запас хода"], "zh": ["航程", "射程", "续航里程"], "fa": ["برد حرکتی"]}}
+{"id": "area", "alternates": {"en": ["surface area", "floor area"], "ru": ["площадь территории", "площадь поверхности"], "zh": ["占地面积", "建筑面积"], "fa": ["زیربنا"]}}
+{"id": "volume", "alternates": {"zh": ["容积"]}}
+{"id": "angle", "alternates": {"ru": ["угол наклона"], "zh": ["倾角", "夹角"], "fa": ["زاویه میل"]}}
+{"id": "scale", "alternates": {"en": ["map scale", "drawing scale"], "ru": ["масштаб карты"], "zh": ["缩放比例"]}}
+{"id": "particle_size", "alternates": {"en": ["grain size"], "ru": ["крупность", "размер зерна"], "zh": ["粒度"], "fa": ["دانه‌بندی"]}}
+{"id": "precipitation", "alternates": {"en": ["rainfall"], "ru": ["осадки"], "zh": ["降雨量"], "fa": ["بارندگی"]}}
+{"id": "mass", "alternates": {"en": ["mass", "net weight"], "ru": ["вес"], "zh": ["净重"], "fa": ["جرم"]}}
+{"id": "load_capacity", "alternates": {"en": ["payload", "carrying capacity", "load-bearing capacity"], "ru": ["несущая способность"], "zh": ["载重量", "额定载荷"], "fa": ["ظرفیت حمل بار", "ظرفیت باربری"]}}
+{"id": "applied_load", "alternates": {"en": ["loading"], "zh": ["载荷"], "fa": ["بارگذاری"]}}
+{"id": "density", "alternates": {"en": ["specific gravity", "bulk density"], "zh": ["比重"], "fa": ["جرم حجمی"]}}
+{"id": "force", "alternates": {"en": ["pulling force"], "ru": ["усилие"], "zh": ["力的大小"], "fa": ["مقدار نیرو"]}}
+{"id": "torque", "alternates": {"en": ["tightening torque", "moment of force"], "ru": ["момент затяжки", "вращающий момент"], "zh": ["转矩", "拧紧力矩"]}}
+{"id": "mechanical_stress", "alternates": {"en": ["stress in material"], "zh": ["机械应力"], "fa": ["تنش مکانیکی"]}}
+{"id": "tensile_strength", "alternates": {"en": ["ultimate tensile strength"], "ru": ["прочность на разрыв", "временное сопротивление"], "zh": ["拉伸强度"], "fa": ["مقاومت کششی"]}}
+{"id": "compressive_strength", "alternates": {"en": ["crushing strength"], "ru": ["предел прочности при сжатии"], "zh": ["压缩强度"], "fa": ["استحکام فشاری"]}}
+{"id": "yield_strength", "alternates": {"en": ["yield stress", "yield point"], "zh": ["屈服点"], "fa": ["استحکام تسلیم"]}}
+{"id": "hardness", "alternates": {"en": ["hardness value"], "zh": ["硬度值"], "fa": ["درجه سختی"]}}
+{"id": "elastic_modulus", "alternates": {"en": ["modulus of elasticity", "Young's modulus"], "ru": ["модуль Юнга"], "zh": ["杨氏模量"], "fa": ["مدول الاستیسیته", "مدول یانگ"]}}
+{"id": "voltage", "alternates": {"en": ["supply voltage", "rated voltage"], "ru": ["напряжение питания", "номинальное напряжение"], "zh": ["额定电压", "工作电压"], "fa": ["ولتاژ کار"]}}
+{"id": "electric_current", "alternates": {"en": ["current draw", "amperage"], "ru": ["потребляемый ток", "электрический ток"], "zh": ["电流强度"], "fa": ["شدت جریان برق"]}}
+{"id": "power", "alternates": {"en": ["rated power", "power output", "wattage"], "ru": ["номинальная мощность", "потребляемая мощность"], "zh": ["额定功率"], "fa": ["قدرت موتور", "توان نامی"]}}
+{"id": "electrical_resistance", "alternates": {"ru": ["активное сопротивление"], "zh": ["电阻值"]}}
+{"id": "electrical_conductivity", "alternates": {"en": ["conductivity"], "ru": ["удельная электропроводность"], "zh": ["导电率", "导电性"], "fa": ["هدایت الکتریکی"]}}
+{"id": "battery_capacity", "alternates": {"ru": ["ёмкость батареи"], "zh": ["蓄电池容量"]}}
+{"id": "frequency", "alternates": {"en": ["operating frequency", "mains frequency"], "ru": ["частота сети", "рабочая частота"], "zh": ["工作频率"], "fa": ["بسامد"]}}
+{"id": "energy", "alternates": {"en": ["energy content"], "ru": ["запас энергии"], "zh": ["能量值"], "fa": ["مقدار انرژی"]}}
+{"id": "energy_consumption", "alternates": {"en": ["electricity consumption"], "ru": ["энергопотребление", "потребление электроэнергии"], "zh": ["耗电量", "能源消耗"], "fa": ["مصرف برق"]}}
+{"id": "electricity_generation", "alternates": {"en": ["power generation"], "ru": ["производство электроэнергии"], "zh": ["年发电量"], "fa": ["میزان تولید برق"]}}
+{"id": "calorific_value", "alternates": {"en": ["heating value", "heat of combustion"], "ru": ["теплотворная способность"], "zh": ["发热量"], "fa": ["ارزش گرمایی"]}}
+{"id": "sound_level", "alternates": {"en": ["sound level", "sound pressure level"], "ru": ["уровень звука", "уровень звукового давления"], "zh": ["噪音水平", "声压级"], "fa": ["میزان نوفه", "تراز فشار صوت"]}}
+{"id": "radiation_dose", "alternates": {"en": ["absorbed dose"], "ru": ["доза излучения", "поглощённая доза"], "zh": ["吸收剂量"], "fa": ["دوز تابش"]}}
+{"id": "earthquake_magnitude", "alternates": {"en": ["magnitude of earthquake"], "ru": ["магнитуда"], "zh": ["地震震级"], "fa": ["بزرگای زلزله"]}}
+{"id": "temperature", "alternates": {"en": ["ambient temperature", "operating temperature"], "ru": ["рабочая температура", "температура воздуха"], "zh": ["气温", "工作温度"], "fa": ["درجه حرارت"]}}
+{"id": "melting_point", "alternates": {"en": ["melting temperature"], "ru": ["точка плавления"], "fa": ["دمای ذوب"]}}
+{"id": "boiling_point", "alternates": {"en": ["boiling temperature"], "ru": ["точка кипения"], "fa": ["دمای جوش"]}}
+{"id": "flash_point", "alternates": {"ru": ["точка вспышки"], "fa": ["دمای اشتعال"]}}
+{"id": "pressure", "alternates": {"en": ["operating pressure", "rated pressure", "working pressure"], "ru": ["рабочее давление", "номинальное давление"], "zh": ["工作压力", "额定压力", "公称压力"], "fa": ["فشار کاری", "فشار نامی"]}}
+{"id": "blood_pressure", "alternates": {"ru": ["кровяное давление"]}}
+{"id": "flow_rate", "alternates": {"en": ["discharge", "volumetric flow"], "ru": ["расход воды в реке", "расход жидкости"], "zh": ["流率"], "fa": ["نرخ جریان", "آبدهی"]}}
+{"id": "viscosity", "alternates": {"en": ["dynamic viscosity", "kinematic viscosity"], "zh": ["黏度"], "fa": ["ویسکوزیته"]}}
+{"id": "solubility", "alternates": {"en": ["water solubility"], "ru": ["растворимость в воде"], "zh": ["溶解性"], "fa": ["انحلال‌پذیری"]}}
+{"id": "humidity", "alternates": {"en": ["relative humidity", "air humidity"], "ru": ["относительная влажность"], "zh": ["相对湿度"], "fa": ["رطوبت نسبی"]}}
+{"id": "moisture_content", "alternates": {"en": ["water content"], "ru": ["массовая доля влаги"], "zh": ["水分含量", "含水量"], "fa": ["درصد رطوبت"]}}
+{"id": "wind_speed", "alternates": {"en": ["wind velocity"]}}
+{"id": "thermal_conductivity", "alternates": {"en": ["heat conductivity"], "ru": ["коэффициент теплопроводности"], "zh": ["热导率"], "fa": ["ضریب هدایت حرارتی"]}}
+{"id": "thermal_insulation_value", "alternates": {"en": ["thermal insulation value"], "ru": ["сопротивление теплопередаче"]}}
+{"id": "duration", "alternates": {"en": ["length of time", "running time"], "ru": ["длительность"], "zh": ["时长", "为期"], "fa": ["طول مدت"]}}
+{"id": "service_life", "alternates": {"en": ["useful life", "design life"], "ru": ["срок эксплуатации", "ресурс"], "zh": ["设计使用年限"], "fa": ["عمر کارکرد"]}}
+{"id": "shelf_life", "alternates": {"en": ["storage life"], "zh": ["货架期"], "fa": ["عمر قفسه‌ای"]}}
+{"id": "warranty_period", "alternates": {"en": ["guarantee period", "warranty"], "ru": ["гарантия", "срок гарантии"], "zh": ["质保期"], "fa": ["مدت گارانتی", "ضمانت"]}}
+{"id": "validity_period", "alternates": {"en": ["term of validity", "contract term"], "ru": ["период действия"], "zh": ["有效期限", "合同期限"], "fa": ["دوره اعتبار"]}}
+{"id": "delivery_time", "alternates": {"en": ["lead time"], "ru": ["срок доставки", "время доставки"], "zh": ["供货周期"], "fa": ["مهلت تحویل"]}}
+{"id": "response_time", "alternates": {"en": ["reaction time"], "ru": ["время реакции", "быстрота реакции"], "zh": ["反应时间"], "fa": ["زمان واکنش"]}}
+{"id": "age", "alternates": {"en": ["years of age"], "zh": ["岁数"], "fa": ["قدمت"]}}
+{"id": "recurrence_interval", "alternates": {"en": ["maintenance interval"], "ru": ["интервал", "межсервисный интервал"], "zh": ["周期间隔", "检修周期"], "fa": ["دوره تکرار"]}}
+{"id": "term_of_office", "alternates": {"en": ["tenure"], "ru": ["срок пребывания в должности"], "zh": ["任职期限"], "fa": ["مدت مأموریت"]}}
+{"id": "limitation_period", "alternates": {"en": ["statute of limitations"], "ru": ["срок исковой давности"], "zh": ["追诉时效"], "fa": ["مدت مرور زمان"]}}
+{"id": "retention_period", "alternates": {"en": ["storage period"], "ru": ["период хранения"], "zh": ["保管期限", "留存期限"], "fa": ["دوره نگهداری"]}}
+{"id": "incubation_period", "alternates": {"ru": ["длительность инкубации"], "fa": ["دوره کمون"]}}
+{"id": "speed", "alternates": {"en": ["velocity", "travel speed"], "ru": ["скорость движения"], "zh": ["速率"], "fa": ["سرعت حرکت"]}}
+{"id": "rotational_speed", "alternates": {"en": ["revolutions per minute", "speed of rotation"], "ru": ["число оборотов", "скорость вращения"], "zh": ["旋转速度"], "fa": ["دور موتور", "سرعت چرخش"]}}
+{"id": "acceleration", "alternates": {"en": ["rate of acceleration"]}}
+{"id": "heart_rate", "alternates": {"en": ["pulse", "pulse rate"], "ru": ["пульс"], "zh": ["脉搏"], "fa": ["نبض"]}}
+{"id": "holding_capacity", "alternates": {"en": ["tank capacity"], "ru": ["ёмкость резервуара", "вместимость бака"], "zh": ["油箱容量", "库容"], "fa": ["ظرفیت مخزن"]}}
+{"id": "seating_capacity", "alternates": {"en": ["passenger capacity", "number of seats", "spectator capacity"], "ru": ["пассажировместимость", "количество мест"], "zh": ["载客量", "可容纳人数"], "fa": ["ظرفیت سرنشین", "ظرفیت تماشاگر"]}}
+{"id": "production_capacity", "alternates": {"en": ["manufacturing capacity"], "ru": ["проектная мощность"], "zh": ["产能"], "fa": ["توان تولید"]}}
+{"id": "throughput", "alternates": {"en": ["handling capacity", "processing capacity"], "ru": ["производительность"], "zh": ["处理能力", "通行能力"], "fa": ["ظرفیت پردازش", "ظرفیت عبور"]}}
+{"id": "efficiency", "alternates": {"ru": ["КПД"], "zh": ["能量转换效率"], "fa": ["راندمان"]}}
+{"id": "effectiveness", "alternates": {"en": ["efficacy of measure"], "ru": ["эффективность"], "zh": ["成效"], "fa": ["میزان اثربخشی"]}}
+{"id": "accuracy", "alternates": {"en": ["measurement accuracy", "measurement error"], "ru": ["точность измерения", "погрешность измерения"], "zh": ["精度", "准确率", "测量误差"], "fa": ["دقت اندازه‌گیری", "خطای اندازه‌گیری"]}}
+{"id": "sensitivity", "alternates": {"en": ["instrument sensitivity"], "ru": ["чувствительность прибора"], "zh": ["感度"], "fa": ["حساسیت دستگاه"]}}
+{"id": "reliability", "alternates": {"en": ["dependability"], "ru": ["безотказность"], "zh": ["可靠度"], "fa": ["پایایی"]}}
+{"id": "durability", "alternates": {"en": ["longevity"], "ru": ["стойкость к длительной эксплуатации"], "zh": ["耐用性"], "fa": ["ماندگاری"]}}
+{"id": "stability", "alternates": {"ru": ["стабильность"], "zh": ["稳定度"], "fa": ["ثبات"]}}
+{"id": "storage_capacity", "alternates": {"en": ["disk space", "storage space"], "ru": ["ёмкость диска"], "zh": ["硬盘容量", "存储空间"], "fa": ["فضای ذخیره‌سازی"]}}
+{"id": "data_size", "alternates": {"en": ["data size", "data volume"], "ru": ["объём данных"], "zh": ["数据量"], "fa": ["حجم داده"]}}
+{"id": "data_transfer_rate", "alternates": {"en": ["bit rate", "data rate"], "ru": ["битрейт"], "zh": ["传输速率", "比特率"], "fa": ["سرعت انتقال داده", "نرخ بیت"]}}
+{"id": "image_resolution", "alternates": {"en": ["resolution", "screen resolution"], "ru": ["разрешение экрана"], "zh": ["分辨率", "像素"], "fa": ["تفکیک‌پذیری"]}}
+{"id": "fuel_consumption", "alternates": {"en": ["fuel economy"], "ru": ["потребление топлива"], "zh": ["燃油消耗量"]}}
+{"id": "process_yield", "alternates": {"en": ["yield of reaction"], "ru": ["выход реакции"], "zh": ["收率", "成品率"], "fa": ["بازده واکنش"]}}
+{"id": "crop_yield", "alternates": {"en": ["yield per hectare"], "ru": ["сбор с гектара"], "zh": ["单产", "亩产"], "fa": ["عملکرد در هکتار"]}}
+{"id": "population", "alternates": {"en": ["number of inhabitants"], "ru": ["население", "число жителей"], "zh": ["人口数量", "常住人口"], "fa": ["تعداد ساکنان"]}}
+{"id": "employee_count", "alternates": {"en": ["headcount", "workforce", "staff size"], "ru": ["число сотрудников", "количество работников"], "zh": ["职工人数"], "fa": ["تعداد کارمندان"]}}
+{"id": "member_count", "alternates": {"en": ["membership size"], "ru": ["количество участников организации"], "zh": ["会员人数"], "fa": ["شمار اعضا"]}}
+{"id": "participant_count", "alternates": {"en": ["attendance"], "ru": ["количество участников"], "zh": ["参与人数", "出席人数"], "fa": ["شمار شرکت‌کنندگان"]}}
+{"id": "visitor_count", "alternates": {"en": ["visitor numbers"], "ru": ["посещаемость", "количество посетителей"], "zh": ["访问量", "游客数量"], "fa": ["شمار بازدیدکنندگان"]}}
+{"id": "user_count", "alternates": {"en": ["user base", "subscribers"], "ru": ["количество пользователей", "число абонентов"], "zh": ["用户数"], "fa": ["شمار کاربران"]}}
+{"id": "student_count", "alternates": {"en": ["enrolment", "enrollment"], "ru": ["количество студентов", "число студентов"], "zh": ["在校生人数"], "fa": ["تعداد دانشجویان"]}}
+{"id": "sample_size", "alternates": {"en": ["number of samples"], "ru": ["размер выборки", "число образцов"], "zh": ["样本数量", "样本容量"], "fa": ["تعداد نمونه"]}}
+{"id": "death_toll", "alternates": {"en": ["number of deaths", "fatalities"], "ru": ["количество погибших", "число жертв"], "zh": ["遇难人数"], "fa": ["تعداد کشته‌شدگان"]}}
+{"id": "injured_count", "alternates": {"ru": ["количество раненых", "число раненых"], "zh": ["伤者人数"], "fa": ["شمار زخمی‌ها"]}}
+{"id": "case_count", "alternates": {"en": ["case count"], "ru": ["количество случаев", "число заболевших"], "zh": ["感染人数", "案件数量"], "fa": ["شمار مبتلایان"]}}
+{"id": "page_count", "alternates": {"en": ["page count"], "ru": ["число страниц"], "zh": ["总页数"], "fa": ["تعداد صفحه"]}}
+{"id": "atomic_number", "alternates": {"ru": ["порядковый номер элемента", "зарядовое число"]}}
+{"id": "price", "alternates": {"en": ["selling price", "unit price"], "ru": ["цена продажи", "цена за единицу"], "zh": ["售价", "单价"], "fa": ["بها", "قیمت واحد"]}}
+{"id": "cost", "alternates": {"en": ["costs", "expenses"], "ru": ["расходы", "себестоимость"], "zh": ["费用", "造价"], "fa": ["مخارج", "هزینه ساخت"]}}
+{"id": "fee", "alternates": {"en": ["service charge"], "ru": ["комиссия", "сбор"], "zh": ["收费标准", "服务费"], "fa": ["هزینه خدمات"]}}
+{"id": "contract_value", "alternates": {"en": ["contract price", "contract amount"], "ru": ["цена контракта"], "zh": ["合同总价"], "fa": ["ارزش قرارداد"]}}
+{"id": "revenue", "alternates": {"en": ["turnover", "sales revenue"], "ru": ["оборот компании", "доход от продаж"], "zh": ["营业额", "销售额"], "fa": ["درآمد فروش", "گردش مالی"]}}
+{"id": "personal_income", "alternates": {"en": ["household income", "personal income"], "ru": ["доходы населения", "личный доход"], "zh": ["家庭收入", "人均收入", "个人收入"], "fa": ["درآمد خانوار"]}}
+{"id": "salary", "alternates": {"en": ["wage", "pay"], "ru": ["зарплата", "оклад"], "zh": ["薪酬", "薪水"], "fa": ["حقوق ماهانه", "مزد"]}}
+{"id": "profit", "alternates": {"en": ["net income", "earnings"], "ru": ["чистая прибыль"], "zh": ["净利润", "盈利"], "fa": ["سود خالص"]}}
+{"id": "total_assets", "alternates": {"en": ["total assets", "wealth"], "ru": ["сумма активов", "состояние в деньгах"], "zh": ["总资产", "资产总额"], "fa": ["مجموع دارایی‌ها"]}}
+{"id": "debt", "alternates": {"en": ["liabilities", "amount owed"], "ru": ["долг", "обязательства"], "zh": ["负债", "欠款"], "fa": ["دیون"]}}
+{"id": "investment_amount", "alternates": {"en": ["amount invested", "capital expenditure"], "ru": ["инвестиции", "капиталовложения"], "zh": ["投资金额", "总投资"], "fa": ["سرمایه‌گذاری"]}}
+{"id": "funding", "alternates": {"en": ["grant amount", "financing"], "ru": ["объём финансирования", "размер гранта"], "zh": ["经费", "资金"], "fa": ["بودجه تأمین‌شده"]}}
+{"id": "budget", "alternates": {"en": ["budget allocation"], "ru": ["бюджетные ассигнования"], "zh": ["预算金额"], "fa": ["اعتبار مصوب"]}}
+{"id": "subsidy", "alternates": {"en": ["subsidies", "state aid"], "ru": ["субсидии", "дотация"], "zh": ["财政补贴"], "fa": ["سوبسید"]}}
+{"id": "loan_amount", "alternates": {"en": ["principal", "amount of credit"], "ru": ["сумма займа", "размер кредита"], "zh": ["借款金额"], "fa": ["مبلغ تسهیلات"]}}
+{"id": "interest_rate", "alternates": {"en": ["rate of interest"], "ru": ["ставка по кредиту"], "zh": ["贷款利率"], "fa": ["نرخ سود"]}}
+{"id": "exchange_rate", "alternates": {"en": ["currency rate"], "ru": ["обменный курс", "курс валюты"], "fa": ["نرخ تبدیل ارز"]}}
+{"id": "tax_rate", "alternates": {"en": ["rate of tax", "duty rate"], "ru": ["налоговая ставка"], "zh": ["关税税率"], "fa": ["نرخ مالیاتی"]}}
+{"id": "compensation", "alternates": {"en": ["damages", "indemnity"], "ru": ["размер возмещения"], "zh": ["赔偿金额", "补偿"], "fa": ["خسارت پرداختی"]}}
+{"id": "economic_damage", "alternates": {"en": ["property damage", "amount of damage"], "ru": ["экономический ущерб", "сумма ущерба"], "zh": ["财产损失"], "fa": ["زیان اقتصادی"]}}
+{"id": "production_volume", "alternates": {"en": ["output volume", "annual production"], "ru": ["объём выпуска", "объём добычи"], "zh": ["年产量"], "fa": ["حجم تولید"]}}
+{"id": "sales_volume", "alternates": {"en": ["units sold", "sales"], "ru": ["продажи"], "zh": ["销售量"], "fa": ["حجم فروش"]}}
+{"id": "export_volume", "alternates": {"en": ["export volume"], "ru": ["экспорт"], "zh": ["出口量"], "fa": ["حجم صادرات"]}}
+{"id": "import_volume", "alternates": {"en": ["import volume"], "ru": ["импорт"], "zh": ["进口量"], "fa": ["حجم واردات"]}}
+{"id": "gross_domestic_product", "alternates": {"en": ["GDP"], "ru": ["ВВП"], "zh": ["经济总量"]}}
+{"id": "inflation_rate", "alternates": {"en": ["inflation"], "ru": ["инфляция"], "zh": ["通胀率"], "fa": ["تورم"]}}
+{"id": "market_share", "alternates": {"ru": ["рыночная доля"], "zh": ["市场占有率"]}}
+{"id": "share_of_total", "alternates": {"en": ["percentage share", "proportion of total"], "ru": ["доля в общем объёме", "процентная доля"], "zh": ["所占比例", "百分比"], "fa": ["درصد از کل"]}}
+{"id": "growth_rate", "alternates": {"en": ["rate of growth", "annual growth"], "ru": ["темп прироста", "прирост"], "zh": ["增速", "增幅"], "fa": ["میزان رشد"]}}
+{"id": "population_density", "alternates": {"en": ["inhabitants per square kilometre"]}}
+{"id": "mortality_rate", "alternates": {"en": ["death rate", "mortality"], "ru": ["коэффициент смертности"], "fa": ["میزان مرگ‌ومیر"]}}
+{"id": "survival_rate", "alternates": {"en": ["survival"], "ru": ["доля выживших"], "zh": ["生存率", "成活率"], "fa": ["میزان بقا"]}}
+{"id": "life_expectancy", "alternates": {"ru": ["средняя продолжительность жизни"], "zh": ["平均寿命"], "fa": ["متوسط طول عمر"]}}
+{"id": "disease_prevalence", "alternates": {"en": ["disease prevalence"], "ru": ["частота встречаемости"], "zh": ["流行率"], "fa": ["میزان شیوع"]}}
+{"id": "disease_incidence", "alternates": {"en": ["incidence rate"], "ru": ["частота новых случаев"], "fa": ["بروز بیماری"]}}
+{"id": "success_rate", "alternates": {"en": ["pass rate"], "ru": ["процент успеха"], "zh": ["合格率", "通过率"], "fa": ["درصد موفقیت"]}}
+{"id": "greenhouse_gas_emissions", "alternates": {"en": ["carbon emissions", "carbon footprint"], "ru": ["углеродный след", "выбросы углекислого газа"], "zh": ["碳排放量"], "fa": ["ردپای کربن"]}}
+{"id": "probability", "alternates": {"en": ["likelihood", "chance"], "ru": ["шанс"], "zh": ["可能性", "几率"], "fa": ["میزان احتمال"]}}
+{"id": "statistical_significance", "alternates": {"en": ["p-value", "significance level"], "ru": ["уровень значимости"], "zh": ["显著性水平", "P值"], "fa": ["سطح معناداری"]}}
+{"id": "permissible_limit", "alternates": {"en": ["limit value", "allowable value"], "ru": ["предельно допустимое значение", "предельное значение"], "zh": ["限值", "允许值"], "fa": ["مقدار مجاز"]}}
+{"id": "tolerance", "alternates": {"zh": ["允许偏差"], "fa": ["تلرانس"]}}
+{"id": "operating_range", "alternates": {"en": ["working range"], "ru": ["диапазон рабочих значений"], "zh": ["运行范围"], "fa": ["بازه کاری"]}}
+{"id": "measuring_range", "alternates": {"en": ["measurement range"], "ru": ["предел измерений"], "zh": ["量程"], "fa": ["محدوده اندازه‌گیری"]}}
+{"id": "exposure_limit", "alternates": {"en": ["occupational exposure limit", "threshold limit value"], "ru": ["ПДК"], "zh": ["职业接触限值"], "fa": ["حد تماس شغلی"]}}
+{"id": "speed_limit", "alternates": {"en": ["permitted speed"], "ru": ["разрешённая скорость"], "zh": ["最高限速"], "fa": ["محدودیت سرعت"]}}
+{"id": "age_limit", "alternates": {"en": ["age restriction", "minimum age"], "ru": ["минимальный возраст", "возрастной ценз"], "zh": ["最低年龄"], "fa": ["حداقل سن", "شرط سنی"]}}
+{"id": "response_threshold", "alternates": {"en": ["alarm threshold", "cut-off value"], "ru": ["пороговое значение", "порог"], "zh": ["阈值", "报警阈值"], "fa": ["آستانه", "آستانه هشدار"]}}
+{"id": "reference_range", "alternates": {"en": ["normal range", "normal values"], "ru": ["норма анализа", "нормальные значения"], "zh": ["正常值", "正常范围"], "fa": ["محدوده طبیعی"]}}
+{"id": "safety_distance", "alternates": {"en": ["minimum distance", "separation distance"], "ru": ["минимальное расстояние", "санитарный разрыв"], "zh": ["最小间距", "防护距离"], "fa": ["حریم ایمنی"]}}
+{"id": "deadline", "alternates": {"en": ["due date", "closing date"], "ru": ["срок подачи", "срок исполнения"], "zh": ["期限", "截止时间"], "fa": ["ضرب‌الاجل", "موعد مقرر"]}}
+{"id": "rank", "alternates": {"en": ["ranking", "position in ranking"], "ru": ["рейтинговая позиция", "занятое место"], "zh": ["名次", "位次"], "fa": ["جایگاه"]}}
+{"id": "score", "alternates": {"en": ["points", "points scored"], "ru": ["баллы", "набранные очки"], "zh": ["分数", "积分"], "fa": ["تعداد امتیاز"]}}
+{"id": "user_rating", "alternates": {"en": ["star rating"], "zh": ["星级"], "fa": ["میانگین امتیاز"]}}
+{"id": "exam_grade", "alternates": {"en": ["mark", "exam result"], "ru": ["отметка"], "zh": ["成绩"], "fa": ["نتیجه امتحان"]}}
+{"id": "match_result", "alternates": {"en": ["final score", "race result"], "ru": ["счёт матча", "итог матча", "результат матча"], "zh": ["比分"], "fa": ["نتیجه بازی"]}}
+{"id": "award", "alternates": {"en": ["awards", "prize", "honours"], "ru": ["премия", "награды"], "zh": ["获奖情况", "荣誉"], "fa": ["جوایز", "افتخارات"]}}
+{"id": "test_result", "alternates": {"en": ["test results"], "ru": ["результаты испытаний", "результаты тестирования"], "zh": ["试验结果", "测试结果"], "fa": ["نتایج آزمون"]}}
+{"id": "election_result", "alternates": {"en": ["voting result"], "ru": ["итоги голосования"], "zh": ["投票结果"], "fa": ["نتایج رأی‌گیری"]}}
+{"id": "event_date", "alternates": {"en": ["event date", "date held", "date of occurrence"], "ru": ["дата проведения", "когда произошло"], "zh": ["举办日期", "发生时间"], "fa": ["تاریخ برگزاری", "زمان وقوع"]}}
+{"id": "start_date", "alternates": {"en": ["beginning", "commencement date"], "ru": ["начало"], "zh": ["起始日期", "开始时间"], "fa": ["تاریخ آغاز"]}}
+{"id": "end_date", "alternates": {"en": ["completion date"], "ru": ["дата завершения"], "zh": ["完成日期", "结束时间"], "fa": ["تاریخ خاتمه"]}}
+{"id": "date_of_birth", "alternates": {"en": ["birth date", "born", "year of birth"], "ru": ["год рождения"], "zh": ["生日", "出生年月"], "fa": ["سال تولد"]}}
+{"id": "date_of_death", "alternates": {"en": ["died", "year of death"], "ru": ["год смерти"], "zh": ["逝世日期", "死亡日期"], "fa": ["تاریخ مرگ", "سال درگذشت"]}}
+{"id": "founding_date", "alternates": {"en": ["founded", "year established", "date of incorporation"], "ru": ["год основания"], "zh": ["创立时间", "建立时间"], "fa": ["سال تأسیس"]}}
+{"id": "construction_date", "alternates": {"en": ["year built", "construction date"], "ru": ["дата постройки", "время строительства"], "zh": ["建造年代", "建造时间"], "fa": ["تاریخ ساخت"]}}
+{"id": "creation_date", "alternates": {"en": ["creation date", "date made"], "ru": ["время создания"], "zh": ["创建日期"], "fa": ["زمان پیدایش"]}}
+{"id": "manufacture_date", "alternates": {"en": ["production date", "manufacturing date"], "ru": ["дата производства"], "zh": ["制造日期"], "fa": ["تاریخ ساخت کالا"]}}
+{"id": "expiry_date", "alternates": {"en": ["expiration date", "best before date", "use-by date"], "ru": ["годен до"], "zh": ["失效日期", "有效期至"], "fa": ["تاریخ انقضای اعتبار"]}}
+{"id": "effective_date", "alternates": {"en": ["entry into force", "date of entry into force"], "ru": ["вступление в силу", "дата введения в действие"], "zh": ["施行日期", "实施日期"], "fa": ["تاریخ اجرا"]}}
+{"id": "signing_date", "alternates": {"en": ["signing date", "date signed"], "ru": ["дата заключения договора"], "zh": ["签订日期"], "fa": ["تاریخ انعقاد"]}}
+{"id": "adoption_date", "alternates": {"en": ["approval date", "date of approval"], "ru": ["дата принятия"], "zh": ["通过日期"], "fa": ["تاریخ تأیید"]}}
+{"id": "issue_date", "alternates": {"en": ["issue date", "issued on"], "ru": ["дата выписки"], "zh": ["颁发日期", "发证日期"], "fa": ["زمان صدور"]}}
+{"id": "delivery_date", "alternates": {"en": ["date of delivery"], "ru": ["дата доставки", "дата отгрузки"], "zh": ["交付日期", "到货日期"], "fa": ["روز تحویل"]}}
+{"id": "release_date", "alternates": {"en": ["launch date", "date of release"], "ru": ["дата выхода", "дата релиза"], "zh": ["上市时间", "上映日期"], "fa": ["تاریخ انتشار محصول"]}}
+{"id": "commissioning_date", "alternates": {"en": ["entry into service", "opening date"], "ru": ["дата открытия", "принят на вооружение"], "zh": ["投产日期", "启用日期", "通车日期"], "fa": ["تاریخ افتتاح", "تاریخ راه‌اندازی"]}}
+{"id": "inspection_date", "alternates": {"en": ["test date", "examination date"], "ru": ["дата осмотра", "дата испытания"], "zh": ["检验日期", "检测日期"], "fa": ["تاریخ معاینه", "تاریخ آزمون"]}}
+{"id": "historical_period", "alternates": {"en": ["era", "epoch"], "ru": ["эпоха", "датировка"], "zh": ["年代", "时代"], "fa": ["عصر"]}}
+{"id": "schedule", "alternates": {"en": ["timetable", "timeline"], "ru": ["график", "календарный план"], "zh": ["时间表", "进度安排"], "fa": ["جدول زمانی", "زمان‌بندی"]}}
+{"id": "opening_hours", "alternates": {"en": ["business hours", "hours of operation"], "ru": ["время работы", "режим работы учреждения"], "zh": ["开放时间"], "fa": ["ساعت کاری مرکز"]}}
+{"id": "location", "alternates": {"en": ["position", "situated in", "whereabouts"], "ru": ["расположение", "место нахождения"], "zh": ["位置", "所在地"], "fa": ["مکان", "محل"]}}
+{"id": "address", "alternates": {"en": ["postal address", "street address"], "ru": ["почтовый адрес", "юридический адрес"], "zh": ["通讯地址", "联系地址"], "fa": ["آدرس"]}}
+{"id": "coordinates", "alternates": {"en": ["coordinates", "latitude and longitude"], "ru": ["координаты", "широта и долгота"], "zh": ["经纬度", "坐标"], "fa": ["طول و عرض جغرافیایی", "مختصات"]}}
+{"id": "country", "alternates": {"ru": ["государство"], "zh": ["所在国家"], "fa": ["کشور محل استقرار"]}}
+{"id": "administrative_region", "alternates": {"en": ["province", "district", "county"], "ru": ["регион", "район", "область"], "zh": ["所属地区", "省份"], "fa": ["استان", "شهرستان"]}}
+{"id": "headquarters", "alternates": {"en": ["head office", "registered office"], "ru": ["центральный офис", "главный офис"], "zh": ["总部所在地"], "fa": ["دفتر مرکزی"]}}
+{"id": "venue", "alternates": {"en": ["place of event"], "ru": ["место события"], "zh": ["会议地点", "比赛场地"], "fa": ["مکان برگزاری"]}}
+{"id": "place_of_birth", "alternates": {"en": ["birthplace"], "zh": ["籍贯"], "fa": ["زادگاه"]}}
+{"id": "place_of_death", "alternates": {"zh": ["逝世地"], "fa": ["محل فوت"]}}
+{"id": "place_of_residence", "alternates": {"en": ["residence", "domicile"], "ru": ["место проживания"], "zh": ["住址", "常住地"], "fa": ["اقامتگاه"]}}
+{"id": "place_of_origin", "alternates": {"en": ["country of origin", "native to"], "ru": ["страна происхождения", "родина"], "zh": ["原产国", "产地"], "fa": ["کشور مبدأ", "خاستگاه جغرافیایی"]}}
+{"id": "habitat", "alternates": {"en": ["natural habitat"], "ru": ["место обитания", "местообитание"], "zh": ["生境", "生长环境"], "fa": ["محیط زندگی"]}}
+{"id": "distribution_area", "alternates": {"en": ["range of species", "distribution area", "occurrence"], "ru": ["ареал", "распространение"], "zh": ["分布区域", "地理分布"], "fa": ["گستره پراکندگی"]}}
+{"id": "route", "alternates": {"en": ["course"], "ru": ["трасса", "путь следования"], "zh": ["线路", "走向"], "fa": ["مسیر حرکت"]}}
+{"id": "starting_point", "alternates": {"en": ["starting point", "place of departure"], "ru": ["место отправления", "начальная станция"], "zh": ["起点", "始发站"], "fa": ["ایستگاه مبدأ", "نقطه شروع"]}}
+{"id": "destination", "alternates": {"en": ["terminus", "point of arrival"], "ru": ["пункт назначения", "конечная станция"], "zh": ["终点", "终点站"], "fa": ["ایستگاه پایانی"]}}
+{"id": "body_site", "alternates": {"en": ["body site", "affected organ"], "ru": ["локализация", "поражённый орган"], "zh": ["发病部位", "受累部位"], "fa": ["ناحیه بدن", "اندام درگیر"]}}
+{"id": "manufacturer", "alternates": {"en": ["maker", "producer", "manufactured by"], "ru": ["изготовитель", "завод-изготовитель"], "zh": ["生产厂家", "生产商", "生产企业"], "fa": ["تولیدکننده", "شرکت سازنده"]}}
+{"id": "owner", "alternates": {"en": ["proprietor", "owned by"], "ru": ["собственник"], "zh": ["业主", "拥有者"], "fa": ["صاحب"]}}
+{"id": "operator", "alternates": {"en": ["operated by", "operating company"], "zh": ["运营商", "经营者"], "fa": ["متصدی بهره‌برداری", "اپراتور"]}}
+{"id": "developer", "alternates": {"en": ["developed by"], "ru": ["разработан"], "zh": ["开发商", "研发单位"]}}
+{"id": "designer", "alternates": {"en": ["architect", "designed by"], "ru": ["конструктор", "архитектор", "дизайнер"], "zh": ["设计师", "建筑师", "设计单位"], "fa": ["معمار"]}}
+{"id": "founder", "alternates": {"en": ["founders", "founded by"], "ru": ["учредитель", "основатели"], "zh": ["创办人", "创立者"], "fa": ["مؤسس"]}}
+{"id": "inventor", "alternates": {"en": ["invented by"], "ru": ["автор изобретения"], "zh": ["发明者"]}}
+{"id": "creator", "alternates": {"en": ["artist", "created by", "sculptor", "painter"], "ru": ["художник", "скульптор"], "zh": ["艺术家"], "fa": ["هنرمند", "پدیدآور", "آفریننده"]}}
+{"id": "supplier", "alternates": {"en": ["vendor", "seller", "supplied by"], "ru": ["продавец"], "zh": ["供货商", "卖方"], "fa": ["فروشنده", "عرضه‌کننده"]}}
+{"id": "contractor", "alternates": {"en": ["builder", "construction company"], "ru": ["исполнитель работ", "застройщик"], "zh": ["施工单位", "承包方"], "fa": ["شرکت مجری"]}}
+{"id": "client", "alternates": {"en": ["commissioned by", "commissioning party"], "ru": ["заказчик работ"], "zh": ["建设单位", "甲方"], "fa": ["کارفرمای پروژه"]}}
+{"id": "responsible_body", "alternates": {"en": ["competent authority", "supervisory authority", "responsible body"], "ru": ["уполномоченный орган", "надзорный орган"], "zh": ["主管机关", "责任单位", "监管机构"], "fa": ["مرجع ذی‌صلاح", "نهاد ناظر"]}}
+{"id": "issuing_authority", "alternates": {"en": ["issued by", "issuer"], "ru": ["кем выдан", "эмитент"], "zh": ["发证机关", "发布机构", "颁布单位"], "fa": ["صادرکننده"]}}
+{"id": "organiser", "alternates": {"en": ["organizer", "host", "organised by"], "ru": ["устроитель"], "zh": ["主办单位", "承办单位"], "fa": ["میزبان"]}}
+{"id": "sponsor", "alternates": {"en": ["funder", "funded by", "funding body"], "ru": ["источник финансирования", "финансирующая организация"], "zh": ["资助机构", "资金来源", "赞助商"], "fa": ["منبع تأمین مالی", "اسپانسر"]}}
+{"id": "head", "alternates": {"en": ["leader", "director", "chief executive", "chairman"], "ru": ["директор", "глава", "председатель"], "zh": ["领导人", "法定代表人"], "fa": ["مدیر", "مدیرعامل", "رهبر"]}}
+{"id": "contact_person", "alternates": {"ru": ["контакт для связи"], "zh": ["联络人"], "fa": ["مسئول پاسخ‌گویی"]}}
+{"id": "contracting_parties", "alternates": {"en": ["parties", "signatories"], "ru": ["договаривающиеся стороны", "подписавшие стороны"], "zh": ["缔约方", "签约方"], "fa": ["طرف‌های معاهده", "امضاکنندگان"]}}
+{"id": "plaintiff", "alternates": {"en": ["claimant"], "zh": ["起诉人"], "fa": ["شاکی"]}}
+{"id": "defendant", "alternates": {"en": ["respondent", "accused"], "ru": ["подсудимый", "обвиняемый"], "zh": ["被告人"], "fa": ["متهم"]}}
+{"id": "occupation", "alternates": {"en": ["profession", "job"], "ru": ["род занятий"], "zh": ["从事职业"], "fa": ["حرفه"]}}
+{"id": "office_held", "alternates": {"en": ["job title", "post", "office held"], "ru": ["занимаемая должность", "пост"], "zh": ["职位", "岗位"], "fa": ["پست سازمانی", "عنوان شغلی"]}}
+{"id": "affiliation", "alternates": {"en": ["workplace", "institution", "employer"], "ru": ["аффилиация", "работодатель"], "zh": ["所属机构", "所属单位", "雇主"], "fa": ["کارفرما"]}}
+{"id": "department", "alternates": {"en": ["division", "organisational unit"], "ru": ["подразделение", "кафедра"], "zh": ["所属部门", "科室"], "fa": ["بخش", "اداره"]}}
+{"id": "education", "alternates": {"en": ["educational background", "studied at", "level of education"], "ru": ["уровень образования", "учебное заведение"], "zh": ["教育背景", "毕业院校"], "fa": ["سوابق تحصیلی", "محل تحصیل"]}}
+{"id": "academic_degree", "alternates": {"en": ["degree"], "ru": ["степень", "учёная степень"], "zh": ["授予学位"], "fa": ["درجه علمی"]}}
+{"id": "field_of_study", "alternates": {"en": ["specialisation"], "ru": ["направление подготовки", "специализация"], "zh": ["所学专业"], "fa": ["گرایش تحصیلی"]}}
+{"id": "professional_qualification", "alternates": {"en": ["qualification", "professional licence"], "ru": ["профессиональная квалификация"], "zh": ["资质", "职称"], "fa": ["مدرک حرفه‌ای"]}}
+{"id": "work_experience", "alternates": {"en": ["professional experience", "years of experience"], "ru": ["стаж", "трудовой стаж"], "zh": ["工作年限", "工龄"], "fa": ["تجربه کاری"]}}
+{"id": "career_history", "alternates": {"en": ["career history", "employment history"], "ru": ["трудовая биография", "послужной список"], "zh": ["工作经历", "履历"], "fa": ["پیشینه حرفه‌ای"]}}
+{"id": "honorary_title", "alternates": {"en": ["noble title", "honorary title"], "ru": ["титул", "учёное звание"], "zh": ["头衔", "爵位"], "fa": ["لقب افتخاری"]}}
+{"id": "obligation", "alternates": {"en": ["duty", "obligations"], "ru": ["обязательство стороны"], "zh": ["应尽义务"], "fa": ["تکلیف", "تعهدات"]}}
+{"id": "technical_requirements", "alternates": {"en": ["technical specification", "design requirements"], "ru": ["техническое задание"], "zh": ["技术规范", "设计要求"], "fa": ["مشخصات فنی لازم"]}}
+{"id": "safety_requirements", "alternates": {"en": ["safety rules"], "ru": ["правила техники безопасности"], "zh": ["安全规定"], "fa": ["مقررات ایمنی"]}}
+{"id": "system_requirements", "alternates": {"en": ["hardware requirements"], "ru": ["аппаратные требования"], "zh": ["配置要求"], "fa": ["حداقل سیستم مورد نیاز"]}}
+{"id": "qualification_requirements", "alternates": {"en": ["job requirements", "required qualifications"], "ru": ["требования к кандидату"], "zh": ["资质要求"], "fa": ["شرایط استخدام"]}}
+{"id": "protective_equipment", "alternates": {"en": ["protective clothing", "PPE"], "ru": ["защитная одежда", "СИЗ"], "zh": ["防护用品"], "fa": ["لباس محافظ"]}}
+{"id": "storage_conditions", "alternates": {"en": ["storage requirements", "storage instructions"], "ru": ["правила хранения"], "zh": ["贮藏方法", "保存条件"], "fa": ["شرایط انبارش"]}}
+{"id": "inspection_requirement", "alternates": {"en": ["required inspections", "testing requirements"], "ru": ["обязательный контроль"], "zh": ["检查要求"], "fa": ["بازرسی‌های لازم"]}}
+{"id": "required_documents", "alternates": {"en": ["documents to be submitted"], "ru": ["перечень документов"], "zh": ["申请材料", "提交资料"], "fa": ["مدارک مورد نیاز"]}}
+{"id": "approval_requirement", "alternates": {"en": ["permit required", "consent required"], "ru": ["требуется разрешение"], "zh": ["需要批准"], "fa": ["لزوم کسب اجازه"]}}
+{"id": "confidentiality", "alternates": {"en": ["duty of confidentiality", "non-disclosure"], "ru": ["обязанность сохранения тайны"], "zh": ["保密要求"], "fa": ["تعهد رازداری"]}}
+{"id": "payment_terms", "alternates": {"en": ["terms of payment"], "ru": ["порядок оплаты", "порядок расчётов"], "zh": ["支付条件", "结算方式"], "fa": ["نحوه تسویه"]}}
+{"id": "delivery_terms", "alternates": {"en": ["delivery terms", "shipping terms"], "ru": ["базис поставки"], "zh": ["交付条款"], "fa": ["شرایط تحویل کالا"]}}
+{"id": "rights", "alternates": {"en": ["entitlements"], "ru": ["права сторон"], "zh": ["享有权利"], "fa": ["حق‌ها"]}}
+{"id": "powers", "alternates": {"en": ["authority", "competence"], "ru": ["компетенция"], "zh": ["权限"], "fa": ["حدود اختیار"]}}
+{"id": "permitted_activities", "alternates": {"en": ["allowed uses", "permission"], "ru": ["разрешается"], "zh": ["许可范围"], "fa": ["فعالیت‌های مجاز"]}}
+{"id": "prohibition", "alternates": {"en": ["forbidden acts", "not permitted"], "ru": ["запрещается", "запрещённые действия"], "zh": ["禁令", "不得"], "fa": ["موارد ممنوع"]}}
+{"id": "restriction_of_use", "alternates": {"en": ["usage restrictions"], "ru": ["ограничение применения"], "zh": ["限制条件"], "fa": ["محدودیت استفاده"]}}
+{"id": "exemption", "alternates": {"en": ["exempt from", "waiver"], "ru": ["льгота", "освобождение от налога"], "zh": ["免除", "减免"], "fa": ["بخشودگی"]}}
+{"id": "licence_terms", "alternates": {"en": ["license", "licence", "software license"], "ru": ["лицензия", "лицензионное соглашение"], "zh": ["许可协议", "授权方式"], "fa": ["پروانه استفاده", "مجوز نرم‌افزار"]}}
+{"id": "ownership_right", "alternates": {"en": ["title to property"], "ru": ["имущественное право"], "zh": ["产权"], "fa": ["سند مالکیت"]}}
+{"id": "intellectual_property", "alternates": {"en": ["copyright"], "ru": ["авторское право"], "zh": ["版权", "著作权"], "fa": ["حق نشر", "حق مؤلف"]}}
+{"id": "right_of_appeal", "alternates": {"en": ["appeal", "legal remedy"], "ru": ["порядок обжалования"], "zh": ["申诉权", "救济途径"], "fa": ["حق تجدیدنظرخواهی"]}}
+{"id": "staff_benefits", "alternates": {"en": ["perks"], "ru": ["социальный пакет"], "zh": ["福利"], "fa": ["مزایا و تسهیلات"]}}
+{"id": "applicability_condition", "alternates": {"en": ["applies when", "condition"], "ru": ["условие применимости"], "zh": ["适用情形"], "fa": ["شرط اجرا"]}}
+{"id": "eligibility_criteria", "alternates": {"en": ["eligibility", "admission requirements"], "ru": ["условия участия", "условия приёма"], "zh": ["申请条件", "录取条件"], "fa": ["شرایط پذیرش", "شرایط ثبت‌نام"]}}
+{"id": "prerequisite", "alternates": {"en": ["precondition"], "ru": ["предпосылки выполнения"], "zh": ["前提条件", "先修课程"], "fa": ["پیش‌شرط"]}}
+{"id": "inclusion_criteria", "alternates": {"zh": ["入选标准"], "fa": ["معیار ورود به مطالعه"]}}
+{"id": "exclusion_criteria", "alternates": {"zh": ["剔除标准"], "fa": ["معیار خروج از مطالعه"]}}
+{"id": "acceptance_criteria", "alternates": {"en": ["pass criteria"], "ru": ["условия приёмки"], "zh": ["合格标准"], "fa": ["ضوابط تحویل‌گیری"]}}
+{"id": "evaluation_criteria", "alternates": {"en": ["assessment criteria", "award criteria"], "ru": ["показатели оценки"], "zh": ["评分标准", "评审标准"], "fa": ["ملاک ارزیابی"]}}
+{"id": "exception", "alternates": {"en": ["exception", "exclusions"], "ru": ["исключение из правил"], "zh": ["除外情形"], "fa": ["موارد استثنا"]}}
+{"id": "termination_grounds", "alternates": {"en": ["reasons for termination"], "ru": ["основания для расторжения"], "zh": ["解除条件"], "fa": ["دلایل فسخ"]}}
+{"id": "assumptions", "alternates": {"en": ["premise", "assumption"], "ru": ["исходные предположения"], "zh": ["前提假设"], "fa": ["مفروضات"]}}
+{"id": "test_conditions", "alternates": {"en": ["measurement conditions", "experimental conditions"], "ru": ["условия эксперимента", "условия измерения"], "zh": ["实验条件", "测试条件"], "fa": ["شرایط آزمایش"]}}
+{"id": "fine", "alternates": {"en": ["monetary penalty"], "ru": ["размер штрафа"], "zh": ["罚金"], "fa": ["جزای نقدی"]}}
+{"id": "contractual_penalty", "alternates": {"en": ["liquidated damages"], "ru": ["договорная неустойка"], "zh": ["违约赔偿金"], "fa": ["خسارت قراردادی"]}}
+{"id": "prison_sentence", "alternates": {"en": ["term of imprisonment"], "ru": ["тюремный срок", "срок заключения"], "zh": ["监禁期限", "有期徒刑"], "fa": ["مجازات زندان"]}}
+{"id": "sanction", "alternates": {"en": ["punishment", "sanction"], "ru": ["санкция", "административное взыскание"], "zh": ["惩罚措施"], "fa": ["ضمانت اجرا"]}}
+{"id": "international_sanctions", "alternates": {"en": ["embargo", "economic sanctions"], "ru": ["санкции", "эмбарго"], "zh": ["制裁", "经济制裁"], "fa": ["تحریم بین‌المللی"]}}
+{"id": "criminal_charge", "alternates": {"en": ["convicted of"], "ru": ["состав преступления", "предъявленное обвинение"], "zh": ["指控"], "fa": ["عنوان مجرمانه"]}}
+{"id": "liability", "alternates": {"en": ["legal responsibility", "responsibility for damage"], "ru": ["юридическая ответственность", "ответственность сторон"], "zh": ["法律责任", "违约责任"], "fa": ["مسئولیت مدنی"]}}
+{"id": "liability_exclusion", "alternates": {"en": ["disclaimer"], "ru": ["отказ от ответственности"], "zh": ["免责声明"], "fa": ["رفع مسئولیت"]}}
+{"id": "applicable_standard", "alternates": {"en": ["complies with", "standard"], "ru": ["соответствует стандарту", "нормативный документ"], "zh": ["适用标准", "符合标准"], "fa": ["مطابق با استاندارد"]}}
+{"id": "applicable_law", "alternates": {"en": ["governing law"], "ru": ["действующее законодательство"], "zh": ["准据法"], "fa": ["قانون قابل اعمال"]}}
+{"id": "certification", "alternates": {"en": ["certificates", "certified to"], "ru": ["сертификаты", "сертификат соответствия"], "zh": ["认证情况", "获得认证"], "fa": ["تأییدیه‌ها"]}}
+{"id": "regulatory_approval", "alternates": {"en": ["marketing authorisation", "type approval"], "ru": ["государственная регистрация", "допуск на рынок"], "zh": ["上市许可", "型式批准"], "fa": ["مجوز عرضه به بازار"]}}
+{"id": "compliance_status", "alternates": {"en": ["conformity", "compliance"], "ru": ["статус соответствия"], "zh": ["符合性"], "fa": ["میزان رعایت الزامات"]}}
+{"id": "nonconformity", "alternates": {"en": ["non-compliance", "nonconformities"], "ru": ["выявленные несоответствия"], "zh": ["不合格项"], "fa": ["موارد مغایرت"]}}
+{"id": "validation", "alternates": {"en": ["verification"], "ru": ["верификация", "проверка пригодности"], "zh": ["确认与验证"], "fa": ["صحه‌گذاری"]}}
+{"id": "recommendation", "alternates": {"en": ["advice", "recommended"], "ru": ["рекомендуется", "совет"], "zh": ["推荐"], "fa": ["پیشنهاد کارشناسی"]}}
+{"id": "precautions", "alternates": {"en": ["cautions"], "ru": ["особые указания"], "zh": ["使用注意"], "fa": ["موارد احتیاط"]}}
+{"id": "warning", "alternates": {"en": ["caution notice"], "ru": ["внимание"], "zh": ["警示"], "fa": ["اخطار"]}}
+{"id": "troubleshooting", "alternates": {"en": ["remedy for fault"], "ru": ["способ устранения"], "zh": ["排除方法", "解决方法"], "fa": ["عیب‌یابی", "راه‌حل مشکل"]}}
+{"id": "corrective_action", "alternates": {"en": ["corrective measures"], "ru": ["корректирующие действия"], "zh": ["整改措施"], "fa": ["اقدامات اصلاحی"]}}
+{"id": "care_instructions", "alternates": {"en": ["care"], "ru": ["уход"], "zh": ["养护", "护理"], "fa": ["نحوه مراقبت"]}}
+{"id": "first_aid", "alternates": {"en": ["first aid"], "ru": ["меры первой помощи"], "zh": ["急救"]}}
+{"id": "emergency_response", "alternates": {"en": ["emergency response", "firefighting measures"], "ru": ["аварийные меры"], "zh": ["应急处置", "消防措施"], "fa": ["واکنش در شرایط اضطراری"]}}
+{"id": "plan", "alternates": {"en": ["intended action", "plans"], "ru": ["планы", "намерения"], "zh": ["规划", "打算"], "fa": ["طرح پیش رو"]}}
+{"id": "policy", "alternates": {"en": ["policies"], "ru": ["проводимая политика"], "zh": ["方针"], "fa": ["خط‌مشی"]}}
+{"id": "strategy", "alternates": {"en": ["strategic approach"], "ru": ["стратегический подход"], "zh": ["策略"], "fa": ["استراتژی"]}}
+{"id": "principle", "alternates": {"en": ["principle", "principles"], "ru": ["принцип", "принципы"], "zh": ["原则", "基本原则"], "fa": ["اصول"]}}
+{"id": "target_value", "alternates": {"en": ["target", "planned value"], "ru": ["плановое значение", "плановый показатель"], "zh": ["指标", "计划指标"], "fa": ["هدف کمی"]}}
+{"id": "priorities", "alternates": {"en": ["priority areas"], "ru": ["приоритеты"], "zh": ["重点领域", "工作重点"], "fa": ["زمینه‌های اولویت‌دار"]}}
+{"id": "preventive_measures", "alternates": {"en": ["prevention"], "ru": ["меры профилактики", "предупредительные меры"], "zh": ["防范措施"], "fa": ["تدابیر پیشگیری"]}}
+{"id": "proposal", "alternates": {"en": ["proposed change", "motion"], "ru": ["внесённое предложение", "законопроект"], "zh": ["议案", "建议方案"], "fa": ["طرح پیشنهادی"]}}
+{"id": "effect", "alternates": {"en": ["impact", "influence", "consequence"], "ru": ["влияние", "эффект", "последствия"], "zh": ["效果", "后果"], "fa": ["تأثیر", "پیامد"]}}
+{"id": "environmental_impact", "alternates": {"en": ["environmental effects", "ecological impact"], "ru": ["экологические последствия"], "zh": ["生态影响"], "fa": ["پیامدهای زیست‌محیطی"]}}
+{"id": "health_effect", "alternates": {"en": ["health hazard"], "ru": ["последствия для здоровья"], "zh": ["健康危害"], "fa": ["پیامدهای بهداشتی"]}}
+{"id": "damage_caused", "alternates": {"en": ["damage", "destruction"], "ru": ["повреждения", "разрушения"], "zh": ["损害", "破坏程度"], "fa": ["تخریب", "آسیب‌ها"]}}
+{"id": "toxicity", "alternates": {"en": ["toxic effects", "lethal dose"], "ru": ["токсическое действие", "ядовитость"], "zh": ["致死量"], "fa": ["میزان سمی بودن"]}}
+{"id": "legal_effect", "alternates": {"en": ["legal consequences", "legal force"], "ru": ["юридическая сила", "правовые последствия"], "zh": ["法律后果"], "fa": ["آثار قانونی"]}}
+{"id": "cause", "alternates": {"en": ["causes", "caused by", "root cause"], "ru": ["причины", "первопричина"], "zh": ["成因", "根本原因"], "fa": ["علل", "عامل ایجاد"]}}
+{"id": "reason_for_decision", "alternates": {"en": ["rationale", "reason", "justification"], "ru": ["мотивировка", "обоснование"], "zh": ["理由"], "fa": ["دلیل", "توجیه"]}}
+{"id": "motivation", "alternates": {"en": ["motive", "incentive"], "ru": ["мотив", "побуждение"], "zh": ["激励因素"], "fa": ["محرک"]}}
+{"id": "legal_basis", "alternates": {"en": ["legal grounds", "statutory basis"], "ru": ["нормативное основание", "правовая основа"], "zh": ["制定依据"], "fa": ["مستند قانونی"]}}
+{"id": "evidence", "alternates": {"en": ["supporting evidence"], "ru": ["подтверждающие данные", "доказательство"], "zh": ["佐证"], "fa": ["مدرک اثبات", "ادله"]}}
+{"id": "data_source", "alternates": {"en": ["source of data", "source of information"], "ru": ["источник информации"], "zh": ["资料来源", "信息来源"], "fa": ["منبع اطلاعات"]}}
+{"id": "influencing_factors", "alternates": {"en": ["determinants", "depends on", "factors"], "ru": ["факторы", "зависит от"], "zh": ["决定因素", "取决于"], "fa": ["عوامل تعیین‌کننده", "وابسته به"]}}
+{"id": "risk_factors", "alternates": {"en": ["risk factor"], "ru": ["фактор риска"], "zh": ["危险因素"], "fa": ["عوامل خطرساز"]}}
+{"id": "background", "alternates": {"en": ["circumstances"], "ru": ["предыстория", "контекст"], "zh": ["历史背景"], "fa": ["زمینه تاریخی"]}}
+{"id": "cause_of_death", "alternates": {"zh": ["死亡原因"], "fa": ["علت فوت"]}}
+{"id": "pathogen", "alternates": {"en": ["causative agent"], "ru": ["возбудитель болезни"], "zh": ["致病菌"], "fa": ["پاتوژن"]}}
+{"id": "research_finding", "alternates": {"en": ["findings", "research results", "study results"], "ru": ["полученные результаты"], "zh": ["研究发现"], "fa": ["نتایج پژوهش"]}}
+{"id": "conclusion", "alternates": {"en": ["conclusions"], "ru": ["выводы", "заключение"], "zh": ["研究结论"], "fa": ["جمع‌بندی"]}}
+{"id": "outcome", "alternates": {"en": ["end result", "result of event"], "ru": ["итог"], "zh": ["最终结果"], "fa": ["نتیجه نهایی"]}}
+{"id": "achievement", "alternates": {"en": ["achievements", "accomplishments"], "ru": ["достижения", "успехи"], "zh": ["业绩"], "fa": ["دستاوردها"]}}
+{"id": "inspection_findings", "alternates": {"en": ["audit findings"], "ru": ["результаты осмотра", "результаты аудита"], "zh": ["审计结果", "巡查发现"], "fa": ["یافته‌های حسابرسی"]}}
+{"id": "deviation", "alternates": {"en": ["deviation from nominal", "discrepancy"], "ru": ["расхождение"], "zh": ["偏离值"], "fa": ["میزان انحراف"]}}
+{"id": "advantage", "alternates": {"en": ["advantage", "strengths"], "ru": ["достоинства", "сильные стороны"], "zh": ["优势"], "fa": ["نقاط قوت"]}}
+{"id": "disadvantage", "alternates": {"en": ["disadvantage", "drawbacks", "weaknesses"], "ru": ["слабые стороны", "минусы"], "zh": ["不足", "劣势"], "fa": ["نقاط ضعف"]}}
+{"id": "limitations", "alternates": {"en": ["limitation", "limitations of study"], "ru": ["ограничения исследования"], "zh": ["不适用情况"], "fa": ["محدودیت‌های پژوهش"]}}
+{"id": "risk", "alternates": {"en": ["risk", "potential risks"], "ru": ["риск", "возможные риски"], "zh": ["潜在风险"], "fa": ["خطرات احتمالی"]}}
+{"id": "hazard", "alternates": {"en": ["hazard", "danger", "source of danger"], "ru": ["опасность", "опасные факторы"], "zh": ["危害", "危险源"], "fa": ["خطر"]}}
+{"id": "problem", "alternates": {"en": ["challenge", "difficulty encountered"], "ru": ["проблемы", "трудности"], "zh": ["存在问题", "挑战"], "fa": ["چالش", "مسئله"]}}
+{"id": "defect", "alternates": {"en": ["defects", "fault", "malfunction"], "ru": ["неисправность", "дефекты"], "zh": ["故障", "瑕疵"], "fa": ["عیب", "خرابی"]}}
+{"id": "failure_mode", "alternates": {"en": ["type of failure"], "ru": ["характер разрушения"], "zh": ["故障模式"], "fa": ["نوع شکست"]}}
+{"id": "importance", "alternates": {"en": ["significance"], "ru": ["важность", "значение для"], "zh": ["意义"], "fa": ["ضرورت"]}}
+{"id": "quality", "alternates": {"en": ["quality level"], "ru": ["уровень качества"], "zh": ["品质"], "fa": ["سطح کیفیت"]}}
+{"id": "condition_severity", "alternates": {"en": ["degree of severity", "seriousness"], "ru": ["тяжесть", "серьёзность"], "zh": ["严重性"], "fa": ["میزان وخامت"]}}
+{"id": "risk_level", "alternates": {"en": ["risk assessment", "level of risk"], "ru": ["степень риска", "оценка риска"], "zh": ["风险评估", "风险程度"], "fa": ["ارزیابی ریسک"]}}
+{"id": "safety", "alternates": {"en": ["safety assessment"], "ru": ["безопасность применения"], "zh": ["安全性评价"], "fa": ["ایمن بودن"]}}
+{"id": "difficulty", "alternates": {"en": ["difficulty level"], "ru": ["уровень сложности"], "zh": ["难易程度"], "fa": ["درجه سختی کار"]}}
+{"id": "suitability", "alternates": {"en": ["fitness for purpose"], "ru": ["целесообразность применения"], "zh": ["适宜性"], "fa": ["تناسب با کاربرد"]}}
+{"id": "feasibility", "alternates": {"en": ["practicability"], "ru": ["реализуемость"], "zh": ["可实施性"], "fa": ["امکان‌سنجی"]}}
+{"id": "cost_effectiveness", "alternates": {"en": ["value for money", "profitability of project"], "ru": ["окупаемость затрат"], "zh": ["经济性", "性价比"], "fa": ["هزینه‌اثربخشی"]}}
+{"id": "credibility", "alternates": {"en": ["trustworthiness", "validity of result"], "ru": ["надёжность источника"], "zh": ["可信性"], "fa": ["میزان اعتماد"]}}
+{"id": "satisfaction", "alternates": {"en": ["customer satisfaction", "user satisfaction"], "ru": ["удовлетворённость клиентов"], "zh": ["客户满意度"], "fa": ["رضایت مشتری"]}}
+{"id": "priority_level", "alternates": {"en": ["urgency", "priority level"], "ru": ["срочность", "приоритет"], "zh": ["紧急程度"], "fa": ["فوریت"]}}
+{"id": "difference", "alternates": {"en": ["differences", "differs from", "distinguishing features"], "ru": ["различие", "отличительные особенности"], "zh": ["差异", "不同点"], "fa": ["وجه تمایز"]}}
+{"id": "similarity", "alternates": {"en": ["similarities", "common features"], "ru": ["общие черты"], "zh": ["相似性", "共同点"], "fa": ["وجه اشتراک"]}}
+{"id": "equivalent", "alternates": {"en": ["corresponds to", "counterpart"], "ru": ["эквивалент", "соответствует"], "zh": ["等同于", "对应"], "fa": ["هم‌ارز"]}}
+{"id": "alternative", "alternates": {"en": ["alternatives", "substitute"], "ru": ["заменитель", "варианты замены"], "zh": ["替代方案"], "fa": ["گزینه جایگزین"]}}
+{"id": "ratio_between_quantities", "alternates": {"en": ["proportion", "mixing ratio"], "ru": ["пропорция"], "zh": ["比率", "配比"], "fa": ["تناسب"]}}
+{"id": "spouse", "alternates": {"en": ["husband", "wife", "married to"], "ru": ["супруг", "супруга", "муж", "жена"], "zh": ["妻子", "丈夫"], "fa": ["زوج"]}}
+{"id": "children", "alternates": {"en": ["sons and daughters", "offspring"], "ru": ["сыновья и дочери"], "zh": ["儿女"], "fa": ["اولاد"]}}
+{"id": "parents", "alternates": {"en": ["father", "mother"], "ru": ["отец", "мать"], "zh": ["父亲", "母亲"], "fa": ["پدر", "مادر"]}}
+{"id": "relatives", "alternates": {"en": ["family"], "ru": ["семья"], "zh": ["家族成员", "家庭成员"], "fa": ["بستگان"]}}
+{"id": "partner", "alternates": {"en": ["cooperation partner", "collaborators", "works with"], "ru": ["партнёр", "сотрудничество"], "zh": ["合作方", "协作单位"], "fa": ["همکاران", "طرف همکاری"]}}
+{"id": "related_concepts", "alternates": {"en": ["related topics", "see also"], "ru": ["смежные понятия", "связанные темы"], "zh": ["相关主题"], "fa": ["موضوعات مرتبط"]}}
+{"id": "previous_version", "alternates": {"en": ["supersedes", "predecessor model"], "ru": ["взамен", "заменяет"], "zh": ["代替", "前代产品", "旧版本"], "fa": ["جایگزین نسخه"]}}
+{"id": "replaced_by", "alternates": {"en": ["superseded by", "successor model"], "ru": ["заменён на", "последующая модель"], "zh": ["后继产品"], "fa": ["نسخه بعدی"]}}
+{"id": "derived_from", "alternates": {"en": ["derived from", "adapted from", "prototype"], "ru": ["первоисточник", "прототип", "основано на"], "zh": ["基于"], "fa": ["بر پایه", "منبع اقتباس"]}}
+{"id": "history", "alternates": {"en": ["historical development"], "ru": ["историческая справка"], "zh": ["历史沿革"], "fa": ["پیشینه"]}}
+{"id": "origin", "alternates": {"en": ["genesis", "origins"], "ru": ["возникновение", "зарождение"], "zh": ["由来"], "fa": ["منشأ"]}}
+{"id": "stages_of_development", "alternates": {"en": ["phases", "life cycle"], "ru": ["стадии развития", "жизненный цикл"], "zh": ["生命周期", "发展历程"], "fa": ["چرخه زندگی", "مراحل توسعه"]}}
+{"id": "trend", "alternates": {"en": ["tendency"], "ru": ["динамика изменений"], "zh": ["趋势", "走势"], "fa": ["روند تغییرات"]}}
+{"id": "forecast", "alternates": {"en": ["prediction", "outlook", "projection"], "ru": ["ожидаемое развитие"], "zh": ["展望", "预计"], "fa": ["چشم‌انداز"]}}
+{"id": "amendments", "alternates": {"en": ["changes made", "revisions", "amendment"], "ru": ["поправки", "изменения и дополнения"], "zh": ["修正案", "变更内容"], "fa": ["تغییرات اعمال‌شده", "الحاقیه"]}}
+{"id": "renovation", "alternates": {"en": ["reconstruction", "refurbishment", "modernisation"], "ru": ["модернизация", "капитальный ремонт", "реставрация"], "zh": ["翻修", "修缮"], "fa": ["نوسازی", "مرمت"]}}
+{"id": "status", "alternates": {"en": ["current status", "present state"], "ru": ["текущее состояние", "состояние"], "zh": ["现状", "当前状态"], "fa": ["وضعیت کنونی"]}}
+{"id": "stage", "alternates": {"en": ["phase"], "ru": ["этап", "фаза"], "zh": ["分期"], "fa": ["فاز"]}}
+{"id": "degree_of_completion", "alternates": {"en": ["progress", "percent complete"], "ru": ["процент выполнения", "готовность объекта"], "zh": ["进度", "完成率"], "fa": ["میزان تکمیل"]}}
+{"id": "technical_condition", "alternates": {"en": ["state of repair", "state of preservation"], "ru": ["сохранность", "степень износа"], "zh": ["完好程度", "保存状况"], "fa": ["میزان سلامت", "وضعیت ظاهری"]}}
+{"id": "operating_mode", "alternates": {"en": ["mode of operation", "mode"], "ru": ["рабочий режим"], "zh": ["工作模式"], "fa": ["مد کاری"]}}
+{"id": "validity_status", "alternates": {"en": ["in force", "valid"], "ru": ["действует", "действительность"], "zh": ["是否有效", "时效性"], "fa": ["معتبر بودن"]}}
+{"id": "legal_status", "alternates": {"en": ["legal standing"], "ru": ["правовое положение"], "zh": ["法律状态"], "fa": ["جایگاه حقوقی"]}}
+{"id": "conservation_status", "alternates": {"en": ["protection status", "protected status"], "ru": ["статус редкости", "категория охраны"], "zh": ["保护级别", "濒危等级"], "fa": ["درجه حفاظت گونه"]}}
+{"id": "marital_status", "alternates": {"en": ["civil status"], "ru": ["брачный статус"], "zh": ["婚否"]}}
+{"id": "health_status", "alternates": {"en": ["health status", "condition of patient"], "ru": ["состояние больного"], "zh": ["病情", "身体状况"], "fa": ["حال عمومی"]}}
+{"id": "physical_state", "alternates": {"en": ["state of matter", "phase of matter"], "ru": ["физическое состояние"], "zh": ["物理状态", "聚集状态"], "fa": ["حالت فیزیکی"]}}
+{"id": "weather", "alternates": {"en": ["weather conditions"], "ru": ["погодные условия"], "zh": ["天气状况"], "fa": ["شرایط جوی"]}}
+{"id": "opinion", "alternates": {"en": ["view", "views"], "ru": ["точка зрения", "взгляды"], "zh": ["看法", "意见"], "fa": ["دیدگاه", "عقیده"]}}
+{"id": "official_position", "alternates": {"en": ["official position", "position on issue"], "ru": ["официальная позиция"], "zh": ["态度"], "fa": ["موضع‌گیری"]}}
+{"id": "statement", "alternates": {"en": ["announcement", "declared"], "ru": ["сообщил", "высказывание"], "zh": ["表态", "宣布"], "fa": ["بیانیه", "اعلام موضع"]}}
+{"id": "argument", "alternates": {"en": ["line of reasoning"], "ru": ["аргументация", "доводы"], "zh": ["论据"], "fa": ["دلایل ارائه‌شده"]}}
+{"id": "criticism", "alternates": {"en": ["criticisms", "controversy"], "ru": ["критические замечания", "споры"], "zh": ["争议", "质疑"], "fa": ["انتقادات", "مناقشه"]}}
+{"id": "demand", "alternates": {"en": ["demands", "claim made", "request"], "ru": ["исковые требования", "требования протестующих"], "zh": ["诉讼请求", "请求"], "fa": ["خواسته‌ها", "مطالبه"]}}
+{"id": "commitment", "alternates": {"en": ["promise", "pledge"], "ru": ["принятое обязательство"], "zh": ["保证"], "fa": ["قول"]}}
+{"id": "hypothesis", "alternates": {"en": ["research hypothesis", "conjecture"], "ru": ["предположение"], "zh": ["研究假设", "猜想"], "fa": ["حدس علمی"]}}
+{"id": "indication", "alternates": {"en": ["indication", "therapeutic indications"], "ru": ["показания"], "zh": ["主治", "功能主治"], "fa": ["اندیکاسیون"]}}
+{"id": "contraindication", "alternates": {"en": ["contraindication"], "ru": ["противопоказание"], "zh": ["禁忌"], "fa": ["منع مصرف"]}}
+{"id": "dosage", "alternates": {"en": ["dose", "recommended dose", "daily dose"], "ru": ["доза", "суточная доза", "разовая доза"], "zh": ["用量", "用法用量"], "fa": ["دوز دارو", "میزان مصرف"]}}
+{"id": "dosing_frequency", "alternates": {"en": ["frequency of administration"], "ru": ["кратность приёма"], "zh": ["用药频率", "服药次数"], "fa": ["فواصل مصرف دارو"]}}
+{"id": "administration_route", "alternates": {"en": ["method of administration"], "ru": ["путь введения", "способ применения"], "zh": ["用药途径"], "fa": ["روش مصرف دارو"]}}
+{"id": "dosage_form", "alternates": {"en": ["pharmaceutical form"], "ru": ["форма выпуска"], "zh": ["药物剂型"], "fa": ["فرم دارویی"]}}
+{"id": "side_effects", "alternates": {"en": ["adverse effects", "adverse reactions"], "ru": ["побочные эффекты", "нежелательные реакции"], "zh": ["副作用"], "fa": ["اثرات ناخواسته"]}}
+{"id": "drug_interactions", "alternates": {"en": ["interactions"], "ru": ["взаимодействие с другими препаратами"], "zh": ["药物配伍"], "fa": ["تداخلات دارویی"]}}
+{"id": "symptoms", "alternates": {"en": ["signs and symptoms", "clinical signs"], "ru": ["клинические проявления", "признаки заболевания"], "zh": ["临床表现"], "fa": ["نشانه‌های بیماری"]}}
+{"id": "diagnosis", "alternates": {"en": ["diagnosed with", "disease"], "ru": ["поставленный диагноз", "заболевание"], "zh": ["诊断结果", "所患疾病"], "fa": ["بیماری تشخیص‌داده‌شده"]}}
+{"id": "diagnostic_method", "alternates": {"en": ["diagnostic test"], "ru": ["способы диагностики", "обследование"], "zh": ["检查项目"], "fa": ["آزمایش تشخیصی"]}}
+{"id": "treatment", "alternates": {"en": ["therapy", "treated with"], "ru": ["терапия", "метод лечения"], "zh": ["治疗", "疗法"], "fa": ["شیوه درمان"]}}
+{"id": "surgical_procedure", "alternates": {"en": ["surgery", "operation performed"], "ru": ["операция", "вид операции"], "zh": ["手术"], "fa": ["جراحی"]}}
+{"id": "prognosis", "alternates": {"ru": ["исход заболевания"], "zh": ["预后情况"]}}
+{"id": "medical_complications", "alternates": {"en": ["complication", "sequelae"], "ru": ["осложнение"], "zh": ["后遗症"], "fa": ["پیامدهای بیماری"]}}
+{"id": "medical_history", "alternates": {"en": ["past illnesses"], "ru": ["история болезни", "перенесённые заболевания"], "zh": ["既往史"], "fa": ["سابقه بیماری"]}}
+{"id": "allergy", "alternates": {"en": ["allergy", "allergic to"], "ru": ["аллергические реакции"], "zh": ["过敏", "过敏原"], "fa": ["حساسیت آلرژیک"]}}
+{"id": "disease_prevention", "alternates": {"en": ["prophylaxis"], "ru": ["профилактика"], "zh": ["预防方法"], "fa": ["روش پیشگیری"]}}
+{"id": "formula", "alternates": {"en": ["equation", "mathematical expression"], "ru": ["уравнение", "математическое выражение"], "zh": ["方程", "表达式", "计算公式"], "fa": ["معادله", "رابطه ریاضی"]}}
+{"id": "chemical_formula", "alternates": {"en": ["molecular formula"], "ru": ["молекулярная формула"], "zh": ["分子式"], "fa": ["فرمول مولکولی"]}}
+{"id": "reaction_equation", "alternates": {"en": ["chemical equation"], "ru": ["химическое уравнение"], "zh": ["反应方程式"], "fa": ["معادله شیمیایی"]}}
+{"id": "constant_value", "alternates": {"en": ["physical constant", "constant"], "ru": ["константа", "постоянная величина"], "zh": ["常数", "常量"], "fa": ["ثابت فیزیکی"]}}
+{"id": "conversion_factor", "alternates": {"en": ["conversion rate", "equals in other units"], "ru": ["переводной коэффициент"], "zh": ["换算关系"], "fa": ["نسبت تبدیل"]}}
+{"id": "unit_of_measurement", "alternates": {"en": ["unit", "measured in"], "ru": ["единицы измерения", "измеряется в"], "zh": ["单位", "测量单位"], "fa": ["واحد اندازه‌گیری", "واحد"]}}
+{"id": "currency", "alternates": {"en": ["monetary unit", "legal tender"], "ru": ["денежная единица"], "zh": ["币种", "货币单位"], "fa": ["ارز"]}}
+{"id": "measurement_scale", "alternates": {"en": ["rating scale"], "ru": ["оценочная шкала", "шкала оценки"], "zh": ["评分量表", "量表"], "fa": ["مقیاس درجه‌بندی"]}}
+{"id": "access_date", "alternates": {"en": ["date accessed", "retrieved on"], "ru": ["дата доступа"], "zh": ["检索日期", "引用日期"], "fa": ["تاریخ بازیابی"]}}
+{"id": "digital_object_identifier", "alternates": {"en": ["DOI"], "ru": ["цифровой идентификатор"], "zh": ["数字对象唯一标识符"], "fa": ["شناسه شیء دیجیتال"]}}
+{"id": "book_number", "alternates": {"en": ["ISBN"], "ru": ["книжный номер"], "zh": ["书号", "国际标准书号"], "fa": ["شماره استاندارد بین‌المللی کتاب"]}}
+{"id": "volume_number", "alternates": {"en": ["journal volume"], "ru": ["том"], "zh": ["卷"], "fa": ["جلد"]}}
+{"id": "issue_number", "alternates": {"en": ["journal issue"], "ru": ["выпуск"], "zh": ["期次"], "fa": ["شماره مجله"]}}
+{"id": "page_range", "alternates": {"en": ["cited pages"], "ru": ["страницы"], "zh": ["页码"], "fa": ["شماره صفحات"]}}
+{"id": "keywords", "alternates": {"en": ["index terms"], "ru": ["предметные рубрики"], "zh": ["主题词"], "fa": ["واژگان کلیدی"]}}
+{"id": "cited_source", "alternates": {"en": ["citation", "bibliography"], "ru": ["ссылка на источник", "список литературы"], "zh": ["引文出处", "文献出处"], "fa": ["مراجع", "ارجاع به منبع"]}}
+{"id": "work_title", "alternates": {"en": ["book title"], "ru": ["название произведения", "заголовок"], "zh": ["书名", "题名", "篇名"]}}
+{"id": "author", "alternates": {"en": ["authors", "written by", "writer"], "ru": ["авторы", "автор текста"], "zh": ["著者", "撰稿人"], "fa": ["مؤلف", "نویسندگان"]}}
+{"id": "editor", "alternates": {"en": ["editors", "edited by", "editor-in-chief"], "ru": ["под редакцией", "главный редактор"], "zh": ["主编", "编者"], "fa": ["سردبیر"]}}
+{"id": "translator", "alternates": {"en": ["translated by"], "ru": ["перевод выполнил"], "zh": ["翻译者"]}}
+{"id": "composer", "alternates": {"en": ["music by", "composed by"], "ru": ["автор музыки"], "zh": ["作曲"], "fa": ["موسیقی از"]}}
+{"id": "film_director", "alternates": {"en": ["directed by"], "ru": ["режиссёр-постановщик"], "zh": ["执导"]}}
+{"id": "publisher", "alternates": {"en": ["published by", "publishing house"], "ru": ["издатель"], "zh": ["出版者", "出版单位"], "fa": ["انتشارات"]}}
+{"id": "publication_date", "alternates": {"en": ["year of publication", "date published"], "ru": ["год издания", "год публикации"], "zh": ["出版年份", "发表时间"], "fa": ["سال انتشار", "سال نشر"]}}
+{"id": "publication_place", "alternates": {"ru": ["город издания"], "fa": ["محل انتشار"]}}
+{"id": "publication_venue", "alternates": {"en": ["published in", "publication venue", "periodical"], "ru": ["место публикации", "опубликовано в"], "zh": ["期刊", "期刊名称"], "fa": ["مجله"]}}
+{"id": "edition", "alternates": {"en": ["edition number"], "ru": ["номер издания"], "zh": ["第几版"], "fa": ["ویرایش"]}}
+{"id": "row_number", "alternates": {"en": ["item number", "serial number in table", "line number"], "ru": ["порядковый номер", "номер по порядку"], "zh": ["序号"], "fa": ["ردیف"]}}
+{"id": "clause_number", "alternates": {"en": ["article number of law", "section number", "paragraph number"], "ru": ["номер статьи", "номер раздела"], "zh": ["条款号", "条文编号"], "fa": ["شماره ماده"]}}
+{"id": "figure_number", "alternates": {"ru": ["рисунок номер"], "zh": ["图片编号"], "fa": ["شماره تصویر"]}}
+{"id": "table_number", "alternates": {"ru": ["таблица номер"], "zh": ["表号"]}}
+{"id": "remark", "alternates": {"en": ["comment", "footnote"], "ru": ["замечание", "комментарий", "сноска"], "zh": ["注释", "说明", "脚注"], "fa": ["توضیحات", "یادداشت", "پانویس"]}}
+{"id": "cross_reference", "alternates": {"en": ["refer to", "see section"], "ru": ["см. также раздел"], "zh": ["参见", "参照"], "fa": ["رجوع شود به"]}}
+{"id": "caption", "alternates": {"en": ["figure caption", "table caption"], "ru": ["подрисуночная подпись", "название таблицы"], "zh": ["图题", "表题"], "fa": ["شرح تصویر"]}}
+{"id": "symbol", "alternates": {"en": ["denoted by", "notation"], "ru": ["обозначение", "символ"], "zh": ["表示符号", "记号"], "fa": ["علامت اختصاری"]}}
+{"id": "spelling", "alternates": {"en": ["spelled as", "orthography"], "ru": ["орфография", "пишется как"], "zh": ["写法"], "fa": ["شیوه نوشتن"]}}
+{"id": "transliteration", "alternates": {"en": ["romanisation", "romanization"], "ru": ["латинская запись"], "zh": ["拼音", "罗马字转写"], "fa": ["آوانگاری لاتین"]}}
+{"id": "writing_system", "alternates": {"en": ["script", "alphabet"], "ru": ["алфавит", "вид письма"], "zh": ["书写系统", "字母表"], "fa": ["خط", "الفبا"]}}
+{"id": "completeness", "alternates": {"en": ["exhaustiveness", "is complete"], "ru": ["исчерпывающий характер"], "zh": ["是否完整", "详尽程度"], "fa": ["جامعیت"]}}
+{"id": "example", "alternates": {"en": ["examples", "for example", "instance"], "ru": ["примеры", "например"], "zh": ["例子", "举例"], "fa": ["نمونه", "برای نمونه"]}}
+{"id": "topic", "alternates": {"en": ["subject", "subject matter", "theme"], "ru": ["тематика", "предмет рассмотрения"], "zh": ["题材", "话题"], "fa": ["مضمون"]}}
+{"id": "summary", "alternates": {"en": ["abstract", "synopsis"], "ru": ["аннотация", "резюме"], "zh": ["内容提要", "概要"], "fa": ["چکیده"]}}
+{"id": "table_of_contents", "alternates": {"en": ["chapters", "sections", "outline"], "ru": ["структура документа", "содержание"], "zh": ["章节结构"], "fa": ["فصل‌بندی"]}}
+{"id": "research_question", "alternates": {"en": ["problem studied", "question asked"], "ru": ["исследовательский вопрос", "постановка задачи"], "zh": ["研究课题"], "fa": ["مسئله پژوهش"]}}
+{"id": "period_covered", "alternates": {"en": ["time span covered", "coverage period"], "ru": ["хронологические рамки"], "zh": ["时间跨度"], "fa": ["دوره تحت پوشش"]}}
+{"id": "depicted_subject", "alternates": {"en": ["depicts", "motif"], "ru": ["изображено", "изображённый сюжет"], "zh": ["图示内容", "画面内容"], "fa": ["تصویر نشان می‌دهد"]}}
+{"id": "plot", "alternates": {"en": ["storyline", "story"], "ru": ["фабула"], "zh": ["剧情"], "fa": ["پیرنگ", "داستان"]}}

@@ -1,0 +1,51 @@
+"""kmeval statistics (DESIGN §8.4): bootstrap CIs, paired deltas, noise floor, MDD, verdicts."""
+
+from kmeval.stats.bootstrap import (
+    DEFAULT_RESAMPLES,
+    DEFAULT_SEED,
+    NoiseFloor,
+    PairedDelta,
+    UnitSetMismatch,
+    aggregate_by_language,
+    bootstrap_mean,
+    cluster_arrays,
+    mdd,
+    mean_or_none,
+    noise_floor,
+    paired_bootstrap_delta,
+    paired_sd,
+    resample_cluster_means,
+    resample_means,
+    wilson,
+)
+from kmeval.stats.utility import DEFAULT_WEIGHTS, Decision, Gold, UtilityWeights, utility
+from kmeval.stats.verdict import Verdict, display_scale, disqualifier_tokens, sentence, verdict
+
+__all__ = [
+    "DEFAULT_RESAMPLES",
+    "DEFAULT_SEED",
+    "DEFAULT_WEIGHTS",
+    "Decision",
+    "Gold",
+    "NoiseFloor",
+    "PairedDelta",
+    "UnitSetMismatch",
+    "UtilityWeights",
+    "Verdict",
+    "aggregate_by_language",
+    "bootstrap_mean",
+    "cluster_arrays",
+    "disqualifier_tokens",
+    "display_scale",
+    "mdd",
+    "mean_or_none",
+    "noise_floor",
+    "paired_bootstrap_delta",
+    "paired_sd",
+    "resample_cluster_means",
+    "resample_means",
+    "sentence",
+    "utility",
+    "verdict",
+    "wilson",
+]

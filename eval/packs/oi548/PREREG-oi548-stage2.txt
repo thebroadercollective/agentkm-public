@@ -1,0 +1,34 @@
+PREREG-oi548-stage2 — OI-548 STAGE 2: THE HOMONYM CLAUSE's PRECISION (owner R-131-16: "B: homonym rule only")
+==================================================================================================================================
+STATUS: SUPERSEDED — never tagged, never run. Owner R-131-17 ("A: Hold as is (Recommended)") closed stage 2 with NO rater round;
+the stage-2 reading is the committed human gold (eval/reports/session-131/f1s/d/stage2/READING-stage2.txt). Kept as the record of
+the design the card simulated. Original status: DRAFT — committed by lane F1S (session 131), NOT TAGGED, NOT RUNNABLE. The governing plan's card does not show C1
+(the difficulty confound, eval/reports/session-131/f1s/d/stage2/PLAN-stage2.txt section 2): this file may be tagged only after
+(a) the attribution check of PLAN section 4 has run and (b) the owner has chosen how the confound is closed (a hard-SAME
+human-labelled baseline of about 400 pairs, or no rater round). Until then it records the design the card simulated.
+GOVERNING PLAN: eval/reports/session-131/f1s/d/stage2/PLAN-stage2.txt. STAGE 1: eval/packs/oi548/PREREG-oi548-stage1.txt at tag
+oi548-stage1-prereg-r2 (SIZED; reading eval/reports/session-131/f1s/d/READING-stage1.txt).
+
+§1 QUESTION: does the homonym_uncorroborated veto refuse different referents more often than the guard's accepted picks are
+   different (P_c vs P_ctl)? Verdict by probes/oi548_rule.py verdict() (Newcombe d vs DELTA 0.08; UNSURE per arm <= 0.20;
+   N_MIN 25) after the canary gate below; machine-only (R-127-8), no lever moves on the reading.
+§2 DRAW (frozen frame eval/reports/session-131/f1s/d/local-only/frame.json, sha256 c12d4298…):
+   clause: the first 800 of the homonym_uncorroborated fit pairs (1,962) by sha256("oi548-s2-hom|" + pair key);
+   control: the first 1,000 of the 13,407 fit never-vetoed two_high_llm pairs by sha256("oi548-s2-ctl|" + pair key), EXCLUDING
+   stage 1's 150 controls; canaries: the NEXT 100 reject + 100 accept eligible human-gold pairs in the stage-1 canary order
+   (sha256("oi548-r4-canary|" + pair_key), positions 51-150 per side; eligibility as stage 1: a left claim quote locatable in
+   the current canon), none re-used. Rendering: the stage-1 kit's renderer (bounded tiers, chunk-only), its rendering gate
+   and BUILD = READING, re-registered at this tag's build reading.
+§3 INSTRUMENT: the confined oi548-rater (Fable 5.1+), rubric eval/packs/oi548/rubric-stage1-v1.txt unchanged.
+   UNSURE POOL (stage-1 reading review MAJOR-1): every rated item of the round, all arms.
+   CANARY GATE G2 (replacing oi548_rule's point gate): NO READING (rater: canaries) iff the two-sided 99 % Wilson upper bound
+   of canary accuracy (ks + na - kf) / (ns + na) < 0.90, or SENS_lo <= FPR_lo at 99 %.
+   SEQUENCING: the 8 canary batches are rated and gated FIRST; the 72 arm batches run only on a gate pass.
+   RERUN: 2 arm batches re-rated by fresh agents (report-only, as stage 1).
+§4 COST: 2,000 items = 80 Fable rater calls + 2 RERUN = 82 (canary NO READING stops at 8). 0 local-plane calls.
+§5 SIMULATED CARD (eval/reports/session-131/f1s/d/stage2/probes/s01_stage2_sim.out, measured rater SENS 0.957 / FPR 0.163):
+   known-better P(PASS) 0.985, known-worse P(FAIL) 0.979 at P_ctl 0.03, UNSURE 0.0457 ("S01_C4_BETTER" / "S01_C4_WORSE" design
+   800/1000 canaries 100+100 gate G2); bad rater refused 0.943. NOT shown under the difficulty confound (s03 "S03_A").
+§6 OUTPUTS: P_c and P_ctl with Wilson intervals, d with its Newcombe interval, the verdict, canary rates and the gate reading,
+   UNSURE shares, RERUN agreement; counts only in tracked files.
+§7 CODE OF RECORD: to be pinned at tag time (the stage-2 kit and scorer are not yet written).

@@ -1,0 +1,9 @@
+# Qwen3-Reranker client-side instruction template, id "qwen3-rr-v1" (session 111 lane rr, RR PLAN row 1).
+# BYTE-IDENTICAL to lane XL's bake-off instrument eval/reports/session-110/lanes/xl/bakeoff/qwen3_rr_template.py
+# (the model card's format): query = prefix + "<Instruct>: " + instruct + "\n<Query>: " + q + "\n";
+# document = "<Document>: " + d + suffix. The serve applies NO template (the code does — never both).
+# Changing any byte changes the instrument: the sha256 of THIS file is stamped on every trace
+# (stages.rerank_model.template_sha256) and pinned by tests/unit/common/test_rerank_profiles.py.
+prefix = "<|im_start|>system\nJudge whether the Document meets the requirements based on the Query and the Instruct provided. Note that the answer can only be \"yes\" or \"no\".<|im_end|>\n<|im_start|>user\n"
+suffix = "<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+instruct = "Given a web search query, retrieve relevant passages that answer the query"

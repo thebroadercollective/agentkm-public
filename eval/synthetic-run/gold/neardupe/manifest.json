@@ -1,0 +1,16 @@
+{
+  "suite": "neardupe",
+  "worldspec_version": "0.2.0-spine",
+  "profile": "w2",
+  "provenance": "synthetic",
+  "run_gold": true,
+  "counts": {
+    "rendered": 7,
+    "declared_only": 0,
+    "paired_render": 7
+  },
+  "stale_declared_coverage": [],
+  "content_hash": "e10e3806ddbd7f8a99b6e425077931b06e37a01d1294d3840d91692628121131",
+  "item_count": 7,
+  "trust_level": "T1"
+}

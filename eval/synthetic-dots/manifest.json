@@ -1,0 +1,411 @@
+{
+ "born_digital_raster": {
+  "dpi": 200,
+  "tool": "km.common.mupdf.page_pixmap (the typed PyMuPDF façade)"
+ },
+ "documents": [
+  {
+   "born_digital_pages": [
+    {
+     "bytes": 127284,
+     "page": 1,
+     "path": "eval/synthetic-dots/pages-born-digital/d1-duty-matrix-en/1.png",
+     "sha256": "6470b275d84d3891076b3eb164b5f3a24941b01d474f4c819c462cca02a67207"
+    }
+   ],
+   "doc": "d1-duty-matrix-en",
+   "gold": {
+    "path": "eval/synthetic-dots/gold/d1-duty-matrix-en.json",
+    "sha256": "e3bf98b71432529b69f00e0cdd772fa759e19e384a840f8adbb14aebf46843bb"
+   },
+   "language": "en",
+   "page_count": 1,
+   "pdf": {
+    "bytes": 85952,
+    "path": "eval/synthetic-dots/corpus/d1-duty-matrix-en.pdf",
+    "sha256": "08f996b1a9b2427d8b46b7c195149b49f4913c3e5a1cc90ec79192dca5136cc1"
+   },
+   "per_page_targets": {
+    "1": [
+     "merged_table",
+     "furniture"
+    ]
+   },
+   "render": {
+    "dpi": 284,
+    "pages_emitted": 1,
+    "read_from": "eval/synthetic-dots/render/scan-manifest.json",
+    "seed": 20260921,
+    "tier_applied": "light",
+    "tier_requested": "light"
+   },
+   "scan_sim_pages": [
+    {
+     "bytes": 2340316,
+     "page": 1,
+     "path": "eval/synthetic-dots/render/pages/d1-duty-matrix-en/1.png",
+     "sha256": "61c70d7012e85aa0338a3c35d77a964e1eb1eec7f007dedc029abd50bde84aac"
+    }
+   ],
+   "source_type": "techdoc",
+   "weakness_classes": [
+    "furniture",
+    "merged_table"
+   ]
+  },
+  {
+   "born_digital_pages": [
+    {
+     "bytes": 167994,
+     "page": 1,
+     "path": "eval/synthetic-dots/pages-born-digital/d2-references-en/1.png",
+     "sha256": "f810d545515c79929eb32a2ce7ad2e7372d2b2d825cbdb9bb66bcecefdbabb4c"
+    },
+    {
+     "bytes": 155189,
+     "page": 2,
+     "path": "eval/synthetic-dots/pages-born-digital/d2-references-en/2.png",
+     "sha256": "36ca386fb650b3245893c06b0df596d43f49c4cd19f1e19707d16b337f931a4a"
+    }
+   ],
+   "doc": "d2-references-en",
+   "gold": {
+    "path": "eval/synthetic-dots/gold/d2-references-en.json",
+    "sha256": "28fad2d24b28afa3a2f6465cd20f9e58286edb85b00bfb727f56d835e9064aba"
+   },
+   "language": "en",
+   "page_count": 2,
+   "pdf": {
+    "bytes": 85716,
+    "path": "eval/synthetic-dots/corpus/d2-references-en.pdf",
+    "sha256": "1edc1af8e78aa399ae7ff9375120cdb8012eb5694891ce17b3fd50f58f470d37"
+   },
+   "per_page_targets": {
+    "1": [
+     "dense_list",
+     "furniture"
+    ],
+    "2": [
+     "dense_list",
+     "furniture"
+    ]
+   },
+   "render": {
+    "dpi": 241,
+    "pages_emitted": 2,
+    "read_from": "eval/synthetic-dots/render/scan-manifest.json",
+    "seed": 20260919,
+    "tier_applied": "light",
+    "tier_requested": "light"
+   },
+   "scan_sim_pages": [
+    {
+     "bytes": 2364164,
+     "page": 1,
+     "path": "eval/synthetic-dots/render/pages/d2-references-en/1.png",
+     "sha256": "88b43792faf922329d21874381323ea1004cfa68832de117cab24a29ad1e4b86"
+    },
+    {
+     "bytes": 2080529,
+     "page": 2,
+     "path": "eval/synthetic-dots/render/pages/d2-references-en/2.png",
+     "sha256": "ba5fc0a15501ba9bab95a0266562c0e24e5c555895ff6592487a3f7f05f1a47f"
+    }
+   ],
+   "source_type": "techdoc",
+   "weakness_classes": [
+    "dense_list",
+    "furniture"
+   ]
+  },
+  {
+   "born_digital_pages": [
+    {
+     "bytes": 119173,
+     "page": 1,
+     "path": "eval/synthetic-dots/pages-born-digital/d3-figure-columns-en/1.png",
+     "sha256": "09e143459db341a347fe9988ec1b5dc9b1f9e0c57531096a8fd4020d8b341405"
+    },
+    {
+     "bytes": 124254,
+     "page": 2,
+     "path": "eval/synthetic-dots/pages-born-digital/d3-figure-columns-en/2.png",
+     "sha256": "e9a2956f5a72d292cc397197757a9d669bc652d8fe69d842d1e0bd8f73f74ff1"
+    }
+   ],
+   "doc": "d3-figure-columns-en",
+   "gold": {
+    "path": "eval/synthetic-dots/gold/d3-figure-columns-en.json",
+    "sha256": "7451b58782703d15c399ac66d47db96454c2109c63b244a312c6c92df4d14b8e"
+   },
+   "language": "en",
+   "page_count": 2,
+   "pdf": {
+    "bytes": 78598,
+    "path": "eval/synthetic-dots/corpus/d3-figure-columns-en.pdf",
+    "sha256": "108ba5c11a18f52ef74a320211982919933b16f337a2be1b00331926950e94df"
+   },
+   "per_page_targets": {
+    "1": [
+     "figure_beside_text",
+     "furniture"
+    ],
+    "2": [
+     "two_column",
+     "formula",
+     "furniture"
+    ]
+   },
+   "render": {
+    "dpi": 281,
+    "pages_emitted": 2,
+    "read_from": "eval/synthetic-dots/render/scan-manifest.json",
+    "seed": 20260923,
+    "tier_applied": "light",
+    "tier_requested": "light"
+   },
+   "scan_sim_pages": [
+    {
+     "bytes": 2620603,
+     "page": 1,
+     "path": "eval/synthetic-dots/render/pages/d3-figure-columns-en/1.png",
+     "sha256": "e34ef3cd27c0884a5579ea84c1c98fb3d0db6a19267c07574dcc5deaa9b5ee2d"
+    },
+    {
+     "bytes": 2769075,
+     "page": 2,
+     "path": "eval/synthetic-dots/render/pages/d3-figure-columns-en/2.png",
+     "sha256": "ceafcc03fa744d229274f4f0a8e7fa8da8b24176c46f8f47d1d1971525ad08e2"
+    }
+   ],
+   "source_type": "techdoc",
+   "weakness_classes": [
+    "figure_beside_text",
+    "formula",
+    "furniture",
+    "two_column"
+   ]
+  },
+  {
+   "born_digital_pages": [
+    {
+     "bytes": 137217,
+     "page": 1,
+     "path": "eval/synthetic-dots/pages-born-digital/d4-matritsa-ru/1.png",
+     "sha256": "9507c448a96983a8b0c0ffb89d7e6628d253dad65e1aa0516d6121d2e41b450d"
+    }
+   ],
+   "doc": "d4-matritsa-ru",
+   "gold": {
+    "path": "eval/synthetic-dots/gold/d4-matritsa-ru.json",
+    "sha256": "5a28257b86176f0a355db3716e4dbf9f89e74f1ec5f59ef3ecd5ee66621a1776"
+   },
+   "language": "ru",
+   "page_count": 1,
+   "pdf": {
+    "bytes": 87079,
+    "path": "eval/synthetic-dots/corpus/d4-matritsa-ru.pdf",
+    "sha256": "8633b7dc25fbcc7d07d7a127dd23f3c2fe75f3aa46909878f5d010f05bd05680"
+   },
+   "per_page_targets": {
+    "1": [
+     "merged_table",
+     "furniture"
+    ]
+   },
+   "render": {
+    "dpi": 262,
+    "pages_emitted": 1,
+    "read_from": "eval/synthetic-dots/render/scan-manifest.json",
+    "seed": 20260919,
+    "tier_applied": "light",
+    "tier_requested": "light"
+   },
+   "scan_sim_pages": [
+    {
+     "bytes": 2709282,
+     "page": 1,
+     "path": "eval/synthetic-dots/render/pages/d4-matritsa-ru/1.png",
+     "sha256": "c2cb3b08e36a1dcd0eb42c8fed9b9c01fbc056a9f775515d0e10b7ce3606db4d"
+    }
+   ],
+   "source_type": "techdoc",
+   "weakness_classes": [
+    "furniture",
+    "merged_table"
+   ]
+  },
+  {
+   "born_digital_pages": [
+    {
+     "bytes": 170784,
+     "page": 1,
+     "path": "eval/synthetic-dots/pages-born-digital/d5-spisok-ru/1.png",
+     "sha256": "f73ae24f6796aa303d0888ebb6c00edbe99b057f6a3ceb5405af21e4174c33bf"
+    },
+    {
+     "bytes": 155075,
+     "page": 2,
+     "path": "eval/synthetic-dots/pages-born-digital/d5-spisok-ru/2.png",
+     "sha256": "6664643890aa69e5e34e12a7dd01be191380530747b115fbfadacc335c3f99c9"
+    }
+   ],
+   "doc": "d5-spisok-ru",
+   "gold": {
+    "path": "eval/synthetic-dots/gold/d5-spisok-ru.json",
+    "sha256": "93898a0346f5b0ce079b6f79be85dba040c8f9c8feff5ed80c10055beadf451d"
+   },
+   "language": "ru",
+   "page_count": 2,
+   "pdf": {
+    "bytes": 84769,
+    "path": "eval/synthetic-dots/corpus/d5-spisok-ru.pdf",
+    "sha256": "b00c2bb0512b2769e5e79966581b795235c0a76c1dc1407036a79c89869e5fce"
+   },
+   "per_page_targets": {
+    "1": [
+     "dense_list",
+     "furniture"
+    ],
+    "2": [
+     "dense_list",
+     "furniture"
+    ]
+   },
+   "render": {
+    "dpi": 238,
+    "pages_emitted": 2,
+    "read_from": "eval/synthetic-dots/render/scan-manifest.json",
+    "seed": 20260925,
+    "tier_applied": "light",
+    "tier_requested": "light"
+   },
+   "scan_sim_pages": [
+    {
+     "bytes": 2177764,
+     "page": 1,
+     "path": "eval/synthetic-dots/render/pages/d5-spisok-ru/1.png",
+     "sha256": "a488a007fd7a8ccd6665bc1126899d1aa6c42eadae82cadade4460dab99f135d"
+    },
+    {
+     "bytes": 2397645,
+     "page": 2,
+     "path": "eval/synthetic-dots/render/pages/d5-spisok-ru/2.png",
+     "sha256": "fbd13a91b71c9e28173a04d0cc7bcfbe5897317383c05bc2ab62c77245bf5a26"
+    }
+   ],
+   "source_type": "techdoc",
+   "weakness_classes": [
+    "dense_list",
+    "furniture"
+   ]
+  },
+  {
+   "born_digital_pages": [
+    {
+     "bytes": 137891,
+     "page": 1,
+     "path": "eval/synthetic-dots/pages-born-digital/d6-shema-ru/1.png",
+     "sha256": "cffc219df987fc73e342f750e2a84667c25c870dbd1723f76b40c0985fb7229c"
+    },
+    {
+     "bytes": 134605,
+     "page": 2,
+     "path": "eval/synthetic-dots/pages-born-digital/d6-shema-ru/2.png",
+     "sha256": "86c4721e1d6a6b733d51a5656f03d1036edf838355192d931140386a5661f737"
+    }
+   ],
+   "doc": "d6-shema-ru",
+   "gold": {
+    "path": "eval/synthetic-dots/gold/d6-shema-ru.json",
+    "sha256": "712028992417a5040b9d0a8e9d1e56978e25b1757cb3b58b2b065d083d17846f"
+   },
+   "language": "ru",
+   "page_count": 2,
+   "pdf": {
+    "bytes": 81363,
+    "path": "eval/synthetic-dots/corpus/d6-shema-ru.pdf",
+    "sha256": "047488b3420e4c3f08f8e943a98427160567139a06ed09560cd754d59cb86aa1"
+   },
+   "per_page_targets": {
+    "1": [
+     "figure_beside_text",
+     "furniture"
+    ],
+    "2": [
+     "two_column",
+     "formula",
+     "furniture"
+    ]
+   },
+   "render": {
+    "dpi": 224,
+    "pages_emitted": 2,
+    "read_from": "eval/synthetic-dots/render/scan-manifest.json",
+    "seed": 20260927,
+    "tier_applied": "light",
+    "tier_requested": "light"
+   },
+   "scan_sim_pages": [
+    {
+     "bytes": 1605655,
+     "page": 1,
+     "path": "eval/synthetic-dots/render/pages/d6-shema-ru/1.png",
+     "sha256": "eae5d0e80576689dfa5627bf2e163f664c3f6506de056db8e248a08713d9b2ca"
+    },
+    {
+     "bytes": 1637394,
+     "page": 2,
+     "path": "eval/synthetic-dots/render/pages/d6-shema-ru/2.png",
+     "sha256": "210839486a325809d598fbfb8df7820ae46d8dac97fd3e41280f0f0c097710c6"
+    }
+   ],
+   "source_type": "techdoc",
+   "weakness_classes": [
+    "figure_beside_text",
+    "formula",
+    "furniture",
+    "two_column"
+   ]
+  }
+ ],
+ "generator": {
+  "commit": "1f51a8fe941fcd37bbbacfca05a90eff2eb6c62a",
+  "interpreter_agentkm": "Python 3.12.3",
+  "path": "eval/synthetic-dots/generate.py",
+  "seed": 20260919,
+  "seed_role": "the base of the per-document RENDER seed rule only; the drawing path uses no randomness at all",
+  "sha256": "63edc0783210e0f6da54410f6bd8772066f580d24a497694455d9345026680b3"
+ },
+ "item": "OI-433",
+ "owner_request_utc_date": "2026-09-19",
+ "pack": "synthetic-dots",
+ "page_sets": {
+  "manifest": "eval/synthetic-dots/pilot-manifest.json",
+  "note": "written by `generate.py pilot-sets` AFTER this file and carrying its own shas, so it is not hashed here (it would be circular)."
+ },
+ "report_only": true,
+ "report_only_basis": "D-IMPL-278 decision 1 — a diagnostic is not a gate: no bar, no threshold, no verdict rule, no km.strata_gates row, never pooled with the OI-11 packs.",
+ "scan_sim_render": {
+  "byproducts": "render/<doc>.pdf (the reassembled degraded PDF) and render/transcripts/ (the renderer's pdftotext dump of the SOURCE pages) are renderer BY-PRODUCTS, kept for reproducibility only. Neither is a reference: the OCR substrate is render/pages/<doc>/<n>.png, and the gold is the declared structure in gold/, never text parsed back out of a PDF.",
+  "interpreter": "Python 3.12.3",
+  "netns": "unavailable",
+  "note": "one invocation per document; the first passes --rewrite and the rest merge by output_filename",
+  "seed_rule": "per document, the smallest integer >= SEED for which render_scan_sim.assign_tier(<the file's STEM — the key the renderer uses>, seed) == 'light'; the tier the renderer ACTUALLY applied is read back from its own scan-manifest.json and recorded per document as tier_applied.",
+  "tool": "eval/tools/render_scan_sim.py",
+  "tool_sha256": "605e2cfa5c5486d86f8a522b6fa1c9b602d7d051ec3cd54396771d67db318ee4"
+ },
+ "trust_label": "synthetic",
+ "weakness_citations": {
+  "dense_list": "PREREG-oi11 §5.9 (ii) / OI-258: a clean light-tier dense reference page lost ~8 interleaved entries at ocr_conf 0.995, with no runaway and no near-blank flag; §5.9 (ii)'s (c) is REFERENCE-BLOCKED because every silver transcript is a single line",
+  "figure_beside_text": "PREREG-oi11 §2a / §6 and D-IMPL-18: a `Picture` element re-routes the WHOLE page to km-ocr, so text beside a diagram is transcribed by the incumbent even on the hybrid arm; CLAUDE.md's chart guard and furniture withholds act on figure text",
+  "formula": "km.ingest.ocr.DOTS_LAYOUT_PROMPT category `Formula` (LaTeX) — the incumbent prompt asks for no such category",
+  "furniture": "PREREG-oi11 §5.5 furniture filter (Rev 2.1 MAJOR 2) and DOTS_LAYOUT_PROMPT categories `Page-header` / `Page-footer`",
+  "merged_table": "PREREG-oi11 §5.8 / D-IMPL-229 T4 C2: 0/24 recall, TOTAL loss — `rows_to_gfm` collapses colspan/rowspan and destroys column semantics",
+  "two_column": "PREREG-oi11 §5.5 / OI-256: multi-column pages with running furniture; the incumbent emits no block structure at all, so reading order is report-only by construction"
+ },
+ "weakness_not_targeted": {
+  "chart_axis_ladder": "CLAUDE.md's chart guard keys on a run of >= 3 bare unit-less number lines in a TRANSCRIBED chart; the figures here are stroked schematics with labels, not plotted axes (no matplotlib in agentkm's uv.lock-governed .venv).",
+  "near_blank": "OI-257 / PREREG-oi11 §5.9 (i) abstention-vs-recall is a question about REAL degraded scans (16 pages, 12 with recoverable content); a synthetic page that is legible by construction cannot pose it, so no document here targets it."
+ }
+}

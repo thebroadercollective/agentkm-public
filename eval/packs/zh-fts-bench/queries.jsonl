@@ -1,0 +1,40 @@
+{"id": "q01", "query": "名义制冷量", "relevant": ["p0001", "p0006", "p0024"], "kind": "sub-run"}
+{"id": "q02", "query": "蒸发温度", "relevant": ["p0003", "p0007", "p0014", "p0142"], "kind": "sub-run"}
+{"id": "q03", "query": "冷凝器", "relevant": ["p0004", "p0010", "p0015", "p0018", "p0150"], "kind": "sub-run"}
+{"id": "q04", "query": "磁悬浮", "relevant": ["p0009"], "kind": "sub-run"}
+{"id": "q05", "query": "汽蚀余量", "relevant": ["p0028", "p0049"], "kind": "sub-run"}
+{"id": "q06", "query": "机械密封", "relevant": ["p0029", "p0036", "p0045"], "kind": "sub-run"}
+{"id": "q07", "query": "叶轮直径", "relevant": ["p0030"], "kind": "sub-run"}
+{"id": "q08", "query": "联轴器对中", "relevant": ["p0035", "p0036"], "kind": "sub-run"}
+{"id": "q09", "query": "蝶阀", "relevant": ["p0021", "p0031", "p0051", "p0055", "p0063", "p0071", "p0072"], "kind": "sub-run"}
+{"id": "q10", "query": "电动调节阀", "relevant": ["p0053", "p0058", "p0068", "p0074"], "kind": "sub-run"}
+{"id": "q11", "query": "阀权度", "relevant": ["p0058", "p0088"], "kind": "sub-run"}
+{"id": "q12", "query": "板式换热器", "relevant": ["p0076", "p0078", "p0082", "p0087", "p0096", "p0099"], "kind": "sub-run"}
+{"id": "q13", "query": "换热面积", "relevant": ["p0076", "p0077", "p0079", "p0090"], "kind": "sub-run"}
+{"id": "q14", "query": "对数平均温差", "relevant": ["p0077", "p0079"], "kind": "sub-run"}
+{"id": "q15", "query": "板片", "relevant": ["p0076", "p0078", "p0079", "p0083", "p0086", "p0087", "p0090", "p0094"], "kind": "sub-run"}
+{"id": "q16", "query": "离心风机", "relevant": ["p0101", "p0104", "p0108", "p0110", "p0113", "p0120", "p0125"], "kind": "sub-run"}
+{"id": "q17", "query": "全压", "relevant": ["p0101", "p0104", "p0106", "p0125"], "kind": "sub-run"}
+{"id": "q18", "query": "表冷器", "relevant": ["p0103", "p0107", "p0116"], "kind": "sub-run"}
+{"id": "q19", "query": "干蒸汽加湿", "relevant": ["p0114"], "kind": "sub-run"}
+{"id": "q20", "query": "螺杆压缩机", "relevant": ["p0126", "p0130", "p0135", "p0138", "p0148"], "kind": "sub-run"}
+{"id": "q21", "query": "排气温度", "relevant": ["p0126", "p0134", "p0144", "p0150"], "kind": "sub-run"}
+{"id": "q22", "query": "润滑油", "relevant": ["p0127", "p0141", "p0143"], "kind": "sub-run"}
+{"id": "q23", "query": "油分离器", "relevant": ["p0131"], "kind": "sub-run"}
+{"id": "q24", "query": "保温层厚度", "relevant": ["p0073", "p0085", "p0151", "p0157", "p0162", "p0172"], "kind": "sub-run"}
+{"id": "q25", "query": "管道支架", "relevant": ["p0152", "p0159", "p0163", "p0171"], "kind": "sub-run"}
+{"id": "q26", "query": "焊缝检验", "relevant": ["p0153", "p0160", "p0169"], "kind": "sub-run"}
+{"id": "q27", "query": "温度变送器", "relevant": ["p0093", "p0176", "p0180", "p0184", "p0188", "p0197"], "kind": "sub-run"}
+{"id": "q28", "query": "差压变送器", "relevant": ["p0177", "p0182", "p0194"], "kind": "sub-run"}
+{"id": "q29", "query": "可编程控制器", "relevant": ["p0178", "p0183", "p0191", "p0199"], "kind": "sub-run"}
+{"id": "q30", "query": "止回阀", "relevant": ["p0031", "p0057", "p0092", "p0141"], "kind": "sub-run"}
+{"id": "q31", "query": "GB/T 18430.1-2007", "relevant": ["p0001", "p0006"], "kind": "designator"}
+{"id": "q32", "query": "LWD-1200S", "relevant": ["p0002"], "kind": "designator"}
+{"id": "q33", "query": "GB/T 13927-2022", "relevant": ["p0052", "p0054"], "kind": "designator"}
+{"id": "q34", "query": "XF-800A", "relevant": ["p0101"], "kind": "designator"}
+{"id": "q35", "query": "KQL125-160", "relevant": ["p0026"], "kind": "designator"}
+{"id": "q36", "query": "\"冷冻水供回水温度\"", "relevant": ["p0001"], "kind": "quoted-phrase"}
+{"id": "q37", "query": "\"必需汽蚀余量\"", "relevant": ["p0028", "p0049"], "kind": "quoted-phrase"}
+{"id": "q38", "query": "\"综合部分负荷性能系数\"", "relevant": ["p0001", "p0009"], "kind": "quoted-phrase"}
+{"id": "q39", "query": "\"可曲挠橡胶接头\"", "relevant": ["p0032"], "kind": "quoted-phrase"}
+{"id": "q40", "query": "\"组合式空调机组\"", "relevant": ["p0102"], "kind": "quoted-phrase"}

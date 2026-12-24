@@ -1,0 +1,29 @@
+From: Elena Marsh <e.marsh@orionprogram.example>
+To: Priya Nair <p.nair@deltafluidcontrols.example>,
+ Tom Reyes <t.reyes@sever-site.example>
+Subject: =?utf-8?q?Re=3A_Orion_commissioning_readiness_=E2=80=94_Sever_site?=
+Date: Thu, 15 May 2025 08:15:00 +0300
+Message-ID: <orion-comm-0004@orionprogram.example>
+In-Reply-To: <orion-comm-0003@deltafluidcontrols.example>
+References: <orion-comm-0001@orionprogram.example>
+ <orion-comm-0002@sever-site.example>
+ <orion-comm-0003@deltafluidcontrols.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Priya, thank you for the quick turnaround, even if the outcome is not
+the one we hoped for.
+
+Tom — please log both the seal hot-running event and the power-draw
+check on the Orion risk register and bring them to Friday's readiness
+review. We will take the commercial side of the replacement cartridge
+up separately with procurement.
+
+Elena
+
+On Wed, 14 May 2025 at 11:30, Priya Nair <p.nair@deltafluidcontrols.example> wrote:
+> The trend logs attached to the claim show that the GT-80 seal was
+> operated at 135 °C for roughly forty minutes during the trial run,
+> which is above the published service envelope for this seal class. On
+> that basis we consider the warranty claim rejected.

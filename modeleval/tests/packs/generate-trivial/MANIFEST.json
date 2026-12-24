@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack_id": "kmeval-generate-trivial",
+  "suite": "generate",
+  "version": 1,
+  "km_sha": "trivial",
+  "prompt_shas": {},
+  "source_bundle_sha": null,
+  "contexts_sha": null,
+  "items_sha256": "9add8280438d8da39e9b6bbb2468d7e81243d7f3c5a47a63a4dff3a52bb3d570",
+  "counts": {
+    "en/synthetic/point": 1,
+    "en/synthetic/synthesis": 1,
+    "ru/synthetic/point": 1,
+    "ru/synthetic/synthesis": 1,
+    "zh/synthetic/point": 1,
+    "zh/synthetic/synthesis": 1
+  },
+  "deviations": [],
+  "judge": null,
+  "budget_output_tokens": 1000,
+  "calibration": {},
+  "trust": {},
+  "notes": "synthetic trivial pack"
+}

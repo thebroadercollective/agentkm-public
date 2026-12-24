@@ -1,0 +1,74 @@
+/* The ⚖ conflicting-sources callout (session 138 lane L-FIX: Apparatus style — amber hairline + tint, the
+   answer's own source marks instead of raw [[claim:…]] code). */
+.callout {
+  margin: var(--space-3) 0;
+  padding: var(--space-2) var(--space-3);
+  max-width: var(--measure-prose);
+  border-inline-start: 3px solid var(--amber);
+  border-start-end-radius: var(--radius-1);
+  border-end-end-radius: var(--radius-1);
+  background: var(--amber-tint);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-2);
+  line-height: var(--line-height-2);
+}
+
+.head {
+  margin: 0 0 var(--space-1);
+}
+
+.scale {
+  font-size: 1.1em;
+  color: var(--amber);
+}
+
+.poles {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+}
+
+.poles li {
+  margin: 0.2rem 0;
+}
+
+.unresolved {
+  color: var(--muted);
+}
+
+.mark,
+.markPlain {
+  display: inline-block;
+  position: relative;
+  top: -0.35em;
+  margin-inline-start: 0.3em;
+  padding: 0.12em 0.4em 0.1em;
+  border: 0;
+  border-radius: 0.5em;
+  font-family: var(--font-sans);
+  font-size: 0.72em;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.mark {
+  color: var(--verdigris);
+  background: var(--verdigris-tint);
+  cursor: pointer;
+}
+
+.mark:hover {
+  background: var(--verdigris-tint-strong);
+  box-shadow: 0 0 0 1.5px var(--verdigris);
+}
+
+.markPlain {
+  color: var(--muted);
+  background: var(--surface-raised);
+}
+
+.hideMarks .mark,
+.hideMarks .markPlain {
+  display: none;
+}

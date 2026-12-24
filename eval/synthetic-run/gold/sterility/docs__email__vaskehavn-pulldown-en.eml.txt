@@ -1,0 +1,16 @@
+From: Hedda Larsen <h.larsen@vaskehavn-terminal.example>
+To: Reefer rotation group <rotation@vaskehavn-terminal.example>
+Subject: Vaskehavn rotation — pull-down and draw
+Date: Mon, 09 Mar 2026 09:20:00 +0100
+Message-ID: <20260309-vaskehavn-pulldown-01@vaskehavn-terminal.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Team,
+
+Here is the pull-down summary from this morning's rotation at the Vaskehavn cold terminal.
+
+Regards,
+Hedda Larsen
+Vaskehavn cold terminal

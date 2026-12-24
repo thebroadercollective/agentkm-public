@@ -1,0 +1,26 @@
+# W8-4 step-4 subset: the LEG-0 rehearsal pair (plan §2.4 leg 0)
+#
+# Columns: sha256	source_type	language        (language absent in the manifest -> `null`)
+#
+# the two cheapest-chain census documents with contradict >= 10,000 ms, named by R11
+# as the prefixes 4a1021f0febc, 44af75c9bc88 and resolved uniquely here.
+#
+# n = 2
+# source_type {'html': 2}
+# language    {'en': 2}
+#
+# RE-RUNNABLE (tests/unit/eval_tools/test_w8_4_step4_subsets.py asserts this file reproduces
+# byte for byte):   python eval/packs/w8-4-step4/build_subsets.py --write
+#
+# `source_type` is the promoted RUN manifest's (eval/real/corpus/manifest.json) — the AUTHORITY
+# under OI-66 / D-IMPL-89. `submit.sh` passes NO --source-type and asserts
+# source_type_origin = manifest on every submitted row, so a row here that disagreed with the
+# manifest is caught at submit rather than masking a manifest regression.
+#
+# The FILE PATH is deliberately absent: submit.sh resolves it from the manifest by sha256 and
+# re-hashes it on disk, so content drift under a pinned sha is caught before the arm runs.
+#
+# REHEARSAL POPULATION — never scored (plan §2.1, §2.4 leg 0). It carries no §2.1 sha pin;
+# its identity is the two R11 prefixes resolved uniquely against the frozen census.
+4a1021f0febc76b19d06f78fa79394ccf11cc97ec4e06efa1fc335d741098619	html	en
+44af75c9bc885b654f0ad017000ab9d64e7972ad03b0bf2fca5343dc018bcef8	html	en

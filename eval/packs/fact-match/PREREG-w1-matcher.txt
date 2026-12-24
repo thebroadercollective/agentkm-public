@@ -1,0 +1,163 @@
+PREREG — W1 SHARED SEMANTIC CLAIM MATCHER (km.claims.fact_match) — CALIBRATION ON C0
+STATUS: REVISION 1 — FOR THE CONTROLLER'S FABLE REVIEW (session 109, lane M). Not pinned. The controller freezes it with
+an annotated, pushed tag fact-match-pin-prereg; from that tag on, this file and bars.toml are never edited (a change is a
+new revision and a new tag).
+Revision history: DRAFT (session 108, 66b0c4ce) -> REVISION 1 (session 109): owner rulings R-109-33 (C0 re-drawn at
+today's matcher), R-109-34 (one cross-passage pair per named thing), R-109-35 (pooled pass marks + per-language point
+check + corrupted pairs caught in every language); edits E-1..E-9, Fable r1/r2 folds — eval/reports/session-109/lanes/m/
+PLAN.txt §1 row 4, §5. Owner rulings carried: R-108-9 (tiers 1-2 govern T1; tier 3 report-only there; known-worse arms
+separate in every language), R-108-17 (C0 committed under eval/silver/fact-match-c0/), R-108-24 (option 1b: a judge
+over C0's UNDECIDED silver pairs under B5 AND the judge verifies the attribute of every silver MATCH; fallback option 2 —
+ranges — whenever B5 fails). Bars and every pinned value: bars.toml (same directory; calib.load_bars refuses an unread
+[inputs] key and a missing required key). Nothing here is a reading; every reading is REPORT-ONLY until the owner pins
+the M4 report (D-IMPL-278 decision 1).
+
+1. THE INSTRUMENT
+   km.claims.fact_match at the commit the tag names — fact_match.py sha256 e44a7daa771290a6516f9e200397b0744380443e60b5655beba261ebd0fd7cb6,
+   fact_match_arms.py sha256 f9c62d9c0a1dba2d3641aa9e42d37a2e790270ef58d0972f5d692c34ff9c352c, policy.toml 178e224d…,
+   qualifiers.toml b34af725… (the draw-manifest's module_sha records all four). Three-way verdict (MATCH / UNDECIDED /
+   NO_MATCH) from tier 1 (source anchor, value, entity, refuse-only qualifier veto) and tier 2 (entity / attribute cosine
+   bands, fitted on the dev half in memory; UNPINNED bands abstain), tier 3 an interface (FileJudge over frozen, sha-pinned
+   verdicts). Policies G / S / X / A (policy.toml). Scoring units (E-1, bars.toml [scoring]): the AI-X same-passage half
+   under policy X, the cross-passage half under policy A (a two-passage pair has no shared anchor); a cell never mixes
+   policies (read_calibration refuses). The calibration scripts: eval/tools/fact_match_c0/{calib, merge_labels, ceiling,
+   arms_build, freeze_cosines, fit_bands, scoring, judge_input, read_calibration}.py at the tagged commit.
+
+2. THE PACK (C0) AND ITS FROZEN TIER-2 INPUT — pinned by BYTES, never by re-derivation
+   eval/silver/fact-match-c0/ RE-DRAWN in session 109 (R-109-33) by draw.py at today's matcher, seed 108: 1,680 pairs in 8
+   cells — FM-S en/ru/zh/de (silver <-> extractor, policy S) and AI-X en/ru/zh/de (100 same-passage pairs, policy X + 100
+   cross-passage pairs, policy A, per language), each 200 pairs + 10 canaries; 619 passages; chunk-docs.jsonl (chunk ->
+   document key). PINNED BY SHA256SUMS.txt, whose own sha256 is 2ed6a55836fa867865b80f6a7b66cdf8fb7bbe0c291e35124d1219ade6a0179c
+   (`sha256sum -c SHA256SUMS.txt` all OK). A re-run of draw.py is an AUDIT, not the pin: embedding batch composition moves
+   cosines by up to ~5.7e-4 and can move an AI-X candidate across a sampling tertile (PLAN F-2). Every pair's stratum is
+   today's matcher's (the session-108 draw predated the M1 fold; PLAN F-1): p04 at HEAD "F_fm_s_changed" 0
+   (eval/reports/session-109/lanes/m/redraw/p04-after-redraw.out.txt).
+   Allocation 40 % MATCH-state / 20 % UNDECIDED-boundary / 40 % NO_MATCH-state; one pair per unit; one pair per chunk per
+   stratum in FM-S and the AI-X same-passage half; one pair per NAMED THING (entity group) in the cross-passage half
+   (R-109-34; passage-sharing counts printed beside every A reading). Anchor-fail silver pairs are never drawn. Split:
+   sha256 parity of the SPLIT UNIT (chunk / entity group), fact_match.split_side — fixed before labels. Canaries (5
+   identical = SAME, 5 foreign corruptions = DIFFERENT per cell) are excluded from every bar and scored as labeller
+   attention.
+   The FROZEN TIER-2 INPUT, eval/silver/fact-match-c0-calib/ (same silver exception): arms.jsonl sha256
+   47453f1e667f40e6f21ff85f724baf29c3e3b0f2443bab47845f2122530d9c0f (every corrupted row B, seeded per pair and arm, doc map
+   = the pack's chunk-docs.jsonl) and cosines.jsonl sha256 b623ac3d48bae5709ab5d8d63e5a21a097af246f08d254437043c11a68811a93
+   (every label pair the fit and the read need, embedded ONCE through km-embed-text-ingestion, root BAAI/bge-m3, 53
+   requests at peak in-flight 8). The fit and the read NEVER embed (calib.FrozenEmbedder raises on a missing pair).
+   Reproducibility = the committed pack bytes + these two files. arms.meta.json "bars_sha" (83b41cd6…) records the
+   bars.toml the arms were BUILT under; the arms depend only on [b4_arm_separation].arms (and the seed, the pack and its
+   chunk-docs map), so a later bars.toml edit that leaves that list unchanged does not invalidate the frozen files.
+   FM-G (synthetic gold <-> extractor, en/ru/zh) is DEFERRED to lane D's post-fix t1diag re-run; it enters as a PREREG
+   revision (a new tag), never silently.
+
+3. LABELS
+   Two blind agent labellers (eval/tools/fact_match_c0/dispatch_label.txt, rubric c0-rubric-v1) and a third blind
+   adjudicator on disagreements (dispatch_adjudicate.txt); labels-final = agreement or adjudication (merge_labels.py,
+   which refuses orphan / missing / duplicate pair ids and off-enum values). Binary collapse (bars.toml [inputs]):
+   fact_match SAME vs {DIFFERENT, PARTIAL}, CANNOT_TELL excluded; attribute_identity positive only when BOTH
+   attribute_same_property AND entity_same_referent are Y, negative when either is N (E-2 — an attribute-identity pair is
+   the same property OF THE SAME THING; this also sets B0's primary label for the AI cells). All three agents are the
+   same model family as the silver authors and the judge: B0 is an IN-FAMILY agreement level, not an independent
+   ceiling; the non-model evidence is B4 (the corrupted pairs).
+
+4. ORDER (the pre-registration discipline)
+   a. PINNED ORDER (session 109): every src edit -> draw.py revision -> the re-draw -> THIS PREREG commit (with the frozen
+      arms + cosines) -> the tag; all BEFORE any label exists. A fact_match.py edit after the re-draw forces a re-draw.
+   b. labels frozen; ceiling.py computes B0 per cell AND per population (the pooled agreement) — no matcher involved;
+   c. bar values computed mechanically from bars.toml's formula and B0 (per cell; pooled per population);
+   d. fit (dev half only; fit_bands.py refuses the held-out file and any held-out pair): hi/lo per (population,
+      component) on the component's own Y/N label ([fit].label = "component", E-6); "no band" is a legitimate outcome and
+      is PRE-DETERMINED for S|entity and X|entity (p08: hi-eligible dev pairs 54 and 0 < the 73 an all-positive Wilson
+      LB >= 0.95 needs);
+   e. judge pass (1b): judge_input.py builds, WITHOUT reading a label, every S pair whose tiers-1-2 verdict is UNDECIDED
+      or MATCH plus every held-out S corrupted twin tiers 1-2 would not reject, under neutral ids; the item key lives
+      outside the judge's run root; frozen verdicts, sha-pinned (FileJudge);
+   f. read (held-out half, ONCE): phase 1 computes every verdict with no label and validates the held-out label file
+      completely (ids, side, enums, completeness) — any defect refuses there; then the ledger
+      <pack>/HELDOUT-READ-LEDGER.<pairs_sha16>.json is written; then labels are joined. A ledger present refuses, whatever
+      the label file's path or content;
+   g. the M4 report to the owner. No re-fit after a held-out read; a failed population is reported failed.
+
+5. BARS (bars.toml is authoritative; summary)
+   B0  kappa >= 0.60 (binary collapse), <= 15 % excluded — else the cell is UNLABELLABLE (report-only, conditions B1-B5).
+   B1  MATCH precision, Wilson 95 % LB >= max(0.85, min(0.90, a - 0.05)); gated G, S, X. R-109-35: read on the
+       population's language cells POOLED against the bar from the POOLED agreement, AND each language cell's own point
+       precision k/n must reach that bar.
+   B2  NO_MATCH predictive value, same formula, POOLED per population; gated S, X; report-only G. Owner ruling R-109-43
+       (the literal reading of R-109-35 confirmed): the per-language point gate applies to MATCH precision (B1) ONLY;
+       the per-language B2 point value is printed, report-only, and never gates.
+   B3  non-MATCH share among labelled-positive pairs <= 0.15, per language cell; gated G, X.
+   B4  per-pair arms per LANGUAGE cell (R-108-9): corrupted MATCH rate <= 0.5 x base AND <= 0.10, with a base MATCH
+       present (no base MATCH = NO READING, never a pass). Gated arms per population (E-3): S value, entity, num_x10,
+       quote_shift (+ attribute through B5, 1b); X value, entity, attribute, num_x10, quote_shift; A entity, attribute
+       (A's value, num_x10 and quote_shift arms are printed report-only: no value component, no shared anchor). num_x10
+       multiplies the first numeral by ten (not applicable to zero or to a 3-digit-after-separator numeral); quote_shift
+       moves row B's quote to a sentence of the same passage overlapping neither row (E-5).
+   B5  judge (S only): kappa >= 0.60 vs labels-final on held-out UNDECIDED base items; false accept <= 0.05 POOLED and
+       per arm for every arm with >= 20 judged items ([b5_judge].false_accept_scope "per_arm",
+       false_accept_min_judged_per_arm 20); an attribute Y counts as an accept only on the attribute arm's MATCH twins.
+       If B5 fails, silver readings fall back to ranges (option 2) with the attribute limitation printed.
+   PINNABLE POPULATION = every language cell labellable AND pooled B1 AND pooled B2 (where gated) AND every language
+   cell's B1 point precision >= the bar AND B3 per language cell (where gated) AND every gated B4 arm in every language
+   cell. The cell-alone reading is printed, report-only.
+
+6. CONSTRUCT VALIDITY (a)-(d) PER GATED BAR
+   (c) is computed from REAL emissions on THIS pack by committed, label-free probes on the frozen files:
+   eval/reports/session-109/lanes/m/probes/p05_bar_c_d.c0r1.out.txt (verdicts, floors, arms incl. known-worse),
+   p07_floors.c0r1.out.txt, p08_fit_ceiling.c0r1.out.txt, p06_x10_survivors.c0r1.out.txt. X/A figures use an
+   ILLUSTRATIVE band 0.70/0.50 (not a fit) so tier 2 can emit a MATCH at all.
+   B1 MATCH precision (pooled + per-language point check).
+     (a) whether pairs the matcher calls the same fact are the same fact, in every language.
+     (b) the boundary over-sampling (weighted reading beside it); labeller convention (B0); band values; policy
+         composition; pooling can hide a weak language — hence the point check.
+     (c) held-out MATCH verdicts, real, today's matcher: FM-S de 40 / en 40 / ru 31 / zh 41 (p05 c0r1 "c_B1_B2_floors"
+         B1_match_n); pooled S n 152 needs 138 correct at 0.85 (p07 c0r1 "pooled_S_match" min_k_0.85 138; 145 at 0.90);
+         X same-passage (illustrative) de 15 / en 18 / ru 9 / zh 22, pooled 64 needs 60 ("pooled_X_match"). Per language
+         alone the Wilson bound needs zero or one error (e.g. FM-S ru 31 of 31) — the reason R-109-35 pools the bound.
+         The point check at a bar of 0.85 allows about 1 error in 8 per language.
+     (d) each half of the rule fails a case the other passes (unit pin
+         test_population_rule_pools_b1_and_checks_each_language_point_precision, four language cells of 40): one
+         language at 33 of 40 (0.825) fails its point check while the pool (153 of 160, LB 0.912) passes; 4 errors in
+         every language (36 of 40 each, point checks pass) fails the pooled bound (144 of 160, LB 0.844); on real labels the known-worse
+         variants (value_blind, entity_blind, attribute_blind, anchor_blind) are read beside the matcher, pooled and per
+         cell, at M4.
+   B2 NO_MATCH predictive value (pooled).
+     (a) whether rejected pairs are different facts. (b) locate misses, value extent. (c) FM-S held-out NO_MATCH de 39 /
+         en 34 / ru 33 / zh 42; pooled 148 needs 135 at 0.85 (p07 c0r1 "pooled_S_nomatch"). (d) the two-way known-worse
+         (UNDECIDED folded into NO_MATCH, NPV 0.61 on session 60's set) fails it; value_blind separated on B2 in the dry
+         run's ru cell (synthetic labels).
+   B3 non-MATCH share on labelled-positive pairs (G, X, per language).
+     (a) recall loss without tier 3. (b) band width, embedder, language. (c) with no fitted band X emits no tier-2 MATCH
+         and B3 reads 1.0 (dry run) — X can pass only if an attribute band fits (p08: X|attribute 165 hi-eligible dev
+         pairs >= 73, so a fit is POSSIBLE only if its top 73 by cosine are all positive). (d) always-UNDECIDED (1.0)
+         fails; unit pin test_b3_counts_no_match_on_same_pairs_for_g_and_x.
+   B4 arm separation (per language, R-108-9).
+     (a) whether the matcher reads each component in every language. (b) arm construction; the population's gated set.
+     (c) label-free on held-out base-MATCH pairs of THIS pack (p05 c0r1 "c_d_B4_label_free"): the matcher's corrupted
+         MATCH count is 0 on every gated foreign value / entity / num_x10 / quote_shift arm of every FM-S and X language
+         cell (e.g. FM-S/ru value 0 of 31, quote_shift 0 of 30; AI-X/zh|same_chunk quote_shift 0 of 22), with one
+         exception inside the bar: AI-X/en|same_chunk attribute 1 of 18 (0.056 <= 0.10); the S attribute arm = base by
+         design (routed to B5); A's value arm = base by design (report-only). num_x10 survivors: 0 (p06 c0r1).
+     (d) EVERY registered known-worse variant is separated on its own arm in EVERY language cell where it applies:
+         value_blind value 64 of 64 / 58 of 58 / 49 of 49 / 65 of 65 (FM-S de/en/ru/zh) and num_x10 29/28/20/1 of the same;
+         entity_blind entity 52 of 52 / 52 / 42 / 59; attribute_blind attribute 38/37/29/39 (X de/en/ru/zh); anchor_blind
+         quote_shift 39 of 39 / 40 / 29 / 40 (FM-S) and 15/18/9/22 (X) — the arm E-5 added: before it no gated bar could
+         see an anchor-blind matcher. Population A (policy A, cross-passage): entity_blind is separated on the entity
+         arm where a base MATCH exists — en 3 of 3, ru 3 of 3, zh 4 of 4 — but A/de has NO (d) entry: 0 base MATCH under
+         the illustrative band (p05 c0r1 "c_d_B4_label_free" AI-X/de|cross_chunk|matcher and |entity_blind are empty).
+         So population A is pinnable only if the FITTED attribute band yields base MATCHes in all four languages (with
+         none, A's gated entity/attribute arms read NO READING, which never passes).
+   B5 judge (S only).
+     (a) whether the judge's SAME is the labellers' SAME and whether it accepts corrupted pairs. (b) same family (disclosed),
+         UNCLEAR rate, item mix. (c) not computable before a verdict exists; per-arm n below 20 is report-only.
+         (d) unit pins test_b5_false_accept_counts_attribute_Y_on_matched_corruptions and
+         test_b5_attribute_read_counts_only_on_the_attribute_arm_and_per_arm_needs_min_n.
+   Fitting rule (a procedure): its (d) is that it can return "no band" — pre-determined for S|entity and X|entity (p08),
+   and the read then reports those populations unpinnable rather than passing them.
+
+7. WHAT IS NOT GATED (report-only, printed without a verdict word): the population-weighted readings; the cell-alone
+   pinnable reading; B2 on G and the per-language B2 point values; B3 on S and A; the arms outside a population's
+   gated set; the rotation arms; match_upper (arm-blind); the qualifier veto's per-language rates; the 4-class kappa;
+   the labellers' canary scores; the known-worse variants' readings; the passage-sharing counts beside A.
+
+8. OPEN BEFORE THE TAG: the controller's Fable review of this revision; then the tag; then the labelling dispatches
+   (dispatch texts pinned to SHA256SUMS.txt sha 2ed6a558…). FM-G waits for lane D's re-run (a later revision).

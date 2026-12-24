@@ -1,0 +1,13 @@
+# Havbryn HB-2 Sensor — Installation and Service Manual
+
+This manual is issued for the Havbryn HB-2 sensor and is read with the electrical tables in the sections that follow.
+
+## 1. Introduction
+
+The installation section covers the Havbryn HB-2 sensor in the arrangement served by the Polar Watch PW-3 datalogger.
+
+## 2. Electrical Data
+
+The electrical tables and the gateway tables are read separately; neither is restated in the other.
+
+## 4. Backup Supply

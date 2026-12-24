@@ -1,0 +1,142 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.error {
+  color: var(--error);
+}
+
+.notice {
+  border-left: 2px solid var(--amber);
+  background: var(--amber-tint);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--font-size-2);
+}
+
+.loading {
+  color: var(--muted);
+}
+
+/* Secondary nav: a vertical list beside the panel on wide screens, a horizontally
+   scrolling strip on narrow ones (never a page-level horizontal scroll). */
+.layout {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  position: sticky;
+  top: var(--space-4);
+}
+
+.tab,
+.tabActive {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  padding: var(--space-2) var(--space-3);
+  cursor: pointer;
+  font: inherit;
+  font-size: var(--font-size-2);
+  text-align: left;
+  border-radius: var(--radius-control);
+  border-left: 2px solid transparent;
+}
+
+.tab:hover {
+  background: var(--ink-hover);
+  color: var(--ink);
+}
+
+.tabActive {
+  background: var(--verdigris-tint);
+  color: var(--ink);
+  font-weight: 600;
+  border-left-color: var(--verdigris);
+}
+
+.panel {
+  min-height: 6rem;
+  min-width: 0;
+}
+
+/* Every admin sub-view: one table language (dense, hairline rows, muted headers,
+   numbers right-aligned by each view's own .num class), one heading scale. */
+.panel :global(h2) {
+  margin: 0 0 var(--space-3);
+  font-size: var(--font-size-4);
+  font-weight: 600;
+}
+
+.panel :global(h3) {
+  font-weight: 600;
+}
+
+.panel :global(table) {
+  border-collapse: collapse;
+}
+
+.panel :global(th),
+.panel :global(td) {
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  vertical-align: top;
+}
+
+.panel :global(th) {
+  color: var(--muted);
+  font-weight: 500;
+  font-size: var(--font-size-1);
+  white-space: nowrap;
+}
+
+.panel :global(tbody tr:hover) {
+  background: var(--ink-hover);
+}
+
+.panel :global(pre) {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+@media (max-width: 899px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+
+  .tabs {
+    position: static;
+    flex-direction: row;
+    overflow-x: auto;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: var(--space-1);
+  }
+
+  .tab,
+  .tabActive {
+    white-space: nowrap;
+    border-left: 0;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+  }
+
+  .tabActive {
+    border-bottom-color: var(--verdigris);
+    background: transparent;
+  }
+
+  /* Tables scroll inside their container rather than stretching the page. */
+  .panel {
+    overflow-x: auto;
+  }
+}

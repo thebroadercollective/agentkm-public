@@ -1,0 +1,1150 @@
+{
+ "lane": "f5",
+ "documents": [
+  {
+   "path": "docs/email/f5-alias-registry-thread-en.eml",
+   "source_type": "email",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F5] EN naming-registry email thread (untwinned EN) — carries the Latin-script surfaces of the substance and vessel entities whose Cyrillic twins are declared as cross_script_twin anomalies.",
+   "render": {
+    "narratives": [
+     {
+      "text": "Adding the naming registry group so that the Latin and the Cyrillic forms for MV Havbryn Star stay aligned before the next register update.",
+      "mentions": [
+       [
+        "e-sp-008",
+        "MV Havbryn Star"
+       ]
+      ]
+     },
+     {
+      "text": "Before we send the next revision, can the registry group confirm which written form of Kryomix K-22 the class register carries for the plant particulars below?",
+      "mentions": [
+       [
+        "e-sp-044",
+        "Kryomix K-22"
+       ]
+      ]
+     }
+    ],
+    "email": {
+     "From": "Ivar Mundal <i.mundal@havbryn-alliance.example>",
+     "To": "Naming registry group <registry@havbryn-alliance.example>",
+     "Subject": "Naming registry — Latin/Cyrillic forms and plant particulars",
+     "Date": "Tue, 17 Mar 2026 08:40:00 +0100",
+     "Message-ID": "<20260317-havbryn-registry-01@havbryn-alliance.example>",
+     "greeting": "Colleagues,",
+     "signature": "Best regards,\nIvar Mundal\nHavbryn Cold Chain Alliance"
+    },
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold states only the purpose of the thread and the provenance of the register extract; it asserts no entity-attribute value."
+    }
+   }
+  },
+  {
+   "path": "docs/chat/f5-twin-surface-watch-en.txt",
+   "source_type": "chat",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F5] EN watch transcript — Latin-script side of the twinned cross-script pair; twinned by the RU two-alphabet watch.",
+   "render": {
+    "narratives": [
+     {
+      "text": "Watch handover — MV Skerry Dawn and the vessels alongside her; nothing to add to what the previous watch left.",
+      "mentions": [
+       [
+        "e-sp-003",
+        "MV Skerry Dawn"
+       ]
+      ]
+     },
+     {
+      "text": "Names again this watch — anything for the register team, or does it wait for the opposite watch?",
+      "mentions": []
+     }
+    ],
+    "chat": {
+     "nicks": [
+      "t.brekke",
+      "h.larsen",
+      "i.mundal"
+     ],
+     "fillers": [
+      "ack",
+      "noted",
+      "copy that"
+     ]
+    },
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Handover chatter only; no value is asserted by the scaffold."
+    }
+   }
+  },
+  {
+   "path": "docs/chat/f5-vakhta-dvukh-alfavitov-ru.txt",
+   "source_type": "chat",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F5] RU watch transcript (twin of the EN two-alphabet watch) — Cyrillic-script side of the same readings, value-identical per the twin rule.",
+   "twin_of": "docs/chat/f5-twin-surface-watch-en.txt",
+   "render": {
+    "narratives": [
+     {
+      "text": "Приём вахты — судно Скерри Доон и суда, стоящие рядом; добавить к тому, что оставила предыдущая вахта, нечего.",
+      "mentions": [
+       [
+        "e-sp-003",
+        "Скерри Доон"
+       ]
+      ]
+     },
+     {
+      "text": "Опять наименования за эту вахту — есть что-то для реестровой группы или ждём встречную вахту?",
+      "mentions": []
+     }
+    ],
+    "chat": {
+     "nicks": [
+      "а.орлова",
+      "в.степанов",
+      "и.голубев"
+     ],
+     "fillers": [
+      "принято",
+      "ок",
+      "понял"
+     ]
+    },
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Только служебная переписка вахты; значений не утверждает."
+    }
+   }
+  },
+  {
+   "path": "docs/chat/f5-perepiska-po-nazvaniyam-ru.txt",
+   "source_type": "chat",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F5] RU-only naming correspondence — Cyrillic-only surfaces for entities whose Latin canonical names live in other lanes' documents.",
+   "render": {
+    "narratives": [
+     {
+      "text": "Переписка по написанию наименований: сверяем латинские и кириллические формы перед сдачей реестра.",
+      "mentions": []
+     },
+     {
+      "text": "Заодно уточняем, как пишется название судна Полар Рич и названия соседних судов.",
+      "mentions": [
+       [
+        "e-sp-004",
+        "Полар Рич"
+       ]
+      ]
+     }
+    ],
+    "chat": {
+     "nicks": [
+      "а.орлова",
+      "м.зайцева",
+      "п.ковалёв"
+     ],
+     "fillers": [
+      "принято",
+      "хорошо",
+      "записал"
+     ]
+    },
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Обсуждение написания наименований; значений не утверждает."
+    }
+   }
+  },
+  {
+   "path": "docs/standard/f5-transliteration-registry-standard-en.md",
+   "source_type": "standard",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F5] EN transliteration registry standard — Latin canonical names plus the registered plant particulars; twinned by the RU naming-registration standard.",
+   "render": {
+    "title": "# Bilingual Naming and Plant Register Standard",
+    "sections": [
+     "## Scope",
+     "## Transliteration of vessel, terminal and component names",
+     "## Registered plant particulars"
+    ],
+    "narratives": [
+     {
+      "text": "Reading notes for the clauses that follow.",
+      "mentions": []
+     },
+     {
+      "text": "Example vessel for the clauses below: MV Skerry Dawn. The choice is arbitrary.",
+      "mentions": [
+       [
+        "e-sp-003",
+        "MV Skerry Dawn"
+       ]
+      ]
+     },
+     {
+      "text": "The particulars in the clauses below are stated for the reefer plant installed on board each registered vessel.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scope and transliteration clauses only; every registered value is a fact frame, not scaffolding."
+    }
+   }
+  },
+  {
+   "path": "docs/standard/f5-standart-registratsii-naimenovanii-ru.md",
+   "source_type": "standard",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F5] RU naming-registration standard (twin of the EN transliteration registry standard) — the same registered particulars in Cyrillic, value-identical.",
+   "twin_of": "docs/standard/f5-transliteration-registry-standard-en.md",
+   "render": {
+    "title": "# Стандарт регистрации наименований и судовых холодильных установок",
+    "sections": [
+     "## Область применения",
+     "## Транслитерация наименований судов, терминалов и составных частей",
+     "## Зарегистрированные характеристики установок"
+    ],
+    "narratives": [
+     {
+      "text": "Замечания по чтению последующих разделов.",
+      "mentions": []
+     },
+     {
+      "text": "Судно для примеров в последующих разделах: Скерри Доон. Выбор произволен.",
+      "mentions": [
+       [
+        "e-sp-003",
+        "Скерри Доон"
+       ]
+      ]
+     },
+     {
+      "text": "Приведённые ниже характеристики относятся к холодильной установке, смонтированной на борту каждого зарегистрированного судна.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Только область применения и правила транслитерации; все зарегистрированные значения вносятся фактами."
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "id": "f-f5-001",
+   "entity": "e-sp-003",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "68 kg",
+   "value_norm": {
+    "mag": 68,
+    "unit": "kg",
+    "si": 68
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/standard/f5-transliteration-registry-standard-en.md"
+   ]
+  },
+  {
+   "id": "f-f5-002",
+   "entity": "e-sp-003",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "96 h",
+   "value_norm": {
+    "mag": 96,
+    "unit": "h",
+    "si": 345600
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/standard/f5-transliteration-registry-standard-en.md"
+   ]
+  },
+  {
+   "id": "f-f5-003",
+   "entity": "e-sp-004",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "72 kg",
+   "value_norm": {
+    "mag": 72,
+    "unit": "kg",
+    "si": 72
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/standard/f5-transliteration-registry-standard-en.md"
+   ]
+  },
+  {
+   "id": "f-f5-004",
+   "entity": "e-sp-004",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "84 h",
+   "value_norm": {
+    "mag": 84,
+    "unit": "h",
+    "si": 302400
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/standard/f5-transliteration-registry-standard-en.md"
+   ]
+  },
+  {
+   "id": "f-f5-005",
+   "entity": "e-sp-005",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "64 kg",
+   "value_norm": {
+    "mag": 64,
+    "unit": "kg",
+    "si": 64
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/standard/f5-transliteration-registry-standard-en.md"
+   ]
+  },
+  {
+   "id": "f-f5-006",
+   "entity": "e-sp-005",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "108 h",
+   "value_norm": {
+    "mag": 108,
+    "unit": "h",
+    "si": 388800
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/standard/f5-transliteration-registry-standard-en.md"
+   ]
+  },
+  {
+   "id": "f-f5-007",
+   "entity": "e-sp-006",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "75 kg",
+   "value_norm": {
+    "mag": 75,
+    "unit": "kg",
+    "si": 75
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/standard/f5-transliteration-registry-standard-en.md"
+   ]
+  },
+  {
+   "id": "f-f5-008",
+   "entity": "e-sp-006",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "72 h",
+   "value_norm": {
+    "mag": 72,
+    "unit": "h",
+    "si": 259200
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/standard/f5-transliteration-registry-standard-en.md"
+   ]
+  },
+  {
+   "id": "f-f5-009",
+   "entity": "e-sp-007",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "70 kg",
+   "value_norm": {
+    "mag": 70,
+    "unit": "kg",
+    "si": 70
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/standard/f5-transliteration-registry-standard-en.md"
+   ]
+  },
+  {
+   "id": "f-f5-010",
+   "entity": "e-sp-007",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "90 h",
+   "value_norm": {
+    "mag": 90,
+    "unit": "h",
+    "si": 324000
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/standard/f5-transliteration-registry-standard-en.md"
+   ]
+  },
+  {
+   "id": "f-f5-011",
+   "entity": "e-sp-003",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "68 кг",
+   "value_norm": {
+    "mag": 68,
+    "unit": "kg",
+    "si": 68
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f5-standart-registratsii-naimenovanii-ru.md"
+   ]
+  },
+  {
+   "id": "f-f5-012",
+   "entity": "e-sp-003",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "96 ч",
+   "value_norm": {
+    "mag": 96,
+    "unit": "h",
+    "si": 345600
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f5-standart-registratsii-naimenovanii-ru.md"
+   ]
+  },
+  {
+   "id": "f-f5-013",
+   "entity": "e-sp-004",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "72 кг",
+   "value_norm": {
+    "mag": 72,
+    "unit": "kg",
+    "si": 72
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f5-standart-registratsii-naimenovanii-ru.md"
+   ]
+  },
+  {
+   "id": "f-f5-014",
+   "entity": "e-sp-004",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "84 ч",
+   "value_norm": {
+    "mag": 84,
+    "unit": "h",
+    "si": 302400
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f5-standart-registratsii-naimenovanii-ru.md"
+   ]
+  },
+  {
+   "id": "f-f5-015",
+   "entity": "e-sp-005",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "64 кг",
+   "value_norm": {
+    "mag": 64,
+    "unit": "kg",
+    "si": 64
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f5-standart-registratsii-naimenovanii-ru.md"
+   ]
+  },
+  {
+   "id": "f-f5-016",
+   "entity": "e-sp-005",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "108 ч",
+   "value_norm": {
+    "mag": 108,
+    "unit": "h",
+    "si": 388800
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f5-standart-registratsii-naimenovanii-ru.md"
+   ]
+  },
+  {
+   "id": "f-f5-017",
+   "entity": "e-sp-006",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "75 кг",
+   "value_norm": {
+    "mag": 75,
+    "unit": "kg",
+    "si": 75
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f5-standart-registratsii-naimenovanii-ru.md"
+   ]
+  },
+  {
+   "id": "f-f5-018",
+   "entity": "e-sp-006",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "72 ч",
+   "value_norm": {
+    "mag": 72,
+    "unit": "h",
+    "si": 259200
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f5-standart-registratsii-naimenovanii-ru.md"
+   ]
+  },
+  {
+   "id": "f-f5-019",
+   "entity": "e-sp-007",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "70 кг",
+   "value_norm": {
+    "mag": 70,
+    "unit": "kg",
+    "si": 70
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f5-standart-registratsii-naimenovanii-ru.md"
+   ]
+  },
+  {
+   "id": "f-f5-020",
+   "entity": "e-sp-007",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "90 ч",
+   "value_norm": {
+    "mag": 90,
+    "unit": "h",
+    "si": 324000
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f5-standart-registratsii-naimenovanii-ru.md"
+   ]
+  },
+  {
+   "id": "f-f5-021",
+   "entity": "e-sp-003",
+   "attribute": "evaporator_pressure_min",
+   "value_raw": "1.4 bar",
+   "value_norm": {
+    "mag": 1.4,
+    "unit": "bar",
+    "si": 140000
+   },
+   "modality": "observation",
+   "language": "en",
+   "docs": [
+    "docs/chat/f5-twin-surface-watch-en.txt"
+   ]
+  },
+  {
+   "id": "f-f5-022",
+   "entity": "e-sp-004",
+   "attribute": "evaporator_pressure_min",
+   "value_raw": "1.6 bar",
+   "value_norm": {
+    "mag": 1.6,
+    "unit": "bar",
+    "si": 160000
+   },
+   "modality": "observation",
+   "language": "en",
+   "docs": [
+    "docs/chat/f5-twin-surface-watch-en.txt"
+   ]
+  },
+  {
+   "id": "f-f5-023",
+   "entity": "e-sp-005",
+   "attribute": "evaporator_pressure_min",
+   "value_raw": "1.2 bar",
+   "value_norm": {
+    "mag": 1.2,
+    "unit": "bar",
+    "si": 120000
+   },
+   "modality": "observation",
+   "language": "en",
+   "docs": [
+    "docs/chat/f5-twin-surface-watch-en.txt"
+   ]
+  },
+  {
+   "id": "f-f5-024",
+   "entity": "e-sp-006",
+   "attribute": "evaporator_pressure_min",
+   "value_raw": "1.5 bar",
+   "value_norm": {
+    "mag": 1.5,
+    "unit": "bar",
+    "si": 150000
+   },
+   "modality": "observation",
+   "language": "en",
+   "docs": [
+    "docs/chat/f5-twin-surface-watch-en.txt"
+   ]
+  },
+  {
+   "id": "f-f5-025",
+   "entity": "e-sp-003",
+   "attribute": "evaporator_pressure_min",
+   "value_raw": "1,4 бар",
+   "value_norm": {
+    "mag": 1.4,
+    "unit": "bar",
+    "si": 140000
+   },
+   "modality": "observation",
+   "language": "ru",
+   "docs": [
+    "docs/chat/f5-vakhta-dvukh-alfavitov-ru.txt"
+   ]
+  },
+  {
+   "id": "f-f5-026",
+   "entity": "e-sp-004",
+   "attribute": "evaporator_pressure_min",
+   "value_raw": "1,6 бар",
+   "value_norm": {
+    "mag": 1.6,
+    "unit": "bar",
+    "si": 160000
+   },
+   "modality": "observation",
+   "language": "ru",
+   "docs": [
+    "docs/chat/f5-vakhta-dvukh-alfavitov-ru.txt"
+   ]
+  },
+  {
+   "id": "f-f5-027",
+   "entity": "e-sp-005",
+   "attribute": "evaporator_pressure_min",
+   "value_raw": "1,2 бар",
+   "value_norm": {
+    "mag": 1.2,
+    "unit": "bar",
+    "si": 120000
+   },
+   "modality": "observation",
+   "language": "ru",
+   "docs": [
+    "docs/chat/f5-vakhta-dvukh-alfavitov-ru.txt"
+   ]
+  },
+  {
+   "id": "f-f5-028",
+   "entity": "e-sp-006",
+   "attribute": "evaporator_pressure_min",
+   "value_raw": "1,5 бар",
+   "value_norm": {
+    "mag": 1.5,
+    "unit": "bar",
+    "si": 150000
+   },
+   "modality": "observation",
+   "language": "ru",
+   "docs": [
+    "docs/chat/f5-vakhta-dvukh-alfavitov-ru.txt"
+   ]
+  },
+  {
+   "id": "f-f5-029",
+   "entity": "e-sp-003",
+   "attribute": "suction_superheat_min",
+   "value_raw": "5 К",
+   "value_norm": {
+    "mag": 5,
+    "unit": "K",
+    "si": 5
+   },
+   "modality": "observation",
+   "language": "ru",
+   "docs": [
+    "docs/chat/f5-perepiska-po-nazvaniyam-ru.txt"
+   ]
+  },
+  {
+   "id": "f-f5-030",
+   "entity": "e-sp-004",
+   "attribute": "suction_superheat_min",
+   "value_raw": "6 К",
+   "value_norm": {
+    "mag": 6,
+    "unit": "K",
+    "si": 6
+   },
+   "modality": "observation",
+   "language": "ru",
+   "docs": [
+    "docs/chat/f5-perepiska-po-nazvaniyam-ru.txt"
+   ]
+  },
+  {
+   "id": "f-f5-031",
+   "entity": "e-sp-005",
+   "attribute": "suction_superheat_min",
+   "value_raw": "4 К",
+   "value_norm": {
+    "mag": 4,
+    "unit": "K",
+    "si": 4
+   },
+   "modality": "observation",
+   "language": "ru",
+   "docs": [
+    "docs/chat/f5-perepiska-po-nazvaniyam-ru.txt"
+   ]
+  },
+  {
+   "id": "f-f5-032",
+   "entity": "e-sp-007",
+   "attribute": "evaporator_pressure_min",
+   "value_raw": "1,3 бар",
+   "value_norm": {
+    "mag": 1.3,
+    "unit": "bar",
+    "si": 130000
+   },
+   "modality": "observation",
+   "language": "ru",
+   "docs": [
+    "docs/chat/f5-perepiska-po-nazvaniyam-ru.txt"
+   ]
+  },
+  {
+   "id": "f-f5-033",
+   "entity": "e-sp-008",
+   "attribute": "evaporator_pressure_min",
+   "value_raw": "1,7 бар",
+   "value_norm": {
+    "mag": 1.7,
+    "unit": "bar",
+    "si": 170000
+   },
+   "modality": "observation",
+   "language": "ru",
+   "docs": [
+    "docs/chat/f5-perepiska-po-nazvaniyam-ru.txt"
+   ]
+  },
+  {
+   "id": "f-f5-034",
+   "entity": "e-sp-008",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "66 kg",
+   "value_norm": {
+    "mag": 66,
+    "unit": "kg",
+    "si": 66
+   },
+   "modality": "observation",
+   "language": "en",
+   "docs": [
+    "docs/email/f5-alias-registry-thread-en.eml"
+   ]
+  },
+  {
+   "id": "f-f5-035",
+   "entity": "e-sp-008",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "78 h",
+   "value_norm": {
+    "mag": 78,
+    "unit": "h",
+    "si": 280800
+   },
+   "modality": "observation",
+   "language": "en",
+   "docs": [
+    "docs/email/f5-alias-registry-thread-en.eml"
+   ]
+  },
+  {
+   "id": "f-f5-036",
+   "entity": "e-sp-044",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "62 kg",
+   "value_norm": {
+    "mag": 62,
+    "unit": "kg",
+    "si": 62
+   },
+   "modality": "observation",
+   "language": "en",
+   "docs": [
+    "docs/email/f5-alias-registry-thread-en.eml"
+   ]
+  },
+  {
+   "id": "f-f5-037",
+   "entity": "e-sp-044",
+   "attribute": "evaporator_pressure_min",
+   "value_raw": "1.1 bar",
+   "value_norm": {
+    "mag": 1.1,
+    "unit": "bar",
+    "si": 110000
+   },
+   "modality": "observation",
+   "language": "en",
+   "docs": [
+    "docs/email/f5-alias-registry-thread-en.eml"
+   ]
+  },
+  {
+   "id": "f-f5-038",
+   "entity": "e-sp-044",
+   "attribute": "suction_superheat_min",
+   "value_raw": "7 K",
+   "value_norm": {
+    "mag": 7,
+    "unit": "K",
+    "si": 7
+   },
+   "modality": "observation",
+   "language": "en",
+   "docs": [
+    "docs/email/f5-alias-registry-thread-en.eml"
+   ]
+  }
+ ],
+ "anomalies": [
+  {
+   "id": "an-f5-001",
+   "kind": "cross_script_twin",
+   "note": "MV Nordfrostr is registered in Latin script and appears as the Cyrillic alias Нордфростр in the RU carriage documents.",
+   "entities": [
+    "e-vessel-nordfrostr"
+   ]
+  },
+  {
+   "id": "an-f5-002",
+   "kind": "cross_script_twin",
+   "note": "MV Brimfjord carries the Latin short form Brimfjord and the Cyrillic alias Бримфьорд.",
+   "entities": [
+    "e-sp-001"
+   ]
+  },
+  {
+   "id": "an-f5-003",
+   "kind": "cross_script_twin",
+   "note": "MV Skerry Dawn appears as Skerry Dawn in the EN register standard and as Скерри Доон in its RU twin.",
+   "entities": [
+    "e-sp-003"
+   ]
+  },
+  {
+   "id": "an-f5-004",
+   "kind": "cross_script_twin",
+   "note": "MV Polar Reach appears as Polar Reach in Latin script and as Полар Рич in the RU naming correspondence.",
+   "entities": [
+    "e-sp-004"
+   ]
+  },
+  {
+   "id": "an-f5-005",
+   "kind": "cross_script_twin",
+   "note": "MV Tundraskaal has a Latin canonical name but is written only as Тундраскооль on the RU side.",
+   "entities": [
+    "e-sp-005"
+   ]
+  },
+  {
+   "id": "an-f5-006",
+   "kind": "cross_script_twin",
+   "note": "MV Havbryn Star appears in Latin script in the EN registry thread and as Хавбрюн Стар in the RU register.",
+   "entities": [
+    "e-sp-008"
+   ]
+  },
+  {
+   "id": "an-f5-007",
+   "kind": "cross_script_twin",
+   "note": "The Vaskehavn cold terminal is written in Latin script in EN rotation mail and as Васкехавн in RU watch traffic.",
+   "entities": [
+    "e-term-vaskehavn"
+   ]
+  },
+  {
+   "id": "an-f5-008",
+   "kind": "cross_script_twin",
+   "note": "Brimfjord cold store appears in Latin script in EN contracts and as Бримфьордский холодильный склад in RU.",
+   "entities": [
+    "e-sp-009"
+   ]
+  },
+  {
+   "id": "an-f5-009",
+   "kind": "cross_script_twin",
+   "note": "Marnes Bay terminal appears in Latin script in EN documents and as Терминал Марнес-Бей in RU.",
+   "entities": [
+    "e-sp-010"
+   ]
+  },
+  {
+   "id": "an-f5-010",
+   "kind": "cross_script_twin",
+   "note": "Tundra Gate cold hub appears in Latin script in EN documents and as Холодовый хаб Тундра-Гейт in RU.",
+   "entities": [
+    "e-sp-013"
+   ]
+  },
+  {
+   "id": "an-w030",
+   "kind": "cross_script_twin",
+   "note": "Kaltvind KV-880 appears as a Latin canonical name and a Cyrillic RU alias across the twinned datasheet/passport pair.",
+   "entities": [
+    "e-reefer-kv880"
+   ]
+  },
+  {
+   "id": "an-f5-011",
+   "kind": "cross_script_twin",
+   "note": "Kryotek KT-500 is written KT-500 in EN techdocs and Криотек КТ-500 in the RU passport.",
+   "entities": [
+    "e-sp-017"
+   ]
+  },
+  {
+   "id": "an-f5-012",
+   "kind": "cross_script_twin",
+   "note": "Havbryn HB-2 sensor is written HB-2 in EN and Хавбрюн ХБ-2 in the RU manual.",
+   "entities": [
+    "e-sp-018"
+   ]
+  },
+  {
+   "id": "an-f5-013",
+   "kind": "cross_script_twin",
+   "note": "Kaltvind KV-940 is written KV-940 in EN and Кальтвинд КВ-940 in RU.",
+   "entities": [
+    "e-sp-020"
+   ]
+  },
+  {
+   "id": "an-f5-014",
+   "kind": "cross_script_twin",
+   "note": "Frostlinje FL-6 evaporator is written FL-6 in EN and Фростлинье ФЛ-6 in RU.",
+   "entities": [
+    "e-sp-024"
+   ]
+  },
+  {
+   "id": "an-f5-015",
+   "kind": "cross_script_twin",
+   "note": "Nordfrost Line AS appears in Latin script in EN contracts and as Нордфрост Лайн in RU.",
+   "entities": [
+    "e-sp-026"
+   ]
+  },
+  {
+   "id": "an-f5-016",
+   "kind": "cross_script_twin",
+   "note": "Selvag Cold Logistics appears in Latin script in EN leases and as Сельвог Колд Лоджистикс in RU.",
+   "entities": [
+    "e-sp-028"
+   ]
+  },
+  {
+   "id": "an-f5-017",
+   "kind": "cross_script_twin",
+   "note": "Vaskehavn Port Authority appears in Latin script in EN mail and as Администрация порта Васкехавн in RU.",
+   "entities": [
+    "e-sp-031"
+   ]
+  },
+  {
+   "id": "an-f5-018",
+   "kind": "cross_script_twin",
+   "note": "Frostlinje AS appears in Latin script in EN standards traffic and as Фростлинье АС in RU.",
+   "entities": [
+    "e-sp-034"
+   ]
+  },
+  {
+   "id": "an-f5-019",
+   "kind": "cross_script_twin",
+   "note": "IMCC-7 is cited in Latin script in the EN integrity standard and as ИМКК-7 in its RU twin.",
+   "entities": [
+    "e-std-imcc7"
+   ]
+  },
+  {
+   "id": "an-f5-020",
+   "kind": "cross_script_twin",
+   "note": "Frostlinje FL-2 reefer integrity standard is cited as FL-2 in EN and as Фростлинье ФЛ-2 in RU.",
+   "entities": [
+    "e-sp-035"
+   ]
+  },
+  {
+   "id": "an-f5-021",
+   "kind": "cross_script_twin",
+   "note": "Havbryn Envelope Standard HE-1 is cited as HE-1 in EN and as Стандарт оболочки Хавбрюн ХЕ-1 in RU.",
+   "entities": [
+    "e-sp-038"
+   ]
+  },
+  {
+   "id": "an-f5-022",
+   "kind": "cross_script_twin",
+   "note": "Isbryn R-410 refrigerant is written R-410 in EN and Хладагент Исбрюн Р-410 in RU.",
+   "entities": [
+    "e-sp-043"
+   ]
+  },
+  {
+   "id": "an-f5-023",
+   "kind": "cross_script_twin",
+   "note": "Kryomix K-22 refrigerant is written K-22 in the EN registry thread and Хладагент Криомикс К-22 in RU.",
+   "entities": [
+    "e-sp-044"
+   ]
+  },
+  {
+   "id": "an-f5-024",
+   "kind": "alias_variant",
+   "note": "Variant axis: trailing model-suffix letter. KV-880 vs KV-880S in Latin script, Кальтвинд КВ-880 vs Кальтвинд КВ-880С in Cyrillic — one character apart in BOTH scripts, and the RU suffix С is Cyrillic where the EN S is Latin. Distinct units; must not be merged on surface similarity.",
+   "entities": [
+    "e-reefer-kv880",
+    "e-reefer-kv880s"
+   ]
+  },
+  {
+   "id": "an-f5-025",
+   "kind": "alias_variant",
+   "note": "Variant axis: model number inside a shared vendor stem. Kaltvind KV-880 vs Kaltvind KV-940 (Кальтвинд КВ-880 vs Кальтвинд КВ-940) — identical vendor prefix, different product. Distinct units.",
+   "entities": [
+    "e-reefer-kv880",
+    "e-sp-020"
+   ]
+  },
+  {
+   "id": "an-f5-026",
+   "kind": "alias_variant",
+   "note": "Variant axis: trailing -r / -р on a shared stem. MV Nordfrostr (Нордфростр) vs the Nordfrost NF-12 genset and Nordfrost Line AS (Нордфрост) — a single-letter difference separates a vessel, a component and an operator.",
+   "entities": [
+    "e-vessel-nordfrostr",
+    "e-sp-019",
+    "e-sp-026"
+   ]
+  },
+  {
+   "id": "an-f5-027",
+   "kind": "alias_variant",
+   "note": "Variant axis: type-code digit within one product family. Frostlinje FL-6 evaporator vs the Frostlinje FL-2 reefer integrity standard (Фростлинье ФЛ-6 vs Фростлинье ФЛ-2) — a component and a standard one digit apart.",
+   "entities": [
+    "e-sp-024",
+    "e-sp-035"
+   ]
+  },
+  {
+   "id": "an-f5-028",
+   "kind": "alias_variant",
+   "note": "Variant axis: same Latin stem, different container noun and RU word order. Polar Watch PW-3 datalogger (Полар Вотч ПВ-3) vs the Polar Watch monitoring platform (Платформа мониторинга Полар Вотч) — a device and the system it reports into.",
+   "entities": [
+    "e-sp-022",
+    "e-sp-047"
+   ]
+  },
+  {
+   "id": "an-f5-029",
+   "kind": "alias_variant",
+   "note": "Variant axis: joined vs hyphenated vs spaced rendering of the Tundra stem. MV Tundraskaal (Тундраскооль), Tundra Gate cold hub (Тундра-Гейт) and Tundra Reefer Line (Тундра Рифер Лайн).",
+   "entities": [
+    "e-sp-005",
+    "e-sp-013",
+    "e-sp-030"
+   ]
+  },
+  {
+   "id": "an-f5-030",
+   "kind": "alias_variant",
+   "note": "Variant axis: soft sign inserted by transliteration, plus RU word-order inversion. Latin Selvag has no soft sign; RU renders Сельвог — MV Selvag Frost (Сельвог Фрост), Selvag quay 4 (Причал 4 Сельвог) and Selvag Cold Logistics (Сельвог Колд Лоджистикс).",
+   "entities": [
+    "e-sp-006",
+    "e-sp-011",
+    "e-sp-028"
+   ]
+  },
+  {
+   "id": "an-f5-031",
+   "kind": "alias_variant",
+   "note": "Variant axis: shared Kryo- / Крио- prefix over unrelated stems. Kryotek KT-500 (Криотек КТ-500), Kryomix K-22 refrigerant (Криомикс К-22) and the kryolapse excursion (криолапс) — a component, a substance and a phenomenon.",
+   "entities": [
+    "e-sp-017",
+    "e-sp-044",
+    "e-conc-kryolapse"
+   ]
+  },
+  {
+   "id": "an-f5-032",
+   "kind": "alias_variant",
+   "note": "Variant axis: two-letter designation code on one vendor stem. Havbryn HB-2 sensor (Хавбрюн ХБ-2) vs Havbryn Envelope Standard HE-1 (Стандарт оболочки Хавбрюн ХЕ-1) — HB vs HE in Latin, ХБ vs ХЕ in Cyrillic.",
+   "entities": [
+    "e-sp-018",
+    "e-sp-038"
+   ]
+  },
+  {
+   "id": "an-f5-033",
+   "kind": "alias_variant",
+   "note": "Variant axis: one Isbryn / Исбрюн stem across three code families. Isbryn IB-9 compressor (Исбрюн ИБ-9), Isbryn R-410 refrigerant (Хладагент Исбрюн Р-410) and the Isbryn Telemetry Grid (Телеметрическая сеть Исбрюн).",
+   "entities": [
+    "e-sp-023",
+    "e-sp-043",
+    "e-sp-048"
+   ]
+  }
+ ]
+}

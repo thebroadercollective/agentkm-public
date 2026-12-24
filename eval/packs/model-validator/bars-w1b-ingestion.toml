@@ -1,0 +1,233 @@
+# E6 model-stack validator — PRE-REGISTERED BARS for window `w1b-ingestion` (round 1b).
+#
+# PINNED (session 73, tag `e6-pin-w1b-ingestion`, PREREG-e6-1b.md §13): every threshold below is either a
+# ratified value or a level COPIED from the incumbent's probe table by eval/reports/session-73/e6/pin/write_pin.py;
+# the shipped-INERT wording that follows is history (the file shipped unpinned and inert). The remaining numbers are pinned at the D-IMPL-183
+# pre-execution review — after the incumbent's 1b baseline exists and BEFORE any candidate
+# `arm-register` — in a commit tagged `e6-pin-w1b-ingestion`.
+#
+# One file per window, because the pin is anchored in git: `check_git_freeze` refuses any commit
+# after a window's tag that touches THAT window's bars or overlay. Writing this window's numbers
+# into another window's file would be exactly such a commit, and would make every future render
+# of the earlier window refuse ([B1]/[V5]/[N4]).
+#
+# Its comparator is `oi144-scope/aliases-overlay-w1b-ingestion.json`, shipped EMPTY (`{}`)
+# for the same reason. `[meta].overlay_sha256` is the sha of that file at the pin.
+#
+# WHAT THIS FILE CARRIES, AND WHY IT IS NOT THE W1 KEY SET (plan §2.4 `[V1][X6]`):
+#   * `[scope]` is SCHEMA 2 — rule 3 v2, a conjunction of metric A (unscoped distinct-fact
+#     collisions), metric B (presence stability) and the `realcorpus_floor` row. Window 1's
+#     symmetry/emission-recall rating is withdrawn: its recall floor was pinned at 0.20 against
+#     a structural ceiling of about 0.1 (OI-287), and `symmetry_all_labels` scores a silent
+#     model 1.0.
+#   * The four W2-suite bounds (`extraction_f1`, `resolution`, `contradiction`,
+#     `stability_jaccard`) are ABSENT: round 1b does not re-run tier 2's suites, and an omitted
+#     BOUND emits no row at all (`scorecard._tier2` iterates a fixed list and skips a bound the
+#     bars do not carry). `task_language_policy_violations` is absent for the same reason and
+#     still yields SWAP-PENDING-W2 through the task leg's own `required` flag.
+#   * `ocr_near_blank_pages` is ABSENT: §2.2 makes it REPORT-ONLY (per tier, per 100 pages) —
+#     the property is sign-ambiguous (abstaining on an illegible page is the CORRECT behaviour
+#     the bar punishes), and its w1 reading was an artefact of the forced-failure pack.
+#   * `[tier1]`'s three floors are present but NOT re-run in 1b: the reader requires the keys,
+#     the rows render `None`, and a `None` tier-1 row never blocks.
+#   * `[tier3]`'s two flag bars GATE (`[verdict].tier3_flag_blocks_swap` makes either one a
+#     NO-SWAP on its own), so each takes a `ceiling_probe` at the pin exactly as the `[scope]`
+#     bars do — `[tier3.ceiling_probe.failed_jobs_max]` and
+#     `[tier3.ceiling_probe.advisory_rate_delta_max]`, both read from the incumbent's
+#     `tier3/census.json` by `ceiling_probe tier3` (plan §2.5's probe table). They are written
+#     AT THE PIN, with the probe VALUES — written below (S73).
+#
+# The prose statement of every rule below is `PREREG-e6-1b.md`; where the two disagree, THIS
+# FILE is what the code reads and the prose is the defect.
+
+[meta]
+window = "w1b-ingestion"     # the serving window this file pre-registers (plan §2.4 `[V1][X6]`).
+                             #   Redundant with the window map — which is what the code resolves —
+                             #   and refused by `load` if it ever names another window's file
+pinned = true
+pinned_utc = "2026-09-06T11:54:33Z"              # RFC-3339 UTC, TZ-AWARE; every incumbent number must be scored BEFORE this
+pinned_commit = "187b2c86f8f46cff0cdfa4c7b1214578a749f7b3"           # the PARENT of the pin commit — a commit that exists when this line is
+                             #   written (the pin commit does not yet), and which must be an ancestor
+                             #   of every candidate arm record's `commit`
+pin_tag = "e6-pin-w1b-ingestion"                 # the ANNOTATED tag on the pin commit: `e6-pin-w1b-ingestion`. This is
+                             #   the freeze's anchor outside the run root
+baseline_run = "eval/reports/session-72/e6/w1b-ingestion/incumbent"            # …/w1b-ingestion/incumbent — the ONE baseline this pin was set against
+overlay_sha256 = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"          # sha256 of oi144-scope/aliases-overlay-w1b-ingestion.json at the pin [N-5]
+baseline_scope_raw_sha256 = "45b4747f6d24fe0b3eb1be2d72b6bcf71776b20d3734fefef7e3f76100c7950c"  # sha256 of the incumbent's scope/raw.jsonl AT THE PIN [M1]. The
+                             #   post-pin scope re-score is exempt from the incumbent stamp rule ONLY
+                             #   against THIS log; without it a `scope --resume` after the pin buys new
+                             #   model time into the baseline and still satisfies the exemption
+ocr_pack_sha256 = ["f9c1b60369c6df68c2023daa083acea81534e33380fc90e78fb04cc83e6fc406"]  # S72 ruling 9 (Rev 4): eval/silver/ocr-1b-lightmedium/sample-manifest.jsonl.
+                             # sha256 of each OCR pack's `sample-manifest.jsonl`, IN PACK ORDER [Y1].
+                             #   Pack composition is the LARGEST mover of the CER median (plan §2.7),
+                             #   and `ocr.json` records pack PATH LABELS, which are equal whatever the
+                             #   directory holds. The scorecard withholds the OCR rows when either arm's
+                             #   recorded shas differ from these or from each other. Written into the
+                             #   PREREG before the incumbent runs; `require_pinned` refuses a pin that
+                             #   carries an OCR bound and leaves this blank
+deliberately_inert = ["scope.control_leakage_ceiling"]  # `<section>.<name>` keys knowingly left at their shipped value [M4] — PREREG §11/§13 step 8: report-only in 1b (D9), knowingly left at 1.0
+
+[scope]                      # rule 3 v2 — plan §2.4 `[V4][W1]`
+schema = 2                   # 1 = window 1's design §1.5 rating (symmetry + recall floor + leakage,
+                             #   capped by the anchor). 2 = the conjunction below. Both are readable:
+                             #   a w1 file and a 1b file are never mis-read as one another
+#
+# HIGH iff ALL THREE hold — metric A (BOTH sub-bounds), metric B, and the `realcorpus_floor`
+# tier-2 row's status being `ok` or `condition`. NONE otherwise. MODERATE is RETIRED here: it
+# existed to say "everything passed but the anchor", and the anchor is now REPORTED with a
+# `tripped` flag and never rated. An UNMEASURED term is NONE **and** a withheld reason.
+#
+# metric A — unscoped distinct-fact collisions. (a) the model property: emitting a scope on a
+# multi-condition fact (OI-144). (b) other movers: claim volume (9 % between the w1 arms — hence
+# the per-100 form AND the pairing with the realcorpus floor, which is the only term silence
+# fails), the pinned numeric-token subset value rule, the entity-discriminator habit (reported
+# separately as `discriminator_in_entity_rate`). (c) ceiling: NOT 1.0 — every distinct-fact
+# group on the pack (w1 replay ≈ 5.9 / 3.9 per 100 under the subset rule); floor 0 by scoping
+# everything. X is a RULE (s = 0.40 x the incumbent's own 1b rate, S72 ruling 2) and N = 6 is a pre-registered
+# policy level (S72 ruling 3): the OI-144 ledger justifies their FORM and neither LEVEL (PREREG §7), so
+# neither is "derived from the ledger" — corrected in the pin commit per PREREG §13 step 8; the `ceiling_probe` sub-tables below are written between the incumbent's
+# last leg and `pinned_utc`, and `require_pinned` refuses a threshold beyond its probe value.
+# The metric names below are DOTTED PATHS into scope/scored.json, and they are the writer's own
+# keys — `scope_scorer.score_pack` nests the round-1b census under `metric_a` / `metric_b`
+# (scope_scorer.py L1446-1452, L1127-1155). Round 4 found them written here as FLAT schema-1
+# names no writer emits, which made every rating term unmeasured on a real 1b file.
+metric_a_metric = "metric_a.unscoped_collisions_per100"   # scope/scored.json path
+metric_a_bound = 2.290928    # X: REQUIRED REDUCTION, `incumbent - candidate >= X` per 100 scope-item
+                             #   claims. PINNED S73 = derived_bound of the probe (shipped inert 0.0). Under the
+                             #   RULE below the LEVEL is computed at the pin, from the incumbent's
+                             #   own 1b reading, and must equal `metric_a_bound_rule.s x` the
+                             #   `[scope.ceiling_probe.metric_a_bound].value` — copy the probe's own
+                             #   `derived_bound` verbatim; the scorecard recomputes the product
+# X is a RULE, not a level (owner ruling S72 #2; PREREG-e6-1b.md §7.1 [OPEN-3] / [OPEN-1]/[OPEN-2]).
+# `s = 0.40` is a bare POLICY CHOICE, pre-registered HERE in writing before either arm runs so it
+# cannot be tuned once a reading is seen — nothing measured makes it 0.40 rather than 0.3 or 0.5.
+# A FIXED level would make the bar's STRICTNESS move with a (b) mover (serving build, batch
+# rotation, placement) with nothing noticing: 2.1 is a 70 % demand at an incumbent of 3.0 per 100
+# and a 26 % one at 8.0. The rule holds the DEMAND constant instead. `of` pins the NUMERATOR: the
+# same `scored.json` also carries `distinct_fact_groups_per100`, and 0.40 x that is a different,
+# equally plausible-looking bound — which is why the numerator is pinned and not assumed.
+# The rule is the file's half of the mechanism; the probe writes `derived_bound = s x value` beside
+# the value it read, and `scorecard._verify_metric_a_bound_rule` (called from
+# `_verify_ceiling_probes`) refuses a pin that is not that product — including one that declares this
+# bar inert on a reading the re-run does not reproduce.
+metric_a_bound_rule = { s = 0.40, of = "metric_a.unscoped_collisions_per100" }
+metric_a_family = "layerskip"   # ONE family carried 99 of the incumbent's 105 w1 collisions
+metric_a_family_metric = "metric_a.family"   # family -> the family's census TABLE
+metric_a_family_leaf = "unscoped_collisions_abs"  # WHICH cell of that table the bound is about:
+                             #   the family half of metric A is an ABSOLUTE count (the per-100
+                             #   half is `metric_a_bound`), so it must be pinned, not guessed
+metric_a_family_bound = 6    # N (S72 ruling 3, PREREG §7.2 — pre-registered, not derived): absolute maximum on the candidate's count in THAT family.
+                             #   PINNED S73 at the pre-registered 6 (shipped inert 1e6)
+#
+# metric B — presence stability = labels anchored in ALL k replicates / anchored in >= 1.
+# (a) claim-set stability across replicates. (b) batch ROTATION (`--rotate` makes this
+# production's condition, so the w1 fixed-batch figure is not on this scale), the anchoring
+# rule, non-batch-invariant decode. (c) ceiling 1.0, reached by emitting only the easy facts —
+# which is why silence is penalised by `realcorpus_floor` and never here.
+metric_b_metric = "metric_b.presence_stability"
+metric_b_bound = 0.76836    # FLOOR on the candidate (§8.1 one-sided 95 % Wilson lower bound, k 107 / n 129, margin 0.061097; eval/reports/session-73/e6/pin/metric_b_wilson.py). Shipped inert 0.0;
+                             #   the probe (`ceiling_probe metric-b`) records the incumbent's POINT estimate; the Wilson bound is metric_b_wilson.py's
+#
+# REPORTED, never rated (plan §2.4, owner decision D9): the anchor renders with `tripped: bool`
+# and control leakage with `control_leakage_exceeded: bool`. Neither is a rating term, and
+# neither can withhold.
+anchor_delta_report_bound = -0.15  # `anchor_delta < bound` sets `tripped` (PREREG §13 step 8: window 1's tripped bound; reported, never rated)
+control_leakage_ceiling = 1.0      # report-only in 1b (D9). Left at the shipped inert value ON PURPOSE — named in [meta].deliberately_inert
+directional_family_n = 10          # per-family cells below this n are DIRECTIONAL ONLY, and labelled so
+
+[scope.ceiling_probe.metric_a_bound]
+script = "eval/tools/model_validator/ceiling_probe.py"
+value = 5.727318803852002
+arm = "incumbent"
+utc = "2026-09-06T11:38:25+00:00"
+derived_bound = 2.290928
+
+[scope.ceiling_probe.metric_a_family_bound]
+script = "eval/tools/model_validator/ceiling_probe.py"
+value = 0.0
+arm = "incumbent"
+utc = "2026-09-06T11:38:25+00:00"
+
+[scope.ceiling_probe.metric_b_bound]
+script = "eval/tools/model_validator/ceiling_probe.py"
+value = 0.8294573643410853
+arm = "incumbent"
+utc = "2026-09-06T11:38:25+00:00"
+
+[tier1]                      # carried from w1 unchanged; tier 1 is NOT re-run in 1b (the keys are
+                             # present because the reader requires them, and a `None` row never blocks)
+gfail_fabricated_min_improvement = 0.01
+polarity_double_encoding_min_improvement = 0.10
+collapse_new_binding_kinds_max = 0
+
+[tier2]                      # each bound carries its OWN tolerance: a breach within `tolerance` is a
+                             # CONDITION (SWAP-WITH-CONDITIONS eligible); beyond it, a NO-SWAP.
+                             # abs-max/abs-min: tolerance 0 always. `file` / `metric` /
+                             # `higher_is_better` are part of the pin [M5].
+min_decode_tps = 46.5        # = throughput_abs_floor.bound (km.toml:699). ONE number, TWO readers:
+                             #   the throughput leg while it runs and the scorecard afterwards; `load`
+                             #   refuses a file where they disagree, and `require_pinned` refuses a pin
+                             #   that carries the bound without this scalar [m3]
+#
+# OCR clean-tier CER — RU GATED, EN REPORT-ONLY (owner decision 5 / D5) `[X3][W7]`.
+# The METRIC is `clean_nonfigure_median_cer` — the non-figure clean tier lane C writes (ocr_arm,
+# `5b3e6086`), the tier decision 5 was ruled on. `clean_tier_median_cer` is w1's figure-contaminated
+# tier and is still emitted, report-only (S71 lane E1 found the file naming the withdrawn key;
+# `ceiling_probe ocr-clean` refuses a metric it does not serve, so the mismatch was fail-safe).
+# `abs-delta` on that median is the BENEFIT-SIGNED delta, so "candidate median <=
+# incumbent median + 0.005" IS `bound = -0.005, tolerance = 0`: slightly worse is `ok` and
+# swap-eligible. The alternative encoding (`bound = 0, tolerance = 0.005`) makes each
+# slightly-worse language a CONDITION, and two conditions exceed
+# `swap_with_conditions_max_breached_tier2` => NO-SWAP: the same bar text, the opposite verdict.
+# A RATIO is withdrawn — a median that is 0.0000 on 17-20 of 30 EN pages is not a ratio's
+# denominator. `languages = ["ru"]` is what makes "EN report-only" expressible at all: without
+# it the bound gates EN too, and an EN breach at tolerance 0 is NO-SWAP.
+# (a) clean-page CER. (b) the tier definition (figure pages sat inside "clean" in w1 and are now
+# excluded), the median convention (`statistics.median`, which moves RU by 0.0011), and above
+# all PACK COMPOSITION — pinned by `[meta].ocr_pack_sha256`, not assumed. (c) EN is
+# FLOOR-SATURATED at 0.0000 on both arms, which is why EN is reported and not gated.
+ocr_clean_median_cer = { bound = -0.005, kind = "abs-delta", tolerance = 0.0, file = "tier2/ocr.json", metric = "clean_nonfigure_median_cer", higher_is_better = false, languages = ["ru"] , ceiling_probe = { script = "eval/tools/model_validator/ceiling_probe.py", value = 0.007053291536050157, arm = "incumbent", utc = "2026-09-06T11:38:25+00:00" } }
+# Unchanged from w1: the non-model mechanism is an alnum count, and both arms read 0.
+ocr_empty_output_pages = { bound = 0, kind = "abs-max", tolerance = 0.0, file = "tier2/ocr.json", metric = "empty_output_pages", higher_is_better = false , ceiling_probe = { script = "eval/tools/model_validator/ceiling_probe.py", value = 0.0, arm = "incumbent", utc = "2026-09-06T11:38:25+00:00" } }
+# CARRIED from w1 unchanged (bound, tolerance, kind, metric): nothing this round changes the
+# silver, the matcher or the chunk set — the same 1,368 facts over the same 197 chunks — so a
+# re-pin would be a threshold change with no new evidence behind it. It is ALSO rule 3 v2's
+# third term and the ONLY term of the rating that penalises silence, which is why
+# `require_pinned` refuses a schema-2 pin that does not carry it.
+realcorpus_floor = { bound = -0.05, kind = "abs-delta", tolerance = 0.05, file = "tier2/realcorpus.json", metric = "deterministic_floor_recall", higher_is_better = true , ceiling_probe = { script = "eval/tools/model_validator/ceiling_probe.py", value = 0.6944444444444444, arm = "incumbent", utc = "2026-09-06T11:38:25+00:00" } }
+# Re-read INSIDE 1b on ONE build for BOTH arms (w1 mixed 171 tok/s on 0.11.2 with 84.6 on
+# 0.19.1rc1). The cross-arm equality is enforced on the build string tier 0 READS from each
+# engine's /version — the scorecard withholds these two rows when the arms differ or either
+# arm recorded none [X11]. The ratio floor 0.5 / tolerance 0.0 was pinned by S72 ruling 5 (Rev 4 commit).
+throughput_per_stream = { bound = 0.5, kind = "ratio-min", tolerance = 0.0, file = "tier2/throughput.json", metric = "per_stream_tps_min", higher_is_better = true , ceiling_probe = { script = "eval/tools/model_validator/ceiling_probe.py", value = 1.0, arm = "incumbent", utc = "2026-09-06T11:38:25+00:00" } }
+# The ABSOLUTE production floor beside the ratio one: 0.95x an already slow incumbent passes the
+# ratio and still truncates documents. km.toml:699 `min_decode_tps = 46.5` — cited, not invented.
+throughput_abs_floor = { bound = 46.5, kind = "abs-min", tolerance = 0.0, file = "tier2/throughput.json", metric = "per_stream_tps_min", higher_is_better = true , ceiling_probe = { script = "eval/tools/model_validator/ceiling_probe.py", value = 148.3133962456774, arm = "incumbent", utc = "2026-09-06T11:38:25+00:00" } }
+
+[tier3]                      # the scorecard applies THESE, never census.diff's own constants [M6]
+# Both are CEILINGS and both GATE, so `require_pinned` demands a `ceiling_probe` on each and
+# refuses a bound BELOW its probe value; the probe therefore emits the achievable FLOOR of the
+# quantity over the incumbent's `tier3/census.json`, never the incumbent's own reading. The two
+# sub-tables `[tier3.ceiling_probe.failed_jobs_max]` and
+# `[tier3.ceiling_probe.advisory_rate_delta_max]` are written at the pin, with the values.
+failed_jobs_max = 0
+advisory_rate_delta_max = 0.05
+
+[tier3.ceiling_probe.failed_jobs_max]
+script = "eval/tools/model_validator/ceiling_probe.py"
+value = 0.0
+arm = "incumbent"
+utc = "2026-09-06T11:38:25+00:00"
+
+[tier3.ceiling_probe.advisory_rate_delta_max]
+script = "eval/tools/model_validator/ceiling_probe.py"
+value = 0.0
+arm = "incumbent"
+utc = "2026-09-06T11:38:25+00:00"
+
+[verdict]                    # unchanged from w1; the rules AS DATA [M10d]
+swap_requires_scope_rating = "HIGH"                   # now means the §2.4 conjunction
+swap_with_conditions_max_breached_tier2 = 1           # exactly one tier-2 bound breached, within ITS tolerance
+tier3_flag_blocks_swap = true
+claim_plane_requires_task_leg = true                  # without tier2/task.json (window 2) the scorecard
+                                                      # renders SWAP-PENDING-W2, never SWAP

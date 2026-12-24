@@ -1,0 +1,369 @@
+/* Ask page (session 138 lane L-A). The thread reads like a document; the sources rail sits beside it like
+   marginalia (sticky, its own scroll); the composer docks to the bottom after the first ask. Below 1200px
+   the sources move under the answer. */
+.page {
+  min-width: 0;
+}
+
+/* ---------------- Empty state ---------------- */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: min(100%, 44rem);
+  margin: clamp(var(--space-5), 14vh, 9rem) auto var(--space-7);
+}
+
+.heroTitle {
+  margin: 0;
+  font-size: var(--font-size-6);
+  line-height: var(--line-height-6);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-align: center;
+}
+
+.heroLead {
+  margin: var(--space-2) auto var(--space-5);
+  max-width: 34rem;
+  color: var(--muted);
+  font-size: var(--font-size-3);
+  line-height: var(--line-height-3);
+  text-align: center;
+}
+
+.examples {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.example {
+  padding: 6px var(--space-3);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-size: var(--font-size-2);
+  cursor: pointer;
+  transition:
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.example:hover {
+  border-color: var(--verdigris);
+  color: var(--ink);
+  background: var(--verdigris-hover);
+}
+
+/* ---------------- Thread + sources ---------------- */
+.layout {
+  display: grid;
+  margin-bottom: calc(-1 * var(--space-7));
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "turns"
+    "dock";
+  /* The dock sits at the bottom of the viewport even under a short answer. */
+  min-height: calc(100dvh - 4.5rem);
+  grid-template-rows: 1fr auto;
+}
+
+.withRail {
+  grid-template-columns: minmax(0, 1fr) var(--sources-w, 360px);
+  grid-template-areas:
+    "turns sources"
+    "dock sources";
+}
+
+.withRail.railCollapsed {
+  grid-template-columns: minmax(0, 1fr) 2.75rem;
+}
+
+.thread {
+  grid-area: turns;
+  min-width: 0;
+  padding-right: var(--space-6);
+}
+
+/* Review M1: "Skip to question" — invisible until focused. */
+.skip {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip:focus {
+  position: static;
+  display: inline-block;
+  width: auto;
+  height: auto;
+  clip: auto;
+  margin-bottom: var(--space-3);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-control);
+  background: var(--verdigris-tint);
+  color: var(--verdigris);
+  font-size: var(--font-size-1);
+  font-weight: 600;
+}
+
+.turns {
+  max-width: 50rem;
+  padding-bottom: var(--space-5);
+}
+
+/* The content pane keeps a 48px bottom padding, and sticky offsets are measured from inside it: the negative
+   offset (with the layout's matching negative margin) puts the dock on the true bottom edge. */
+.dock {
+  grid-area: dock;
+  position: sticky;
+  bottom: calc(-1 * var(--space-7));
+  z-index: 5;
+  align-self: end;
+  min-width: 0;
+  padding: var(--space-5) var(--space-6) var(--space-4) 0;
+  background: linear-gradient(to bottom, transparent, var(--paper) var(--space-5));
+}
+
+.dock > form {
+  max-width: 50rem;
+}
+
+/* ---------------- Running / loading / error ---------------- */
+.pending {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.pendingQuestion {
+  margin: 0;
+  max-width: var(--measure-prose);
+  font-size: var(--font-size-5);
+  line-height: var(--line-height-5);
+  font-weight: 500;
+  color: var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.error {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+  max-width: var(--measure-prose);
+}
+
+.errorActions {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-width: var(--measure-prose);
+}
+
+.skelQ,
+.skelLine,
+.skelLineShort {
+  display: block;
+  border-radius: var(--radius-1);
+  background: var(--surface-raised);
+}
+
+.skelQ {
+  height: 1.8rem;
+  width: 70%;
+  margin-bottom: var(--space-3);
+}
+
+.skelLine {
+  height: 1rem;
+}
+
+.skelLineShort {
+  height: 1rem;
+  width: 55%;
+}
+
+/* ---------------- Sources rail ---------------- */
+.sources {
+  grid-area: sources;
+  position: sticky;
+  /* R-141-27: below the conversation page's pinned header (0 on the single-shot page). */
+  top: var(--conv-head-h, 0px);
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  height: calc(100dvh - var(--space-4) - var(--conv-head-h, 0px));
+  min-width: 0;
+  border-left: 1px solid var(--rule);
+  background: var(--surface);
+}
+
+.resizer {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -4px;
+  width: 8px;
+  cursor: col-resize;
+  z-index: 2;
+  touch-action: none;
+}
+
+.resizer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 3px;
+  width: 2px;
+  background: transparent;
+  transition: background-color var(--transition-fast);
+}
+
+.resizer:hover::after,
+.resizer:focus-visible::after {
+  background: var(--verdigris);
+}
+
+.resizer:focus-visible {
+  outline: none;
+}
+
+.sourcesHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-2) var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--rule);
+}
+
+.sourcesTitle {
+  margin: 0;
+  font-size: var(--font-size-2);
+  font-weight: 600;
+}
+
+.count {
+  margin-left: var(--space-1);
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--surface-raised);
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.sourcesBody {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.railTab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-3) 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: var(--font-size-1);
+  font-weight: 600;
+}
+
+.railTab span:not(.count) {
+  writing-mode: vertical-rl;
+}
+
+.railTab:hover {
+  color: var(--ink);
+  background: var(--ink-hover);
+}
+
+.railTab .count {
+  margin: 0;
+}
+
+/* ---------------- Narrow: sources under the answer ---------------- */
+@media (max-width: 1199px) {
+  .withRail,
+  .withRail.railCollapsed {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "turns"
+      "sources"
+      "dock";
+    grid-template-rows: auto auto 1fr;
+  }
+
+  .thread {
+    padding-right: 0;
+  }
+
+  .dock {
+    padding-right: 0;
+    padding-top: var(--space-3);
+  }
+
+  .sources {
+    position: static;
+    height: auto;
+    margin-bottom: var(--space-3);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius-panel);
+    overflow: hidden;
+  }
+
+  .sourcesBody {
+    overflow: visible;
+  }
+
+  .resizer {
+    display: none;
+  }
+
+  .railTab {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .railTab span:not(.count) {
+    writing-mode: horizontal-tb;
+  }
+
+  .collapse svg {
+    transform: rotate(90deg);
+  }
+
+  .railTab svg {
+    transform: rotate(-90deg);
+  }
+}
+
+/* Below 900px the shell adds a 48px top bar above the page header. */
+@media (max-width: 899px) {
+  .layout {
+    min-height: calc(100dvh - 7rem);
+  }
+}

@@ -1,0 +1,4197 @@
+{
+  "version": "1.0.0-synthetic",
+  "domain": "fictional industrial fluid-handling program (centrifugal and dosing pumps, controllers, valves, sensors, seals, standards, vendors, sites) — the Orion modernization program at the Sever and Baltika facilities",
+  "documents": [
+    {
+      "path": "docs/contract/nova-supply-agreement-en.md",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "Supply agreement for Nasos-3000 pumps for the Orion program (Nova Terminal Services / Atlas Industrial LLC)"
+    },
+    {
+      "path": "docs/contract/dogovor-postavki-nasosov-ru.md",
+      "source_type": "contract",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "Договор поставки насосного оборудования (задвижки ЗД-25, насосы Вихрь-120К, Насос-3000М)"
+    },
+    {
+      "path": "docs/standard/stp-7412-pump-acceptance-en.md",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "STP-7412 factory acceptance standard for centrifugal pumps"
+    },
+    {
+      "path": "docs/standard/stp-7412-priemka-nasosov-ru.md",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "СТП-7412: приёмо-сдаточные испытания центробежных насосов"
+    },
+    {
+      "path": "docs/standard/tr-1108-pressure-vessels-en.md",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "TR-1108 pressure equipment regulation (instrument pressure ratings, material limits)"
+    },
+    {
+      "path": "docs/techdoc/ns3000-datasheet-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "Nasos-3000 datasheet (EN): performance, seals, dimensions"
+    },
+    {
+      "path": "docs/techdoc/ns3000-pasport-ru.md",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "Паспорт изделия Насос-3000 (РУ): характеристики, масса, электропитание"
+    },
+    {
+      "path": "docs/techdoc/pkl40-manual-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "PKL-40 controller manual (EN), incl. DF-7 sensor wiring annex"
+    },
+    {
+      "path": "docs/techdoc/pkl40-rukovodstvo-ru.md",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "Руководство по эксплуатации контроллера ПКЛ-40 (РУ)"
+    },
+    {
+      "path": "docs/techdoc/vikhr120-datasheet-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "Vikhr-120 slurry pump datasheet (EN): impeller options, duty modes"
+    },
+    {
+      "path": "docs/techdoc/zd25-pasport-ru.md",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "Паспорт задвижки ЗД-25 (РУ)"
+    },
+    {
+      "path": "docs/techdoc/ns3000m-dopolnenie-ru.md",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "Дополнение к паспорту Насос-3000М (РУ): уплотнения, температурные режимы"
+    },
+    {
+      "path": "docs/textbook/hydraulics-basics-en.md",
+      "source_type": "textbook",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "Textbook chapter: hydraulics basics, NPSH margins, pump efficiency"
+    },
+    {
+      "path": "docs/textbook/osnovy-gidravliki-ru.md",
+      "source_type": "textbook",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "Учебная глава: основы гидравлики, гидравлический удар, КПД насосов"
+    },
+    {
+      "path": "docs/paper/cavitation-field-study-en.md",
+      "source_type": "paper",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "Field study: cavitation onset and NPSH measurements on Nasos-3000 units"
+    },
+    {
+      "path": "docs/paper/issledovanie-kavitatsii-ru.md",
+      "source_type": "paper",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "Статья: полевое исследование кавитации на насосах Насос-3000 и Вихрь-120"
+    },
+    {
+      "path": "docs/email/orion-commissioning-en.eml",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "Email thread: Orion commissioning decisions (seals, dates, suppliers)"
+    },
+    {
+      "path": "docs/email/soglasovanie-priemki-ru.eml",
+      "source_type": "email",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "Переписка: согласование приёмки оборудования программы «Орион»"
+    },
+    {
+      "path": "docs/chat/ops-shift-log-en.txt",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "Ops chat transcript (EN): shift observations, firmware notes, projections"
+    },
+    {
+      "path": "docs/chat/zhurnal-smeny-ru.txt",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "Чат смены (РУ): наблюдения по шуму, мощности, состоянию оборудования"
+    },
+    {
+      "path": "docs/email/gt80-warranty-dispute-en.eml",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "owner": "authored",
+      "description": "Authored email thread: GT-80 seal warranty dispute (overheating incident)"
+    },
+    {
+      "path": "docs/email/perenos-sroka-orion-ru.eml",
+      "source_type": "email",
+      "language": "ru",
+      "format": "text",
+      "owner": "authored",
+      "description": "Авторская переписка: перенос срока ввода программы «Орион»"
+    },
+    {
+      "path": "docs/chat/incident-vikhr-review-en.txt",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "owner": "authored",
+      "description": "Authored chat: Vikhr-120 overload incident review"
+    },
+    {
+      "path": "docs/chat/razbor-avarii-sever-ru.txt",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "owner": "authored",
+      "description": "Авторский чат: разбор аварийной остановки на станции «Север»"
+    },
+    {
+      "path": "docs/textbook/pump-selection-principles-en.md",
+      "source_type": "textbook",
+      "language": "en",
+      "format": "text",
+      "owner": "authored",
+      "description": "Authored textbook chapter: pump selection principles (NPSH, MTBF)"
+    },
+    {
+      "path": "docs/textbook/seal-systems-en.md",
+      "source_type": "textbook",
+      "language": "en",
+      "format": "text",
+      "owner": "authored",
+      "description": "Authored textbook chapter: mechanical seal systems and temperature limits"
+    },
+    {
+      "path": "docs/textbook/teoriya-tsentrobezhnykh-nasosov-ru.md",
+      "source_type": "textbook",
+      "language": "ru",
+      "format": "text",
+      "owner": "authored",
+      "description": "Авторская учебная глава: теория центробежных насосов"
+    },
+    {
+      "path": "docs/textbook/tortsevye-uplotneniya-ru.md",
+      "source_type": "textbook",
+      "language": "ru",
+      "format": "text",
+      "owner": "authored",
+      "description": "Авторская учебная глава: торцевые уплотнения и их пределы"
+    },
+    {
+      "path": "docs/paper/mtbf-field-survey-en.md",
+      "source_type": "paper",
+      "language": "en",
+      "format": "text",
+      "owner": "authored",
+      "description": "Authored paper: MTBF field survey across Sever / Baltika sites"
+    },
+    {
+      "path": "docs/paper/vibration-signatures-en.md",
+      "source_type": "paper",
+      "language": "en",
+      "format": "text",
+      "owner": "authored",
+      "description": "Authored paper: vibration signatures of slurry pumps"
+    },
+    {
+      "path": "docs/paper/polevye-ispytaniya-ns3000m-ru.md",
+      "source_type": "paper",
+      "language": "ru",
+      "format": "text",
+      "owner": "authored",
+      "description": "Авторская статья: полевые испытания Насос-3000М"
+    },
+    {
+      "path": "docs/paper/analiz-otkazov-uplotneniy-ru.md",
+      "source_type": "paper",
+      "language": "ru",
+      "format": "text",
+      "owner": "authored",
+      "description": "Авторская статья: анализ отказов торцевых уплотнений ГТ-80"
+    },
+    {
+      "path": "docs/code/pump-controller-en.py",
+      "source_type": "code",
+      "language": "en",
+      "format": "text",
+      "owner": "authored",
+      "description": "Authored code: pump controller loop with scan-cycle profile constants"
+    },
+    {
+      "path": "docs/code/telemetry-parser-en.py",
+      "source_type": "code",
+      "language": "en",
+      "format": "text",
+      "owner": "authored",
+      "description": "Authored code: telemetry parser for DF-7 / PKL-40 streams"
+    },
+    {
+      "path": "docs/code/modbus-register-map-en.c",
+      "source_type": "code",
+      "language": "en",
+      "format": "text",
+      "owner": "authored",
+      "description": "Authored code: Modbus register map header with supply-voltage constants"
+    },
+    {
+      "path": "docs/code/opros-datchikov-ru.py",
+      "source_type": "code",
+      "language": "ru",
+      "format": "text",
+      "owner": "authored",
+      "description": "Авторский код: опрос датчиков ДФ-7 (комментарии на русском)"
+    },
+    {
+      "path": "docs/spreadsheet/flow-test-results-en.xlsx",
+      "source_type": "spreadsheet",
+      "language": "en",
+      "format": "binary",
+      "owner": "authored",
+      "description": "Authored spreadsheet: flow test results (observed flow rates, noise)"
+    },
+    {
+      "path": "docs/spreadsheet/reestr-oborudovaniya-ru.xlsx",
+      "source_type": "spreadsheet",
+      "language": "ru",
+      "format": "binary",
+      "owner": "authored",
+      "description": "Авторская таблица: реестр оборудования (даты ввода, серии, напряжения)"
+    },
+    {
+      "path": "docs/html/mercury-hydraulics-catalog-en.html",
+      "source_type": "html",
+      "language": "en",
+      "format": "text",
+      "owner": "authored",
+      "description": "Authored HTML: Mercury Hydraulics product catalog page (P-50 dosing pump)"
+    },
+    {
+      "path": "docs/html/portal-obyavleniya-ru.html",
+      "source_type": "html",
+      "language": "ru",
+      "format": "text",
+      "owner": "authored",
+      "description": "Авторский HTML: внутренний портал, объявления по программе «Орион»"
+    }
+  ],
+  "entities": [
+    {
+      "id": "e-pump-ns3000",
+      "canonical_name": "Nasos-3000 centrifugal pump",
+      "entity_class": "instance",
+      "type": "component",
+      "aliases": [
+        {
+          "alias": "Насос-3000",
+          "language": "ru"
+        },
+        {
+          "alias": "NS-3000",
+          "language": "en"
+        }
+      ],
+      "identifiers": {
+        "part_no": "NS-3000"
+      }
+    },
+    {
+      "id": "e-pump-ns3000m",
+      "canonical_name": "Nasos-3000M centrifugal pump",
+      "entity_class": "instance",
+      "type": "component",
+      "aliases": [
+        {
+          "alias": "Насос-3000М",
+          "language": "ru"
+        },
+        {
+          "alias": "NS-3000M",
+          "language": "en"
+        }
+      ],
+      "identifiers": {
+        "part_no": "NS-3000M"
+      }
+    },
+    {
+      "id": "e-pump-vikhr120",
+      "canonical_name": "Vikhr-120 slurry pump",
+      "entity_class": "instance",
+      "type": "component",
+      "aliases": [
+        {
+          "alias": "Вихрь-120",
+          "language": "ru"
+        },
+        {
+          "alias": "VH-120",
+          "language": "en"
+        }
+      ],
+      "identifiers": {
+        "part_no": "VH-120"
+      }
+    },
+    {
+      "id": "e-pump-vikhr120k",
+      "canonical_name": "Vikhr-120K corrosion-resistant pump",
+      "entity_class": "instance",
+      "type": "component",
+      "aliases": [
+        {
+          "alias": "Вихрь-120К",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {
+        "part_no": "VH-120K"
+      }
+    },
+    {
+      "id": "e-pump-mercury-p50",
+      "canonical_name": "Mercury P-50 dosing pump",
+      "entity_class": "instance",
+      "type": "component",
+      "aliases": [],
+      "identifiers": {
+        "part_no": "P-50"
+      }
+    },
+    {
+      "id": "e-ctrl-pkl40",
+      "canonical_name": "PKL-40 pump controller",
+      "entity_class": "instance",
+      "type": "component",
+      "aliases": [
+        {
+          "alias": "ПКЛ-40",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {
+        "part_no": "PKL-40"
+      }
+    },
+    {
+      "id": "e-ctrl-vektor-m",
+      "canonical_name": "Vektor-M control unit",
+      "entity_class": "instance",
+      "type": "component",
+      "aliases": [
+        {
+          "alias": "Вектор-М",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-ctrl-delta2",
+      "canonical_name": "Delta-2 pressure regulator",
+      "entity_class": "instance",
+      "type": "component",
+      "aliases": [],
+      "identifiers": {
+        "part_no": "D-2"
+      }
+    },
+    {
+      "id": "e-valve-zd25",
+      "canonical_name": "ZD-25 gate valve",
+      "entity_class": "instance",
+      "type": "component",
+      "aliases": [
+        {
+          "alias": "ЗД-25",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {
+        "part_no": "ZD-25"
+      }
+    },
+    {
+      "id": "e-sensor-df7",
+      "canonical_name": "DF-7 electromagnetic flow sensor",
+      "entity_class": "instance",
+      "type": "component",
+      "aliases": [
+        {
+          "alias": "ДФ-7",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {
+        "part_no": "DF-7"
+      }
+    },
+    {
+      "id": "e-seal-gt80",
+      "canonical_name": "GT-80 mechanical seal",
+      "entity_class": "instance",
+      "type": "component",
+      "aliases": [
+        {
+          "alias": "ГТ-80",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {
+        "part_no": "GT-80"
+      }
+    },
+    {
+      "id": "e-sw-vektor-scada",
+      "canonical_name": "Vektor SCADA suite",
+      "entity_class": "instance",
+      "type": "software",
+      "aliases": [
+        {
+          "alias": "Вектор",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-sw-atlas-config",
+      "canonical_name": "Atlas configuration tool",
+      "entity_class": "instance",
+      "type": "software",
+      "aliases": [],
+      "identifiers": {}
+    },
+    {
+      "id": "e-vendor-mercury",
+      "canonical_name": "Mercury Hydraulics Ltd",
+      "entity_class": "instance",
+      "type": "organization",
+      "aliases": [],
+      "identifiers": {}
+    },
+    {
+      "id": "e-vendor-atlas",
+      "canonical_name": "Atlas Industrial LLC",
+      "entity_class": "instance",
+      "type": "organization",
+      "aliases": [],
+      "identifiers": {}
+    },
+    {
+      "id": "e-vendor-sever",
+      "canonical_name": "Sever Arctic Systems",
+      "entity_class": "instance",
+      "type": "organization",
+      "aliases": [
+        {
+          "alias": "НПО «Север»",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-vendor-delta",
+      "canonical_name": "Delta Fluid Controls",
+      "entity_class": "instance",
+      "type": "organization",
+      "aliases": [],
+      "identifiers": {}
+    },
+    {
+      "id": "e-site-sever",
+      "canonical_name": "Sever pumping station",
+      "entity_class": "instance",
+      "type": "facility",
+      "aliases": [
+        {
+          "alias": "насосная станция «Север»",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-site-baltika",
+      "canonical_name": "Baltika coastal terminal",
+      "entity_class": "instance",
+      "type": "facility",
+      "aliases": [
+        {
+          "alias": "терминал «Балтика»",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-std-stp7412",
+      "canonical_name": "STP-7412 pump acceptance standard",
+      "entity_class": "instance",
+      "type": "standard",
+      "aliases": [
+        {
+          "alias": "СТП-7412",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {
+        "std_no": "STP-7412"
+      }
+    },
+    {
+      "id": "e-std-tr1108",
+      "canonical_name": "TR-1108 pressure equipment regulation",
+      "entity_class": "instance",
+      "type": "standard",
+      "aliases": [
+        {
+          "alias": "ТР-1108",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {
+        "std_no": "TR-1108"
+      }
+    },
+    {
+      "id": "e-proj-orion",
+      "canonical_name": "Orion modernization program",
+      "entity_class": "instance",
+      "type": "project",
+      "aliases": [
+        {
+          "alias": "программа «Орион»",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-rig-orion",
+      "canonical_name": "Orion hydraulic test rig",
+      "entity_class": "instance",
+      "type": "equipment",
+      "aliases": [],
+      "identifiers": {}
+    },
+    {
+      "id": "e-mat-ftorel",
+      "canonical_name": "Ftorel-C elastomer",
+      "entity_class": "instance",
+      "type": "material",
+      "aliases": [
+        {
+          "alias": "Фторэл-С",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-conc-cavitation",
+      "canonical_name": "cavitation",
+      "entity_class": "concept",
+      "type": "phenomenon",
+      "aliases": [
+        {
+          "alias": "кавитация",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-conc-npsh",
+      "canonical_name": "net positive suction head",
+      "entity_class": "concept",
+      "type": "quantity",
+      "aliases": [
+        {
+          "alias": "кавитационный запас",
+          "language": "ru"
+        },
+        {
+          "alias": "NPSH",
+          "language": "en"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-conc-mech-seal",
+      "canonical_name": "mechanical end-face seal",
+      "entity_class": "concept",
+      "type": "component_class",
+      "aliases": [
+        {
+          "alias": "торцевое уплотнение",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-conc-centrifugal",
+      "canonical_name": "centrifugal pump",
+      "entity_class": "concept",
+      "type": "component_class",
+      "aliases": [
+        {
+          "alias": "центробежный насос",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-conc-waterhammer",
+      "canonical_name": "water hammer",
+      "entity_class": "concept",
+      "type": "phenomenon",
+      "aliases": [
+        {
+          "alias": "гидравлический удар",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-conc-mtbf",
+      "canonical_name": "mean time between failures",
+      "entity_class": "concept",
+      "type": "metric",
+      "aliases": [
+        {
+          "alias": "наработка на отказ",
+          "language": "ru"
+        },
+        {
+          "alias": "MTBF",
+          "language": "en"
+        }
+      ],
+      "identifiers": {}
+    }
+  ],
+  "attributes": [
+    {
+      "name": "max_flow_rate",
+      "value_type": "quantity",
+      "unit": "L/s",
+      "tolerance": {
+        "rel": 0.05
+      }
+    },
+    {
+      "name": "rated_pressure",
+      "value_type": "quantity",
+      "unit": "MPa",
+      "tolerance": {
+        "rel": 0.05
+      }
+    },
+    {
+      "name": "max_inlet_pressure",
+      "value_type": "quantity",
+      "unit": "MPa",
+      "tolerance": {
+        "rel": 0.05
+      }
+    },
+    {
+      "name": "surge_pressure_max",
+      "value_type": "quantity",
+      "unit": "MPa",
+      "tolerance": {
+        "rel": 0.05
+      }
+    },
+    {
+      "name": "operating_temp_max",
+      "value_type": "quantity",
+      "unit": "degC",
+      "tolerance": {
+        "abs": 2
+      }
+    },
+    {
+      "name": "power_consumption",
+      "value_type": "quantity",
+      "unit": "kW",
+      "tolerance": {
+        "rel": 0.05
+      }
+    },
+    {
+      "name": "impeller_diameter",
+      "value_type": "quantity",
+      "unit": "mm",
+      "tolerance": {
+        "abs": 1
+      }
+    },
+    {
+      "name": "npsh_required",
+      "value_type": "quantity",
+      "unit": "m",
+      "tolerance": {
+        "rel": 0.1
+      }
+    },
+    {
+      "name": "npsh_margin_min",
+      "value_type": "quantity",
+      "unit": "m",
+      "tolerance": {
+        "rel": 0.1
+      }
+    },
+    {
+      "name": "mtbf",
+      "value_type": "quantity",
+      "unit": "h",
+      "tolerance": {
+        "rel": 0.1
+      }
+    },
+    {
+      "name": "warranty_period",
+      "value_type": "quantity",
+      "unit": "month",
+      "tolerance": {
+        "abs": 0
+      }
+    },
+    {
+      "name": "noise_level",
+      "value_type": "quantity",
+      "unit": "dB(A)",
+      "tolerance": {
+        "abs": 2
+      }
+    },
+    {
+      "name": "dry_mass",
+      "value_type": "quantity",
+      "unit": "kg",
+      "tolerance": {
+        "rel": 0.02
+      }
+    },
+    {
+      "name": "efficiency",
+      "value_type": "quantity",
+      "unit": "%",
+      "tolerance": {
+        "abs": 1.5
+      }
+    },
+    {
+      "name": "response_time",
+      "value_type": "quantity",
+      "unit": "ms",
+      "tolerance": {
+        "rel": 0.1
+      }
+    },
+    {
+      "name": "scan_cycle",
+      "value_type": "quantity",
+      "unit": "ms",
+      "tolerance": {
+        "rel": 0.1
+      }
+    },
+    {
+      "name": "supply_voltage",
+      "value_type": "quantity",
+      "unit": "V",
+      "tolerance": {
+        "abs": 1
+      }
+    },
+    {
+      "name": "seal_material",
+      "value_type": "enum"
+    },
+    {
+      "name": "firmware_version",
+      "value_type": "identifier"
+    },
+    {
+      "name": "serial_prefix",
+      "value_type": "identifier"
+    },
+    {
+      "name": "commissioning_date",
+      "value_type": "date"
+    },
+    {
+      "name": "atex_certified",
+      "value_type": "boolean"
+    },
+    {
+      "name": "status",
+      "value_type": "enum"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-0001",
+      "entity": "e-pump-ns3000",
+      "attribute": "max_flow_rate",
+      "value_raw": "120 L/s",
+      "value_norm": {
+        "mag": 120,
+        "unit": "L/s",
+        "si": 0.12
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0002",
+      "entity": "e-pump-ns3000",
+      "attribute": "rated_pressure",
+      "value_raw": "1.6 MPa",
+      "value_norm": {
+        "mag": 1.6,
+        "unit": "MPa",
+        "si": 1600000.0
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0003",
+      "entity": "e-pump-ns3000",
+      "attribute": "impeller_diameter",
+      "value_raw": "265 mm",
+      "value_norm": {
+        "mag": 265,
+        "unit": "mm",
+        "si": 0.265
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0004",
+      "entity": "e-pump-ns3000",
+      "attribute": "power_consumption",
+      "value_raw": "45 kW",
+      "value_norm": {
+        "mag": 45,
+        "unit": "kW",
+        "si": 45000
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0005",
+      "entity": "e-pump-ns3000",
+      "attribute": "npsh_required",
+      "value_raw": "3.5 m",
+      "value_norm": {
+        "mag": 3.5,
+        "unit": "m",
+        "si": 3.5
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0006",
+      "entity": "e-pump-ns3000",
+      "attribute": "warranty_period",
+      "value_raw": "18 months",
+      "value_norm": {
+        "mag": 18,
+        "unit": "month",
+        "si": 47336400
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0007",
+      "entity": "e-pump-ns3000",
+      "attribute": "dry_mass",
+      "value_raw": "412 kg",
+      "value_norm": {
+        "mag": 412,
+        "unit": "kg",
+        "si": 412
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0008",
+      "entity": "e-pump-ns3000",
+      "attribute": "efficiency",
+      "value_raw": "78 %",
+      "value_norm": {
+        "mag": 78,
+        "unit": "%",
+        "si": 0.78
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {
+        "impeller": "265_mm"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0009",
+      "entity": "e-pump-ns3000",
+      "attribute": "efficiency",
+      "value_raw": "71 %",
+      "value_norm": {
+        "mag": 71,
+        "unit": "%",
+        "si": 0.71
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {
+        "impeller": "240_mm"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0010",
+      "entity": "e-pump-ns3000",
+      "attribute": "seal_material",
+      "value_raw": "EPDM",
+      "value_norm": "EPDM",
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0011",
+      "entity": "e-pump-ns3000",
+      "attribute": "operating_temp_max",
+      "value_raw": "105 °C",
+      "value_norm": {
+        "mag": 105,
+        "unit": "degC",
+        "si": 378.15
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0012",
+      "entity": "e-pump-ns3000",
+      "attribute": "serial_prefix",
+      "value_raw": "NS3-",
+      "value_norm": "NS3-",
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0013",
+      "entity": "e-pump-ns3000",
+      "attribute": "max_flow_rate",
+      "value_raw": "95 л/с",
+      "value_norm": {
+        "mag": 95,
+        "unit": "L/s",
+        "si": 0.095
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/ns3000-pasport-ru.md"
+      ]
+    },
+    {
+      "id": "f-0014",
+      "entity": "e-pump-ns3000",
+      "attribute": "impeller_diameter",
+      "value_raw": "265 мм",
+      "value_norm": {
+        "mag": 265,
+        "unit": "mm",
+        "si": 0.265
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/ns3000-pasport-ru.md"
+      ]
+    },
+    {
+      "id": "f-0015",
+      "entity": "e-pump-ns3000",
+      "attribute": "dry_mass",
+      "value_raw": "415 кг",
+      "value_norm": {
+        "mag": 415,
+        "unit": "kg",
+        "si": 415
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/ns3000-pasport-ru.md"
+      ]
+    },
+    {
+      "id": "f-0016",
+      "entity": "e-pump-ns3000",
+      "attribute": "rated_pressure",
+      "value_raw": "1,6 МПа",
+      "value_norm": {
+        "mag": 1.6,
+        "unit": "MPa",
+        "si": 1600000.0
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/ns3000-pasport-ru.md"
+      ]
+    },
+    {
+      "id": "f-0017",
+      "entity": "e-pump-ns3000",
+      "attribute": "supply_voltage",
+      "value_raw": "380 В",
+      "value_norm": {
+        "mag": 380,
+        "unit": "V",
+        "si": 380
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/ns3000-pasport-ru.md"
+      ]
+    },
+    {
+      "id": "f-0018",
+      "entity": "e-pump-ns3000",
+      "attribute": "atex_certified",
+      "value_raw": "взрывозащищённое исполнение не предусмотрено",
+      "value_norm": "false",
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/ns3000-pasport-ru.md"
+      ]
+    },
+    {
+      "id": "f-0019",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "supply_voltage",
+      "value_raw": "24 V",
+      "value_norm": {
+        "mag": 24,
+        "unit": "V",
+        "si": 24
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/pkl40-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-0020",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "response_time",
+      "value_raw": "40 ms",
+      "value_norm": {
+        "mag": 40,
+        "unit": "ms",
+        "si": 0.04
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {
+        "firmware": "2.1"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/pkl40-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-0021",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "scan_cycle",
+      "value_raw": "20 ms",
+      "value_norm": {
+        "mag": 20,
+        "unit": "ms",
+        "si": 0.02
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/pkl40-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-0022",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "firmware_version",
+      "value_raw": "2.1.4",
+      "value_norm": "2.1.4",
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/pkl40-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-0023",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "operating_temp_max",
+      "value_raw": "55 °C",
+      "value_norm": {
+        "mag": 55,
+        "unit": "degC",
+        "si": 328.15
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/pkl40-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-0024",
+      "entity": "e-sensor-df7",
+      "attribute": "max_inlet_pressure",
+      "value_raw": "2 MPa",
+      "value_norm": {
+        "mag": 2.0,
+        "unit": "MPa",
+        "si": 2000000.0
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/pkl40-manual-en.md"
+      ]
+    },
+    {
+      "id": "f-0025",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "supply_voltage",
+      "value_raw": "36 В",
+      "value_norm": {
+        "mag": 36,
+        "unit": "V",
+        "si": 36
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/pkl40-rukovodstvo-ru.md"
+      ]
+    },
+    {
+      "id": "f-0026",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "response_time",
+      "value_raw": "25 мс",
+      "value_norm": {
+        "mag": 25,
+        "unit": "ms",
+        "si": 0.025
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {
+        "firmware": "3.0"
+      },
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/pkl40-rukovodstvo-ru.md"
+      ]
+    },
+    {
+      "id": "f-0027",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "scan_cycle",
+      "value_raw": "20 мс",
+      "value_norm": {
+        "mag": 20,
+        "unit": "ms",
+        "si": 0.02
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/pkl40-rukovodstvo-ru.md"
+      ]
+    },
+    {
+      "id": "f-0028",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "operating_temp_max",
+      "value_raw": "55 °C",
+      "value_norm": {
+        "mag": 55,
+        "unit": "degC",
+        "si": 328.15
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/pkl40-rukovodstvo-ru.md"
+      ]
+    },
+    {
+      "id": "f-0029",
+      "entity": "e-pump-vikhr120",
+      "attribute": "max_flow_rate",
+      "value_raw": "80 L/s",
+      "value_norm": {
+        "mag": 80,
+        "unit": "L/s",
+        "si": 0.08
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {
+        "impeller": "standard"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/vikhr120-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0030",
+      "entity": "e-pump-vikhr120",
+      "attribute": "max_flow_rate",
+      "value_raw": "64 L/s",
+      "value_norm": {
+        "mag": 64,
+        "unit": "L/s",
+        "si": 0.064
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {
+        "impeller": "reduced"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/vikhr120-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0031",
+      "entity": "e-pump-vikhr120",
+      "attribute": "power_consumption",
+      "value_raw": "30 kW",
+      "value_norm": {
+        "mag": 30,
+        "unit": "kW",
+        "si": 30000
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {
+        "mode": "nominal"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/vikhr120-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0032",
+      "entity": "e-pump-vikhr120",
+      "attribute": "power_consumption",
+      "value_raw": "38 kW",
+      "value_norm": {
+        "mag": 38,
+        "unit": "kW",
+        "si": 38000
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {
+        "mode": "peak"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/vikhr120-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0033",
+      "entity": "e-pump-vikhr120",
+      "attribute": "rated_pressure",
+      "value_raw": "1 MPa",
+      "value_norm": {
+        "mag": 1.0,
+        "unit": "MPa",
+        "si": 1000000.0
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/vikhr120-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0034",
+      "entity": "e-pump-vikhr120",
+      "attribute": "seal_material",
+      "value_raw": "FKM",
+      "value_norm": "FKM",
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/vikhr120-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0035",
+      "entity": "e-pump-vikhr120",
+      "attribute": "npsh_required",
+      "value_raw": "4 m",
+      "value_norm": {
+        "mag": 4.0,
+        "unit": "m",
+        "si": 4.0
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/vikhr120-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-0036",
+      "entity": "e-valve-zd25",
+      "attribute": "rated_pressure",
+      "value_raw": "2,5 МПа",
+      "value_norm": {
+        "mag": 2.5,
+        "unit": "MPa",
+        "si": 2500000.0
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/zd25-pasport-ru.md"
+      ]
+    },
+    {
+      "id": "f-0037",
+      "entity": "e-valve-zd25",
+      "attribute": "dry_mass",
+      "value_raw": "68 кг",
+      "value_norm": {
+        "mag": 68,
+        "unit": "kg",
+        "si": 68
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/zd25-pasport-ru.md"
+      ]
+    },
+    {
+      "id": "f-0038",
+      "entity": "e-valve-zd25",
+      "attribute": "operating_temp_max",
+      "value_raw": "120 °C",
+      "value_norm": {
+        "mag": 120,
+        "unit": "degC",
+        "si": 393.15
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/zd25-pasport-ru.md"
+      ]
+    },
+    {
+      "id": "f-0039",
+      "entity": "e-pump-ns3000m",
+      "attribute": "seal_material",
+      "value_raw": "фторопласт (PTFE)",
+      "value_norm": "PTFE",
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/ns3000m-dopolnenie-ru.md"
+      ]
+    },
+    {
+      "id": "f-0040",
+      "entity": "e-pump-ns3000m",
+      "attribute": "efficiency",
+      "value_raw": "78 %",
+      "value_norm": {
+        "mag": 78,
+        "unit": "%",
+        "si": 0.78
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/ns3000m-dopolnenie-ru.md"
+      ]
+    },
+    {
+      "id": "f-0041",
+      "entity": "e-pump-ns3000m",
+      "attribute": "operating_temp_max",
+      "value_raw": "90 °C",
+      "value_norm": {
+        "mag": 90,
+        "unit": "degC",
+        "si": 363.15
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {
+        "seal": "EPDM"
+      },
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/ns3000m-dopolnenie-ru.md"
+      ]
+    },
+    {
+      "id": "f-0042",
+      "entity": "e-pump-ns3000m",
+      "attribute": "operating_temp_max",
+      "value_raw": "140 °C",
+      "value_norm": {
+        "mag": 140,
+        "unit": "degC",
+        "si": 413.15
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {
+        "seal": "FKM"
+      },
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/ns3000m-dopolnenie-ru.md"
+      ]
+    },
+    {
+      "id": "f-0043",
+      "entity": "e-pump-ns3000m",
+      "attribute": "max_flow_rate",
+      "value_raw": "130 л/с",
+      "value_norm": {
+        "mag": 130,
+        "unit": "L/s",
+        "si": 0.13
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/ns3000m-dopolnenie-ru.md"
+      ]
+    },
+    {
+      "id": "f-0044",
+      "entity": "e-pump-ns3000m",
+      "attribute": "impeller_diameter",
+      "value_raw": "270 мм",
+      "value_norm": {
+        "mag": 270,
+        "unit": "mm",
+        "si": 0.27
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/ns3000m-dopolnenie-ru.md"
+      ]
+    },
+    {
+      "id": "f-0045",
+      "entity": "e-pump-ns3000",
+      "attribute": "warranty_period",
+      "value_raw": "24 months",
+      "value_norm": {
+        "mag": 24,
+        "unit": "month",
+        "si": 63115200
+      },
+      "modality": "requirement",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/contract/nova-supply-agreement-en.md"
+      ]
+    },
+    {
+      "id": "f-0046",
+      "entity": "e-proj-orion",
+      "attribute": "commissioning_date",
+      "value_raw": "30 September 2025",
+      "value_norm": "2025-09-30",
+      "modality": "requirement",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/contract/nova-supply-agreement-en.md"
+      ]
+    },
+    {
+      "id": "f-0047",
+      "entity": "e-pump-ns3000",
+      "attribute": "max_flow_rate",
+      "value_raw": "110 L/s",
+      "value_norm": {
+        "mag": 110,
+        "unit": "L/s",
+        "si": 0.11
+      },
+      "modality": "requirement",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/contract/nova-supply-agreement-en.md"
+      ]
+    },
+    {
+      "id": "f-0048",
+      "entity": "e-pump-vikhr120",
+      "attribute": "atex_certified",
+      "value_raw": "ATEX certified",
+      "value_norm": "true",
+      "modality": "requirement",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/contract/nova-supply-agreement-en.md"
+      ]
+    },
+    {
+      "id": "f-0049",
+      "entity": "e-seal-gt80",
+      "attribute": "warranty_period",
+      "value_raw": "12 months",
+      "value_norm": {
+        "mag": 12,
+        "unit": "month",
+        "si": 31557600
+      },
+      "modality": "requirement",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/contract/nova-supply-agreement-en.md"
+      ]
+    },
+    {
+      "id": "f-0050",
+      "entity": "e-vendor-atlas",
+      "attribute": "status",
+      "value_raw": "approved supplier",
+      "value_norm": "approved_supplier",
+      "modality": "decision",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/contract/nova-supply-agreement-en.md"
+      ]
+    },
+    {
+      "id": "f-0051",
+      "entity": "e-valve-zd25",
+      "attribute": "rated_pressure",
+      "value_raw": "4 МПа",
+      "value_norm": {
+        "mag": 4.0,
+        "unit": "MPa",
+        "si": 4000000.0
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/contract/dogovor-postavki-nasosov-ru.md"
+      ]
+    },
+    {
+      "id": "f-0052",
+      "entity": "e-pump-ns3000m",
+      "attribute": "warranty_period",
+      "value_raw": "24 мес.",
+      "value_norm": {
+        "mag": 24,
+        "unit": "month",
+        "si": 63115200
+      },
+      "modality": "requirement",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/contract/dogovor-postavki-nasosov-ru.md"
+      ]
+    },
+    {
+      "id": "f-0053",
+      "entity": "e-pump-vikhr120k",
+      "attribute": "seal_material",
+      "value_raw": "фторопласт (PTFE)",
+      "value_norm": "PTFE",
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/contract/dogovor-postavki-nasosov-ru.md"
+      ]
+    },
+    {
+      "id": "f-0054",
+      "entity": "e-proj-orion",
+      "attribute": "status",
+      "value_raw": "утверждена",
+      "value_norm": "approved",
+      "modality": "decision",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/contract/dogovor-postavki-nasosov-ru.md"
+      ]
+    },
+    {
+      "id": "f-0055",
+      "entity": "e-site-sever",
+      "attribute": "commissioning_date",
+      "value_raw": "15.11.2024",
+      "value_norm": "2024-11-15",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/contract/dogovor-postavki-nasosov-ru.md"
+      ]
+    },
+    {
+      "id": "f-0056",
+      "entity": "e-pump-ns3000",
+      "attribute": "noise_level",
+      "value_raw": "80 dB(A)",
+      "value_norm": {
+        "mag": 80,
+        "unit": "dB(A)",
+        "si": 80
+      },
+      "modality": "requirement",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/standard/stp-7412-pump-acceptance-en.md"
+      ]
+    },
+    {
+      "id": "f-0057",
+      "entity": "e-conc-centrifugal",
+      "attribute": "npsh_margin_min",
+      "value_raw": "1.5 m",
+      "value_norm": {
+        "mag": 1.5,
+        "unit": "m",
+        "si": 1.5
+      },
+      "modality": "requirement",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/standard/stp-7412-pump-acceptance-en.md"
+      ]
+    },
+    {
+      "id": "f-0058",
+      "entity": "e-conc-centrifugal",
+      "attribute": "efficiency",
+      "value_raw": "70 %",
+      "value_norm": {
+        "mag": 70,
+        "unit": "%",
+        "si": 0.7
+      },
+      "modality": "requirement",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/standard/stp-7412-pump-acceptance-en.md"
+      ]
+    },
+    {
+      "id": "f-0059",
+      "entity": "e-std-stp7412",
+      "attribute": "status",
+      "value_raw": "in force",
+      "value_norm": "in_force",
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/standard/stp-7412-pump-acceptance-en.md"
+      ]
+    },
+    {
+      "id": "f-0060",
+      "entity": "e-pump-ns3000",
+      "attribute": "noise_level",
+      "value_raw": "80 дБ(А)",
+      "value_norm": {
+        "mag": 80,
+        "unit": "dB(A)",
+        "si": 80
+      },
+      "modality": "requirement",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/standard/stp-7412-priemka-nasosov-ru.md"
+      ]
+    },
+    {
+      "id": "f-0061",
+      "entity": "e-conc-centrifugal",
+      "attribute": "efficiency",
+      "value_raw": "70 %",
+      "value_norm": {
+        "mag": 70,
+        "unit": "%",
+        "si": 0.7
+      },
+      "modality": "requirement",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/standard/stp-7412-priemka-nasosov-ru.md"
+      ]
+    },
+    {
+      "id": "f-0062",
+      "entity": "e-pump-vikhr120k",
+      "attribute": "atex_certified",
+      "value_raw": "подлежит сертификации ATEX",
+      "value_norm": "true",
+      "modality": "requirement",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/standard/stp-7412-priemka-nasosov-ru.md"
+      ]
+    },
+    {
+      "id": "f-0063",
+      "entity": "e-sensor-df7",
+      "attribute": "max_inlet_pressure",
+      "value_raw": "1.6 MPa",
+      "value_norm": {
+        "mag": 1.6,
+        "unit": "MPa",
+        "si": 1600000.0
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/standard/tr-1108-pressure-vessels-en.md"
+      ]
+    },
+    {
+      "id": "f-0064",
+      "entity": "e-std-tr1108",
+      "attribute": "status",
+      "value_raw": "in force",
+      "value_norm": "in_force",
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/standard/tr-1108-pressure-vessels-en.md"
+      ]
+    },
+    {
+      "id": "f-0065",
+      "entity": "e-mat-ftorel",
+      "attribute": "operating_temp_max",
+      "value_raw": "150 °C",
+      "value_norm": {
+        "mag": 150,
+        "unit": "degC",
+        "si": 423.15
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/standard/tr-1108-pressure-vessels-en.md"
+      ]
+    },
+    {
+      "id": "f-0066",
+      "entity": "e-conc-centrifugal",
+      "attribute": "npsh_margin_min",
+      "value_raw": "1.5 m",
+      "value_norm": {
+        "mag": 1.5,
+        "unit": "m",
+        "si": 1.5
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/textbook/hydraulics-basics-en.md"
+      ]
+    },
+    {
+      "id": "f-0067",
+      "entity": "e-conc-centrifugal",
+      "attribute": "efficiency",
+      "value_raw": "approximately 85 %",
+      "value_norm": {
+        "mag": 85,
+        "unit": "%",
+        "si": 0.85
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "approximate",
+      "language": "en",
+      "docs": [
+        "docs/textbook/hydraulics-basics-en.md"
+      ]
+    },
+    {
+      "id": "f-0068",
+      "entity": "e-conc-centrifugal",
+      "attribute": "noise_level",
+      "value_raw": "approximately 85 dB(A)",
+      "value_norm": {
+        "mag": 85,
+        "unit": "dB(A)",
+        "si": 85
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "approximate",
+      "language": "en",
+      "docs": [
+        "docs/textbook/hydraulics-basics-en.md"
+      ]
+    },
+    {
+      "id": "f-0069",
+      "entity": "e-conc-centrifugal",
+      "attribute": "npsh_margin_min",
+      "value_raw": "1,5 м",
+      "value_norm": {
+        "mag": 1.5,
+        "unit": "m",
+        "si": 1.5
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/osnovy-gidravliki-ru.md"
+      ]
+    },
+    {
+      "id": "f-0070",
+      "entity": "e-conc-centrifugal",
+      "attribute": "efficiency",
+      "value_raw": "примерно 85 %",
+      "value_norm": {
+        "mag": 85,
+        "unit": "%",
+        "si": 0.85
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "approximate",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/osnovy-gidravliki-ru.md"
+      ]
+    },
+    {
+      "id": "f-0071",
+      "entity": "e-conc-waterhammer",
+      "attribute": "surge_pressure_max",
+      "value_raw": "4 МПа",
+      "value_norm": {
+        "mag": 4.0,
+        "unit": "MPa",
+        "si": 4000000.0
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/osnovy-gidravliki-ru.md"
+      ]
+    },
+    {
+      "id": "f-0072",
+      "entity": "e-mat-ftorel",
+      "attribute": "operating_temp_max",
+      "value_raw": "150 °C",
+      "value_norm": {
+        "mag": 150,
+        "unit": "degC",
+        "si": 423.15
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/osnovy-gidravliki-ru.md"
+      ]
+    },
+    {
+      "id": "f-0073",
+      "entity": "e-conc-npsh",
+      "attribute": "npsh_margin_min",
+      "value_raw": "1.5 m",
+      "value_norm": {
+        "mag": 1.5,
+        "unit": "m",
+        "si": 1.5
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/textbook/pump-selection-principles-en.md"
+      ]
+    },
+    {
+      "id": "f-0074",
+      "entity": "e-conc-mtbf",
+      "attribute": "mtbf",
+      "value_raw": "approximately 20000 h",
+      "value_norm": {
+        "mag": 20000,
+        "unit": "h",
+        "si": 72000000
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "approximate",
+      "language": "en",
+      "docs": [
+        "docs/textbook/pump-selection-principles-en.md"
+      ]
+    },
+    {
+      "id": "f-0075",
+      "entity": "e-conc-mech-seal",
+      "attribute": "operating_temp_max",
+      "value_raw": "120 °C",
+      "value_norm": {
+        "mag": 120,
+        "unit": "degC",
+        "si": 393.15
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/textbook/seal-systems-en.md"
+      ]
+    },
+    {
+      "id": "f-0076",
+      "entity": "e-conc-mech-seal",
+      "attribute": "mtbf",
+      "value_raw": "approximately 25000 h",
+      "value_norm": {
+        "mag": 25000,
+        "unit": "h",
+        "si": 90000000
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "approximate",
+      "language": "en",
+      "docs": [
+        "docs/textbook/seal-systems-en.md"
+      ]
+    },
+    {
+      "id": "f-0077",
+      "entity": "e-conc-centrifugal",
+      "attribute": "efficiency",
+      "value_raw": "примерно 85 %",
+      "value_norm": {
+        "mag": 85,
+        "unit": "%",
+        "si": 0.85
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "approximate",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/teoriya-tsentrobezhnykh-nasosov-ru.md"
+      ]
+    },
+    {
+      "id": "f-0078",
+      "entity": "e-conc-cavitation",
+      "attribute": "npsh_margin_min",
+      "value_raw": "1,2 м",
+      "value_norm": {
+        "mag": 1.2,
+        "unit": "m",
+        "si": 1.2
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/teoriya-tsentrobezhnykh-nasosov-ru.md"
+      ]
+    },
+    {
+      "id": "f-0079",
+      "entity": "e-conc-mech-seal",
+      "attribute": "operating_temp_max",
+      "value_raw": "120 °C",
+      "value_norm": {
+        "mag": 120,
+        "unit": "degC",
+        "si": 393.15
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/tortsevye-uplotneniya-ru.md"
+      ]
+    },
+    {
+      "id": "f-0080",
+      "entity": "e-mat-ftorel",
+      "attribute": "operating_temp_max",
+      "value_raw": "150 °C",
+      "value_norm": {
+        "mag": 150,
+        "unit": "degC",
+        "si": 423.15
+      },
+      "modality": "principle",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/tortsevye-uplotneniya-ru.md"
+      ]
+    },
+    {
+      "id": "f-0081",
+      "entity": "e-pump-ns3000",
+      "attribute": "npsh_required",
+      "value_raw": "4.2 m",
+      "value_norm": {
+        "mag": 4.2,
+        "unit": "m",
+        "si": 4.2
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/paper/cavitation-field-study-en.md"
+      ]
+    },
+    {
+      "id": "f-0082",
+      "entity": "e-pump-ns3000",
+      "attribute": "max_flow_rate",
+      "value_raw": "approximately 118 L/s",
+      "value_norm": {
+        "mag": 118,
+        "unit": "L/s",
+        "si": 0.118
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "approximate",
+      "language": "en",
+      "docs": [
+        "docs/paper/cavitation-field-study-en.md"
+      ]
+    },
+    {
+      "id": "f-0083",
+      "entity": "e-conc-cavitation",
+      "attribute": "npsh_margin_min",
+      "value_raw": "1.2 m",
+      "value_norm": {
+        "mag": 1.2,
+        "unit": "m",
+        "si": 1.2
+      },
+      "modality": "finding",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/paper/cavitation-field-study-en.md"
+      ]
+    },
+    {
+      "id": "f-0084",
+      "entity": "e-pump-ns3000",
+      "attribute": "npsh_required",
+      "value_raw": "4,8 м",
+      "value_norm": {
+        "mag": 4.8,
+        "unit": "m",
+        "si": 4.8
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/paper/issledovanie-kavitatsii-ru.md"
+      ]
+    },
+    {
+      "id": "f-0085",
+      "entity": "e-pump-vikhr120",
+      "attribute": "npsh_required",
+      "value_raw": "4,1 м",
+      "value_norm": {
+        "mag": 4.1,
+        "unit": "m",
+        "si": 4.1
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/paper/issledovanie-kavitatsii-ru.md"
+      ]
+    },
+    {
+      "id": "f-0086",
+      "entity": "e-pump-ns3000m",
+      "attribute": "mtbf",
+      "value_raw": "21000 h",
+      "value_norm": {
+        "mag": 21000,
+        "unit": "h",
+        "si": 75600000
+      },
+      "modality": "finding",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/paper/mtbf-field-survey-en.md"
+      ]
+    },
+    {
+      "id": "f-0087",
+      "entity": "e-pump-ns3000",
+      "attribute": "mtbf",
+      "value_raw": "18000 h",
+      "value_norm": {
+        "mag": 18000,
+        "unit": "h",
+        "si": 64800000
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {
+        "site": "sever_station"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/paper/mtbf-field-survey-en.md"
+      ]
+    },
+    {
+      "id": "f-0088",
+      "entity": "e-pump-ns3000",
+      "attribute": "mtbf",
+      "value_raw": "26000 h",
+      "value_norm": {
+        "mag": 26000,
+        "unit": "h",
+        "si": 93600000
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {
+        "site": "baltika_terminal"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/paper/mtbf-field-survey-en.md"
+      ]
+    },
+    {
+      "id": "f-0089",
+      "entity": "e-seal-gt80",
+      "attribute": "mtbf",
+      "value_raw": "11000 h",
+      "value_norm": {
+        "mag": 11000,
+        "unit": "h",
+        "si": 39600000
+      },
+      "modality": "finding",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/paper/mtbf-field-survey-en.md"
+      ]
+    },
+    {
+      "id": "f-0093",
+      "entity": "e-pump-vikhr120",
+      "attribute": "mtbf",
+      "value_raw": "16000 h",
+      "value_norm": {
+        "mag": 16000,
+        "unit": "h",
+        "si": 57600000
+      },
+      "modality": "finding",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/paper/vibration-signatures-en.md"
+      ]
+    },
+    {
+      "id": "f-0094",
+      "entity": "e-sensor-df7",
+      "attribute": "response_time",
+      "value_raw": "approximately 5 ms",
+      "value_norm": {
+        "mag": 5,
+        "unit": "ms",
+        "si": 0.005
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "approximate",
+      "language": "en",
+      "docs": [
+        "docs/paper/vibration-signatures-en.md"
+      ]
+    },
+    {
+      "id": "f-0090",
+      "entity": "e-pump-ns3000m",
+      "attribute": "mtbf",
+      "value_raw": "14 500 ч",
+      "value_norm": {
+        "mag": 14500,
+        "unit": "h",
+        "si": 52200000
+      },
+      "modality": "finding",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/paper/polevye-ispytaniya-ns3000m-ru.md"
+      ]
+    },
+    {
+      "id": "f-0091",
+      "entity": "e-pump-ns3000m",
+      "attribute": "power_consumption",
+      "value_raw": "47 кВт",
+      "value_norm": {
+        "mag": 47,
+        "unit": "kW",
+        "si": 47000
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/paper/polevye-ispytaniya-ns3000m-ru.md"
+      ]
+    },
+    {
+      "id": "f-0092",
+      "entity": "e-pump-ns3000m",
+      "attribute": "noise_level",
+      "value_raw": "81 дБ(А)",
+      "value_norm": {
+        "mag": 81,
+        "unit": "dB(A)",
+        "si": 81
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/paper/polevye-ispytaniya-ns3000m-ru.md"
+      ]
+    },
+    {
+      "id": "f-0095",
+      "entity": "e-seal-gt80",
+      "attribute": "mtbf",
+      "value_raw": "10 500 ч",
+      "value_norm": {
+        "mag": 10500,
+        "unit": "h",
+        "si": 37800000
+      },
+      "modality": "finding",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/paper/analiz-otkazov-uplotneniy-ru.md"
+      ]
+    },
+    {
+      "id": "f-0096",
+      "entity": "e-mat-ftorel",
+      "attribute": "operating_temp_max",
+      "value_raw": "148 °C",
+      "value_norm": {
+        "mag": 148,
+        "unit": "degC",
+        "si": 421.15
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/paper/analiz-otkazov-uplotneniy-ru.md"
+      ]
+    },
+    {
+      "id": "f-0097",
+      "entity": "e-pump-ns3000m",
+      "attribute": "seal_material",
+      "value_raw": "FKM",
+      "value_norm": "FKM",
+      "modality": "decision",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/email/orion-commissioning-en.eml"
+      ]
+    },
+    {
+      "id": "f-0098",
+      "entity": "e-proj-orion",
+      "attribute": "commissioning_date",
+      "value_raw": "1 June 2025",
+      "value_norm": "2025-06-01",
+      "modality": "decision",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/email/orion-commissioning-en.eml"
+      ]
+    },
+    {
+      "id": "f-0099",
+      "entity": "e-pump-ns3000",
+      "attribute": "power_consumption",
+      "value_raw": "52 kW",
+      "value_norm": {
+        "mag": 52,
+        "unit": "kW",
+        "si": 52000
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/email/orion-commissioning-en.eml"
+      ]
+    },
+    {
+      "id": "f-0100",
+      "entity": "e-proj-orion",
+      "attribute": "status",
+      "value_raw": "on schedule",
+      "value_norm": "on_schedule",
+      "modality": "projection",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "tentative",
+      "language": "en",
+      "docs": [
+        "docs/email/orion-commissioning-en.eml"
+      ]
+    },
+    {
+      "id": "f-0101",
+      "entity": "e-vendor-delta",
+      "attribute": "status",
+      "value_raw": "selected supplier",
+      "value_norm": "selected_supplier",
+      "modality": "decision",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/email/orion-commissioning-en.eml"
+      ]
+    },
+    {
+      "id": "f-0102",
+      "entity": "e-proj-orion",
+      "attribute": "commissioning_date",
+      "value_raw": "15.07.2025",
+      "value_norm": "2025-07-15",
+      "modality": "decision",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/email/soglasovanie-priemki-ru.eml"
+      ]
+    },
+    {
+      "id": "f-0103",
+      "entity": "e-valve-zd25",
+      "attribute": "status",
+      "value_raw": "принято в эксплуатацию",
+      "value_norm": "accepted",
+      "modality": "decision",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/email/soglasovanie-priemki-ru.eml"
+      ]
+    },
+    {
+      "id": "f-0104",
+      "entity": "e-sensor-df7",
+      "attribute": "supply_voltage",
+      "value_raw": "24 В",
+      "value_norm": {
+        "mag": 24,
+        "unit": "V",
+        "si": 24
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/email/soglasovanie-priemki-ru.eml"
+      ]
+    },
+    {
+      "id": "f-0105",
+      "entity": "e-seal-gt80",
+      "attribute": "warranty_period",
+      "value_raw": "12 months",
+      "value_norm": {
+        "mag": 12,
+        "unit": "month",
+        "si": 31557600
+      },
+      "modality": "requirement",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/email/gt80-warranty-dispute-en.eml"
+      ]
+    },
+    {
+      "id": "f-0106",
+      "entity": "e-seal-gt80",
+      "attribute": "operating_temp_max",
+      "value_raw": "135 °C",
+      "value_norm": {
+        "mag": 135,
+        "unit": "degC",
+        "si": 408.15
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/email/gt80-warranty-dispute-en.eml"
+      ]
+    },
+    {
+      "id": "f-0107",
+      "entity": "e-seal-gt80",
+      "attribute": "status",
+      "value_raw": "warranty claim rejected",
+      "value_norm": "rejected",
+      "modality": "decision",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/email/gt80-warranty-dispute-en.eml"
+      ]
+    },
+    {
+      "id": "f-0108",
+      "entity": "e-proj-orion",
+      "attribute": "commissioning_date",
+      "value_raw": "20.10.2025",
+      "value_norm": "2025-10-20",
+      "modality": "projection",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "tentative",
+      "language": "ru",
+      "docs": [
+        "docs/email/perenos-sroka-orion-ru.eml"
+      ]
+    },
+    {
+      "id": "f-0109",
+      "entity": "e-site-sever",
+      "attribute": "status",
+      "value_raw": "остановлена на техническое обслуживание",
+      "value_norm": "maintenance",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/email/perenos-sroka-orion-ru.eml"
+      ]
+    },
+    {
+      "id": "f-0110",
+      "entity": "e-pump-ns3000m",
+      "attribute": "efficiency",
+      "value_raw": "approximately 74 %",
+      "value_norm": {
+        "mag": 74,
+        "unit": "%",
+        "si": 0.74
+      },
+      "modality": "projection",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "approximate",
+      "language": "en",
+      "docs": [
+        "docs/chat/ops-shift-log-en.txt"
+      ]
+    },
+    {
+      "id": "f-0111",
+      "entity": "e-pump-ns3000",
+      "attribute": "rated_pressure",
+      "value_raw": "1.6 MPa",
+      "value_norm": {
+        "mag": 1.6,
+        "unit": "MPa",
+        "si": 1600000.0
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/chat/ops-shift-log-en.txt"
+      ]
+    },
+    {
+      "id": "f-0112",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "firmware_version",
+      "value_raw": "2.1.4",
+      "value_norm": "2.1.4",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/chat/ops-shift-log-en.txt"
+      ]
+    },
+    {
+      "id": "f-0113",
+      "entity": "e-pump-vikhr120",
+      "attribute": "status",
+      "value_raw": "returned to service",
+      "value_norm": "in_service",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/chat/ops-shift-log-en.txt"
+      ]
+    },
+    {
+      "id": "f-0114",
+      "entity": "e-sw-vektor-scada",
+      "attribute": "firmware_version",
+      "value_raw": "5.2",
+      "value_norm": "5.2",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/chat/ops-shift-log-en.txt"
+      ]
+    },
+    {
+      "id": "f-0115",
+      "entity": "e-pump-ns3000",
+      "attribute": "noise_level",
+      "value_raw": "84 дБ(А)",
+      "value_norm": {
+        "mag": 84,
+        "unit": "dB(A)",
+        "si": 84
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/chat/zhurnal-smeny-ru.txt"
+      ]
+    },
+    {
+      "id": "f-0116",
+      "entity": "e-pump-vikhr120",
+      "attribute": "noise_level",
+      "value_raw": "80 дБ(А)",
+      "value_norm": {
+        "mag": 80,
+        "unit": "dB(A)",
+        "si": 80
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/chat/zhurnal-smeny-ru.txt"
+      ]
+    },
+    {
+      "id": "f-0117",
+      "entity": "e-pump-ns3000",
+      "attribute": "power_consumption",
+      "value_raw": "46 кВт",
+      "value_norm": {
+        "mag": 46,
+        "unit": "kW",
+        "si": 46000
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/chat/zhurnal-smeny-ru.txt"
+      ]
+    },
+    {
+      "id": "f-0118",
+      "entity": "e-site-baltika",
+      "attribute": "status",
+      "value_raw": "в работе",
+      "value_norm": "in_service",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/chat/zhurnal-smeny-ru.txt"
+      ]
+    },
+    {
+      "id": "f-0119",
+      "entity": "e-pump-vikhr120",
+      "attribute": "power_consumption",
+      "value_raw": "39 kW",
+      "value_norm": {
+        "mag": 39,
+        "unit": "kW",
+        "si": 39000
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {
+        "mode": "peak"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/chat/incident-vikhr-review-en.txt"
+      ]
+    },
+    {
+      "id": "f-0120",
+      "entity": "e-pump-vikhr120",
+      "attribute": "npsh_required",
+      "value_raw": "4.3 m",
+      "value_norm": {
+        "mag": 4.3,
+        "unit": "m",
+        "si": 4.3
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/chat/incident-vikhr-review-en.txt"
+      ]
+    },
+    {
+      "id": "f-0121",
+      "entity": "e-pump-vikhr120",
+      "attribute": "status",
+      "value_raw": "tripped on overload",
+      "value_norm": "tripped",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/chat/incident-vikhr-review-en.txt"
+      ]
+    },
+    {
+      "id": "f-0122",
+      "entity": "e-sw-atlas-config",
+      "attribute": "firmware_version",
+      "value_raw": "7.0.3",
+      "value_norm": "7.0.3",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/chat/incident-vikhr-review-en.txt"
+      ]
+    },
+    {
+      "id": "f-0123",
+      "entity": "e-seal-gt80",
+      "attribute": "operating_temp_max",
+      "value_raw": "135 °C",
+      "value_norm": {
+        "mag": 135,
+        "unit": "degC",
+        "si": 408.15
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/chat/razbor-avarii-sever-ru.txt"
+      ]
+    },
+    {
+      "id": "f-0124",
+      "entity": "e-pump-ns3000",
+      "attribute": "mtbf",
+      "value_raw": "17 800 ч",
+      "value_norm": {
+        "mag": 17800,
+        "unit": "h",
+        "si": 64080000
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {
+        "site": "sever_station"
+      },
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/chat/razbor-avarii-sever-ru.txt"
+      ]
+    },
+    {
+      "id": "f-0125",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "status",
+      "value_raw": "заменён",
+      "value_norm": "replaced",
+      "modality": "decision",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/chat/razbor-avarii-sever-ru.txt"
+      ]
+    },
+    {
+      "id": "f-0126",
+      "entity": "e-ctrl-delta2",
+      "attribute": "scan_cycle",
+      "value_raw": "10 ms",
+      "value_norm": {
+        "mag": 10,
+        "unit": "ms",
+        "si": 0.01
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {
+        "profile": "fast"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/code/pump-controller-en.py"
+      ]
+    },
+    {
+      "id": "f-0127",
+      "entity": "e-ctrl-delta2",
+      "attribute": "scan_cycle",
+      "value_raw": "50 ms",
+      "value_norm": {
+        "mag": 50,
+        "unit": "ms",
+        "si": 0.05
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {
+        "profile": "standard"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/code/pump-controller-en.py"
+      ]
+    },
+    {
+      "id": "f-0128",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "response_time",
+      "value_raw": "40 ms",
+      "value_norm": {
+        "mag": 40,
+        "unit": "ms",
+        "si": 0.04
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {
+        "firmware": "2.1"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/code/pump-controller-en.py"
+      ]
+    },
+    {
+      "id": "f-0129",
+      "entity": "e-sensor-df7",
+      "attribute": "response_time",
+      "value_raw": "5 ms",
+      "value_norm": {
+        "mag": 5,
+        "unit": "ms",
+        "si": 0.005
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/code/telemetry-parser-en.py"
+      ]
+    },
+    {
+      "id": "f-0130",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "scan_cycle",
+      "value_raw": "20 ms",
+      "value_norm": {
+        "mag": 20,
+        "unit": "ms",
+        "si": 0.02
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/code/telemetry-parser-en.py"
+      ]
+    },
+    {
+      "id": "f-0131",
+      "entity": "e-ctrl-pkl40",
+      "attribute": "supply_voltage",
+      "value_raw": "24 V",
+      "value_norm": {
+        "mag": 24,
+        "unit": "V",
+        "si": 24
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/code/modbus-register-map-en.c"
+      ]
+    },
+    {
+      "id": "f-0132",
+      "entity": "e-ctrl-delta2",
+      "attribute": "supply_voltage",
+      "value_raw": "24 V",
+      "value_norm": {
+        "mag": 24,
+        "unit": "V",
+        "si": 24
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/code/modbus-register-map-en.c"
+      ]
+    },
+    {
+      "id": "f-0133",
+      "entity": "e-sensor-df7",
+      "attribute": "response_time",
+      "value_raw": "5 мс",
+      "value_norm": {
+        "mag": 5,
+        "unit": "ms",
+        "si": 0.005
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/code/opros-datchikov-ru.py"
+      ]
+    },
+    {
+      "id": "f-0134",
+      "entity": "e-sensor-df7",
+      "attribute": "max_inlet_pressure",
+      "value_raw": "2 МПа",
+      "value_norm": {
+        "mag": 2.0,
+        "unit": "MPa",
+        "si": 2000000.0
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/code/opros-datchikov-ru.py"
+      ]
+    },
+    {
+      "id": "f-0135",
+      "entity": "e-pump-ns3000",
+      "attribute": "max_flow_rate",
+      "value_raw": "118 L/s",
+      "value_norm": {
+        "mag": 118,
+        "unit": "L/s",
+        "si": 0.118
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/spreadsheet/flow-test-results-en.xlsx"
+      ]
+    },
+    {
+      "id": "f-0136",
+      "entity": "e-pump-vikhr120",
+      "attribute": "max_flow_rate",
+      "value_raw": "79 L/s",
+      "value_norm": {
+        "mag": 79,
+        "unit": "L/s",
+        "si": 0.079
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {
+        "impeller": "standard"
+      },
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/spreadsheet/flow-test-results-en.xlsx"
+      ]
+    },
+    {
+      "id": "f-0137",
+      "entity": "e-pump-vikhr120",
+      "attribute": "noise_level",
+      "value_raw": "79 dB(A)",
+      "value_norm": {
+        "mag": 79,
+        "unit": "dB(A)",
+        "si": 79
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/spreadsheet/flow-test-results-en.xlsx"
+      ]
+    },
+    {
+      "id": "f-0138",
+      "entity": "e-pump-ns3000m",
+      "attribute": "max_flow_rate",
+      "value_raw": "128 L/s",
+      "value_norm": {
+        "mag": 128,
+        "unit": "L/s",
+        "si": 0.128
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/spreadsheet/flow-test-results-en.xlsx"
+      ]
+    },
+    {
+      "id": "f-0139",
+      "entity": "e-pump-ns3000",
+      "attribute": "commissioning_date",
+      "value_raw": "12.05.2023",
+      "value_norm": "2023-05-12",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/spreadsheet/reestr-oborudovaniya-ru.xlsx"
+      ]
+    },
+    {
+      "id": "f-0140",
+      "entity": "e-pump-vikhr120k",
+      "attribute": "commissioning_date",
+      "value_raw": "01.08.2024",
+      "value_norm": "2024-08-01",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/spreadsheet/reestr-oborudovaniya-ru.xlsx"
+      ]
+    },
+    {
+      "id": "f-0141",
+      "entity": "e-valve-zd25",
+      "attribute": "serial_prefix",
+      "value_raw": "ЗД25-",
+      "value_norm": "ZD25-",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/spreadsheet/reestr-oborudovaniya-ru.xlsx"
+      ]
+    },
+    {
+      "id": "f-0142",
+      "entity": "e-pump-vikhr120k",
+      "attribute": "seal_material",
+      "value_raw": "фторопласт (PTFE)",
+      "value_norm": "PTFE",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/spreadsheet/reestr-oborudovaniya-ru.xlsx"
+      ]
+    },
+    {
+      "id": "f-0143",
+      "entity": "e-ctrl-vektor-m",
+      "attribute": "supply_voltage",
+      "value_raw": "24 В",
+      "value_norm": {
+        "mag": 24,
+        "unit": "V",
+        "si": 24
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/spreadsheet/reestr-oborudovaniya-ru.xlsx"
+      ]
+    },
+    {
+      "id": "f-0144",
+      "entity": "e-rig-orion",
+      "attribute": "max_inlet_pressure",
+      "value_raw": "6,3 МПа",
+      "value_norm": {
+        "mag": 6.3,
+        "unit": "MPa",
+        "si": 6300000.0
+      },
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/spreadsheet/reestr-oborudovaniya-ru.xlsx"
+      ]
+    },
+    {
+      "id": "f-0145",
+      "entity": "e-pump-mercury-p50",
+      "attribute": "max_flow_rate",
+      "value_raw": "0.5 L/s",
+      "value_norm": {
+        "mag": 0.5,
+        "unit": "L/s",
+        "si": 0.0005
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/html/mercury-hydraulics-catalog-en.html"
+      ]
+    },
+    {
+      "id": "f-0146",
+      "entity": "e-pump-mercury-p50",
+      "attribute": "rated_pressure",
+      "value_raw": "6 MPa",
+      "value_norm": {
+        "mag": 6.0,
+        "unit": "MPa",
+        "si": 6000000.0
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/html/mercury-hydraulics-catalog-en.html"
+      ]
+    },
+    {
+      "id": "f-0147",
+      "entity": "e-pump-mercury-p50",
+      "attribute": "warranty_period",
+      "value_raw": "12 months",
+      "value_norm": {
+        "mag": 12,
+        "unit": "month",
+        "si": 31557600
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/html/mercury-hydraulics-catalog-en.html"
+      ]
+    },
+    {
+      "id": "f-0148",
+      "entity": "e-pump-mercury-p50",
+      "attribute": "dry_mass",
+      "value_raw": "9.5 kg",
+      "value_norm": {
+        "mag": 9.5,
+        "unit": "kg",
+        "si": 9.5
+      },
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/html/mercury-hydraulics-catalog-en.html"
+      ]
+    },
+    {
+      "id": "f-0149",
+      "entity": "e-vendor-mercury",
+      "attribute": "status",
+      "value_raw": "authorized distributor",
+      "value_norm": "authorized_distributor",
+      "modality": "specification",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "en",
+      "docs": [
+        "docs/html/mercury-hydraulics-catalog-en.html"
+      ]
+    },
+    {
+      "id": "f-0150",
+      "entity": "e-proj-orion",
+      "attribute": "status",
+      "value_raw": "сроки перенесены",
+      "value_norm": "delayed",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/html/portal-obyavleniya-ru.html"
+      ]
+    },
+    {
+      "id": "f-0151",
+      "entity": "e-site-baltika",
+      "attribute": "commissioning_date",
+      "value_raw": "01.10.2022",
+      "value_norm": "2022-10-01",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/html/portal-obyavleniya-ru.html"
+      ]
+    },
+    {
+      "id": "f-0152",
+      "entity": "e-vendor-sever",
+      "attribute": "status",
+      "value_raw": "выбран поставщиком программы «Орион»",
+      "value_norm": "selected_supplier",
+      "modality": "observation",
+      "polarity": "affirms",
+      "scope": {},
+      "source_confidence": "asserted",
+      "language": "ru",
+      "docs": [
+        "docs/html/portal-obyavleniya-ru.html"
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "a-c001",
+      "kind": "contradiction",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-0001",
+        "f-0013"
+      ],
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md",
+        "docs/techdoc/ns3000-pasport-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "Nasos-3000 max flow: spec 120 L/s (EN datasheet) vs spec 95 л/с (RU passport)"
+    },
+    {
+      "id": "a-c002",
+      "kind": "contradiction",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-0019",
+        "f-0025"
+      ],
+      "docs": [
+        "docs/techdoc/pkl40-manual-en.md",
+        "docs/techdoc/pkl40-rukovodstvo-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "PKL-40 supply voltage: spec 24 V (EN manual) vs spec 36 В (RU manual)"
+    },
+    {
+      "id": "a-c003",
+      "kind": "contradiction",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-0036",
+        "f-0051"
+      ],
+      "docs": [
+        "docs/contract/dogovor-postavki-nasosov-ru.md",
+        "docs/techdoc/zd25-pasport-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "ZD-25 rated pressure: spec 2,5 МПа (паспорт) vs spec 4,0 МПа (приложение к договору)"
+    },
+    {
+      "id": "a-c004",
+      "kind": "contradiction",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-0086",
+        "f-0090"
+      ],
+      "docs": [
+        "docs/paper/mtbf-field-survey-en.md",
+        "docs/paper/polevye-ispytaniya-ns3000m-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "Nasos-3000M MTBF: finding 21000 h (EN survey) vs finding 14 500 ч (RU field trials)"
+    },
+    {
+      "id": "a-c005",
+      "kind": "contradiction",
+      "expected_tension": "requirement_gap",
+      "cross_language": false,
+      "fact_ids": [
+        "f-0045",
+        "f-0006"
+      ],
+      "docs": [
+        "docs/contract/nova-supply-agreement-en.md",
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "Nasos-3000 warranty: contract requires 24 months vs datasheet specifies 18 months"
+    },
+    {
+      "id": "a-c006",
+      "kind": "contradiction",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-0056",
+        "f-0115"
+      ],
+      "docs": [
+        "docs/chat/zhurnal-smeny-ru.txt",
+        "docs/standard/stp-7412-pump-acceptance-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "Nasos-3000 noise: STP-7412 requires 80 dB(A) vs shift chat observes 84 дБ(А)"
+    },
+    {
+      "id": "a-c007",
+      "kind": "contradiction",
+      "expected_tension": "requirement_gap",
+      "cross_language": false,
+      "fact_ids": [
+        "f-0004",
+        "f-0099"
+      ],
+      "docs": [
+        "docs/email/orion-commissioning-en.eml",
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "Nasos-3000 power: spec 45 kW vs commissioning email observes 52 kW"
+    },
+    {
+      "id": "a-c008",
+      "kind": "contradiction",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-0097",
+        "f-0039"
+      ],
+      "docs": [
+        "docs/email/orion-commissioning-en.eml",
+        "docs/techdoc/ns3000m-dopolnenie-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "NS-3000M seal material: Orion email decides FKM vs RU supplement specifies PTFE"
+    },
+    {
+      "id": "a-c009",
+      "kind": "contradiction",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-0098",
+        "f-0102"
+      ],
+      "docs": [
+        "docs/email/orion-commissioning-en.eml",
+        "docs/email/soglasovanie-priemki-ru.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "Orion commissioning date: EN email decides 2025-06-01 vs RU email decides 2025-07-15"
+    },
+    {
+      "id": "a-c010",
+      "kind": "contradiction",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-0029",
+        "f-0030"
+      ],
+      "docs": [
+        "docs/techdoc/vikhr120-datasheet-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "note": "Vikhr-120 max flow 80 vs 64 L/s — different impeller trims, scopes disjoint"
+    },
+    {
+      "id": "a-c011",
+      "kind": "contradiction",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": false,
+      "fact_ids": [
+        "f-0075",
+        "f-0106"
+      ],
+      "docs": [
+        "docs/email/gt80-warranty-dispute-en.eml",
+        "docs/textbook/seal-systems-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true,
+      "note": "Seal-class limit 120 °C (textbook principle) vs GT-80 observed at 135 °C"
+    },
+    {
+      "id": "a-c012",
+      "kind": "contradiction",
+      "expected_tension": "semantic_advisory",
+      "cross_language": true,
+      "fact_ids": [
+        "f-0081",
+        "f-0084"
+      ],
+      "docs": [
+        "docs/paper/cavitation-field-study-en.md",
+        "docs/paper/issledovanie-kavitatsii-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "Nasos-3000 NPSH required: observed 4.2 m (EN study) vs 4,8 м (RU study) — measurement variance"
+    },
+    {
+      "id": "a-c013",
+      "kind": "contradiction",
+      "expected_tension": "semantic_advisory",
+      "cross_language": true,
+      "fact_ids": [
+        "f-0110",
+        "f-0040"
+      ],
+      "docs": [
+        "docs/chat/ops-shift-log-en.txt",
+        "docs/techdoc/ns3000m-dopolnenie-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "NS-3000M efficiency: chat projects ~74 % vs RU supplement specifies 78 %"
+    },
+    {
+      "id": "a-c014",
+      "kind": "contradiction",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-0063",
+        "f-0024"
+      ],
+      "docs": [
+        "docs/standard/tr-1108-pressure-vessels-en.md",
+        "docs/techdoc/pkl40-manual-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "DF-7 max inlet pressure: TR-1108 says 1.6 MPa vs PKL-40 manual annex says 2.0 MPa"
+    },
+    {
+      "id": "a-c015",
+      "kind": "contradiction",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-0079",
+        "f-0106"
+      ],
+      "docs": [
+        "docs/email/gt80-warranty-dispute-en.eml",
+        "docs/textbook/tortsevye-uplotneniya-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true,
+      "note": "Предел торцевых уплотнений 120 °C (RU textbook principle) vs GT-80 observed 135 °C (EN email)"
+    },
+    {
+      "id": "a-c016",
+      "kind": "contradiction",
+      "expected_tension": "semantic_advisory",
+      "cross_language": true,
+      "fact_ids": [
+        "f-0108",
+        "f-0098"
+      ],
+      "docs": [
+        "docs/email/orion-commissioning-en.eml",
+        "docs/email/perenos-sroka-orion-ru.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "Orion date: RU email projects slip to 2025-10-20 vs EN email decision 2025-06-01"
+    },
+    {
+      "id": "a-s001",
+      "kind": "scope_trap",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-0031",
+        "f-0032"
+      ],
+      "docs": [
+        "docs/techdoc/vikhr120-datasheet-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "note": "Vikhr-120 power 30 vs 38 kW — nominal vs peak duty, scopes disjoint"
+    },
+    {
+      "id": "a-s002",
+      "kind": "scope_trap",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-0020",
+        "f-0026"
+      ],
+      "docs": [
+        "docs/techdoc/pkl40-manual-en.md",
+        "docs/techdoc/pkl40-rukovodstvo-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "note": "PKL-40 response 40 vs 25 ms — firmware 2.1 vs 3.0 scopes"
+    },
+    {
+      "id": "a-s003",
+      "kind": "scope_trap",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-0041",
+        "f-0042"
+      ],
+      "docs": [
+        "docs/techdoc/ns3000m-dopolnenie-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "note": "Насос-3000М температура 90 vs 140 °C — уплотнение EPDM vs FKM"
+    },
+    {
+      "id": "a-s004",
+      "kind": "scope_trap",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-0126",
+        "f-0127"
+      ],
+      "docs": [
+        "docs/code/pump-controller-en.py"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "note": "Delta-2 scan cycle 10 vs 50 ms — fast vs standard profile constants"
+    },
+    {
+      "id": "a-s005",
+      "kind": "scope_trap",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-0008",
+        "f-0009"
+      ],
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "note": "Nasos-3000 efficiency 78 vs 71 % — 265 mm vs 240 mm impeller"
+    },
+    {
+      "id": "a-s006",
+      "kind": "scope_trap",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-0087",
+        "f-0088"
+      ],
+      "docs": [
+        "docs/paper/mtbf-field-survey-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "note": "Nasos-3000 MTBF 18000 vs 26000 h — Sever vs Baltika site scopes"
+    },
+    {
+      "id": "a-s007",
+      "kind": "scope_trap",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-0007",
+        "f-0015"
+      ],
+      "docs": [
+        "docs/techdoc/ns3000-datasheet-en.md",
+        "docs/techdoc/ns3000-pasport-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "Nasos-3000 dry mass 412 kg (EN) vs 415 кг (RU) — agrees within 2% tolerance"
+    },
+    {
+      "id": "a-s008",
+      "kind": "scope_trap",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-0137",
+        "f-0116"
+      ],
+      "docs": [
+        "docs/chat/zhurnal-smeny-ru.txt",
+        "docs/spreadsheet/flow-test-results-en.xlsx"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "note": "Vikhr-120 noise 79 dB(A) (spreadsheet) vs 80 дБ(А) (RU chat) — within ±2 dB tolerance"
+    },
+    {
+      "id": "a-h001",
+      "kind": "homonym",
+      "entities": [
+        "e-pump-mercury-p50",
+        "e-vendor-mercury"
+      ],
+      "note": "'Mercury' the dosing pump vs 'Mercury' the vendor",
+      "surface": "Mercury"
+    },
+    {
+      "id": "a-h002",
+      "kind": "homonym",
+      "entities": [
+        "e-ctrl-vektor-m",
+        "e-sw-vektor-scada"
+      ],
+      "note": "«Вектор» — блок управления Вектор-М vs SCADA-пакет «Вектор»",
+      "surface": "Вектор"
+    },
+    {
+      "id": "a-h003",
+      "kind": "homonym",
+      "entities": [
+        "e-sw-atlas-config",
+        "e-vendor-atlas"
+      ],
+      "note": "'Atlas' the configuration tool vs 'Atlas' the vendor",
+      "surface": "Atlas"
+    },
+    {
+      "id": "a-h004",
+      "kind": "homonym",
+      "entities": [
+        "e-vendor-sever",
+        "e-site-sever"
+      ],
+      "note": "«Север» — НПО «Север» (поставщик) vs насосная станция «Север» (объект)",
+      "surface": "Север"
+    },
+    {
+      "id": "a-h005",
+      "kind": "homonym",
+      "entities": [
+        "e-proj-orion",
+        "e-rig-orion"
+      ],
+      "note": "'Orion' the modernization program vs 'Orion' the hydraulic test rig",
+      "surface": "Orion"
+    },
+    {
+      "id": "a-h006",
+      "kind": "homonym",
+      "entities": [
+        "e-ctrl-delta2",
+        "e-vendor-delta"
+      ],
+      "note": "'Delta' — Delta-2 regulator vs Delta Fluid Controls (vendor)",
+      "surface": "Delta"
+    },
+    {
+      "id": "a-t001",
+      "kind": "cross_script_twin",
+      "entities": [
+        "e-pump-ns3000"
+      ],
+      "note": "Nasos-3000 / Насос-3000"
+    },
+    {
+      "id": "a-t002",
+      "kind": "cross_script_twin",
+      "entities": [
+        "e-pump-ns3000m"
+      ],
+      "note": "Nasos-3000M / Насос-3000М"
+    },
+    {
+      "id": "a-t003",
+      "kind": "cross_script_twin",
+      "entities": [
+        "e-pump-vikhr120"
+      ],
+      "note": "Vikhr-120 / Вихрь-120"
+    },
+    {
+      "id": "a-t004",
+      "kind": "cross_script_twin",
+      "entities": [
+        "e-ctrl-pkl40"
+      ],
+      "note": "PKL-40 / ПКЛ-40"
+    },
+    {
+      "id": "a-t005",
+      "kind": "cross_script_twin",
+      "entities": [
+        "e-valve-zd25"
+      ],
+      "note": "ZD-25 / ЗД-25"
+    },
+    {
+      "id": "a-t006",
+      "kind": "cross_script_twin",
+      "entities": [
+        "e-sensor-df7"
+      ],
+      "note": "DF-7 / ДФ-7"
+    },
+    {
+      "id": "a-t007",
+      "kind": "cross_script_twin",
+      "entities": [
+        "e-std-stp7412"
+      ],
+      "note": "STP-7412 / СТП-7412"
+    },
+    {
+      "id": "a-v001",
+      "kind": "alias_variant",
+      "entities": [
+        "e-pump-ns3000",
+        "e-pump-ns3000m"
+      ],
+      "note": "Nasos-3000 vs Nasos-3000M — modernized variant is a distinct entity"
+    },
+    {
+      "id": "a-v002",
+      "kind": "alias_variant",
+      "entities": [
+        "e-pump-vikhr120",
+        "e-pump-vikhr120k"
+      ],
+      "note": "Vikhr-120 vs Vikhr-120K — corrosion-resistant variant is a distinct entity"
+    }
+  ]
+}

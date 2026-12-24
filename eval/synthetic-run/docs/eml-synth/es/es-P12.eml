@@ -1,0 +1,43 @@
+From: =?utf-8?b?SW7DqXMgWmFsZG92YXJ0ZQ==?= <ines.zaldovarte@zorbanedax.example>
+To: Ramiro Ostelbaque <ramiro.ostelbaque@velmarisca.test>
+Subject: RV: Cambio de horario en Puerto de Ardavelsa
+Date: 3 Nov 26 23:30 PST
+Message-ID: <d2cbbc35579f71a7.p12@zorbanedax.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="eml-ee2c9792b430035a5c25a674"
+
+--eml-ee2c9792b430035a5c25a674
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Seg=C3=BAn lo acordado con Transportes Zorbanedax, la factura ZBF-90314286L=
+ se abonar=C3=A1 en el plazo habitual.
+
+-----Mensaje original-----
+De: Tom=C3=A1s Quilmorena <tomas.quilmorena@velmarisca.test>
+Enviado el: lunes, 2 de noviembre de 2026 8:45
+Para: Luc=C3=ADa Barnavedro <lucia.barnavedro@zorbanedax.example>
+Asunto: Cambio de horario en Puerto de Ardavelsa
+
+Nos complace comunicarle que la inspecci=C3=B3n ZBI-71504780P realizada a T=
+ransportes Zorbanedax se ha cerrado sin observaciones. Le agradecemos de an=
+temano su colaboraci=C3=B3n.
+
+--eml-ee2c9792b430035a5c25a674
+Content-Type: text/calendar; charset=utf-8; method=REQUEST
+Content-Transfer-Encoding: quoted-printable
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eml-synth//B1//ES
+METHOD:REQUEST
+BEGIN:VEVENT
+UID:30e53e7031db36a9978a@eml-synth.example
+DTSTAMP:20261102T074500Z
+DTSTART:20261118T090000Z
+DTEND:20261118T100000Z
+SUMMARY:Cambio de horario en Puerto de Ardavelsa
+END:VEVENT
+END:VCALENDAR
+
+--eml-ee2c9792b430035a5c25a674--

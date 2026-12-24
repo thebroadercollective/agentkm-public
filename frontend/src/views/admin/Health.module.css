@@ -1,0 +1,134 @@
+/* Health tab (E7 / OI-238). Tokens only.
+
+   The load-bearing styling decision: the two-questions panel is a SIDE-BY-SIDE
+   pair, not a stack. Stacked, the lower answer reads as a correction of the
+   upper one — which is exactly the misreading ruling 3 exists to prevent. */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.heading {
+  font-size: var(--font-size-5);
+  line-height: var(--line-height-5);
+  margin: 0;
+}
+
+.stamp,
+.intro {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-size-2);
+  line-height: var(--line-height-2);
+}
+
+.stamp time {
+  font-family: var(--font-mono);
+}
+
+.intro {
+  max-width: 52rem;
+}
+
+.section {
+  margin: 0 0 var(--space-3);
+  font-size: var(--font-size-3);
+  text-transform: capitalize;
+}
+
+.alertList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.alert {
+  border-left: 3px solid var(--danger);
+  padding-left: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.alertHead {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+}
+
+.alertMeta,
+.alertDetail,
+.none {
+  margin: 0;
+  font-size: var(--font-size-2);
+  line-height: var(--line-height-2);
+}
+
+.alertMeta,
+.none {
+  color: var(--muted);
+}
+
+.fieldLabel {
+  font-weight: 600;
+}
+
+.measured {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-1);
+}
+
+.levers {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.questions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-3);
+}
+
+.question {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-2);
+  padding: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.questionTitle {
+  margin: 0;
+  font-size: var(--font-size-2);
+  line-height: var(--line-height-2);
+}
+
+.answer {
+  margin: 0;
+}
+
+.alertDetail,
+.alertDetail code {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  white-space: pre-wrap;
+}

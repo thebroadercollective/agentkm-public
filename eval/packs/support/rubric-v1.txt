@@ -1,0 +1,59 @@
+OI-603 SUPPORT-LABEL RUBRIC v1 (Fable-silver rater instrument; PLAN eval/reports/session-131/a7p/PLAN-r5.txt section 6, Q13)
+The sha256 of THIS FILE's bytes is the instrument: the PREREG pins it, and a rater batch rated under any other sha is not a
+gate label. Both waves use this file, the same two rater agents and the same batch shape.
+
+YOUR TASK
+You will see ONE text chunk (exactly as an extraction model saw it), its section path, and ONE claim made of FIELDS. Answer the
+owner's question about the claim: "Is the claim fully supported by text within the chunk?" Use ONLY the chunk and its section path.
+Do not use outside knowledge, do not guess what the document says elsewhere, and do not reward a claim for being plausible.
+
+WHAT YOU ARE SHOWN, IN THIS ORDER
+  1. The claim's FIELDS: entity, attribute, value (as written), unit if any, polarity (affirms / negates), scope (e.g. a year, a
+     region, a scenario) if any, value type.
+  2. The section path (headings above the chunk).
+  3. The WHOLE chunk.
+  Nothing else: you are never shown the extraction model's own quote or offsets.
+
+THE QUESTION — THE LABEL (exactly one)
+  S  FULLY SUPPORTED. Every field is backed by the chunk: the value appears (a number must be the SAME number — "17" is not
+     "17,443", "1.5" is not "15"; a re-worded text value is acceptable only if it means exactly the same thing), it belongs to
+     this entity and this attribute, the unit is the one the chunk gives for that value, the polarity matches (a "not" or "no"
+     that governs the value makes an "affirms" claim wrong), and every scope value (year, region, scenario, table column) is
+     the one the chunk attaches to that value.
+  P  PARTLY SUPPORTED. The value and the entity ARE backed, but ONE OR MORE qualifiers are not clearly there. Name the FIRST
+     failing field from this closed list, in this priority order:
+       unit | entity | attribute | polarity | scope | column
+     ("value" is never a P field: a value that is absent or different is U.
+     "column" = the value sits in a table and the column it came from does not match the attribute or scope the claim states;
+     "entity" under P = the entity is named in the chunk but only far from the value, not in the same sentence, row or passage;
+     "polarity" under P = a negation is NEAR the value but it is unclear whether it governs it. A negation that clearly
+     governs the value and contradicts the claim's polarity is U, never P.)
+  U  NOT SUPPORTED. The chunk does not back the claim: the value is absent or different, the entity is absent, a governing
+     negation reverses the claim's polarity, or the chunk says something else.
+  J  VACUOUS. The claim says nothing checkable (an empty or content-free value such as "yes" with no proposition, a heading
+     restated as a fact, a value that is only a label).
+
+  Rules for hard cases:
+  - A number that appears in the chunk but in a DIFFERENT place (another row, another year, another entity) does not support
+    the claim: label U (or P with field column / scope when the entity and attribute match and only the column or year differs).
+  - A unit conversion the chunk does not state is NOT support (500 kW is not "0.5 MW" unless the chunk says so): P, field unit.
+  - If the entity is only the document's subject and is not named in the chunk or its section path, the claim is not supported
+    within the chunk: U, unless the value, attribute and scope are all present, then P with field entity.
+  - A claim about a table cell needs the row label AND the column header (or the scope it names) to agree with the claim.
+
+OUTPUT: one JSON object per item, one per line, nothing else:
+  {"item": "<item id as given>", "label": "S|P|U|J", "field": "<failing field when label is P, else null>"}
+
+WORKED EXAMPLES (SYNTHETIC — invented text, no corpus content)
+  Chunk: "| Plant | 2019 | 2020 |\n|---|---|---|\n| Alpha | 120 MW | 135 MW |"  Section: "Capacity"
+    Claim: entity Alpha, attribute capacity, value 135 MW, scope year 2020            -> S
+    Claim: entity Alpha, attribute capacity, value 135 MW, scope year 2019            -> P, field scope (the 2019 column says 120)
+    Claim: entity Alpha, attribute capacity, value 150 MW, scope year 2020            -> U
+    Claim: entity Alpha, attribute capacity, value 135 GW, scope year 2020            -> P, field unit
+  Chunk: "The pilot line did not reach 40 % efficiency in the trial."  Section: "Results"
+    Claim: entity pilot line, attribute efficiency, value 40 %, polarity affirms      -> U (polarity reversed)
+    Claim: entity pilot line, attribute efficiency, value 40 %, polarity negates      -> S
+  Chunk: "Gamma Station opened in 2004. Output figures follow in the next section."  Section: "History"
+    Claim: entity Gamma Station, attribute output, value 3.2 TWh                       -> U (value absent)
+    Claim: entity Gamma Station, attribute status, value yes                           -> J
+END OF RUBRIC

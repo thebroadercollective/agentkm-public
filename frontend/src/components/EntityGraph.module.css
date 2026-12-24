@@ -1,0 +1,136 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-height: 16rem;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.hopToggle {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-2);
+  overflow: hidden;
+}
+
+.hopButton,
+.hopButtonActive {
+  border: none;
+  background: var(--btn-bg);
+  color: var(--fg);
+  font-size: var(--font-size-2);
+  padding: var(--space-1) var(--space-3);
+  cursor: pointer;
+}
+
+.hopButton:hover {
+  background: var(--sel-bg);
+}
+
+.hopButtonActive {
+  background: var(--accent);
+  color: var(--fg-inverse);
+}
+
+.legend {
+  display: inline-flex;
+  gap: var(--space-4);
+  font-size: var(--font-size-1);
+  color: var(--muted);
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.swatchReference {
+  background: var(--accent);
+}
+
+.swatchInstance {
+  background: var(--ok);
+}
+
+.truncated {
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-1);
+  background: var(--warn-bg);
+  color: var(--warn);
+  font-size: var(--font-size-2);
+}
+
+.graphContainer {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-2);
+  background: var(--bg-elevated);
+  overflow: hidden;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 640 / 420;
+}
+
+.edge {
+  stroke: var(--border);
+  stroke-opacity: 0.9;
+}
+
+.node {
+  cursor: default;
+}
+
+.node:focus-visible circle {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+
+.nodeReference {
+  fill: var(--accent);
+}
+
+.nodeInstance {
+  fill: var(--ok);
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.focus {
+  stroke: var(--fg);
+  stroke-width: 3;
+}
+
+.label {
+  fill: var(--fg);
+  font-size: 10px;
+  font-family: var(--font-sans);
+  pointer-events: none;
+  /* Farsi DESIGN §2.10 item 9: each label's direction comes from its own first strong character. */
+  unicode-bidi: plaintext;
+}
+
+/* An Arabic-script name: a minimum legible size (10px Naskh/Vazirmatn loses its dots). */
+.labelArabic {
+  font-size: 12px;
+}

@@ -1,0 +1,333 @@
+{
+  "schema": "km-run-gold-trust/1",
+  "version": "1.0.0",
+  "authored": "2026-08-01",
+  "authored_by": "session-20, corpus-plan T-G5",
+  "purpose": "R14's 'machine gold WITH STATED TRUST LEVELS', made machine-readable. Every scorer that quotes a number from this gold loads this file and stamps the number's trust level onto it; no number in this system is ever reported without its level attached (plan §2.5).",
+  "plan": "docs/plans/session-16/2026-07-28-run-corpus-machine-gold-plan.md §2.5",
+  "consumed_by": [
+    "eval/tools/score_run_gold.py (T-G1) — loads <gold-dir>/trust.json into report.trust; warns when absent",
+    "eval/tools/score_ocr_differential.py (T-G2) — carries its own T2 stamp; this file is the cross-check",
+    "docs/plans/session-20/run-scorecard-template.md — §2 renders the ledger into the scorecard header"
+  ],
+  "levels": {
+    "T1": {
+      "name": "CONSTRUCTED",
+      "mechanism": "synthetic-by-construction",
+      "may_gate": true,
+      "definition": "The value was written into the document by a program that recorded what it wrote.",
+      "failure_mode": "generator bug — guarded by generate_corpus._self_check, which re-reads every artifact from disk and aborts the run rather than commit bad gold.",
+      "standing_limit": "W2 prose is template-rendered from a hand-written lexicon and is NOT linguistically representative of real documents. Recall on W2 is an UPPER BOUND on real-corpus recall, never an estimate of it."
+    },
+    "T2": {
+      "name": "DIFFERENTIAL",
+      "mechanism": "real born-digital document ↔ its own degraded scan render",
+      "may_gate": "on the delta only",
+      "definition": "The two halves are the same content by construction, so the delta between their runs is attributable to the OCR path — with no gold authoring at all.",
+      "failure_mode": "the born-digital run is itself unverified: this measures CHANGE, not CORRECTNESS. Directional only — it cannot say the digital run was right.",
+      "standing_limit": "Never quote a T2 number as an OCR accuracy. Quote it as an OCR-induced loss."
+    },
+    "T3": {
+      "name": "ADVISORY",
+      "mechanism": "cross-model LLM precision audit",
+      "may_gate": false,
+      "definition": "A second model judges whether a claim is supported by its span.",
+      "failure_mode": "correlated with the system under test.",
+      "status": "NOT IN USE — mechanism (c) was DROPPED entirely by the owner on 2026-07-28 (§5 D-6, recorded in D-IMPL-117): km-generate and km-extract-1 are two aliases on the SAME weights, so any 'audit' would be a self-audit dressed as a cross-model audit. T-G3 is cancelled. No T3 number exists anywhere in the run harness; if one ever appears, it is a bug."
+    },
+    "T0": {
+      "name": "NONE",
+      "mechanism": "real-corpus organic claims and tensions",
+      "may_gate": false,
+      "definition": "No gold exists.",
+      "failure_mode": "n/a — there is nothing to be wrong about.",
+      "standing_limit": "COUNT and DESCRIBE, never SCORE. A T0 section may not contain the words recall, precision or accuracy."
+    }
+  },
+  "mechanisms": {
+    "a-synthetic-by-construction": {
+      "trust_level": "T1",
+      "status": "BUILT",
+      "gold_root": "eval/synthetic-run/gold",
+      "worldspec": "eval/synthetic-run/worldspec-w2.json",
+      "scorer": "eval/tools/score_run_gold.py",
+      "plan": "§2.1"
+    },
+    "b-differential-ocr": {
+      "trust_level": "T2",
+      "status": "BUILT",
+      "gold_root": "eval/real/gold/ocr-differential",
+      "scorer": "eval/tools/score_ocr_differential.py",
+      "plan": "§2.2"
+    },
+    "c-cross-model-audit": {
+      "trust_level": "T3",
+      "status": "DROPPED",
+      "decided_by": "owner, 2026-07-28 (§5 D-6 / D-IMPL-117)",
+      "scorer": null,
+      "plan": "§2.4"
+    }
+  },
+  "content_hash_policy": "This file deliberately copies NO content hash. Each suite's hash lives in its own manifest.json and is the ONE source of truth; a scorer ties its score to a gold revision by recomputing the hash and comparing it to that manifest (goldset.compute_content_hash's normative rule). Duplicating hashes here would create a second, silently-staleable copy.",
+  "gold": {
+    "synthetic/extraction": {
+      "trust_level": "T1",
+      "mechanism": "a-synthetic-by-construction",
+      "may_gate": true,
+      "path": "eval/synthetic-run/gold/extraction",
+      "item_count": 2042,
+      "strata": "source_type × language (14 cells: chat/contract/email/paper/standard/techdoc/textbook × en/ru)",
+      "stratum_trust": "uniform T1 — every cell is constructed by the same generator at the same pinned seed; no cell is more trusted than another.",
+      "scored_by": "score_run_gold.py G1 (recall) + G2 (precision)",
+      "caveats": [
+        "recall is per-FACT, not per-passage: _render_count renders each fact 2–6× and a fact recovered from any one render counts once",
+        "hedged renders flip source_confidence to approximate — matching must not require source_confidence equality"
+      ]
+    },
+    "synthetic/contradiction": {
+      "trust_level": "T1",
+      "mechanism": "a-synthetic-by-construction",
+      "may_gate": true,
+      "path": "eval/synthetic-run/gold/contradiction",
+      "item_count": 169,
+      "strata": "expected_tension × positive/negative (14 cells)",
+      "stratum_trust": "T1 for recall on every cell. PRECISION is T1 only while the §2.1.1 preconditions hold — see open_caveats.sterility_not_established.",
+      "scored_by": "score_run_gold.py G3 (+ G4 slice, G5 scope traps)",
+      "caveats": [
+        "bounds_anomaly pairs are EXPECTED-DARK for the run (Amendment A1 / D-IMPL-119, OI-20 extractor-inert). Zero mints there is NOT a defect; a hard mint there IS an alarm.",
+        "a MISSED pair must be classified gate-dark vs engine-miss before it counts against the engine — contradict.py filters AND NOT c.advisory in both candidate SQLs"
+      ]
+    },
+    "synthetic/crosslingual": {
+      "trust_level": "T1",
+      "mechanism": "a-synthetic-by-construction",
+      "may_gate": "stage (a) only",
+      "path": "eval/synthetic-run/gold/crosslingual",
+      "item_count": 24,
+      "strata": "cross_script_twin pairs",
+      "stratum_trust": "T1 on the GOLD at all three stages; the stages differ in PRECONDITION, not in trust.",
+      "scored_by": "score_run_gold.py G8",
+      "caveats": [
+        "stage (a) blocking-candidate recall has no precondition and is the only unconditionally measurable stage",
+        "stage (b) review-item recall requires the twin-sweep to have run, and is scored on PRESENCE, never on review_items.ref.score (OI-110: 433 of 873 score exactly 1.0)",
+        "stage (c) post-merge tension recall requires a machine adjudication pass — D-IMPL-81 class, actor-tagged, revertible, and declared in the run sheet"
+      ]
+    },
+    "synthetic/neardupe": {
+      "trust_level": "T1",
+      "mechanism": "a-synthetic-by-construction",
+      "may_gate": true,
+      "path": "eval/synthetic-run/gold/neardupe",
+      "item_count": 7,
+      "strata": "planted near-duplicate pairs",
+      "stratum_trust": "uniform T1; n=7 is a thin cell and its confidence interval is wide by construction (owner accepted thin-cell wide CIs, D-IMPL-117).",
+      "scored_by": "score_run_gold.py G7"
+    },
+    "synthetic/sterility": {
+      "trust_level": "T1",
+      "mechanism": "a-synthetic-by-construction",
+      "may_gate": false,
+      "path": "eval/synthetic-run/gold/sterility",
+      "item_count": 98,
+      "strata": "one facts-removed scaffold rendering per template",
+      "stratum_trust": "T1 as an ARTIFACT (the renderings are exactly what the generator drew), but it is an INPUT to G2's carve-out, not a scored suite of its own.",
+      "scored_by": "score_run_gold.py G2 (carve mechanism); measured by eval/tools/gf_sterility_census.py",
+      "caveats": [
+        "SEE open_caveats.sterility_not_established — the sterility precondition is currently FAILING and G2 precision is degraded until it is repaired"
+      ]
+    },
+    "synthetic/anomalies-registry": {
+      "trust_level": "T1",
+      "mechanism": "a-synthetic-by-construction",
+      "may_gate": true,
+      "path": "eval/synthetic-run/gold/anomalies.json",
+      "item_count": 173,
+      "strata": "anomaly family (hard / governance / requirement_gap / scope_trap / bounds_anomaly / semantic_advisory / homonym / alias-variant / cross_script_twin)",
+      "stratum_trust": "uniform T1; provenance = synthetic-planted, adjudicator = synthetic-by-construction (T-M5 schema extension).",
+      "scored_by": "score_run_gold.py G3/G4/G5/G6"
+    },
+    "synthetic/ocr-d5": {
+      "trust_level": "T1",
+      "mechanism": "a-synthetic-by-construction",
+      "may_gate": true,
+      "path": "eval/synthetic-run/gold/ocr-t1",
+      "item_count": 30,
+      "status": "BUILT (2026-08-01, T-G2 calibration arm)",
+      "strata": "synthetic-scan — 30 D5 scan renders of W2 documents; tiers light 7 / medium 5 / heavy 11 / severe 7; EN 15 / RU 15; 60 transcript pages, 0 excluded",
+      "stratum_trust": "the HIGHEST-trust OCR gold in the system — the transcript is exactly the text render_scan_sim drew, so the only way it can be wrong is a renderer bug.",
+      "scored_by": "eval/tools/score_ocr_differential.py --t1 (channel C1, the same machinery as the T2 arm, stamped T1 from the registry). NOT a km-eval suite: goldset.SuiteManifest.suite and OCRPage.stratum are closed Literals and runner._OCR_STRATA's ≥10/stratum + ≥60-total floors (runner.py:779-783) would make BOTH this suite and the 67-item synthetic eval/gold/ocr suite unsatisfiable — verified, gap G-f.",
+      "denominators": {
+        "pairs_scorable": 30,
+        "cer_pages": 60,
+        "excluded_transcript_pages": 0
+      },
+      "caveats": [
+        "this is the T1 CALIBRATION CONTROL for the T2 differential suite: T1 tells you the CEILING, T2 tells you the real-document reality. D-12 forbids pooling them, and the two are emitted as separate reports (tg2-t1-report.* vs tg2-report.*).",
+        "channel (iii) is structurally unavailable here: the digital half is a render INPUT under render/scan-sources/, never an ingested corpus document. Every item declares claim_differential=false rather than letting it read as a run-time miss.",
+        "OI-164: all 30 scan PDFs are byte-unreproducible and live only on this LXC's disk — the registry pins them by sha256, but the ARTIFACTS need the owner's archive decision before the run",
+        "ceiling_caveat (OI-183, permanent, recorded 2026-09-03 session 66): the session-22 run of this suite (`eval/reports/session-22/tg2/tg2-t1-report.md`) scored only 44 of the 60 declared calibration pages — 16 pages (severe 5/7 documents, heavy 3/11) were quarantined during the drain, light and medium 0/12. The hardest pages are preferentially absent, so any CER/ceiling number drawn from that run (e.g. the oft-quoted 0.0285 length-weighted CER) is BIASED OPTIMISTIC: it is the ceiling on the pages that survived, not an unconditional floor on OCR error. Quote it only with this caveat attached; re-measuring on all 60 pages (fixing the D5 severe/heavy ingest) would supersede this note."
+      ]
+    },
+    "real/ocr-differential": {
+      "trust_level": "T2",
+      "mechanism": "b-differential-ocr",
+      "may_gate": "on the delta only",
+      "path": "eval/real/gold/ocr-differential",
+      "item_count": 69,
+      "strata": "differential (single stratum) — reported by degradation_tier: light 18 / medium 17 / heavy 17 / severe 17",
+      "stratum_trust": "uniform T2. The recorded degradation_tier is the REQUESTED tier, not a certified applied one — degrade_page retries and the severe-tier fallback substitution leave no record (T-S2 note §6.4). Tier-stratified numbers are indicative; do not gate on a single tier.",
+      "scored_by": "eval/tools/score_ocr_differential.py (channels C1 CER / C2 span-locatability / C3 claim differential)",
+      "denominators": {
+        "pairs_scorable": 69,
+        "cer_pages": 910,
+        "excluded_transcript_pages": 27,
+        "excluded_pages_beyond_cap": 1727
+      },
+      "caveats": [
+        "channel (iii) MUST be scoped to pages 1..pages_emitted or every capped document reads as a catastrophic OCR loss when nothing beyond the 20-page cap was ever rendered",
+        "18 of the 69 pairs are capped with a page-less digital half (html/txt/mhtml: chunks.page IS NULL by design) — those are scored as an explicit LOWER BOUND in their own slice, never in the headline. The slice carries pages_emitted/native_page_count and its POOLED RATE is suppressed below 60% mean render coverage: a bound that loose gets quoted as a measurement no matter what the caption says.",
+        "the tension-defect channel flags a pair only when the two halves land on OPPOSITE poles (pole_claims is positional, contradict.py:712). Unioning the poles' clusters would flag the resolver's SUCCESS topology — both halves correctly linked into ONE cluster, disagreeing with a third document — as a hard ALARM.",
+        "Allen-Strange-Electronic-Music is transcript-less (its 'born-digital' half is itself an image-only scan) — report it as transcript-less, never as a zero-CER win or a total miss",
+        "week-1-slides is EXCLUDED entirely (owner D-11)"
+      ]
+    },
+    "real/corpus-organic": {
+      "trust_level": "T0",
+      "mechanism": null,
+      "may_gate": false,
+      "path": "km.claims / km.tensions on the ~350 real documents",
+      "item_count": null,
+      "strata": "source_type × language, as ingested",
+      "stratum_trust": "T0 everywhere. No gold exists for any real-corpus cell and none is coming — R14 cancelled human gold authoring (OI-15/OI-25 SUPERSEDED).",
+      "scored_by": "counted and described by score_run_gold.py's `real` arm and by the run scorecard's census sections",
+      "caveats": [
+        "eval/real/gold/{extraction,retrieval,task,...} trees EXIST but are EMPTY (item_count 0, no .jsonl) — an empty tree is not gold"
+      ]
+    },
+    "synthetic/retrieval": {
+      "trust_level": "T1",
+      "mechanism": "a-synthetic-by-construction",
+      "may_gate": true,
+      "path": "eval/synthetic-run/gold/retrieval",
+      "item_count": 340,
+      "strata": "language pair (en-en/en-ru/ru-en/ru-ru, 85 each; visual 0 — not derivable from the W2 text substrate, floor >=8 dispositioned in session-33 records and re-recorded for v1.1.0-w2 in session-35)",
+      "stratum_trust": "uniform T1 — queries and graded judgments derived deterministically (no LLM, no human) from worldspec facts surface-joined onto extraction-passage claim spans (session-33 generator, seed 20260817).",
+      "scored_by": "km-eval run --suite retrieval --adapter live (recall@k vs km.toml [gates] retrieval_recall_min/suite_min)",
+      "caveats": [
+        "recall on W2 is an UPPER BOUND on real-corpus retrieval recall, never an estimate of it (standing T1 limit)",
+        "judgment offsets are in the RAW source-file frame; the live adapter re-locates spans into canonical text and drops unlocatable judgments loudly (gold_located_fraction reported)",
+        "suite recall@k is tau-INVARIANT (fused ranking is unaffected by the rerank cutoff); tau evidence needs the selected-set instrument, not this suite's recall"
+      ]
+    },
+    "synthetic/task": {
+      "trust_level": "T1",
+      "mechanism": "a-synthetic-by-construction",
+      "may_gate": true,
+      "path": "eval/synthetic-run/gold/task",
+      "item_count": 30,
+      "strata": "kind (point 10 / synthesis 6 / contradiction 8 / scaffolding 6)",
+      "stratum_trust": "uniform T1 — questions, gold answers and self-validating expected_facts regexes derived deterministically from worldspec facts/anomalies (session-33 generator, seed 20260817); anomaly-pole facts excluded from point questions (contested poles have two documented answers).",
+      "scored_by": "km-eval run --suite task --adapter live (fact/provenance scores vs km.toml [gates] task_fact_score_min/task_provenance_min; tension_score ungated)",
+      "caveats": [
+        "scores on W2 are an UPPER BOUND on real-corpus task performance, never an estimate of it (standing T1 limit)",
+        "4 contradiction questions are cross_language — the expected-dark class per D-IMPL-174; their tension_score is expected 0 and must be reported as the known-dark cell, not an engine regression",
+        "the task adapter WRITES km.answers + km.retrieval_traces rows (user_id='eval') in the measured database"
+      ]
+    }
+  },
+  "goldless_by_decision": [
+    {
+      "area": "real-corpus extraction / tension / retrieval recall",
+      "decision": "R14 (owner, 2026-07-28) cancels human gold authoring for all development phases; OI-15 and OI-25 are SUPERSEDED.",
+      "consequence": "these are T0 forever, for this campaign. The run reports counts and distributions for them and never a recall.",
+      "trust_level": "T0"
+    },
+    {
+      "area": "cross-model claim-precision audit",
+      "decision": "§5 D-6 (owner, 2026-07-28): mechanism (c) DROPPED — the candidate auditor aliases serve the SAME weights as the extractor.",
+      "consequence": "no independent precision estimate exists for real claims. The W2 closed-world precision (G2) is the only precision number in the campaign, and it is synthetic.",
+      "trust_level": "T3 (unused)"
+    },
+    {
+      "area": "bounds_anomaly realization",
+      "decision": "D-IMPL-119 / Amendment A1: EXPECTED-DARK for the run (OI-20 extractor-inert).",
+      "consequence": "scored in its own G4 slice, out of the G3 headline. Zero is the expectation; a hard mint is an alarm.",
+      "trust_level": "T1"
+    }
+  ],
+  "dispositions": {
+    "policy": "Every item, page or pair that leaves a denominator leaves it by a NAMED class with a written rationale. A page absent from a dispositions file and present in its suite IS in the denominator; there is no third state.",
+    "files": [
+      {
+        "path": "eval/real/gold/dispositions.json",
+        "scope": "document-level gold-eligibility for the real corpus (OI-58). Owner-decided.",
+        "authority": "owner"
+      },
+      {
+        "path": "eval/real/gold/ocr-differential/dispositions.json",
+        "scope": "page- and pair-level exclusions for the differential suite. Derived, not decided.",
+        "authority": "derived by eval/real/gold/ocr-differential/build_pairs.py",
+        "classes": {
+          "pair-excluded": "the whole pair is out; owner decision (week-1-slides, D-11)",
+          "transcript-less-document": "the born-digital half is itself image-only, so no reference text can exist; pair retained for channel (iii) only",
+          "blank-transcript-page": "a genuine blank/separator page — and a load-bearing exclusion: scoring.ocr._score_page RAISES on an empty gold transcript, so carrying one aborts the suite",
+          "pages-beyond-render-cap": "pages the 20-page cap never drew, so no scan counterpart exists; channel (iii) must scope to 1..pages_emitted"
+        }
+      }
+    ],
+    "run_states_are_not_dispositions": "not_in_db / quarantined / no_pagetext / canon_missing / reference_unavailable / cap_unscopable are states of a particular RUN, not decisions about the gold. They are reported per class by the scorers and must never be silently folded into a disposition file."
+  },
+  "rules": {
+    "D-12_never_pool": {
+      "statement": "Synthetic and real metrics are NEVER pooled. Every corpus-level metric is emitted under arms.synthetic / arms.real; there is no combined key and both scorers refuse to produce one (score_run_gold.pool_guard, score_ocr_differential.pool_guard).",
+      "why": "W2 recall is an upper bound on real recall, not an estimate of it. A pooled number silently transfers the synthetic ceiling onto real documents."
+    },
+    "D-12_trust_transfer_is_known_weak": {
+      "statement": "T-G4 measures extraction quality on SYNTHETIC W2 documents and writes km.strata_gates rows keyed on (source_type, language); those rows then govern the advisory posture of REAL documents in the same cell.",
+      "status": "ACCEPTED AS KNOWN-WEAK by the owner (D-IMPL-117). It is strictly better than the 13 unevidenced walk_provisional_trust posture rows it replaces — but 'better than nothing' is the actual claim.",
+      "obligation": "state this on every gate row whose posture derives from a W2-measured cell, in the run sheet and in the scorecard."
+    },
+    "D-7_strata": {
+      "statement": "The machine gold REPLACES the 13 unevidenced walk_provisional_trust posture rows before the run, and T-G4 is sequenced AFTER the pre-run reset (a reset wipes strata_gates) and BEFORE the 500-doc ingest.",
+      "why": "run the ingest first and every claim is born advisory, contradict.py never sees it, and every planted tension stays dark.",
+      "obligation": "the run sheet and the scorecard must state that the run's advisory posture DIFFERS from the smoke's, and that the difference is intended — not discovered in the data.",
+      "residual": "OI-66's stated residual is closed by this; the circularity in D-12_trust_transfer_is_known_weak is what remains."
+    },
+    "no_number_without_a_level": {
+      "statement": "Every metric in every scorecard carries its trust level in the same table row or the same sentence. A number quoted without its level is a defect in the report, not a style preference."
+    }
+  },
+  "open_caveats": {
+    "sterility_not_established": {
+      "affects": [
+        "synthetic/extraction G2 precision",
+        "synthetic/sterility"
+      ],
+      "state": "REPAIRED TO CERTIFIED FLOOR as of 2026-08-01 (session-20 sterilize wave); D-A2 budget semantics pending owner ratification (D-IMPL-127)",
+      "evidence": "eval/reports/session-20/gf/gate-measurement.json — the rewritten G-F gate PASSES on every draw within its certified-floor budgets: suite sterile-leak budget 45, per-template cap 8, declared non-carveable budget 6 (round-4 canonical floor: 35 claims / 21 templates; independent draws reproduce the total within variance — 35, 39). The floor is the characterized identity-naming class (bare designators, chat acks, definitional appositives). D-E in-context exposure: 2 scaffold-grounded claims across 14 sterile docs / 279 claims (0.72%), ~12x below the standalone census certificate.",
+      "consequence": "G2 precision is scored under D-A2: sterile leaks are ALWAYS itemized and charged; the GOLD-DEFECT-DOMINATED void fires iff leaks > max(K, x*D) (recommended K=15, x=1.5%, ratified via the run sheet). Expected run posture: carved volume near zero and unmatched declarations large (declared docs emitted 0 scaffold-grounded claims in full-doc context) — that posture is expected, not a defect.",
+      "owner": "run sheet §1.1 (owner ratification of D-IMPL-127 K/x)"
+    },
+    "strata_gates_empty": {
+      "affects": [
+        "every claim-eligible (source_type, language) cell"
+      ],
+      "state": "km.strata_gates is EMPTY pre-reset",
+      "consequence": "invariant 5 has no live enforcement data until T-G4 runs. Any recall measured before T-G4 conflates engine-miss with gate-darkness."
+    },
+    "differential_pairs_not_ingested": {
+      "affects": [
+        "real/ocr-differential"
+      ],
+      "state": "as of 2026-08-01 only the 25 bucket-A scans are in km; bucket B's 24 digital halves and bucket C's 45 scans await T-M1 + the run ingest",
+      "consequence": "a pre-run T-G2 execution reports not_in_db across most pairs. That is a labeled state and a valid dry run — it is not a score."
+    },
+    "tier_is_requested_not_certified": {
+      "affects": [
+        "real/ocr-differential tier stratification"
+      ],
+      "state": "INSTRUMENT FIXED 2026-09-03 (session 67, OI-175, eval/tools/render_scan_sim.py f8335794): degrade_array now returns a DegradeRecord and every per-page manifest.jsonl row carries tier_requested / tier_applied / retries / fallback (a severe-tier substitution is named `severe-fallback`, never `severe`); the scan-manifest entry summarises tier_applied (uniform or `mixed`), degrade_fallback_pages and degrade_retries_total. RESIDUAL: every render made BEFORE that commit — the 25 bucket-A scans and every later campaign — has no applied-tier record (the new fields read back null), so tier-stratified numbers over the EXISTING renders (C1 tier gradient, C2 scan/heavy + scan/severe, C3 light→severe) still key on the tier REQUESTED until those documents are re-rendered.",
+      "consequence": "OI-175 RESOLVED (code) 2026-09-03; the numbers this caveat guards stay NOMINAL for pre-session-67 renders. Certifiable tier stratification requires a re-render (or a re-derivation from the recorded fields on any new render) — not a trust.json edit."
+    }
+  }
+}

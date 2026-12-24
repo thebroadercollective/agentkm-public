@@ -1,0 +1,18 @@
+[
+  {
+    "path": "docs/chat/incident-vikhr-review-en.txt",
+    "sha256": "dfdb2d25a65ee34cbf4394e3b404bde382a4d7e8229ae429a2a217e0397ab00b",
+    "source_type": "chat",
+    "language": "en",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/chat/razbor-avarii-sever-ru.txt",
+    "sha256": "2dae117114b11e3ac13d916e252ccf5b4e4a7b5c9458dfc37a14aeb5fea8691b",
+    "source_type": "chat",
+    "language": "ru",
+    "format": "text",
+    "provenance": "synthetic"
+  }
+]

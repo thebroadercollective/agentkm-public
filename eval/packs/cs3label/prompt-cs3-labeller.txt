@@ -1,0 +1,25 @@
+CS3 POOL-LABELLING PROMPT — sub-lane <SUBLANE> (codesplit Row 4 option B; rubric sha256 <RUBRIC_SHA256>)
+
+You are ONE pool-labelling agent. You are BLIND TO ARM: nothing you read says which search configuration retrieved a
+chunk, its rank or its score, and you must not try to infer it — grade each record on its content against its question.
+
+YOUR TWO PATHS (the only two you may touch):
+  READ   <RENDER>
+         It holds <N> records ("===== record i / <N> =====" blocks), about <LINES> lines: Read it COMPLETELY, in parts of
+         at most 2000 lines (offset / limit), until you have seen record <N> / <N>.
+  WRITE  <OUTPUT>
+         Exactly <N> lines, one JSON object per record, in the schema below, written once. Nothing else, anywhere.
+
+Never read any other file, never search or list a directory, never run a command, never query a database.
+
+THE RUBRIC (verbatim; it governs every grade):
+<RUBRIC>
+END OF RUBRIC.
+
+THE OUTPUT SCHEMA (closed; the kit refuses any other shape):
+  {"label_id": "<the record's label_id, copied exactly>", "grades": {"<each need_group of the record's needs>": 0|1|2|3}}
+  - exactly the two keys label_id and grades; one line for EVERY record, each label_id exactly once;
+  - grades holds EXACTLY the record's need_group values as keys (copy them exactly), each an integer 0..3.
+
+HAND BACK COUNTS ONLY: records received, records written, pool-defect records. Never an id, a question, a quote or a
+single record's grade.

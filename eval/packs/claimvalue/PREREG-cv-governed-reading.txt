@@ -1,0 +1,438 @@
+PREREG-cv — THE GOVERNED KEEP/CUT READING (A1, OI-537) — REV 3.3 (DRAFT)
+===========================================================================
+Status: DRAFT — NOT TAGGED. Rev 3.3 (session 136 lane A1AMEND) is the post-refresh AMENDMENT BY CITATION that section 4
+registered ("the text is amended by citation (new sha) before the tag"); it amends the Rev 3.2 bytes the Fable A1R3 r3 review
+bound (sha256 13115200413d43e071dee4260c211ca7020771a1d327bdf2a2cbabc44780bbcf), so that review does NOT bind THIS file — the
+Fable fill check (--require-review) binds these new bytes. It changes ONLY: (1) the grader decision of section 5, executed:
+eval/reports/session-136/a1refresh/c4/grader-decision.out "A1R3-GRADER-DECISION opus=STORE-W-opus:MEETS
+fable=STORE-D-fable:MEETS -> opus-5-5" — the grader STAYS Opus 5.5, readings are labelled "opus-5-5-graded", and the TEST
+CARD C4 (and sections 4 / 5) are RE-KEYED to the STORE-W-opus lines, the STORE-D-fable lines kept as the reference; (2) the
+pack size, re-computed from the STORE-W refresh exposure rates (section 1, card C2, section 4); (3) the three pre-tag items
+(A1)-(A3) of eval/reports/session-136/lanes/a1r3/REPORT.txt section 9, verbatim in intent (section 4 :229-232 and section 5
+:311 / :334-335 at 13115200…); (4) the main-run pack size, 217 questions, by owner ruling R-136-31
+(eval/reports/session-136/owner-rulings.txt; section 1). The ruled n 80, alphas, delta, inputs and scope are UNCHANGED
+(R-135-2 P3). Rev 3.2 (lane A1R3, fold of eval/reports/session-136/reviews/REVIEW-a1r3-fable-r2.txt: NOT
+GO on one MAJOR, all six card fields SHOWN): the grader decision is now a committed mechanism (section 5); the n-100
+gloss is re-measured; the known-better power boundary is committed. Rev 3.1 (lane A1R3, fold of eval/reports/session-136/reviews/REVIEW-a1r3-fable-r1.txt:
+REDESIGN, C4 NOT SHOWN) applies owner ruling R-136-26: the C4 floor — and R-136-21's grader-fallback test — counts BY
+ACTION (keep / cut / leave as is), cut vs cut-harmful still reported; C4 re-run at 4,000 replicates per cell with a
+Monte-Carlo SE. Rev 3 (session 136 lane A1R3) implements owner rulings R-136-20 and R-136-21
+(eval/reports/session-136/owner-rulings.txt): OPTION A — BOTH harm lines at 0.0125 (the KEEP line's own alpha), n = 80
+exposed P1 pairs per input (revising R-134-1's 39), the KG arm report-only; the GRADER is Opus 5.5 (claude-opus-5-5),
+with the R-136-21 fallback to Fable 5.1 registered in section 5. The tag is cut only after (1) the STORE-W re-pilot
+refresh (section 8) RE-MEASURES the Opus grader's noise and the C4 simulation is RE-RUN with it, deciding the grader
+by the section 5 rule; (2) the Fable fill check of THIS file (--require-review binds scoring / execution / the tag,
+R-129-13). Rev 2.1 (lane A1-R2) folded the Fable r1 review of Rev 2
+(eval/reports/session-136/reviews/REVIEW-a1-fable-r1.txt: the I3 exposure predicate, the harm-side power, the R-134-1 /
+R-116-5 cites). Rev 2 (session 136 lane A1) folds the four A1 blockers of
+eval/reports/session-134/w9-reingest/ADVERSARIAL-FOLLOWUPS.txt item 2 (review A1-M1..M4 in
+eval/reports/session-135/sequence/copied-reviews/review-w9-reingest.txt) and PD-4 / PD-4b (the store clause). Rev 1's
+Fable review (eval/reports/session-134/reviews/REVIEW-fable-prereg-cv-r1.txt) reviewed Rev 1's bytes; it does NOT bind
+Rev 2 — a new Fable fill check of THIS file is owed. (Rev 2.1's three pre-tag conditions for the tag s134-pin-prereg-cv:
+(1) the owner's n / decisiveness ruling — now R-136-20; (2) the Fable fill check; (3) the STORE-W re-pilot refresh —
+(2) and (3) stand as restated above.)
+
+Governing: owner question 2026-09-30 ("why are we doing claim extraction and knowledge graph
+creation/maintenance if it cannot improve the quality and completeness of responses?"); owner rulings
+R-116-2/3/5/16/17/18/30/31, R-133-14, R-134-1 (its n 39 revised by R-136-20), R-135-3, R-135-4,
+R-136-20, R-136-21, R-136-26; the A1 plan (eval/reports/session-134/acards/a1/PLAN.txt,
+merged) — its card's C0-C3 / STAGING lines carry into THIS file's card below; its C4 (a 2-way z-test sim, not the
+registered rule — review A1-M2) is SUPERSEDED by this file's C4. The re-pilot instrument lines
+(eval/reports/session-134/acards/a1/repilot/fold-lines-repilot.json; taken 2026-10-22 on clones of the PRE-RESET store,
+STORE-D) are the measured inputs to the pins below until the STORE-W refresh replaces them.
+
+=== TEST CARD ===
+C0 DECISION
+  (what the card decides: whether each answer-side input — I1 fact rows, I2 entity pages, I3 the KG arm (D4 cited-level
+  exposure, with the OI-499 equal-weight comparison line), I4 contradiction callouts (fixture on a clone) — is KEPT or
+  CUT by the owner, read from this reading; R-127-8: the owner decides the consequence, no reading flips a lever.)
+  PASS -> relay the per-input keep/cut table (governing union C+R, printed separately) with intervals to the owner;
+    ask ONE ruling per input, one decision per message — I1's IS the fact-table keep/disable (OI-509 B1 / A2: cutting
+    I1 = claim_table_mode "off" on both config paths, section 3), asked once, never a second question — with the
+    OI-538 monitor read shown beside it; the owner rules per input before any lever moves
+  FAIL -> no keep/cut verdict is relayed; name the failing input(s) and the instrument cause (exposure below the R1
+    floor 15, a separation failure, a canary void, or grader disagreement); fix that component (redraw, re-tune the
+    OI-542 per-answer bound, or re-design the D4 exposure seam) and re-run this card's C3/C4 on STORE-W before any
+    re-pin of this file
+  NO READING -> INCONCLUSIVE = status quo (R-116-16): no keep/cut ruling for the affected input; record the reading
+    as report-only with the named gap; the affected input stays ON (rows/pages/KG/callouts unchanged) until a later
+    reading can reach it
+C1 IRRELEVANCE AUDIT
+  IRRELEVANT-PAIRS: on the frozen pilot fold, the R5 noise arm (BASE vs NOISE, resampling-only differences) reads
+    the same non-separation verdict (p_two_sided 0.841, n 20); 55 double-graded units (same content, two independent
+    gradings) agree on the fact labels at raw 0.9586 — an irrelevant difference in grading does not move a line.
+    EVIDENCE: eval/reports/session-134/acards/a1/probes/a1_staging.out#A1-C1-IRRELEVANT-PAIRS noise-arm R5
+    EVIDENCE: eval/reports/session-134/acards/a1/probes/a1_staging.out#A1-C1-IRRELEVANT-PAIRS double-graded agreement pairs 55
+  ATTRIBUTION: the pilot's separation/readability lines are attributed by cause: I4 separates on the value-swapped
+    pole class; I3 is unreadable by REACH (exposed_n 2 < floor 15), not by value; I1/I2 non-separation is traced by the
+    offered-vs-cited diagnostic to the exposure predicate (hence the D4 cited-level predicate, now also applied to the
+    input-effect lines — section 2). Whitespace codepoints are normalized before any quote comparison (registered).
+    (A1-R2: the pilot's I3 exposed_n 2 was read at the SELECTED level; by the cited-passage predicate of section 2 it
+    is at most 2 — I3 stays unreadable by reach; the attribution is unchanged in direction.)
+    EVIDENCE: eval/reports/session-134/acards/a1/probes/a1_staging.out#A1-C1-ATTRIBUTION I4 TENS-KW separates=true
+    EVIDENCE: eval/reports/session-134/acards/a1/probes/a1_staging.out#A1-C1-ATTRIBUTION I3 KG arm exposed_n=2
+    EVIDENCE: eval/reports/session-134/acards/a1/probes/a1_staging.out#A1-C1-WHITESPACE-CLASS registered rule
+C2 CORPUS FITNESS
+  ITEM AUDIT: the pilot's authoring screen S1 audited every seed (28 of 50 accepted); the ingest gate held
+    canon+checklists for 26 questions (195 facts) — legible, non-thin, broad multi-document by construction. The main
+    pack re-runs S1 + the family census on STORE-W (section 1).
+    EVIDENCE: eval/reports/session-134/acards/a1/probes/a1_staging.out#A1-C2-ITEM-AUDIT authoring screen S1
+    EVIDENCE: eval/reports/session-134/acards/a1/probes/a1_staging.out#A1-C2-ITEM-AUDIT ingest:
+  COUNTS: pilot exposure and fixture counts as in the A1 plan; the STORE-D re-pilot's joint (P1 line AND exposed on the
+    ON arm, section 2's predicates) rates are I1 10/26, I2 14/26, I4 0/26 (I4 lever-blocked) and I3 BETWEEN 0/26 and
+    1/26 by the cited-passage predicate (Rev 2's "5/26" was read off the kg_only_cited proxy, which counts cited fact
+    rows — Fable r1 MAJOR-1; the re-pilot did not record the kg-only ids, so the named predicate is bounded, not
+    counted). Questions needed per input = n / rate: at the ruled n 80 (R-136-20) I1 needs ~208 questions, I2 ~149,
+    and I3 >= 2,080, so I3 reads REPORT-ONLY at any pack the I1 / I2 lines size (section 4). STORE-W re-measures every rate (section 8).
+    Rev 3.3 — STORE-W (the Opus-graded refresh, COUNTED by the cited-passage predicate): I1 13/26 (rate 0.5, 160
+    questions at n 80), I2 11/26 (190), I3 3/26 (694); I4 and I3-EW not driven (I4 lever-blocked, R-133-10). The binding
+    verdict input is now I2 (190 questions by the n / rate rule); the main-run pack is 217 questions by owner ruling
+    R-136-31 (section 1); I3 stays REPORT-ONLY (R-136-20).
+    EVIDENCE: eval/reports/session-136/a1refresh/run-main/records/S5-fold.txt#A1RF-FOLD-EXPOSURE input=I1 on_arm=BASE
+    EVIDENCE: eval/reports/session-136/a1refresh/run-main/records/S5-fold.txt#A1RF-FOLD-EXPOSURE input=I2 on_arm=BASE
+    EVIDENCE: eval/reports/session-136/a1refresh/run-main/records/S5-fold.txt#A1RF-FOLD-EXPOSURE input=I3 on_arm=KG-ON
+    EVIDENCE: eval/reports/session-134/acards/a1/probes/a1_staging.out#A1-C2-COUNTS pilot exposure I1 26 I2 26 I3 2 I4 22
+    EVIDENCE: eval/reports/session-136/lanes/a1/decisiveness/a1_cost.out#A1-COST-EXPOSURE input=I1 on_arm=BASE
+    EVIDENCE: eval/reports/session-136/lanes/a1/exposure/a1_i3_exposure.out#A1-I3-JOINT P1_and_exposed
+    EVIDENCE: eval/reports/session-136/lanes/a1/decisiveness/a1_cost.out#A1-COST-EXPOSURE-I3-NAMED input=I3
+C3 PASSABILITY
+  KNOWN-GOOD PASSES: the pilot canary gate PASSES (18 of 18 shards; 36 canaries planted, 0 missed); the ORACLE
+    positive control PASSES (R0 survival_rate 1.0, p 0.0016, n 20).
+    EVIDENCE: eval/reports/session-134/acards/a1/probes/a1_staging.out#A1-C3-KNOWN-GOOD PASS pilot canary gate
+    EVIDENCE: eval/reports/session-134/acards/a1/probes/a1_staging.out#A1-C3-KNOWN-GOOD PASS positive control R0
+  KNOWN-BAD FAILS: the I3 KG known-worse arm FAILS to separate (exposed_n 2) — read unreadable; the I1 rows known-worse
+    arm FAILS to separate (p 0.709) on the harm line.
+    EVIDENCE: eval/reports/session-134/acards/a1/probes/a1_staging.out#A1-C3-KNOWN-BAD FAIL I3 KG known-worse unreadable
+    EVIDENCE: eval/reports/session-134/acards/a1/probes/a1_staging.out#A1-C3-KNOWN-BAD FAIL I1 rows known-worse fails to separate
+C4 REPEATABILITY
+  (Rev 3.3 — RE-KEYED to the STORE-W-opus re-run (section 5; grader decision opus-5-5): the same sim and verdict rule
+  with the Opus grader's MEASURED inputs from the STORE-W refresh fold — sigma_diff 0.0976 over 20 BASE − NOISE P1 pairs
+  and the harm histogram 22/52 (harm_rate 0.4231) — 4,000 replicates per cell, inputs sha-asserted against the fold
+  (eval/reports/session-136/a1refresh/c4/a1r3_c4_action-STORE-W-opus.out, A1R3-C4A-INPUTS line; the fold's
+  A1RF-FOLD-C4-INPUTS line). BY ACTION: P_SAME_ACTION 0.9560 (known-better, mcse 0.0045) / 0.9773 (known-worse, mcse
+  0.0033), P(correct action) 0.9775 / 0.9885; floor MEETS with the smallest margin +1.3 MC-SE ("A1R3-FLOOR-ACTION
+  label=STORE-W-opus sigma n=80 ... MEETS"); report-only strict P_SAME 0.9558 / 0.9399; at sigma +25 % BELOW (0.8148 /
+  0.9481). The STORE-D-fable figures below are KEPT as the REFERENCE (the R-136-21 fallback line, also MEETS). The
+  original Rev 3.1 / 3.2 text of this paragraph follows, unchanged, as that reference:
+  the EXECUTED decisiveness sim of the REAL readability.verdict() at the RULED configuration — R-136-20 option A:
+  alpha_keep = alpha_harm = 0.0125 passed EXPLICITLY (readability.ALPHA_KEEP_REV3 / ALPHA_HARM_REV3), n 80, delta
+  0.05, sigma_diff 0.0924 and the harm histogram 7/52 of the STORE-D re-pilot (Fable-graded), 4,000 seeded replicates
+  per cell (Monte-Carlo SE of each P_SAME <= 0.0034 at the measured sigma), the SAME seeds and draw order as the lane-A1
+  sims (replicates 0..799 reproduce the committed 800-replicate cells — the "prefix800 MATCHES" suffix); known-better =
+  true mean G 0.05 (correct action KEEP), known-worse = true mean G 0 (correct action CUT); harm simulated with NO
+  effect. R-136-26: P_SAME counts BY ACTION — keep = P(KEEP), cut = P(CUT) + P(CUT-HARM), leave as is =
+  P(INCONCLUSIVE); P_SAME_ACTION = keep^2 + cut^2 + leave^2. The strict four-label P_SAME is printed beside it,
+  REPORT-ONLY: 0.9752 / 0.9404 (below the floor on the known-worse case — the three 0.0125 lines' combined null
+  false-fire ~3 % caps it near 0.94 at ANY n and sigma). P(correct action) 0.9875 / 0.9885. These lines are RE-KEYED
+  before the tag to the re-run with the Opus grader's MEASURED inputs, or — under the section 5 fallback — stay keyed
+  to these STORE-D Fable-input lines.)
+  P_SAME_KNOWN_BETTER: 0.9560
+    EVIDENCE: eval/reports/session-136/a1refresh/c4/a1r3_c4_action-STORE-W-opus.out#A1R3-C4A label=STORE-W-opus sigma n=80 case=known-better
+  P_SAME_KNOWN_WORSE: 0.9773
+    EVIDENCE: eval/reports/session-136/a1refresh/c4/a1r3_c4_action-STORE-W-opus.out#A1R3-C4A label=STORE-W-opus sigma n=80 case=known-worse
+  RERUN: the re-pilot fold re-executed with this revision's claimvalue code on the same real graded units leaves every
+    instrument line of fold-lines-repilot.json unchanged except the I3 R1 reach line and the I3 cited-exposure count
+    (the single I3 predicate reads the legacy units as misses; I3 stays report-only either way). It does NOT exercise
+    the exposure filter: input_effect is refused in re-pilot mode by construction (Fable r1 MINOR-3); the filter is
+    pinned only by unit tests until the main-mode fold exists (section 8). A deliberately moved non-I3 line fails the
+    check (gates/refold-r2-knownworse.out).
+    EVIDENCE: eval/reports/session-136/lanes/a1/gates/refold-r2.out#REFOLD-R2 EXPECTED-DIFFS-ONLY
+  DETERMINISTIC SCORING: the Rev 3.1 C4 sim run twice in fresh interpreters at different pool widths is
+    byte-identical (seeded per cell and replicate, strided chunks fixed); so is the lane-A1 sim whose seeds it reuses
+    (eval/reports/session-136/lanes/a1/gates/sim-determinism.out).
+    EVIDENCE: eval/reports/session-136/lanes/a1r3/gates/c4-action-determinism.out#DETERMINISM a1r3_c4_action
+STAGING
+  ZERO-COST: C0-C2 and the C4 sim ran on committed frozen outputs at zero model cost (0 model calls, 0 DB connections
+    for the staging and sim probes).
+    EVIDENCE: eval/reports/session-134/acards/a1/probes/a1_staging.out#A1-STAGING-ZERO-COST 0 model calls
+END TEST CARD
+
+1. STORE AND POPULATION
+   - The reading runs on STORE-W — the session-134 reset + re-ingest store, production km at the drain end
+     2026-10-25T17:48:54Z — on throwaway clones (R-116-3 for the callout fixture; the driver refuses km / km_test).
+     STORE-W is NOT the post-Wave-9 re-ingest store (owner R-135-3: "this drain is NOT the post-Wave-9 re-ingest";
+     that store, STORE-P, is built after W9-H and carries the 332). Rev 1's "post-Wave-9 re-ingest store" clause was
+     false and is withdrawn (PD-4).
+   - WITHOUT THE 332 on STORE-W (PD-4b, re-keyed): the 332 waived manifest rows (buckets S128O 41 + S128V 291; R-131-4)
+     are PRESENT in STORE-W with status 'rejected' (R-135-4), carrying 0 claims and 0 retrievable chunks, so none can
+     reach an answer (the retrieval eligibility predicate is retrievable AND status active/degraded,
+     src/km/retrieval/hybrid.py:60@aedf15172) or the claim plane. The STORE-D form of the precondition ("waived sha
+     present in km.documents = 0", eval/reports/session-131/c1/p03_preconditions.out) reads 332 on STORE-W and no
+     longer expresses it. The re-keyed probe (eval/reports/session-136/lanes/a1/pd4b/p03_preconditions_storew.py) prints
+     "STOREW-WITHOUT-332 predicate ... PASS" on km 2026-10-26 (p03_preconditions_storew.out); it is RE-RUN against each
+     drive clone (--expect-db = the clone) before the drive, and the drive runline (not yet written) must refuse on a
+     FAIL line.
+   - OUTSIDE the "without the 332" predicate on STORE-W (Fable r1 NOTE-5; eval/reports/session-136/lanes/a1/pd4b/
+     p03_outside_predicate.out, read-only on km 2026-10-26): 2 QUARANTINED manifest documents (textbook pdf,
+     PARSE_COVERAGE, 0 claims, 0 retrievable chunks — they cannot reach an answer) and 2 ACTIVE documents NOT in the
+     manifest (email txt, en and ru, 1 claim and 1 retrievable chunk each, ingested 2026-10-23 — by shape the deploy
+     markers). The pack is drawn from the manifest, so neither is a question source; the two marker chunks CAN surface
+     as evidence. That is 2 chunks in a store of hundreds of thousands, recorded here and not excluded.
+   - Governing population: the union C+R, printed separately too (R-116-17). P1 first (R-114-5/6/8/9).
+   - Pack: main bucket {2..9} (disjoint from pilot {0} and re-pilot {1}); the pack SIZE is set by the ruled n (section
+     4: n 80) divided by the STORE-W joint exposure rate of the binding input (I1 on the STORE-D rates); authoring screens S1 + the family census
+     RE-RUN on STORE-W; the manifest asserted disjoint by id before authoring.
+     Rev 3.3 — ON THE STORE-W RATES (refresh fold, card C2): I1 160, I2 190, I3 694 questions at n 80; the binding
+     verdict input is I2, so the n / rate rule gives 190 questions (eval/reports/session-136/a1amend/probes/
+     a1amend_pack.out, A1AM-BINDING line; I3 report-only by R-136-20, I4 lever-blocked). A pack of exactly n / rate
+     reaches 80 exposed I2 answers only about half the time (A1AM-REACH input=I2 pack=binding: binomial 0.550), and an
+     input below the ruled n reads REPORT-ONLY (section 4).
+     THE MAIN-RUN PACK IS 217 QUESTIONS — owner ruling R-136-31 ("217 questions (Rec.)", amending R-136-20's quoted 208 by
+     citation): the smallest pack whose binomial P(I2 exposed >= 80) is >= 0.95 at the measured STORE-W rate
+     (A1AM-MARGIN input=I2 target_P=0.95: binomial=217). At 217 (a1amend_pack.out): I2 expected 91.8 exposed, P(reach 80)
+     binomial 0.955 / beta-binomial 0.730 (A1AM-RULED-REACH R-136-31 input=I2); I1 108.5, 1.000 / 0.910 (input=I1); I3
+     25.0 exposed, REPORT-ONLY (input=I3); cost about 6,257 km-generate calls, ~10,344 embedding + 2,821 reranker calls,
+     ~15.0 h of driving at k 8, 2,821 graded answers + ~434 agreement re-grades (A1AM-RULED-COST R-136-31). An input whose
+     exposed P1 pairs at 217 fall below n 80 still reads REPORT-ONLY (section 4; unchanged).
+
+2. INPUTS AND CONTRASTS (per answer-side input; R-116-2) — every line over EXPOSED pairs only
+     I1 fact rows:      BASE − ROWS-OFF      exposed = the BASE answer CITES a fact row (exposure.I1_cited)
+     I2 entity pages:   BASE − PAGES-OFF     exposed = the BASE answer CITES a page (exposure.I2_cited)
+     I3 the KG arm:     KG-ON − BASE         exposed = a kg-only chunk (one the KG arm ALONE put in the pool) was
+                                             SELECTED into the KG-ON context AND the answer CITES it AS A PASSAGE —
+                                             a cited block of kind "chunk" whose chunk id is kg-only (exposure.I3_cited,
+                                             from the driver's kg_only_passage_cited; pool_quota_kg 20). NOT
+                                             kg_only_cited: that recorded field also counts a cited FACT ROW whose
+                                             provenance chunk happened to be kg-only (an I1 input; 6 of the 8 KG-ON
+                                             re-pilot units it marked had no kg-only chunk in the context at all)
+     I3-EW (OI-499):    KG-ON-EW − BASE      exposed = the same cited-passage predicate read on the KG-ON-EW answer
+     I4 callouts:       TENS-ON − BASE-T on EXPOSED SAME-PATH pairs (exposure = the TENS-ON answer's
+                        tensions_rendered, read after selection — the fixture changes visibility only)
+   - The exposure is read on the ON arm's unit; a missing key is a miss (one-way conservative). Code:
+     eval/tools/claimvalue/readability.py input_effect / _exp_effect, both of which read _exp_cited — ONE predicate per
+     input, the same one the R1 known-worse lines read (the KG reach line now measures kg_only_passage_cited too).
+     Rev 1's code averaged I1-I3 over every P1 unit, diluting G toward 0 by the unexposed share (review A1-M4); the
+     known-worse for that dilution is a CONSTRUCTED 40-question population (10 exposed), the legitimate maximum before
+     the tag, since an input-effect contrast on the re-pilot's real units is refused (pinned by
+     tests/unit/eval_tools/test_claimvalue_readability.py test_unfiltered_average_differs_known_worse; the single-I3-
+     predicate pin is test_i3_has_one_exposure_predicate_and_row_provenance_cites_do_not_expose).
+   - Registered arms (all full pin sets): BASE, NOISE, ROWS-OFF, ROWS-KW-a, ROWS-KW-b, PAGES-OFF,
+     PAGES-KW, KG-ON (w_provisional 0.5 — the R-110-13 ruled value), KG-ON-EW (w_provisional 1.0 — the OI-499
+     EQUAL-WEIGHT arm, R-133-14), KG-KW, ORACLE and BEST-1 (pilot-only; R0/S2, never verdict inputs), BASE-T,
+     TENS-ON, TENS-KW. Every arm pins [retrieval] rerank_keep_top to PRODUCTION's value (38 since R-133-18; Rev 1's
+     arm table pinned a dead 12 and the re-pilot drove at it — review A1-M3); the arm table now REFUSES when km.toml
+     moves a pinned [retrieval] key (eval/tools/claimvalue/arms.py refuse_unpinned).
+
+3. THE VERDICT RULE (the owner sees this BEFORE any reading. The RULED numbers in it: delta 0.05 (R-134-1); n 80 and
+   BOTH harm lines at 0.0125 (R-136-20 option A, revising R-134-1's n 39). Rev 1 / Rev 2 carried an UNADJUSTED 0.05 on
+   the harm lines that was never owner-ruled (eval/reports/session-136/lanes/a1/rulings/harm-alpha-grep.out); R-136-20
+   replaces it. Rev 2 cited "R-116-5's condition" here; R-116-5 rules only Wave 9's order and venue — that cite was
+   wrong.)
+   Primary statistic: the paired mean of G(q) = completeness(input ON) − completeness(input OFF) over EXPOSED P1
+   question units; a paired sign-flip permutation test (10,000 draws, seeded) and a 95 % bootstrap CI;
+   the ordinal sign test is a robustness line. KEEP uses a FIXED per-input alpha 0.0125 = 0.05 / 4 (a Bonferroni split
+   over the four verdict inputs I1-I4; Rev 1 called it "Holm" — the code applies the fixed split, readability.verdict
+   alpha_keep). The harm lines use the SAME 0.0125 (R-136-20; readability.verdict alpha_harm, passed explicitly as
+   ALPHA_HARM_REV3 — the function's 0.05 default is the superseded Rev 2 value, kept only so the committed lane-A1
+   sims reproduce). A P1 harm is still never offset by any gain elsewhere. Why: the decisiveness sim showed the two
+   unadjusted 0.05 harm lines capped the rule's P(correct) below the floor at every n <= 150 (section 4).
+   - CUT-HARM: P1 mean G < 0 significant at 0.0125 (one-sided paired permutation), OR P1 contradicted +
+     hallucination count higher with the input ON (one-sided paired sign test p < 0.0125). A P1 harm is never offset.
+   - KEEP: not CUT-HARM, P1 mean G > 0 significant at alpha 0.0125, AND the CI's lower bound > 0, AND G exceeds
+     the NOISE contrast's |mean|.
+   - CUT (no important value): not KEEP, not CUT-HARM, AND the one-sided 95 % upper bound of P1 mean G
+     < delta (0.05, R-134-1) — the input adds less than the minimum worth keeping.
+   - INCONCLUSIVE: none of the above — the owner decides; status quo holds (R-116-16).
+   - P2 / P3: the same lines computed and reported BY CLASS; a significant P2 harm is a NAMED FLAG; P2 /
+     P3 gains never rescue a P1 CUT, and a P3 gain never offsets a P2 harm.
+   - Report-only beside every verdict: the stratum C vs R split, reach and ceiling per input, BEST-1, cost.
+   - THE OI-499 LINE (I3-EW): computed by the SAME rule at the same alpha over its own exposed pairs and reported
+     BESIDE I3 as a COMPARISON line — NOT a fifth member of the alpha split (readability.COMPARISON_EFFECT, outside
+     INPUT_EFFECT). The weight difference is a lever value, not a measurement: the owner rules the weight from both
+     lines (R-133-14). If the owner wants the 1.0 line to carry its own keep/cut verdict, the split becomes five
+     (alpha 0.01) and C4 is re-keyed — not ruled by R-136-20 (it ruled the four-input design), so it stays a
+     comparison line.
+   - WHAT "CUT" MEANS (never "stop extraction"): I1 claim_table_mode = "off" on both config paths; I2 a
+     follow-up build lane adds [retrieval.redesign] pages_mode whose "off" is the measured post-selection
+     removal, then the flip (page generation and page-ANN routing untouched); I3 KG stays OFF
+     (pool_quota_kg 0; KEEP = the flip with its own live check); I4 tensions stay admin-only (KEEP = the
+     owner opens a human-governed promotion path — never automatic; invariant 3).
+
+4. PINS (measured, not assumed)
+   - delta = 0.05 (R-134-1).
+   - n = 80 exposed P1 pairs per input (R-136-20 option A, revising R-134-1's 39; sigma_diff 0.0924 from the STORE-D
+     re-pilot). The executed decisiveness sim (TEST CARD C4; eval/reports/session-136/lanes/a1r3/c4/a1r3_c4_action.out,
+     4,000 replicates per cell) reads at n 80 through verdict(alpha_harm=0.0125), BY ACTION (R-136-26): P(correct
+     action) 0.9875 (true G = delta) / 0.9885 (true G = 0), P_SAME 0.9753 / 0.9773 — at or above 0.95 (R-127-4, R-129-13
+     C4), the smallest margin +7.4 Monte-Carlo SE ("A1R3-FLOOR-ACTION ... sigma ... MEETS") — the STORE-D-fable REFERENCE.
+     Rev 3.3 — THE RE-KEYED READING (section 5 re-run on the STORE-W refresh, Opus-graded; eval/reports/session-136/
+     a1refresh/c4/a1r3_c4_action-STORE-W-opus.out): sigma_diff 0.0976 (x1.0566 of 0.0924, below the x1.082 boundary
+     below), harm 22/52; BY ACTION P(correct action) 0.9775 / 0.9885, P_SAME 0.9560 / 0.9773 — MEETS, smallest margin
+     +1.3 MC-SE ("A1R3-FLOOR-ACTION label=STORE-W-opus sigma n=80 ... MEETS"); sigma −25 % MEETS (+8.5), sigma +25 %
+     BELOW (−16.8). The Rev 3 text quoted
+     P_SAME 0.975 / 0.961 from 800 replicates on the STRICT four-label count; 0.961 was a lucky draw (the strict
+     known-worse value is 0.9404 at 4,000 replicates) — the P9 correction of R-136-26.
+     MECHANISM (Fable A1R3 r1 MAJOR-1). Known-worse (true mean G 0): the KEEP line (one-sided permutation p, bootstrap
+     lower bound, mean > |noise mean|) and both harm lines (one-sided permutation p of −G, sign test on the harm
+     counts) are SCALE-FREE tests, so under mu = 0 their false-fire rates do not depend on sigma (P(KEEP) 0.0115 and
+     P(CUT-HARM) 0.019 at sigma and at sigma −25 %) and move with n only through the count line's discreteness (its
+     exact false-fire 0.005 / 0.007 / 0.007 at n 39 / 60 / 80, a1_harm_sim.out); only INCONCLUSIVE (upper bound >=
+     delta) depends on
+     sigma (0.0043 at +25 %). Known-better (true mean G = delta): the sigma dependence is POWER — P(KEEP) 0.9948 /
+     0.9875 / 0.9295 at sigma −25 % / sigma / +25 %. So a NOISIER grader is what can fail the floor: at sigma +25 % the
+     action reading is BELOW (P_SAME 0.8670 / 0.9626) and n 100 reads BELOW there too (4,000 replicates,
+     eval/reports/session-136/lanes/a1r3/c4/a1r3_c4_n100.out: P_SAME 0.9440 / 0.9748 — 0.9440, -1.2 MC-SE — not
+     decisive either way; lane A1's 800-replicate "n 100 reaches it" was a +0.1-SE reading), so R-136-20's '(n 100)'
+     note is not shown to be a remedy [Rev 3.3, item (A2)]; at sigma −25 % it MEETS (0.9896 / 0.9773). THE BOUNDARY (report-only;
+     eval/reports/session-136/lanes/a1r3/c4/a1r3_crossover_line.out, from 4,000-replicate cells at x1.05 ... x1.20):
+     the binding known-better action P_SAME crosses 0.95 between x1.05 (0.9627, MEETS) and x1.10 (0.9431, BELOW),
+     interpolated x1.082 — a measured sigma_diff above about 0.100 (8 % above Fable's STORE-D 0.0924) misses the
+     floor at n 80 (computed at the STORE-D 7/52 harm histogram under the sim's normal-shape model; the STORE-W re-run
+     itself, at 22/52, is what the decision read). Rev 3's "not monotone in sigma" text was a misreading of 800-replicate Monte-Carlo noise and is
+     withdrawn. The Rev 2 registered rule at n 39 read 0.703 / 0.785 (strict;
+     eval/reports/session-136/lanes/a1/decisiveness/a1_c4_lines.out) — the reason for R-136-20.
+   - BEFORE THE TAG — the grader's noise is RE-MEASURED and C4 RE-RUN (R-136-20 / R-136-21; the measurement and the
+     grader rule are in section 5). The sigma and harm inputs above are the STORE-D Fable grader's; the tag never rests
+     on them for an Opus-graded reading. Rev 3.3: DONE — re-measured (sigma_diff 0.0976, harm 22/52), re-run, decided
+     opus-5-5 (eval/reports/session-136/a1refresh/c4/grader-decision.out); the card's C4 rests on the STORE-W-opus lines.
+   - COST at n 80 (eval/reports/session-136/lanes/a1/decisiveness/a1_cost.out, line A1-COST-N n=80; the pack size is set
+     by I1): about 208 questions, ~4,821 km-generate + ~10,430 embedding calls (reranker calls not counted), ~8.1 h of
+     driving at fan-out k 8, 2,704 graded answers + ~409 agreement re-grades in ~120 grader dispatches (that output
+     names them "fable_dispatches"; under R-136-20 they are Opus 5.5 dispatches unless the section 5 fallback applies).
+     Rev 3.3 — RE-COMPUTED from the STORE-W refresh's gateway ledger (eval/reports/session-136/a1amend/probes/
+     a1amend_pack.out; per answer 2.218 km-generate calls, ~50,162 prompt + ~3,668 completion tokens, 19.17 s of drive
+     wall at k 8 — A1AM-PER-ANSWER; the 3-arm refresh's rates applied to the 13 main arms, a stated transfer assumption):
+     at the 190-question pack about 5,478 km-generate calls, ~9,057 embedding + 2,470 reranker calls, ~13.2 h of driving,
+     2,470 graded answers + ~380 agreement re-grades (A1AM-COST pack=binding). That is MORE generate calls and drive time
+     than the 208-question pricing above, despite the smaller pack. At the RULED 217-question pack (R-136-31, section 1):
+     about 6,257 km-generate calls, ~15.0 h of driving (A1AM-RULED-COST R-136-31).
+   - THE HARM SIDE under option A (eval/reports/session-136/lanes/a1/decisiveness/a1_harm_sim.out, OPT-A rows; derived
+     a1_harm_repro.out): known-HARMFUL inputs simulated through the same verdict statistics, harm = a doubled / tripled
+     contradiction+hallucination rate (OFF rate 7/52) or a completeness LOSS. P(CUT-HARM) at n 80 under option A:
+     doubled rate 0.375, tripled 0.940, loss 0.05 0.998, loss 0.03 0.723 (the superseded 0.05 lines: 0.625 / 0.989 /
+     1.000 / 0.887; R-134-1's n 39 under the 0.05 lines: doubled 0.371). A missed harm call on these cases reads CUT
+     (the input is still cut, under the "no value" label) in all but <= 0.6 % (KEEP) of replicates. NOT simulated: a
+     harmful input that ALSO adds completeness — under option A its positive mean silences the mean-harm line and the
+     count line alone guards it, at power 0.375 against a doubled rate (the residual named in the R-136-20 question).
+     The exact count-line power and the n it needs against a doubled rate (180 at 0.0125 for power 0.80):
+     a1_harm_sim.out A1-HARM-COUNT-* lines.
+   - The I3 KG arm: by the cited-passage predicate its joint rate on the re-pilot is at most 1/26, so it needs >= 1,014
+     questions at n 39 and >= 2,080 at the ruled n 80 (a1_cost.out). Under the rule two bullets down it reads
+     REPORT-ONLY at any pack sized for I1 / I2 (R-136-20: "KG arm report-only"); the STORE-W refresh counts the rate
+     exactly. Rev 3.3: COUNTED on STORE-W, 3/26 (694 questions at n 80; at the ruled 217-question pack ~25.0 exposed —
+     A1AM-RULED-REACH R-136-31 input=I3); I3 stays REPORT-ONLY (R-136-20), and the I3-EW comparison line likewise.
+   - If the STORE-W re-pilot refresh measures a different sigma, harm rate or exposure, C4 is RE-KEYED (section 5's
+     re-run) and the pack size re-computed — the text is amended by citation (new sha) before the tag. The ruled n 80
+     and thresholds do NOT move without an owner ruling (R-135-2 P3). Rev 3.3 IS that amendment. NOT re-run on the
+     STORE-W inputs: the HARM-SIDE power bullet above (computed at the STORE-D OFF rate 7/52; STORE-W reads 22/52) and the
+     x1.082 boundary — both report-only; the C4 floor itself was re-run on the STORE-W histogram.
+   - R1 floor: 15 exposed questions per known-worse line. Below the floor (or power < 0.8 at the named
+     effect): D.2's targeted extension (up to 24 additional questions) FIRST; if still unreachable, the
+     line reads REPORT-ONLY and never condemns an input; a NO-READING input keeps status quo.
+   - An input whose exposed P1 pairs fall below the ruled n reads REPORT-ONLY (no keep/cut verdict; status quo) — the
+     rule's decisiveness is shown only at the ruled n.
+   - I4 reads NO READING while [contradiction].user_visible=false (R-133-10): the reader returns before row
+     visibility (src/km/retrieval/synth_select.py:236@aedf15172), so the fixture cannot surface callouts — status quo
+     (R-116-16).
+
+5. GRADING (OI-532 cited-view; R-132-4) AND THE GRADER (R-136-20 / R-136-21)
+   - The grader sees ONLY the blocks the answer CITED. The rubric is FORKED with the registered wrong-value
+     probe before grading; a row label is not support. Canaries 2/shard, void on miss_rate > 0.10;
+     agreement flag (raw < 0.80) flags "grader-unstable" on the owner summary — a flag, not a void.
+   - THE GRADER is Opus 5.5 (claude-opus-5-5), not Fable 5.1 (R-136-20). ONE pinned switch:
+     eval/tools/claimvalue/grader.py PINNED_GRADER ("opus-5-5"; registry GRADERS = {opus-5-5, fable-5-1}); every grading
+     kit summary and the fold record grader.stamp() — {grader, model, agent_type, instrument_label, c4_floor_metric "action"}. Readings are
+     labelled by that stamp: "opus-5-5-graded" (never "fable-silver"); under the fallback, "fable-5-1-graded". The
+     main reading is graded by ONE grader — never a mix.
+   - RATER CONFINEMENT IS A TOOL PROPERTY: every grading shard is dispatched as the grader's installed .claude/agents/
+     type (opus: oi537-grader-opus; fable: oi537-grader-fable; tools Read, Write only), whose sha256 is recorded in the
+     run root and checked installed before the first dispatch, followed by a transcript audit of every Read / Write
+     path. A dispatch with no subagent_type (a general-purpose agent) is refused. (The re-pilot's shards were
+     dispatched as general-purpose "Fable GRADING agent" prompts; that form is retired.)
+   - BEFORE THE TAG — the Opus grader's noise is RE-MEASURED on the STORE-W re-pilot refresh (section 8), graded by
+     oi537-grader-opus with this file's rubric and kit, and the C4 sim is RE-RUN with it. The MEASUREMENT (the two
+     inputs the C4 sim reads, from the refresh fold over its Opus-graded units — the same two that
+     a1_decisiveness_sim.load_inputs reads on STORE-D):
+       (i)  sigma_diff = the population SD of the paired BASE − NOISE P1 completeness differences over the refresh's
+            questions (fold key readability_repilot.sigma_diff; STORE-D Fable value 0.0924);
+       (ii) the harm histogram = the per-unit harm counts of the refresh's BASE and NOISE units (STORE-D Fable: 7 of 52
+            harmed).
+     Reported BESIDE them, never a sim input (the grader-attributable part, from the refresh's 15 % agreement copies —
+     the fold's agreement block): raw agreement and kappa, harm_bucket_raw_agreement and completeness_P1_abs_diff_mean
+     (STORE-D Fable: raw 0.9361, kappa 0.8980, harm bucket 0.8727, P1 abs diff 0.0263 over 42 P1 pairs —
+     eval/reports/session-134/acards/a1/repilot/fold-lines-repilot.json agreement keys).
+     Rev 3.3 — MEASURED on the STORE-W refresh (Opus 5.5, eval/reports/session-136/a1refresh/run-main/records/S5-fold.txt):
+     sigma_diff 0.0976 over 20 pairs, harm 22 of 52 units harmed (A1RF-FOLD-C4-INPUTS); beside them, agreement raw
+     0.9512, kappa 0.9196, harm bucket 0.9167, P1 abs diff 0.0312 over 8 P1 pairs, n 82, flag false (A1RF-FOLD-AGREEMENT);
+     canaries 10 planted, 0 missed (A1RF-FOLD-CANARIES).
+     sigma_diff is the WHOLE-PIPELINE BASE − NOISE contrast (generation resampling AND grading) measured under the
+     Opus grader — the right input for a rule whose noise bar IS that contrast; it is not grader noise alone.
+     THE RE-RUN: eval/reports/session-136/lanes/a1r3/c4/a1r3_c4_action.py --units <the refresh's local-only graded
+     units> --fold <the refresh fold json> --label STORE-W-opus (4,000 replicates, same seeds, n 80, option A), its
+     output committed. It ASSERTS the units' sha256 = the fold's local_only["graded-units.jsonl"] and pstdev(BASE −
+     NOISE P1) = the fold's readability_repilot.sigma_diff, and REFUSES --units without --fold
+     (eval/reports/session-136/lanes/a1r3/gates/c4-fold-assert.out: known-good rc 0, byte-modified units refused;
+     c4-action-determinism.out: the refusal, rc 2). Its A1R3-FLOOR-ACTION "sigma" line reads the floor BY ACTION on
+     all four numbers (P_SAME_ACTION >= 0.95 AND P(correct action) >= 0.95, known-better AND known-worse), each with
+     its Monte-Carlo SE. That line is built by the SAME code the rule uses: the script imports claimvalue.grader,
+     builds each reading with grader.C4Reading.from_verdict_probs from the per-verdict tables it prints, reads
+     grader.FLOOR and prints reading.passes_floor(); each A1R3-C4A line ends with the cell's exact per-verdict counts.
+   - THE GRADER RULE (R-136-21, amending R-136-20's stop rule; read BY ACTION per R-136-26), a non-model mechanism:
+     `python -m claimvalue.grader_decision --opus <the STORE-W-opus re-run output> [--fable <the STORE-D C4 output>]
+     --expect-opus-label STORE-W-opus` [Rev 3.3, item (A1): the reader also refuses (exit 3) --opus / --fable bytes that
+     are identical and an --opus output whose sigma cells carry another label]
+     parses the "sigma" n 80 A1R3-C4A lines of each output, rebuilds the exact per-verdict tables from their counts,
+     and passes them to grader.select_grader, which takes ONLY (known-better, known-worse) per-verdict table pairs and
+     builds the action reading itself (a pre-built C4Reading, a strict figure or a partial table REFUSES); it prints
+     ONE keyed line "A1R3-GRADER-DECISION opus=<label>:<MEETS|BELOW> fable=<…|absent> -> <decision>" and refuses
+     (exit 3) a wrong-alpha / wrong-metric output, a missing or duplicated sigma cell, n other than 80, counts not
+     summing to reps, or an Opus miss with no --fable output (eval/reports/session-136/lanes/a1r3/gates/
+     grader-decision.out: the committed C4 output as Opus -> opus-5-5; its sigma+25 % cells relabelled as an Opus
+     output with the committed file as Fable -> fable-5-1; the same with no --fable -> REFUSED). The decision line is
+     committed; nobody transcribes a number into the rule. Rev 3.3 — EXECUTED: eval/reports/session-136/a1refresh/c4/
+     grader-decision.out "A1R3-GRADER-DECISION opus=STORE-W-opus:MEETS fable=STORE-D-fable:MEETS -> opus-5-5" (rc 0,
+     c4/c4.rc), so the first branch below applies: PINNED_GRADER stays "opus-5-5", labels "opus-5-5-graded":
+       Opus re-run MEETS the floor -> the grader stays Opus 5.5; C4 is re-keyed to the STORE-W-opus lines.
+       Opus re-run BELOW the floor -> the grader REVERTS to Fable 5.1 (claude-fable-5-1) with NO re-ask (R-136-21),
+         using the Fable noise input option A was simulated with: C4 stays keyed to the A1R3-C4A label=STORE-D-fable
+         lines above (action P_SAME 0.9753 / 0.9773, P(correct action) 0.9875 / 0.9885 — at or above the floor, +7.4
+         MC-SE); PINNED_GRADER is set to
+         "fable-5-1" by a reviewed commit and the labels read "fable-5-1-graded".
+       Only if the Fable reading ALSO misses the floor is the owner re-asked; nothing is silently adopted (R-135-2 P3 /
+         P9). (Option A's own note named n 100 for that case; at 4,000 replicates n 100 does not reach the floor at
+         sigma +25 % — section 4 — so a re-ask must carry that re-measured figure, not the note.)
+     Note (Fable A1R3 r1, re-stated): R-136-21 fixes the Fable branch at the STORE-D inputs, so the Fable line is the
+     committed C4 line above and MEETS the action floor (+7.4 MC-SE; on the strict count it would read BELOW, 0.9404 —
+     which is why R-136-26 matters to this rule); the "Fable also misses → re-ask" branch is reachable only if that
+     line is re-computed on other inputs. Because the known-worse action reading is scale-free, the grader test is
+     decided by the KNOWN-BETTER power side: a measured Opus sigma_diff above about 0.100 (the committed boundary,
+     x1.082 of 0.0924, section 4) misses it, a lower one is expected not to, at the STORE-D harm histogram — the
+     decision reads the re-run itself [Rev 3.3, item (A3)]. (The STORE-W measurement, 0.0976, MET it at +1.3 MC-SE.) And since sigma_diff mixes generation and grading noise, an Opus miss caused by higher STORE-W
+     generation noise would be read against Fable's older STORE-D input — the reading's repeatability could then be
+     overstated; that residual is named here, not re-ruled.
+6. DETERMINISM AND INTEGRITY
+   - Seeded permutation (10,000); byte-deterministic fold (the fold script is committed and re-run
+     byte-identical); every figure cited by key from the fold output.
+   - Serve-identity guard at every leg start/end (engine-reported roots of km-generate, km-rerank, both
+     retrieval embeds); a change voids the leg and stops the chain.
+
+7. COST (report-only, never a bar)
+   - km-generate time per ask per arm FROM THE GATEWAY LEDGER; rows/pages/tensions shown+cited per ask;
+     context tokens; finish_reason=length rate.
+
+8. SEQUENCE AFTER THIS FILE
+   BUILD items before the drive: (a) the MAIN-MODE fold that calls readability.input_effect / COMPARISON_EFFECT — today
+   their only non-test callers are the pilot / re-pilot folds, and those call input_effect only to show it is REFUSED
+   (eval/reports/session-136/lanes/a1/gates/input-effect-callers.out); (b) the STORE-W re-pilot refresh runs the A1-R2
+   driver, which records kg_only_passage_cited, so the I3 rate is COUNTED rather than bounded.
+   (a, continued) the main-mode fold passes EVERY verdict() line through readability.require_rev3 (refuses a line not at alpha_keep =
+   alpha_harm = 0.0125 — the 0.05 default stays only for the committed lane-A1 sims), prints readability.rev3_header()
+   on its header line (keyed), and records grader.stamp() (c4_floor_metric "action"); its unit test pins
+   verdict(...)["alpha_harm"] == ALPHA_HARM_REV3 on every line it writes.
+   (c) the controller installs the oi537-grader-opus and oi537-grader-fable agent types (drafts: session-136 lane
+   A1R3 REPORT) and records their sha256.
+   (d) the refresh / main grading-kit STAGER moves the SHA256SUMS check to the CONTROLLER before dispatch and writes NO
+   run instruction into the dispatch text: the re-pilot stager told graders to "First run: bash VERIFY.sh"
+   (eval/reports/session-134/acards/a1/repilot/stage_repilot_grading_kit.py:40@679e4b55c), which a Read/Write-only
+   agent type cannot do.
+   Owner rulings on n / harm alpha (R-136-20) and the action count (R-136-26), done → C4 and section 4 re-keyed (Rev 3.1,
+   done) → INSTALL the two grader agent types, WAIT for the harness's "New agent types are now available" notice, RECORD
+   each file's sha256 in the refresh run root (BUILD (c)) → STORE-W re-pilot refresh on STORE-W clones (sigma / harm /
+   exposure re-measured; BASE / NOISE at rerank_keep_top 38), GRADED BY OPUS 5.5 (oi537-grader-opus; stager per BUILD
+   (d)) → the section 5 C4 re-run (--units + --fold) and grader rule BY ACTION (claimvalue.grader_decision; C4 re-keyed by citation) → Fable fill
+   check of THIS file [Rev 3.3: every step up to and including the C4 re-key is DONE (refresh S5-FOLD-OK, decision
+   opus-5-5, this amendment) and the pack-size ruling R-136-31 (217 questions, section 1); NEXT the Fable fill check of
+   these bytes]
+   (--require-review) → tag s134-pin-prereg-cv → main drive on STORE-W clones → grading → fold → reading relayed AFTER
+   its Fable review (R-115-2) → the per-input owner rulings (one decision per message; I1's is the fact-table keep/disable) + the OI-538 monitor read
+   beside.

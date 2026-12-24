@@ -1,0 +1,16 @@
+{
+  "suite": "retrieval",
+  "version": "1.0.0-synthetic",
+  "provenance": "synthetic",
+  "content_hash": "6854a331a92c11e635ddb70b0d00abbaa67bef658908722022d3b26bcc17586c",
+  "item_count": 108,
+  "strata_counts": {
+    "en-en": 25,
+    "ru-ru": 28,
+    "en-ru": 22,
+    "ru-en": 23,
+    "visual": 10
+  },
+  "annotation": {},
+  "created": "2026-07-06"
+}

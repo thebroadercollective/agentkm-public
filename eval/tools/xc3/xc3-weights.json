@@ -1,0 +1,117 @@
+{
+  "schema": "xc3-weights/1",
+  "design": {
+    "file": "/home/user/km-runs/s146/xc3/DESIGN-XC3.txt",
+    "revision": "r1",
+    "sha256": "65da42ea062d500bf50eada5572da74454ca89fde5bb9bd6a14e1e6f6241e1d5",
+    "sections": "4.1-4.9, 2.6, 2.7, 3.3",
+    "ruling": "R-146-46: no automatic threshold; the owner chooses"
+  },
+  "note": "Pre-declared (DESIGN-XC3 4.9) before any candidate figure and before any arm's Leg S label is scored. Exact numbers are decimal or fraction STRINGS, read with fractions.Fraction. Nothing here acts: every figure is information for the owner.",
+  "measures": [
+    {"id": "FR", "name": "facts right", "definition": "READING A: key facts CORRECT / key facts (weighted, 3.3)", "leg": "S", "source": "labels", "weight": "0.25", "higher_is_better": true},
+    {"id": "FS", "name": "facts supported", "definition": "1 - READING B's U share (weighted, 3.3)", "leg": "S", "source": "labels", "weight": "0.20", "higher_is_better": true},
+    {"id": "FK", "name": "facts kept", "definition": "M9.coverage of today's fact units", "leg": "R", "source": "label-free", "weight": "0.10", "higher_is_better": true},
+    {"id": "NC", "name": "names clean", "definition": "1 - FH (weighted, 2.6; concept-clause map)", "leg": "R", "source": "names round", "weight": "0.15", "higher_is_better": true},
+    {"id": "NK", "name": "names kept", "definition": "HR (weighted, 2.6; concept-clause map)", "leg": "R", "source": "names round", "weight": "0.15", "higher_is_better": true},
+    {"id": "RC", "name": "relations citable", "definition": "M8.located_share", "leg": "R", "source": "label-free", "weight": "0.15", "higher_is_better": true}
+  ],
+  "measure_weights_sum": "1",
+  "languages": {
+    "all": ["en", "ru", "zh", "fa"],
+    "table_blocks": ["en", "ru", "zh", "fa"],
+    "fa_block_apart": true
+  },
+  "scores": {
+    "S": {"weights": {"en": "1/2", "ru": "1/2"}, "definition": "S = 1/2 S_en + 1/2 S_ru (the two languages in which this test can separate prompts)"},
+    "S4": {"weights": {"en": "5/14", "ru": "5/14", "zh": "2/14", "fa": "2/14"}, "definition": "S4 = 5/14 S_en + 5/14 S_ru + 2/14 S_zh + 2/14 S_fa (each language by its share of the 56 test documents)"}
+  },
+  "arithmetic": {
+    "D": "D(arm, m, L) = 100 x [ f_m(arm, L) - f_m(T, L) ]",
+    "S_L": "S_L(arm) = SUM over m of W_m x D(arm, m, L)",
+    "benefit": "the sum of the positive terms (language weight x W_m x D) of a score",
+    "regression": "the sum of the negative terms of a score; score = BENEFIT + REGRESSION",
+    "t_reference": "f_m(T, L): Leg R T1 and T2 pooled (sums); Leg S the two reps pooled",
+    "missing_cell": "a (measure, language) an instrument check withholds for ANY arm, or without a denominator for any arm, is missing for ALL arms; that language's S_L uses the remaining cells with the measure weights re-scaled to sum 1; the first line names the cell and why",
+    "normalisation": "none; no cap; no threshold"
+  },
+  "w3": {
+    "primary": "0.5",
+    "sensitivities": ["1", "0"],
+    "rule_names": "2.6 per reader: w = 1 when each first reader's own reading equals the final value of the map, else w3; final unsure or UNRESOLVED: out",
+    "rule_legs": "3.3: w = 1 when reads 1 and 2 alone fix y, else w3; a unit no reader decided w = 1; settled_by 'unknown' w = 1, counted",
+    "reading_a_max_third_labels": 10,
+    "rate": "SUM w_i y_i / SUM w_i over the figure's population"
+  },
+  "maps": {
+    "primary": {"id": "concept_clause", "m12_key": "final"},
+    "strict": {"id": "strict", "m12_key": "strict", "definition": "N only"}
+  },
+  "handle_rules": {
+    "R0": {"id": "any_record", "definition": "a handle = an entry with at least one named record (named-only or mixed); T: any entry"},
+    "R4": {"id": "every_record", "definition": "a handle = an entry whose every record is named; mixed in no numerator; T: any entry"}
+  },
+  "names_blocks": {
+    "S": {"draw_positions_first": 1, "draw_positions_last": 37, "slice": [0, 37], "per": "language"},
+    "H": {"draw_positions_first": 41, "draw_positions_last": 77, "slice": [40, 77], "per": "language", "held_out": "by chunk; the 56 documents are shared with block S"},
+    "skipped_positions": [38, 39, 40],
+    "draw": "6fb3afaa",
+    "score_block_R0": "S"
+  },
+  "leg_s": {
+    "view": "union",
+    "reps_pooled": true,
+    "print_beside": ["pass1", "U_or_P", "drift", "conflict_keys_out"],
+    "conflict_keys_primary": "kept (the merge's conflict keys stay in the primary FR / FS; FR / FS printed again with them out)"
+  },
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 20261130,
+    "range": "95 % percentile interval (2.5th and 97.5th of the draws)",
+    "clusters": {
+      "leg_R": {"unit": "document", "measures": ["FK", "NC", "NK", "RC"], "one_draw_for_all": true},
+      "leg_S": {"unit": "passage", "measures": ["FR", "FS"], "one_draw_for_both": true}
+    },
+    "legs_and_languages_drawn_apart": true,
+    "paired": ["arm - T", "arm - X", "top - each other arm"],
+    "same_draws_for_every_range": true
+  },
+  "yardstick": "the score of T's first half (T1, rep 0) minus that of its second half (T2, rep 1), each against pooled T; FK of a half = its coverage of the other half's units",
+  "readings": [
+    {"id": "R0", "primary": true, "w3": "0.5", "map": "concept_clause", "handle": "any_record", "labels": "PRIMARY", "names_block": "S", "measure_weights": "4.1"},
+    {"id": "R1", "w3": "1"},
+    {"id": "R2", "w3": "0"},
+    {"id": "R3", "map": "strict", "applies_to": ["NC", "NK"]},
+    {"id": "R4", "handle": "every_record"},
+    {"id": "R5", "labels": "ROUND2", "applies_to": ["NC", "NK"]},
+    {"id": "R6", "measure_weights": "equal", "weight_each": "1/6"},
+    {"id": "R7", "is": "S4", "printed": "on the score lines, not in the readings table"},
+    {"id": "R8", "names_block": "H", "applies_to": ["NC", "NK"]}
+  ],
+  "readings_rule": "each reading changes only what it names; every other parameter is R0's; S and S4 recomputed under each; no reading acts",
+  "arms": {
+    "order": ["T", "X", "A", "B", "C"],
+    "variants": {"T": null, "X": "xp1", "A": "xp2a", "B": "xp2b", "C": "xp2c"},
+    "run_order": ["B", "A", "C"],
+    "closed": true
+  },
+  "words": {
+    "BETTER": "the 95 % range of the difference against T lies wholly above 0",
+    "WORSE": "the 95 % range lies wholly below 0",
+    "NO CLEAR DIFFERENCE": "otherwise",
+    "chance_note": "with 6 measures x 4 languages x 4 arms about 5 such words appear by chance alone"
+  },
+  "recommendation": {
+    "top": "the arm with the highest value of the score (T included: score 0, REGRESSION 0)",
+    "not_separated": "every arm whose difference from the top has a 95 % range that includes 0",
+    "separation_range": "the paired 95 % percentile range of S(top) - S(arm) (and of S4(top) - S4(arm)) for each other arm, on the same 2,000 cluster draws (seed 20261130) as every other range",
+    "prefer_in_order": [
+      "the smaller REGRESSION in absolute value",
+      "the arm with no WORSE cell in zh or fa",
+      "X if it is one of them",
+      "the shorter unit prompt"
+    ],
+    "two_scores": "applied to S and to S4 alike; the same arm: recommended; different arms: name both, the languages that make the difference and by how much; the owner weighs it",
+    "always_lists": ["the WORSE cells of the named arm(s), zh and fa included", "whether the readings' order is stable", "for a candidate, whether its place against X holds under R8"]
+  }
+}

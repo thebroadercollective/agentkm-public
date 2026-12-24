@@ -1,0 +1,179 @@
+PRE-REGISTRATION — G.8 LANGUAGE SPOT CHECKS (de, es), REPORT-ONLY, rule spot-check-S-ranges-v2 — revision r2
+=====================================================================================================================
+STATUS: FINAL BYTES, NOT YET TAGGED — committed by lane G8RUN (session 131) after the Fable pre-execution r1 fold. The
+controller binds a tracked Fable review to THESE bytes (PLAN: eval/packs/spot-check/PREREG-g8-w9-r2.txt, PLAN_SHA256 = their
+sha256), then cuts the annotated, pushed tag (proposed g8-prereg-w9-r2) on this commit. FROM HERE THIS FILE IS NEVER
+EDITED; a change is a new revision with its own review and tag. Nothing reads labelled inputs before the tag (CLAUDE.md
+"counts only before a PREREG tag").
+Plan: eval/reports/session-131/d2p/PLAN-r5.txt (sha256 737ec2cc56de5939905143434c36ca715cb6e0b07972adb6f50657d72c67f4ab),
+section 3 (R1-R5). Build: lane G8W3 (eval/reports/session-131/g8w3/REPORT.txt). Supersedes, for G.8 only, the session-64
+protocol's matcher (docs/runbooks/language-spot-check.md section 4 "The matcher is PINNED to the leg-2 structured
+matcher" — fix-plan W3, eval/reports/session-108/fixplan/PLAN.txt:199-200: "Swapping the matcher CHANGES THE
+INSTRUMENT, so W3 is a new registered rule (a v2 rule id + PREREG revision, recorded in the addendum)"; the addendum
+record is the controller's records act).
+
+OWNER RULING IN FORCE: R-131-13 (2026-10-15), verbatim "A, report only" (eval/reports/session-131/owner-rulings.txt:64-66,
+the verbatim answer on :66; main a2ce46a4f). G.8 runs REPORT-ONLY on fact_match policy S; no spot_check_% row is written;
+the de/es lang.spot_check_due alert stays red until the matcher pins; a FAIL reading still goes to the owner (R-127-8).
+Rulings the rule id carries (stamped in every scores.json as `rulings`): R-131-13, S117-Q125, R-116-33, R-108-9, R-108-24.
+
+=== TEST CARD ===
+C0 DECISION
+  PASS -> record the report-only PASS (both range ends PASS) in OI-471 and CURRENT-STATE, write NO gate row (S117-Q125), and file G.8's governing write as a deferred row whose trigger is "a policy-S pin is recorded"; lang.spot_check_due stays red, annotated "measured report-only PASS"; for es the report states "first reading in es: proxy-calibrated (L2)".
+  FAIL -> relay the failing reading with its ledger to the owner at once as a decision (section 12 Q-FAIL): amend S117-Q125 for that language and write the demoting rows, or hold; nothing is written meanwhile; an es FAIL is stated as proxy-calibrated (L2).
+  NO READING -> record the cause (the range ends disagree, a merge refusal, a short control kind, a span mismatch = an invariant-1 incident) and file a trigger row to re-read at K = 500 or after an S pin; no owner question.
+C1 IRRELEVANCE AUDIT
+  IRRELEVANT-PAIRS: policy S reads values AGAINST THE SOURCE, so its irrelevance class is two verbatim renderings of one fact. On both frozen packs, whitespace rewrites of every claim (double spaces, NBSP) flip ZERO item verdicts. Non-verbatim rewrites (case, a trailing period, guillemets, NFD) are rare in real data (every silver value and 95-98 % of claim values are located verbatim in the CHUNK text the raters saw — not a canon-span statement), and by the transitions p11 prints they move items INTO the UNDECIDED range (de target: uppercase NO_MATCH->UNDECIDED 642; trailing period MATCH->UNDECIDED 323, NO_MATCH->UNDECIDED 959; guillemets 345 / 1031; NFD NO_MATCH->UNDECIDED 101), with ONE move out of it (trailing period UNDECIDED->NO_MATCH 1) and no MATCH<->NO_MATCH crossing. The digit-separator rewrite (1234 -> 1,234) is NOT meaning-preserving under the German convention, so for de it belongs on the KNOWN-DIFFERENT side: there the matcher reads 15 target / 4 control MATCH->NO_MATCH and 31 UNDECIDED->NO_MATCH, as fact_match intends (an ambiguous 1,500 stays a literal). The range verdict moves under none of the seven. Known-different values sharing one sentence: 4 read NO_MATCH, 2 UNDECIDED (3.141 vs 3141 and 2,345 vs 2.345: an ambiguous separator stays a literal) and 1 MATCH ("5 %" vs "5", a unit-blind number agree, disclosed in ledger L3).
+    EVIDENCE: eval/reports/session-131/d2p/probes/p11_s_irrelevance_attribution.out#S-IRRELEVANT de-2026-09-10 double_spaces
+    EVIDENCE: eval/reports/session-131/d2p/probes/p11_s_irrelevance_attribution.out#S-IRRELEVANT de-2026-09-10 trailing_period
+    EVIDENCE: eval/reports/session-131/d2p/probes/p13_verbatim_rates.out#VERBATIM de-2026-09-10 target
+    EVIDENCE: eval/reports/session-131/d2p/probes/p11_s_irrelevance_attribution.out#KNOWN-DIFFERENT-TOTAL
+  ATTRIBUTION: every silver fact the matcher does not MATCH is classed by its best candidate's policy-S state (de target / control): NO_MATCH-value 0.3459 / 0.2937, UNDECIDED-entity 0.1782 / 0.1056, UNDECIDED-value-partial 0.0778 / 0.0803, NO_MATCH-anchor 0.0257 / 0.0031. The registered rule excludes the non-target UNDECIDED classes mechanically: they move only the UPPER end, and a verdict is read only when both ends agree (R-108-24 fallback (2)). The matcher's recorded MATCH and NO_MATCH errors (M4: B1 point de 0.825 / en 0.875; B2 de 39/39) are folded into C4's simulation, not assumed away.
+    EVIDENCE: eval/reports/session-131/d2p/probes/p11_s_irrelevance_attribution.out#S-ATTRIB de-2026-09-10 UNDECIDED-entity
+    EVIDENCE: eval/reports/session-131/d2p/probes/p11_s_irrelevance_attribution.out#S-ATTRIB de-2026-09-10 NO_MATCH-value
+C2 CORPUS FITNESS
+  ITEM AUDIT: every chunk carrying a sampleable de/es claim on the fresh store was audited: html/de has 757 (FIT 659), html/es 657 (FIT 571), with 0 graphic-dropped and 0 not-retrievable. FIT = chunk language is the label, >= 200 characters, not dropped. Span identity on a real dry draw (html/es, 150 claims): 150/150.
+    EVIDENCE: eval/reports/session-131/d2p/probes/p06_item_audit.out#ITEM-AUDIT html/de: chunks-with-claims 757
+    EVIDENCE: eval/reports/session-131/d2p/probes/p06_item_audit.out#ITEM-AUDIT html/es: chunks-with-claims 657
+    EVIDENCE: eval/reports/session-131/d2p/probes/p06_item_audit.out#LEGIBILITY machine span identity
+  COUNTS: K = 400 FIT chunks per arm under a 20 % per-document cap. html/de reaches 567 and html/es 571, so both fill. The EN html control, counted in the same units, has text FIT 5,560 (5,151 reachable under the cap at K = 400) and table FIT 410 (all reachable), enough for German's table share of about a third. Every other de/es cell falls short and stays unmeasured (section 5). No acquisition is needed.
+    EVIDENCE: eval/reports/session-131/d2p/probes/p06_item_audit.out#CHUNK-CAP html/de: docs 20
+    EVIDENCE: eval/reports/session-131/d2p/probes/p06_item_audit.out#CHUNK-CAP html/es: docs 30
+    EVIDENCE: eval/reports/session-131/d2p/probes/p12_en_control_fit.out#EN-CONTROL-FIT html/table
+C3 PASSABILITY
+  KNOWN-GOOD PASSES: the REGISTERED instrument EXECUTED end to end (policy S with no cosines and no judge, both range ends, macro recall, R-2, recall-only 0.20, power) on REAL Fable labels and REAL claims. English read as the "language" against an independent English control (same extractor and language, so the truth is PASS) gives PASS at both ends.
+    EVIDENCE: eval/reports/session-131/d2p/probes/p09_policy_s_frozen.out#KNOWN-GOOD-S en-of-de-2026-09-10-vs-en-of-zh-2026-09-22
+  KNOWN-BAD FAILS: the same instrument on the REAL de arm with a degraded extractor (60 % of claims dropped, half the sampled values swapped for another value on the same chunk, seeded) gives FAIL at both ends.
+    EVIDENCE: eval/reports/session-131/d2p/probes/p09_policy_s_frozen.out#KNOWN-BAD-S degraded-on-de-2026-09-10
+C4 REPEATABILITY
+  P_SAME_KNOWN_BETTER: 1.000
+    (es: proxy profile, L2; at K400 the M4 point rates; sized at the cells' Wilson bounds in section 6 / p14)
+    EVIDENCE: eval/reports/session-131/d2p/probes/p10_s_decisiveness_sim.out#S-SIM K400 matcher_error=M4 | KB-es
+  P_SAME_KNOWN_WORSE: 0.973
+    (es: proxy profile, L2; under the miss rate's Wilson UB 0.980, under BOTH rates' Wilson bounds 0.823 — section 6)
+    EVIDENCE: eval/reports/session-131/d2p/probes/p10_s_decisiveness_sim.out#S-SIM K400 matcher_error=M4 | KW-es-on-zh
+  RERUN: each real language arm re-read under the registered instrument against the OTHER pack's independent English control (another set of real Fable lane calls on another draw of the same population) gives the same verdict as against its own control, for de and zh; and the KNOWN-WORSE arms re-read against the other pack's control stay RANGE FAIL (degraded-de vs en(zh-pack), degraded-zh vs en(de-pack)). A fresh language-side re-label is not possible at zero cost (section 7).
+    EVIDENCE: eval/reports/session-131/d2p/probes/p09_policy_s_frozen.out#RERUN-S de-2026-09-10 language arm
+    EVIDENCE: eval/reports/session-131/d2p/probes/p14_c4_sensitivity.out#C KW-RERUN de-2026-09-10/degraded
+  DETERMINISTIC SCORING: every case was scored twice from frozen inputs and the serialisations are byte-identical (10 of 10); the bootstrap is seeded per case. ACROSS processes too: the lane's re-run and the r2 reviewer's re-run (reviews/r2/p09.rerun.out etc.) reproduced every p09-p13 output byte for byte.
+    EVIDENCE: eval/reports/session-131/d2p/probes/p09_policy_s_frozen.out#DETERMINISM-S all 10 cases
+STAGING
+  ZERO-COST: C0-C2 and the C3/C4 probes ran on the frozen packs and on read-only km queries. The tool's own draw, chunk-claims and score made zero model-plane connections, and policy S runs with no embedder and no judge.
+    EVIDENCE: eval/reports/session-131/d2p/probes/p05_plane_need.out#PLANE-NEED model-plane connects across all runs
+END TEST CARD
+
+(The card above is PLAN-r5.txt lines 27-70, byte-identical to PLAN-r4.txt lines 25-68 (cmp at fold r1); its evidence keys
+are the d2p planning probes.)
+
+-------------------------------------------------------------------------------------------------------------------
+1. THE REGISTERED INSTRUMENT (rule id spot-check-S-ranges-v2; code eval/tools/lang_spot_check.py, lane G8W3)
+-------------------------------------------------------------------------------------------------------------------
+RULE ID      spot-check-S-ranges-v2 (`lang_spot_check.RULE_ID`), registered REPORT-ONLY (`RULE_REGISTRY`).
+MATCHER      km.claims.fact_match, policy S, read from the shipped src/km/claims/data/fact_match/policy.toml:
+               policy_sha  1fbefaeaa3a17bae2440da0cf32800bff55ae8da5b34730e7d6fc9ba6a9f5471
+               lexicon_sha b34af725a48d0df744d9fe516007a93c3fade52bd695625c153b05b1faf71605 (qualifiers.toml)
+             TIER 1 ONLY: no embedder (tier 2 abstains), no judge (tier 3) — the CLI offers neither. B5 FAILED for de
+             and was never read for es, so R-108-24 sends the reading to its fallback (2): ranges.
+             Both sides enter by their QUOTE, located in the CHUNK text (claim char offsets index canon, never passed).
+             Per ITEM the best verdict over the chunk's counterparts (MATCH > UNDECIDED > NO_MATCH); never
+             fact_match.align's one-to-one alignment. A policy.toml or qualifiers.toml edit is a different instrument
+             (a new sha) and voids this registration.
+RANGES       LOWER = MATCH only; UPPER = MATCH + UNDECIDED, on both metrics and both arms. The shipped gate rule
+             (`gate_rows`: R-2 both metrics > 0.10 below the matched EN control, OR the recall-only arm at
+             [languages].spot_check_recall_only_delta = 0.20 from the control; n >= 150 on both denominators) runs at
+             EACH end. Range verdict: PASS = both ends PASS; FAIL = both ends FAIL; otherwise INCONCLUSIVE = NO READING.
+             An UNDER-POWERED cell (a denominator below n = 150 at either end) reads UNDER_POWERED = NO READING, never
+             PASS (gate_rows passes an under-powered cell for the write path; the range verdict does not).
+             An under-powered CONTROL beside a powered target is REPORT-ONLY as a verdict: gate_rows' power floor
+             reads the MEASURED cell's denominators only (the session-64 rule, unchanged), so the tool can print PASS
+             there (Fable g8w3 r2 NIT-3, executed); under this PREREG such a control cannot reach `score`, because it is
+             drawn kind-matched at the same K and a short kind REFUSES at the draw — and should one arise anyway, the
+             run kit's `relay` step records the cell as NO READING (cause: under-powered control), never as a PASS.
+ESTIMATOR    recall = MACRO: the mean over sampled chunks carrying >= 1 silver fact of the per-chunk matched share;
+             precision = matched sampled claims / sampled claims (pooled; one sampled claim per chunk).
+             The pooled (micro) recall is printed beside every number as `report_only_pooled` — REPORT-ONLY.
+             Disclosed (PLAN-r5 R4): the estimator was chosen with the frozen readings visible; its effect on the de
+             pack: lower-end gap 0.1152 macro vs 0.1514 pooled, upper 0.0847 vs 0.0750.
+DRAW         `sample --unit chunk --k 400 --per-doc-cap-share 0.2 --seed g8-w9-r2` per arm (`--unit chunk` is the
+             DEFAULT; the claim-unit history draw needs the explicit `--unit claim`):
+               FIT chunks only: chunk language = the label, >= 200 characters, NOT graphic_dropped, in a document of
+               the language (status active/degraded), carrying >= 1 non-superseded claim of the cell's source_type;
+               order = md5("g8-w9-r2:" + chunk_id); per-document cap int(400 x 0.2) = 80;
+               ONE claim per chunk: the min md5("g8-w9-r2:" + claim_id).
+             The EN control: `sample --unit chunk --doc-language en --label en --source-type html --match-kind-mix
+             <language sample>` (same seed and cap; a short kind REFUSES).
+             Cells: html/de and html/es (both fill K = 400; every other de/es cell falls short and stays unmeasured,
+             PLAN-r5 section 5).
+LANES        the blind 2-of-3 Fable lanes with the three pinned rubrics, full sha256 (keyed lines RUBRIC-SHA256 in
+             eval/reports/session-131/d2p/probes/p15_rubric_shas.out, re-printed by this lane as RUBRIC-SHA256-G8W3 in
+             eval/reports/session-131/g8w3/rubric_shas.out; the de and zh pack copies are identical):
+               pass 1  3f8f44292e25204105ee6f41822c0362d613b9c166c88ebdf5369f146e9ebe4f  LANE-RUBRIC-pass1.md
+               pass 2  5a325b46f54275769a59bb9399481aa297ac98d2e4c8bef69c86fc1ee4b06dc2  LANE-RUBRIC-pass2.md
+               pass 3  318179eaaca99d9ad1f76b428c7317023a156ba3e84e6555be3f482eb56beae4  LANE-RUBRIC-pass3.md
+             (under eval/silver/spot-check/de-2026-09-10/); hand-backs counts-only until the reading.
+MACHINE LEG  span identity 100 % on every sampled claim (`machine`); a mismatch STOPS the leg (an invariant-1 incident).
+OUTPUT       `score` writes scores.json with report_only true, rule_id, rulings, the matcher record (policy id + sha,
+             lexicon sha, embedder null, judge null), both ends' readings and gate rows, the range verdict, the pooled
+             report-only reading, `would_write: []`. `write-gates` REFUSES it (exit 2, before any DB connection).
+
+-------------------------------------------------------------------------------------------------------------------
+2. C0 ACTIONS AS RULED (R-131-13)
+-------------------------------------------------------------------------------------------------------------------
+PASS        -> records (OI-471, CURRENT-STATE) + a deferred row "governing write when a policy-S pin is recorded"; no row.
+FAIL        -> the Q-FAIL template (PLAN-r5 section 12) to the owner at once; nothing written meanwhile.
+NO READING  -> record the cause + a trigger row (re-read at K = 500 or after an S pin); no owner question.
+
+-------------------------------------------------------------------------------------------------------------------
+3. WHAT THE BUILT TOOL READS ON THE FROZEN PACKS (lane G8W3, P1/P2)
+-------------------------------------------------------------------------------------------------------------------
+The built tool reproduces every p09 reading key for key (eval/reports/session-131/g8w3/probes.out, P1-* lines), and its
+`score` CLI writes byte-identical scores.json from two separate processes on both packs (P2-* lines).
+
+-------------------------------------------------------------------------------------------------------------------
+4. RUN FILLS (lane G8RUN, executed at kit build BEFORE the tag; counts and hashes only; kit eval/reports/session-131/g8run/)
+-------------------------------------------------------------------------------------------------------------------
+DUE SET     re-read on km READ ONLY through `km.claims.spot_check.due_languages` (g8run/probes/due.out):
+              due {de: 1660, es: 2052}, stale {}; spot_check rows on km 0; job-idle (queued + running) 0;
+              EXTRACTOR_VERSION extractor-v1.3-zh-hintenum. The due set IS {de, es}: both cells are measured.
+DRAW        executed at the registered seed g8-w9-r2 (K 400, cap 20 % = 80, `--unit chunk`) on km READ ONLY
+            (an engine with default_transaction_read_only=on, database asserted: g8run/probes/ro_guard_probe.out) BEFORE
+            the tag — the draw reads no label, and it is deterministic, so the run re-draws it (`verify-draw`) and STOPS
+            on any id-list change (g8run/probes/draw-record.json):
+              html/de       400 chunks, 20 docs, max/doc 80, kinds table 99 / text 301, machine 400/400, id-list a0d809f4f8f176e0
+              EN for de     400 chunks, 150 docs, max/doc 21, kinds table 99 / text 301, machine 400/400, id-list 82be03c0a386e189
+              html/es       400 chunks, 30 docs, max/doc 39, kinds table 8 / text 392, machine 400/400, id-list 4378c5e7ee8f6792
+              EN for es     400 chunks, 151 docs, max/doc 23, kinds table 8 / text 392, machine 400/400, id-list 9a0600d964088226
+              chunk-claims  de 17,466; EN(de) 18,413; es 8,161; EN(es) 16,616.
+            The two target draws are the lists lane G8W3 drew (g8run/probes/draw_crosscheck.out: g8w3 form f7d06e39dfd8ae92
+            / 5907d1f211b1325a, equal). Span identity (the machine leg) 1600/1600.
+POOL        ONE blind pool (runbook section 4): the four arms' 1,600 rows de-duplicated by chunk id = 1,291 chunks (309 EN
+            chunks are shared by the two controls and labelled once; each language is still scored against its OWN
+            control). Fields chunk_id, title, source_type, section_path, kind, text; order md5(chunk_id).
+SHARED      the two EN controls share 309 of their 400 chunks (301 text + 8 table; a deterministic consequence of one
+CONTROLS    seed + the kind match, not a choice), labelled ONCE: the de and es readings are therefore NOT independent of
+            each other — a rater error on a shared chunk enters both controls identically, and a joint FAIL/FAIL is
+            partly one event. The per-language verdict rule and C4 (each language against its own control) are
+            unchanged; this line is carried into the reading's imperfection ledger (Fable pre-exec r1 MINOR-2).
+BATCH CAP   no batch of any pass carries more than 45,000 chunk-TEXT characters (labels not counted) and none more than
+            30 chunks (pass 1 / 2) or 180 items (pass 3): contiguous packing in the seeded order below, a new batch where
+            the next chunk would exceed a cap (Fable pre-exec r1 MINOR-1; the largest batch is then 44,962 characters).
+LANES       pass 1: 47 batches in pool order; pass 2: 47 batches — the sorted chunk ids shuffled by
+            Random("g8-w9-r2|pass2") and each chunk's labels shuffled by its own Random("g8-w9-r2|pass2|<chunk_id>"), so
+            the order and the batch count are fixed by the pool alone, before any label exists; every pool chunk is
+            audited (additions allowed on any chunk); pass 3: the pass-2 additions grouped by chunk, shuffled by
+            Random("g8-w9-r2|pass3"), packed under the caps (48 prompt files written; more = STOP, controller decision).
+            One stateless `g8-rater` (tools Read, Write; claude-fable-5-1) per batch, prompt = the FILE path; hand-backs
+            counts only. Dispatches 47 + 47 + an estimated 12-26 = about 106-120 plus re-dispatches (PLAN-r5 section 9
+            budgeted 122 without the overlap credit; g8run/probes/dispatch_tokens.out).
+CONTRACT    a rater output that is not strict JSONL, carries a foreign chunk id or an empty schema field, a verdict other
+            than exactly confirm / reject, an unechoed or orphan echo, or (pass 3) an addition is moved aside and its
+            batch re-dispatched to a FRESH rater. These mirror the merge's own refusals (`_refuse_on_broken_coverage`)
+            per batch; they never edit a label.
+SPLIT       a WHOLE batch that breaks the contract twice (the likely case: a dense batch truncated twice) is split once
+            into two contiguous halves at its chunk-text midpoint (NNa / NNb), each rated by a FRESH rater; their prompt
+            files are written at kit build. A half that breaks twice STOPS (controller decision); a half never splits.
+EVAL RUN ID silver:<lang>:<run date>:extractor-v1.3-zh-hintenum:tiers-r3 (stamped in scores-<lang>.json; nothing written).
+            <run date> = the UTC date of the first `score` run, fixed once in the runline and passed explicitly
+            (`--run-date`, required), so a re-run of `score` on another day is byte-identical.
+RELAY       counts and verdict words only until the Fable review of the reading (S6); a control denominator below
+            n = 150 at either end reads NO READING (section 1 RANGES, the under-powered-CONTROL sentence).

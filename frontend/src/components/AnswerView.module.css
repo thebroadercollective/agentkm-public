@@ -1,0 +1,150 @@
+/*
+ * AnswerView (session 138 lane L-A): the answer set as reading prose (Source Serif 4, measured line) with
+ * numbered source marks. Markdown rendering itself stays in the shared <Markdown>; this file owns the prose
+ * typography for answers and the marks — the citation <-> source link is the one place the design spends
+ * its boldness.
+ */
+.answer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+/* `.answer .prose` outranks Markdown.module.css's single-class `.markdown` rule. */
+.answer .prose {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-prose);
+  line-height: var(--line-height-prose);
+  max-width: var(--measure-prose);
+  color: var(--ink);
+  overflow-wrap: break-word;
+}
+
+.answer .prose p,
+.answer .prose ul,
+.answer .prose ol {
+  margin: 0 0 0.85em;
+}
+
+.answer .prose li {
+  margin: 0.25em 0;
+}
+
+.answer .prose ul,
+.answer .prose ol {
+  padding-inline-start: 1.4em;
+}
+
+.answer .prose h1,
+.answer .prose h2,
+.answer .prose h3,
+.answer .prose h4 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: var(--ink);
+  margin: 1.3em 0 0.45em;
+  line-height: var(--line-height-4);
+}
+
+.answer .prose h1,
+.answer .prose h2 {
+  font-size: var(--font-size-4);
+}
+
+.answer .prose h3,
+.answer .prose h4 {
+  font-size: var(--font-size-3);
+}
+
+.answer .prose > :first-child {
+  margin-top: 0;
+}
+
+.answer .prose strong {
+  font-weight: 600;
+}
+
+.answer .prose table {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-2);
+  line-height: var(--line-height-2);
+}
+
+.answer .prose code {
+  font-size: 0.86em;
+}
+
+/* ---- Source marks ---- */
+.mark,
+.markPlain {
+  display: inline-block;
+  position: relative;
+  top: -0.42em;
+  min-width: 1.35em;
+  margin: 0 0.04em 0 0.1em;
+  padding: 0.12em 0.26em 0.1em;
+  border: 0;
+  border-radius: 0.5em;
+  font-family: var(--font-sans);
+  font-size: max(0.66em, var(--font-size-1)); /* review n1: a 12px floor */
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
+.mark {
+  color: var(--verdigris);
+  background: var(--verdigris-tint);
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    opacity var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.mark:hover,
+.markHover {
+  background: var(--verdigris-tint-strong);
+  box-shadow: 0 0 0 1.5px var(--verdigris);
+}
+
+.markActive,
+.markActive:hover {
+  color: var(--on-accent);
+  background: var(--verdigris);
+  box-shadow: none;
+}
+
+.mark:focus-visible {
+  outline-offset: 1px;
+  border-radius: 0.5em;
+}
+
+/* While a source is hovered in the rail, the other marks recede so its own marks stand out. */
+.focusing .mark:not(.markHover):not(.markActive) {
+  opacity: 0.35;
+}
+
+/* An older answer's marks: visible, never interactive. */
+.markPlain {
+  color: var(--muted);
+  background: var(--surface-raised);
+}
+
+/* OI-786: hidden, not removed (the DOM keeps them; the rail still lists every source). */
+.hideCites .mark,
+.hideCites .markPlain {
+  display: none;
+}
+
+/* Farsi DESIGN §2.1.7 / §2.10: inside an answer whose direction is rtl or unknown (dir="auto"), each block takes
+   its direction from its own first strong character; characters are never stripped at render, so code-point
+   offsets stay exact. A known-ltr answer (dir="ltr") is untouched (LTR rendering identical). */
+.answer:not([dir="ltr"]) .prose :is(p, li, blockquote, h1, h2, h3, h4, h5, h6, th, td) {
+  unicode-bidi: plaintext;
+}

@@ -1,0 +1,21 @@
+TBC Utilities — Line 4 mechanical package
+
+Annex C — Reference register (cont.)
+13. Lindqvist, H. (2020). Shaft alignment tolerances revisited. Nordic Mech. 8.
+14. Морозова, Т. И. (2017). Анализ отказов уплотнений. Ремонт и сервис 3.
+15. Novak, P. (2021). Duty/standby changeover logic. Control Practice 19(4).
+16. Осипов, Г. Н. (2023). Энергоэффективность перекачки. Энергетика 2, с. 7–19.
+17. Petrusek, M. (2018). Strainer differential pressure limits. Fluids Note 11.
+18. Полякова, Н. В. (2016). Гидравлические расчёты трубопроводов. МЭИ, 144 с.
+19. Quintana, R. (2022). Acceptance of refurbished impellers. Rotating Eq. 27.
+20. Романов, С. Ю. (2019). Диагностика подшипников качения. Вибродиагностика 6.
+21. Stenberg, O. (2015). Field flow verification methods. Measurement 44(9).
+22. Тихонов, Д. А. (2021). Пусконаладочные работы: чек-лист. ТБЦ-Л4-09.
+23. Ueda, K. (2020). Cavitation damage classification. Wear Studies 18.
+24. Юрьев, К. П. (2024). Журнал наработки насосов. Внутренний отчёт, 12 с.
+
+Annex C — reference register — uncontrolled when printed
+
+Page 2 of 2
+
+

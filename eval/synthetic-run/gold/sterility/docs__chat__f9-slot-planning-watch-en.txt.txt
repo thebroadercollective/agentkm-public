@@ -1,0 +1,5 @@
+[08:05] t.brekke: Slot planning watch — anything from the Selvag Slot Planner feed or the Brimfjord cold store board?
+[08:08] h.sund: Log anything the planner rejects before handover.
+[08:17] t.brekke: noted
+[08:24] t.brekke: ack
+[08:33] h.larsen: on it

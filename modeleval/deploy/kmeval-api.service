@@ -1,0 +1,18 @@
+[Unit]
+Description=kmeval API
+After=network.target
+
+[Service]
+Type=simple
+User=kmeval
+Group=kmeval
+WorkingDirectory=/opt/kmeval/app
+Environment=PYTHONPATH=/opt/kmeval/app
+Environment=PYTHONUNBUFFERED=1
+EnvironmentFile=/etc/kmeval/env
+ExecStart=__KM_TREE__/.venv/bin/python -m kmeval.api
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,214 @@
+{
+  "bar": "clean_tier_median_cer",
+  "prereg_section": "5.1",
+  "kind": "incumbent floor",
+  "cells": {
+    "P3/en": {
+      "n": 84,
+      "median": 0.0023042421655103474,
+      "p75": 0.03477822580645161,
+      "p90": 0.047651463580667124,
+      "pack": "eval/silver/ocr-1b-lightmedium",
+      "source": "F1 pages[] (quality_tier clean, layout not figure_*)",
+      "note": "the round-1b clean_nonfigure tier"
+    },
+    "P3/en/light_medium": {
+      "n": 0,
+      "median": null,
+      "p75": null,
+      "p90": null,
+      "pack": "eval/silver/ocr-1b-lightmedium",
+      "source": "F1 pages[] x F6 tier join by page_id",
+      "note": "SYNTHETIC light/medium degradation (PREREG §3: '35 RU synthetic light/medium gated'); F6 also labels 85 EN pages real_clean, which carry no simulator tier"
+    },
+    "P3/ru": {
+      "n": 35,
+      "median": 0.007053291536050157,
+      "p75": 0.016829942225571465,
+      "p90": 0.043912175648702596,
+      "pack": "eval/silver/ocr-1b-lightmedium",
+      "source": "F1 pages[] (quality_tier clean, layout not figure_*)",
+      "note": "the round-1b clean_nonfigure tier"
+    },
+    "P3/ru/light_medium": {
+      "n": 35,
+      "median": 0.007053291536050157,
+      "p75": 0.016829942225571465,
+      "p90": 0.043912175648702596,
+      "pack": "eval/silver/ocr-1b-lightmedium",
+      "source": "F1 pages[] x F6 tier join by page_id",
+      "note": "SYNTHETIC light/medium degradation (PREREG §3: '35 RU synthetic light/medium gated'); F6 also labels 85 EN pages real_clean, which carry no simulator tier"
+    },
+    "P2/ru/light": {
+      "n": 17,
+      "median": 0.0061823802163833074,
+      "p75": 0.014994232987312572,
+      "p90": 0.10147441457068516,
+      "pack": "eval/silver/ocr-fable-ru",
+      "source": "F3 page-scores x F5 tier",
+      "note": "P2 is 45% forced-incumbent-failure by its session-61 design (OI-288): the headline all-pages number is NOT gateable, only the clean/light tiers read"
+    },
+    "P2/ru/medium": {
+      "n": 3,
+      "median": 0.052108678021086784,
+      "p75": 0.10438564697354114,
+      "p90": 0.10438564697354114,
+      "pack": "eval/silver/ocr-fable-ru",
+      "source": "F3 page-scores x F5 tier",
+      "note": "P2 is 45% forced-incumbent-failure by its session-61 design (OI-288): the headline all-pages number is NOT gateable, only the clean/light tiers read"
+    },
+    "P2/ru/heavy": {
+      "n": 12,
+      "median": 0.10486963113691225,
+      "p75": 1.0,
+      "p90": 1.0,
+      "pack": "eval/silver/ocr-fable-ru",
+      "source": "F3 page-scores x F5 tier",
+      "note": "P2 is 45% forced-incumbent-failure by its session-61 design (OI-288): the headline all-pages number is NOT gateable, only the clean/light tiers read"
+    },
+    "P2/ru/severe": {
+      "n": 23,
+      "median": 1.0,
+      "p75": 1.0,
+      "p90": 1.3112338858195212,
+      "pack": "eval/silver/ocr-fable-ru",
+      "source": "F3 page-scores x F5 tier",
+      "note": "P2 is 45% forced-incumbent-failure by its session-61 design (OI-288): the headline all-pages number is NOT gateable, only the clean/light tiers read"
+    },
+    "P2/ru/leg_rows": {
+      "n": 55,
+      "median": 0.12055507372072853,
+      "p75": 1.0,
+      "p90": 1.0,
+      "pack": "eval/silver/ocr-fable-ru",
+      "source": "F2 pages[] where pack endswith ocr-fable-ru",
+      "note": "the same pack re-emitted in the E6 window-1 leg; reported beside F3, never pooled with it"
+    },
+    "P1": {
+      "trust": {
+        "level": "T2",
+        "name": "DIFFERENTIAL",
+        "note": "T2 / DIFFERENTIAL (bounded). Truth here is 'the born-digital run', which is itself unmeasured: this measures the DELTA the OCR path introduces and is DIRECTIONAL ONLY — it cannot say the digital run was right (§2.2)."
+      },
+      "by_tier": {
+        "light": {
+          "pages": 231,
+          "pairs": 18,
+          "cer": 0.21542726097604786,
+          "word_accuracy": 0.7309650833179422,
+          "by_pair_macro_cer": 0.23027575036835415,
+          "length_weighted_cer": 0.22519623373618355,
+          "gold_chars": 561830
+        },
+        "medium": {
+          "pages": 262,
+          "pairs": 16,
+          "cer": 0.8195857488469974,
+          "word_accuracy": 0.8065603773875956,
+          "by_pair_macro_cer": 0.6954832454911783,
+          "length_weighted_cer": 0.1721352793598739,
+          "gold_chars": 517773
+        },
+        "heavy": {
+          "pages": 183,
+          "pairs": 15,
+          "cer": 1.6647217711700408,
+          "word_accuracy": 0.6421231512911658,
+          "by_pair_macro_cer": 2.2708350541110125,
+          "length_weighted_cer": 0.43451350471851613,
+          "gold_chars": 460950
+        },
+        "severe": {
+          "pages": 184,
+          "pairs": 14,
+          "cer": 0.8637219802671471,
+          "word_accuracy": 0.4996703776169256,
+          "by_pair_macro_cer": 0.8213442840655237,
+          "length_weighted_cer": 0.7817704578271636,
+          "gold_chars": 497939
+        }
+      },
+      "by_source_type": {
+        "html": {
+          "pages": 407,
+          "pairs": 36,
+          "cer": 0.8023073881552591,
+          "word_accuracy": 0.6220148365598012,
+          "by_pair_macro_cer": 1.1171367927109617,
+          "length_weighted_cer": 0.49769124040164864,
+          "gold_chars": 1125063
+        },
+        "paper": {
+          "pages": 58,
+          "pairs": 3,
+          "cer": 1.9688680560269096,
+          "word_accuracy": 0.7935060736151374,
+          "by_pair_macro_cer": 1.9089416404986226,
+          "length_weighted_cer": 0.2507780621066464,
+          "gold_chars": 101213
+        },
+        "standard": {
+          "pages": 238,
+          "pairs": 14,
+          "cer": 0.9258483332193188,
+          "word_accuracy": 0.7974557799721352,
+          "by_pair_macro_cer": 0.8031397341574987,
+          "length_weighted_cer": 0.18135833319404282,
+          "gold_chars": 478616
+        },
+        "techdoc": {
+          "pages": 137,
+          "pairs": 9,
+          "cer": 0.4463514908309392,
+          "word_accuracy": 0.6416535014495102,
+          "by_pair_macro_cer": 0.3727673862092251,
+          "length_weighted_cer": 0.41241665682021506,
+          "gold_chars": 296215
+        },
+        "textbook": {
+          "pages": 20,
+          "pairs": 1,
+          "cer": 0.2914290098932557,
+          "word_accuracy": 0.636762160416213,
+          "by_pair_macro_cer": 0.2914290098932557,
+          "length_weighted_cer": 0.2923899959876956,
+          "gold_chars": 37385
+        }
+      },
+      "macro_page": {
+        "pages": 860,
+        "pairs": 63,
+        "cer": 0.8465861534612243,
+        "word_accuracy": 0.6856042317323168,
+        "by_pair_macro_cer": 0.9656197019535199,
+        "length_weighted_cer": 0.3950037576796966,
+        "gold_chars": 2038492
+      },
+      "pack": "eval/real/gold/ocr-differential",
+      "source": "F10s channels.c1_cer.aggregate",
+      "note": "T2 / DIFFERENTIAL (bounded), directional only: truth is 'the born-digital run', which is itself unmeasured. P1 carries word_accuracy, NOT wer."
+    }
+  },
+  "by_language_declared": {
+    "en": {
+      "clean_nonfigure_median_cer": 0.0023042421655103474,
+      "clean_nonfigure_p75_cer": 0.03477822580645161,
+      "clean_nonfigure_p90_cer": 0.047651463580667124,
+      "clean_nonfigure_pages": 84,
+      "median_cer": 0.0023042421655103474,
+      "median_wer": 0.012875478251431361,
+      "s61_clean_median_cer": 0.0023042421655103474,
+      "s61_clean_pages": 84
+    },
+    "ru": {
+      "clean_nonfigure_median_cer": 0.007053291536050157,
+      "clean_nonfigure_p75_cer": 0.016829942225571465,
+      "clean_nonfigure_p90_cer": 0.043912175648702596,
+      "clean_nonfigure_pages": 35,
+      "median_cer": 0.007053291536050157,
+      "median_wer": 0.029013539651837523,
+      "s61_clean_median_cer": 0.007053291536050157,
+      "s61_clean_pages": 35
+    }
+  }
+}

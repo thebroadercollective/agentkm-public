@@ -1,0 +1,36 @@
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-2);
+  padding: var(--space-7) var(--space-4);
+}
+
+.neutral .glyph {
+  color: var(--muted);
+}
+
+.error .glyph,
+.error .title {
+  color: var(--signal-red);
+}
+
+.glyph {
+  display: inline-flex;
+  margin-bottom: var(--space-1);
+}
+
+.title {
+  font-size: var(--font-size-3);
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0;
+}
+
+.description {
+  font-size: var(--font-size-2);
+  color: var(--muted);
+  margin: 0 0 var(--space-2);
+  max-width: 32rem;
+}

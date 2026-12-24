@@ -1,0 +1,15 @@
+--- a/prompts/extractor/v1.md
++++ b/prompts/extractor/v1.md
+@@ -73,6 +73,12 @@
+     enum/boolean/identifier -> the canonical English token (e.g. "принят" -> "accepted",
+                    "да" -> "true")
+     text       -> null   (the value_type token is EXACTLY "text" — never "free text")
++- THE VALUE FIELD CARRIES WHAT THE SOURCE ASSERTS: value_raw is never the bare token
++  "no" / "not" / "не" / "нет" on its own unless the attribute NAMES what is denied (a
++  table cell "Нет" under the column "Гарантия" is a genuine value: attribute "warranty",
++  value "no"). If the only content you can quote is a bare negation and the attribute
++  does not say what is denied, the span asserts no claim — emit nothing for it rather
++  than a value that means nothing.
+ - Prefer an attribute name from KNOWN_ATTRIBUTES when one fits; otherwise emit your
+   best surface (bare, source language) and set attribute_hint: "new". When you use a
+   KNOWN_ATTRIBUTES name, set attribute_hint to that canonical name.

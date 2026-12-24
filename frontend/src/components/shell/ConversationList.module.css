@@ -1,0 +1,175 @@
+/* Rail "Conversations" (session 141). Same rhythm as the rail's thread lists (AppShell.module.css). Tokens only. */
+.section {
+  display: flex;
+  flex-direction: column;
+}
+
+.toggle {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  padding: 0 var(--space-2) 0 10px;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-control);
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.toggle:hover {
+  color: var(--ink);
+  background: var(--ink-hover);
+}
+
+.count {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-1) 0 0 19px;
+}
+
+.list {
+  list-style: none;
+  margin: 0 0 var(--space-1);
+  padding: 0;
+}
+
+.row {
+  border-left: 1px solid var(--rule);
+}
+
+.line {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.item {
+  flex: 1;
+  min-width: 0;
+  padding: 4px var(--space-1) 4px 10px;
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  line-height: var(--line-height-1);
+  text-decoration: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.item:hover {
+  color: var(--ink);
+}
+
+.active {
+  color: var(--ink);
+  box-shadow: inset 2px 0 0 var(--verdigris);
+}
+
+/* Row actions show on hover / keyboard focus; a starred row always shows its star. */
+.actions {
+  display: inline-flex;
+  flex: none;
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.row:hover .actions,
+.row:focus-within .actions {
+  opacity: 1;
+}
+
+.act {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-1);
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.act:hover {
+  color: var(--ink);
+  background: var(--ink-hover);
+}
+
+.act:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.on {
+  color: var(--verdigris);
+}
+
+.on svg path {
+  fill: currentColor;
+}
+
+.starredRow .actions {
+  opacity: 1;
+}
+
+.starredRow .act:not(.on) {
+  opacity: 0;
+}
+
+.starredRow:hover .act,
+.starredRow:focus-within .act {
+  opacity: 1;
+}
+
+.rename {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 2px 0 2px 6px;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  padding: 2px var(--space-1);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-1);
+  background: var(--surface-raised);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--font-size-1);
+}
+
+.input:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.error {
+  margin: 0;
+  padding: 0 0 2px 10px;
+  color: var(--error);
+  font-size: var(--font-size-1);
+}
+
+.empty {
+  padding: 4px var(--space-2) 4px 10px;
+  border-left: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  opacity: 0.8;
+}

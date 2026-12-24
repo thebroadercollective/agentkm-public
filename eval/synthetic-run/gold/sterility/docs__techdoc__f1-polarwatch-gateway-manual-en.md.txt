@@ -1,0 +1,13 @@
+# Polar Watch PW-3 Datalogger — Gateway Manual
+
+Polar Watch PW-3 datalogger — installation and gateway sections below.
+
+## 1. Purpose
+
+Installation — Kaltvind KV-880S reefer unit; Kryotek KT-500 reefer unit; Polar Watch PW-3 feeder sheet.
+
+## 3. Power and Backup
+
+Chapter 5 — installer's guarantees before commissioning.
+
+## 5. Installation Requirements

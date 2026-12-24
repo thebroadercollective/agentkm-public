@@ -1,0 +1,319 @@
+/* Sources rail (session 138 lane L-A). Entries are marginalia: hairline-separated, quiet until selected.
+   The selected entry carries the one bold gesture — a verdigris rule, a filled number and a span that
+   flashes once. */
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.entry {
+  position: relative;
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--rule);
+  scroll-margin: var(--space-4) var(--space-4) 10rem;
+  transition: background-color var(--transition-fast);
+}
+
+.entry::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: var(--space-2);
+  bottom: var(--space-2);
+  width: 3px;
+  border-radius: 2px;
+  background: transparent;
+  transition: background-color var(--transition-fast);
+}
+
+.hovered {
+  background: var(--verdigris-hover);
+}
+
+.active {
+  background: var(--verdigris-tint);
+}
+
+.active::before {
+  background: var(--verdigris);
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.num {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.6rem;
+  height: 1.35rem;
+  margin-top: 1px;
+  padding: 0 0.3rem;
+  border: 1px solid var(--verdigris);
+  border-radius: 0.45rem;
+  background: transparent;
+  color: var(--verdigris);
+  font-size: var(--font-size-1);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.num:hover {
+  background: var(--verdigris-tint-strong);
+}
+
+.active .num {
+  background: var(--verdigris);
+  color: var(--on-accent);
+}
+
+.titleButton {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  flex: 1;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.title {
+  font-weight: 500;
+  color: var(--ink);
+  line-height: var(--line-height-2);
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.file {
+  color: var(--ink);
+  font-size: var(--font-size-1);
+  line-height: var(--line-height-1);
+  overflow-wrap: anywhere;
+}
+
+.titleButton:hover .title {
+  color: var(--verdigris-strong);
+}
+
+.meta {
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  line-height: var(--line-height-1);
+}
+
+.excerpt {
+  margin: var(--space-2) 0 0;
+  font-family: var(--font-serif);
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+/* The cited span reads in ink against muted context; only the selected entry paints it. */
+.span {
+  color: var(--ink);
+  background: transparent;
+  border-radius: 2px;
+  padding: 0 1px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.active .span {
+  background: var(--verdigris-tint-strong);
+  box-shadow: inset 0 -2px 0 var(--verdigris);
+  animation: spanFlash 900ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+@keyframes spanFlash {
+  0% {
+    background: color-mix(in srgb, var(--verdigris) 38%, var(--surface));
+  }
+  100% {
+    background: var(--verdigris-tint-strong);
+  }
+}
+
+.skeleton {
+  height: 3.2em;
+  margin: var(--space-2) 0 0;
+  border-radius: var(--radius-1);
+  background: linear-gradient(
+    90deg,
+    var(--surface-raised) 0%,
+    var(--rule) 50%,
+    var(--surface-raised) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+  opacity: 0.6;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+
+.thumbButton {
+  display: block;
+  margin-top: var(--space-2);
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-1);
+  background: var(--surface);
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.thumb {
+  display: block;
+  max-width: 100%;
+  max-height: 12rem;
+}
+
+.claim {
+  margin-top: var(--space-2);
+}
+
+.fact {
+  margin: 0;
+  font-weight: 500;
+}
+
+.claim .meta {
+  margin: 2px 0 0;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--verdigris);
+  font-size: var(--font-size-1);
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.action:hover {
+  color: var(--verdigris-strong);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.note {
+  margin: var(--space-2) 0 0;
+  color: var(--amber);
+  font-size: var(--font-size-1);
+}
+
+.unrenderable .num {
+  border-color: var(--amber);
+  color: var(--amber);
+}
+
+.error {
+  margin: var(--space-2) 0 0;
+  color: var(--signal-red);
+  font-size: var(--font-size-1);
+}
+
+/* Review M4 (session 138 lane L-FIX): "Cited" first, the rest of the delivered context in a collapsed group. */
+.groupHead {
+  margin: 0;
+  padding: var(--space-2) var(--space-3) var(--space-1) var(--space-4);
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  font-weight: 600;
+}
+
+.groupCount {
+  margin-inline-start: var(--space-1);
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+}
+
+.groupToggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  width: 100%;
+  padding: var(--space-3) var(--space-3) var(--space-2) var(--space-4);
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  font-weight: 600;
+  text-align: start;
+  cursor: pointer;
+}
+
+.groupToggle:hover {
+  color: var(--ink);
+  background: var(--ink-hover);
+}
+
+.groupNote {
+  margin: 0;
+  padding: 0 var(--space-3) var(--space-3) var(--space-4);
+  color: var(--muted);
+  font-size: var(--font-size-1);
+}
+
+/* An uncited entry's number: a label, not a control (nothing in the text to jump to). */
+.numStatic {
+  border-color: var(--rule-strong);
+  color: var(--muted);
+  cursor: default;
+}
+
+.numStatic:hover {
+  background: transparent;
+}
+
+/* Review n3: an uncited entry's excerpt (often raw, code-heavy context) is clamped to six lines. */
+.uncited .excerpt {
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Farsi DESIGN §2.1.7: an rtl / unknown-direction excerpt takes its direction from its first strong character
+   (no render strip, offsets exact); a known-ltr excerpt is untouched. */
+.excerpt:not([dir="ltr"]) {
+  unicode-bidi: plaintext;
+}

@@ -1,0 +1,19 @@
+[Unit]
+Description=kmeval runner
+After=network.target
+
+[Service]
+Type=simple
+User=kmeval
+Group=kmeval
+WorkingDirectory=/opt/kmeval/app
+Environment=PYTHONPATH=/opt/kmeval/app
+Environment=PYTHONUNBUFFERED=1
+EnvironmentFile=/etc/kmeval/env
+# kmeval.runner is built by lane L1-capture; until it is published this unit fails and restarts.
+ExecStart=__KM_TREE__/.venv/bin/python -m kmeval.runner
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

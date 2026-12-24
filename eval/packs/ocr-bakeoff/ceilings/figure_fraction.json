@@ -1,0 +1,38 @@
+{
+  "bar": "figure_page_fraction",
+  "prereg_section": "5.6/OPEN-8",
+  "kind": "mix term",
+  "cells": {
+    "eval/silver/ocr-fable-ru": {
+      "n": 58,
+      "figure_pages": 0,
+      "figure_fraction": 0.0,
+      "layout_class": {
+        "dense_plain": 32,
+        "sparse": 16,
+        "table": 7,
+        "multi_column": 3
+      },
+      "source": "F5 layout_class",
+      "note": "a ZERO figure fraction means the hybrid NEVER re-routes on this pack: it is a pure-dots, one-call-per-page arm there, not the production mix"
+    },
+    "eval/silver/ocr-1b-lightmedium": {
+      "n": 120,
+      "figure_pages": 0,
+      "figure_fraction": 0.0,
+      "layout_class": {
+        "dense_plain": 89,
+        "sparse": 21,
+        "multi_column": 3,
+        "table": 7
+      },
+      "source": "F6 layout_class",
+      "note": "a ZERO figure fraction means the hybrid NEVER re-routes on this pack: it is a pure-dots, one-call-per-page arm there, not the production mix"
+    },
+    "eval/real/gold/ocr-differential": {
+      "figure_fraction": null,
+      "reason": "no committed per-page figure flag exists for P1: pairs.json, dispositions.json and the frozen tg2-report carry none. The only per-page figure record is HOST-LOCAL and untracked (/srv/km/derived/pagetext/<sha>/NNNN.json figures[]), so a committed script cannot read it from repo inputs. Reported as unknown rather than imputed.",
+      "source": "F9 / F10 / F10s (absence)"
+    }
+  }
+}

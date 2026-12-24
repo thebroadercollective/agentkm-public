@@ -1,0 +1,28 @@
+# W1 fact_match (OI-487, session 108 lane M) — the CLOSED per-language qualifier lexicon.
+#
+# A qualifier CLASS names a property modifier that makes two attribute labels different properties
+# (maximum vs minimum pressure). The veto is REFUSE-ONLY (it can turn a candidate into NO_MATCH, never
+# create a MATCH) and PARSE-FRAGILE by construction: its catch rate and false-veto rate are READINGS
+# (lane M plan M1/M4, r1 m-1), never assumptions. Patterns are Python regexes matched case-insensitively
+# against the NFKC-casefolded label. Every 4-digit year (1800-2099) is its own class when year_classes
+# is true. The sha256 of THIS FILE is recorded in every verdict (lexicon_sha).
+#
+# r1 m-1 corrections: ru START is the adjective начальн(ый|ая|…) or начал[оаеу] — never the bare stem начал*
+# (it also matches начальник, 'chief');
+# the generic "input"/"output" are NOT IN/OUT markers ("rated power" vs "power output" is one property).
+
+year_classes = true
+
+[classes]
+MAX = ['\bmax\b', '\bmax\.', '\bmaximum\b', '\bmaximal\b', '\bpeak\b', '\bupper\b', '\bhighest\b',
+       'максимальн\w*', 'пиков\w*', 'наибольш\w*', '最大', '峰值', '最高',
+       '\bmaximal\w*', '\bmaximum\w*', '\bspitzen\w*', '\bhöchst\w*']
+MIN = ['\bmin\b', '\bmin\.', '\bminimum\b', '\bminimal\b', '\blowest\b', '\blower\b',
+       'минимальн\w*', 'наименьш\w*', '最小', '最低', '\bminimal\w*', '\bmindest\w*']
+NOM = ['\bnominal\b', '\brated\b', 'номинальн\w*', '额定', '\bnenn\w*']
+IN = ['\binlet\b', '\bintake\b', '\bна входе\b', '\bвходн\w*', '入口', '进口', '\beintritt\w*']
+OUT = ['\boutlet\b', '\bexit\b', '\bна выходе\b', '\bвыходн\w*', '出口', '\baustritt\w*']
+START = ['\bstart\b', '\bbeginning\b', '\binitial\b', '\bначальн(?:ый|ая|ое|ые|ого|ой|ом|ую|ых|ым|ыми)\b', '\bначал[оаеу]\b', '开始', '起始',
+         '\bbeginn\w*', '\bstart\w*']
+END = ['\bend\b', '\bfinal\b', '\bfinish\b', '\bокончани\w*', '\bконечн\w*', '\bконц[аеу]\b', '结束', '终止',
+       '\bende\b', '\bend\w*datum\b']

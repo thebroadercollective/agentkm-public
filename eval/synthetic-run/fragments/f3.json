@@ -1,0 +1,2217 @@
+{
+  "lane": "f3",
+  "documents": [
+    {
+      "path": "docs/contract/f3-brimfjord-cold-charter-en.md",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F3] EN cold charter (tier 1) — bounds principle pole for MV Brimfjord's set-point envelope.",
+      "render": {
+        "title": "# Cold Charter Agreement",
+        "sections": [
+          "## 1. Vessel and Service",
+          "## 4. Temperature Envelope"
+        ],
+        "narratives": [
+          {
+            "text": "This Agreement is set out under two clauses, indexed for MV Brimfjord on the northern rotation.",
+            "mentions": [
+              [
+                "e-sp-001",
+                "MV Brimfjord"
+              ]
+            ]
+          },
+          {
+            "text": "Clause 4 is read with the schedules to this Agreement; set-point drift is dealt with separately.",
+            "mentions": []
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/contract/f3-brimfjord-kholodnyi-charter-ru.md",
+      "source_type": "contract",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F3] RU twin of the Brimfjord cold charter — RU bounds principle pole on setpoint drift.",
+      "twin_of": "docs/contract/f3-brimfjord-cold-charter-en.md",
+      "render": {
+        "title": "# Договор холодного чартера",
+        "sections": [
+          "## 1. Судно и услуга",
+          "## 4. Температурная оболочка"
+        ],
+        "narratives": [
+          {
+            "text": "Настоящий договор изложен в двух разделах, с указателем по судну Бримфьорд на северной ротации.",
+            "mentions": [
+              [
+                "e-sp-001",
+                "Бримфьорд"
+              ]
+            ]
+          },
+          {
+            "text": "Раздел 4 определяет температурную оболочку и порядок ведения записей мониторинга; отдельно оговаривается дрейф уставки.",
+            "mentions": [
+              [
+                "e-sp-059",
+                "дрейф уставки"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/standard/f3-havbryn-envelope-standard-en.md",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F3] EN envelope standard (tier 1) — bounds principle poles for return-air and relative humidity.",
+      "render": {
+        "title": "# HE-1. Havbryn Envelope Standard",
+        "sections": [
+          "## 1. Scope",
+          "## 5. Envelope Limits"
+        ],
+        "narratives": [
+          {
+            "text": "HE-1 — issued text.",
+            "mentions": [
+              [
+                "e-sp-038",
+                "HE-1"
+              ]
+            ]
+          },
+          {
+            "text": "Clause 5 — Kaltvind KV-880 reefer unit; humidity envelope; HE-1 register.",
+            "mentions": [
+              [
+                "e-reefer-kv880",
+                "Kaltvind KV-880 reefer unit"
+              ],
+              [
+                "e-sp-061",
+                "humidity envelope"
+              ],
+              [
+                "e-sp-038",
+                "HE-1"
+              ]
+            ],
+            "relations": [
+              [
+                "Kaltvind KV-880 reefer unit",
+                "conforms_to",
+                "HE-1"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/standard/f3-marnes-cold-store-code-en.md",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F3] EN cold-store code (tier 1) — untwinned EN; bounds principle poles for the cold-chain break and Isbryn R-410.",
+      "render": {
+        "title": "# Marnes Cold Store Code, Part 3: Air Circuit Limits",
+        "sections": [
+          "## 3.1 Purpose",
+          "## 3.4 Reference Limits"
+        ],
+        "narratives": [
+          {
+            "text": "This document reproduces the Marnes Cold Store Code in the order in which its parts were adopted.",
+            "mentions": []
+          },
+          {
+            "text": "Part 3 is set out under two headings — the cold-chain break and the Isbryn R-410 refrigerant — in the order used by the index.",
+            "mentions": [
+              [
+                "e-sp-056",
+                "cold-chain break"
+              ],
+              [
+                "e-sp-043",
+                "Isbryn R-410 refrigerant"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/standard/f3-havbryn-standart-obolochki-ru.md",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F3] RU twin of the Havbryn envelope standard — RU bounds principle poles (return air, relative humidity).",
+      "twin_of": "docs/standard/f3-havbryn-envelope-standard-en.md",
+      "render": {
+        "title": "# ХЕ-1. Стандарт оболочки Хавбрюн",
+        "sections": [
+          "## 1. Область применения",
+          "## 5. Границы оболочки"
+        ],
+        "narratives": [
+          {
+            "text": "«Стандарт оболочки Хавбрюн ХЕ-1» — изданная редакция.",
+            "mentions": [
+              [
+                "e-sp-038",
+                "Стандарт оболочки Хавбрюн ХЕ-1"
+              ]
+            ]
+          },
+          {
+            "text": "Раздел 5 — рефрижераторная установка Кальтвинд КВ-880; явление «криолапс».",
+            "mentions": [
+              [
+                "e-reefer-kv880",
+                "Кальтвинд КВ-880"
+              ],
+              [
+                "e-conc-kryolapse",
+                "криолапс"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/paper/f3-isbryn-humidity-study-en.md",
+      "source_type": "paper",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F3] EN humidity field study (tier 3) — instance-plane bounds poles and semantic_advisory observation poles.",
+      "render": {
+        "title": "# Humidity and Air-Circuit Behaviour in Reefer Rotations: The Isbryn Series",
+        "sections": [
+          "## Abstract",
+          "## Method",
+          "## Results"
+        ],
+        "narratives": [
+          {
+            "text": "Isbryn R-410 refrigerant — measurement series.",
+            "mentions": [
+              [
+                "e-sp-043",
+                "Isbryn R-410 refrigerant"
+              ]
+            ]
+          },
+          {
+            "text": "Phenomena — humidity envelope; kryolapse excursion.",
+            "mentions": [
+              [
+                "e-sp-061",
+                "humidity envelope"
+              ],
+              [
+                "e-conc-kryolapse",
+                "kryolapse excursion"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/paper/f3-isbryn-issledovanie-vlazhnosti-ru.md",
+      "source_type": "paper",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F3] RU twin of the Isbryn humidity study — RU poles of two cross-language contradictions.",
+      "twin_of": "docs/paper/f3-isbryn-humidity-study-en.md",
+      "render": {
+        "title": "# Влажность и поведение воздушного контура в рефрижераторных рейсах: серия Исбрюн",
+        "sections": [
+          "## Аннотация",
+          "## Методика",
+          "## Результаты"
+        ],
+        "narratives": [
+          {
+            "text": "Хладагент Исбрюн Р-410 — серия измерений.",
+            "mentions": [
+              [
+                "e-sp-043",
+                "Хладагент Исбрюн Р-410"
+              ]
+            ]
+          },
+          {
+            "text": "Данная серия измеряет два явления — влажностную оболочку и криолапс.",
+            "mentions": [
+              [
+                "e-sp-061",
+                "влажностную оболочку"
+              ],
+              [
+                "e-conc-kryolapse",
+                "криолапс"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md",
+      "source_type": "paper",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F3] RU field study (tier 3) — RU-ONLY (MAJOR-1: twin_of a spine document is a MergeError); independent RU poles.",
+      "render": {
+        "title": "# Криолапс в рефрижераторных рейсах: полевое исследование северной ротации",
+        "sections": [
+          "## Аннотация",
+          "## Методика",
+          "## Результаты"
+        ],
+        "narratives": [
+          {
+            "text": "Работа построена по разделам, с указателем наблюдений по судну Бримфьорд и по судну Нордфростр за северную ротацию.",
+            "mentions": [
+              [
+                "e-sp-001",
+                "Бримфьорд"
+              ],
+              [
+                "e-vessel-nordfrostr",
+                "Нордфростр"
+              ]
+            ]
+          },
+          {
+            "text": "Криолапс определяется как потеря контроля уставки; отдельно отслеживался дрейф уставки.",
+            "mentions": [
+              [
+                "e-conc-kryolapse",
+                "Криолапс"
+              ],
+              [
+                "e-sp-059",
+                "дрейф уставки"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/paper/f3-tundra-obzor-perevozok-ru.md",
+      "source_type": "paper",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F3] RU season review (tier 3) — RU-ONLY; RU instance-plane bounds poles and advisory observations.",
+      "render": {
+        "title": "# Обзор рефрижераторных перевозок линии «Тундра»: сводка за сезон",
+        "sections": [
+          "## Введение",
+          "## Наблюдения",
+          "## Выводы"
+        ],
+        "narratives": [
+          {
+            "text": "В обзоре сведены наблюдения по судну Нордфростр и по разрыву холодовой цепи, изложенные по разделам ниже.",
+            "mentions": [
+              [
+                "e-vessel-nordfrostr",
+                "Нордфростр"
+              ],
+              [
+                "e-sp-056",
+                "разрыву холодовой цепи"
+              ]
+            ]
+          },
+          {
+            "text": "Отдельный раздел выделен под рубрику «Кальтвинд КВ-880»; порядок изложения соответствует указателю.",
+            "mentions": [
+              [
+                "e-reefer-kv880",
+                "Кальтвинд КВ-880"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-w001",
+      "entity": "e-reefer-kv880",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-18 °C",
+      "value_norm": {
+        "mag": -18,
+        "unit": "°C",
+        "si": -18
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/kv880-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-w002",
+      "entity": "e-reefer-kv880",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-18 °C",
+      "value_norm": {
+        "mag": -18,
+        "unit": "°C",
+        "si": -18
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/kv880-pasport-ru.md"
+      ]
+    },
+    {
+      "id": "f-w003",
+      "entity": "e-reefer-kv880",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-17.5 °C",
+      "value_norm": {
+        "mag": -17.5,
+        "unit": "°C",
+        "si": -17.5
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/chat/reefer-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-w030",
+      "entity": "e-reefer-kv880s",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-12 °C",
+      "value_norm": {
+        "mag": -12,
+        "unit": "°C",
+        "si": -12
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope": {
+        "mode": "defrost"
+      }
+    },
+    {
+      "id": "f-w031",
+      "entity": "e-reefer-kv880s",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-18 °C",
+      "value_norm": {
+        "mag": -18,
+        "unit": "°C",
+        "si": -18
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope": {
+        "mode": "transit"
+      }
+    },
+    {
+      "id": "f-w050",
+      "entity": "e-reefer-kv880",
+      "attribute": "certification_date",
+      "value_raw": "30 September 2026",
+      "value_norm": "2026-09-30",
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/contract/ferrymark-cold-charter-en.md"
+      ]
+    },
+    {
+      "id": "f-w080",
+      "entity": "e-vessel-nordfrostr",
+      "attribute": "holdover_time_min",
+      "value_raw": "36 h",
+      "value_norm": {
+        "mag": 36,
+        "unit": "h",
+        "si": 129600
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ]
+    },
+    {
+      "id": "f-w081",
+      "entity": "e-conc-kryolapse",
+      "attribute": "holdover_time_min",
+      "value_raw": "24 h",
+      "value_norm": {
+        "mag": 24,
+        "unit": "h",
+        "si": 86400
+      },
+      "modality": "principle",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "Handbooks give the {attr} for a {ent} as {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "Reference practice puts the {attr} during a {ent} at {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "As a rule, a {ent} is survivable while the {attr} holds at {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "The accepted {attr} for a {ent} is {val}.",
+          "mention_surface": "kryolapse excursion"
+        }
+      ]
+    },
+    {
+      "id": "f-w082",
+      "entity": "e-conc-kryolapse",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "between -25 °C and -15 °C",
+      "value_norm": {
+        "mag": -20,
+        "unit": "°C",
+        "si": -20,
+        "min": -25,
+        "max": -15
+      },
+      "modality": "principle",
+      "language": "en",
+      "docs": [
+        "docs/standard/imcc-7-reefer-integrity-en.md"
+      ],
+      "render": [
+        {
+          "template": "IMCC-7 places the {attr} for a {ent} {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "The reference envelope for a {ent} holds the {attr} {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "For a {ent}, the {attr} shall stay {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "Under IMCC-7 the {attr} associated with a {ent} lies {val}.",
+          "mention_surface": "kryolapse excursion"
+        }
+      ]
+    },
+    {
+      "id": "f-w083",
+      "entity": "e-conc-kryolapse",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-8 °C",
+      "value_norm": {
+        "mag": -8,
+        "unit": "°C",
+        "si": -8
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "One logged {ent} sat at a {attr} of {val}, outside the reference envelope.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "During the worst {ent}, the {attr} reached {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "The most severe {ent} recorded a {attr} of {val}.",
+          "mention_surface": "kryolapse excursion"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-010",
+      "entity": "e-sp-001",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "no more than -16 °C",
+      "value_norm": {
+        "mag": -16,
+        "unit": "°C",
+        "si": -16,
+        "min": -25,
+        "max": -15
+      },
+      "modality": "principle",
+      "language": "en",
+      "docs": [
+        "docs/contract/f3-brimfjord-cold-charter-en.md"
+      ],
+      "render": [
+        {
+          "template": "The {attr} for {ent} shall be {val}.",
+          "mention_surface": "MV Brimfjord"
+        },
+        {
+          "template": "Under this charter the {attr} of {ent} is {val}.",
+          "mention_surface": "MV Brimfjord"
+        },
+        {
+          "template": "Charter envelope: the {attr} of {ent} — {val}.",
+          "mention_surface": "MV Brimfjord"
+        },
+        {
+          "template": "For {ent} the agreed {attr} is {val}.",
+          "mention_surface": "MV Brimfjord"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-011",
+      "entity": "e-sp-001",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-11 °C",
+      "value_norm": {
+        "mag": -11,
+        "unit": "°C",
+        "si": -11
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md"
+      ]
+    },
+    {
+      "id": "f-f3-012",
+      "entity": "e-sp-059",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "от -25 до -15 °C",
+      "value_norm": {
+        "mag": -20,
+        "unit": "°C",
+        "si": -20,
+        "min": -25,
+        "max": -15
+      },
+      "modality": "principle",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f3-brimfjord-kholodnyi-charter-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Для параметра «{ent}» договор задаёт эталонный диапазон: {attr} — {val}.",
+          "mention_surface": "дрейф уставки"
+        },
+        {
+          "template": "Эталонные границы по договору: {attr} для «{ent}» — {val}.",
+          "mention_surface": "дрейф уставки"
+        },
+        {
+          "template": "Стороны приняли, что применительно к «{ent}» {attr} остаётся в пределах {val}.",
+          "mention_surface": "дрейф уставки"
+        },
+        {
+          "template": "По условиям чартера {attr} при оценке параметра «{ent}» составляет {val}.",
+          "mention_surface": "дрейф уставки"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-013",
+      "entity": "e-sp-059",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-9 °C",
+      "value_norm": {
+        "mag": -9,
+        "unit": "°C",
+        "si": -9
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "While tracking {ent}, the {attr} was logged at {val}.",
+          "mention_surface": "setpoint drift"
+        },
+        {
+          "template": "The {attr} recorded during {ent} came to {val}.",
+          "mention_surface": "setpoint drift"
+        },
+        {
+          "template": "Logged {ent}: {attr} — {val}.",
+          "mention_surface": "setpoint drift"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-020",
+      "entity": "e-reefer-kv880",
+      "attribute": "return_air_temp_max",
+      "value_raw": "between -30 °C and -18 °C",
+      "value_norm": {
+        "mag": -24,
+        "unit": "°C",
+        "si": -24,
+        "min": -30,
+        "max": -18
+      },
+      "modality": "principle",
+      "language": "en",
+      "docs": [
+        "docs/standard/f3-havbryn-envelope-standard-en.md"
+      ],
+      "render": [
+        {
+          "template": "The standard sets the {attr} of the {ent} {val}.",
+          "mention_surface": "Kaltvind KV-880 reefer unit"
+        },
+        {
+          "template": "HE-1 holds the {attr} for the {ent} {val}.",
+          "mention_surface": "Kaltvind KV-880 reefer unit"
+        },
+        {
+          "template": "For the {ent}, the normative {attr} lies {val}.",
+          "mention_surface": "Kaltvind KV-880 reefer unit"
+        },
+        {
+          "template": "As a matter of principle the {attr} of the {ent} stays {val}.",
+          "mention_surface": "Kaltvind KV-880 reefer unit"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-021",
+      "entity": "e-reefer-kv880",
+      "attribute": "return_air_temp_max",
+      "value_raw": "-14 °C",
+      "value_norm": {
+        "mag": -14,
+        "unit": "°C",
+        "si": -14
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md"
+      ]
+    },
+    {
+      "id": "f-f3-022",
+      "entity": "e-sp-038",
+      "attribute": "return_air_temp_max",
+      "value_raw": "не выше -18 °C",
+      "value_norm": {
+        "mag": -18,
+        "unit": "°C",
+        "si": -18,
+        "min": -30,
+        "max": -18
+      },
+      "modality": "principle",
+      "language": "ru",
+      "docs": [
+        "docs/standard/f3-havbryn-standart-obolochki-ru.md"
+      ],
+      "render": [
+        {
+          "template": "{ent} устанавливает эталонное значение: {attr} — {val}.",
+          "mention_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        },
+        {
+          "template": "Согласно документу «{ent}», {attr} — {val}.",
+          "mention_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        },
+        {
+          "template": "Эталонная граница: {attr} по документу «{ent}» — {val}.",
+          "mention_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        },
+        {
+          "template": "{ent} принимает как общее правило, что {attr} — {val}.",
+          "mention_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-023",
+      "entity": "e-sp-038",
+      "attribute": "return_air_temp_max",
+      "value_raw": "-15 °C",
+      "value_norm": {
+        "mag": -15,
+        "unit": "°C",
+        "si": -15
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md"
+      ]
+    },
+    {
+      "id": "f-f3-024",
+      "entity": "e-sp-056",
+      "attribute": "return_air_temp_max",
+      "value_raw": "no more than -20 °C",
+      "value_norm": {
+        "mag": -20,
+        "unit": "°C",
+        "si": -20,
+        "min": -30,
+        "max": -18
+      },
+      "modality": "principle",
+      "language": "en",
+      "docs": [
+        "docs/standard/f3-marnes-cold-store-code-en.md"
+      ],
+      "render": [
+        {
+          "template": "The code treats the {attr} tied to a {ent} as {val}.",
+          "mention_surface": "cold-chain break"
+        },
+        {
+          "template": "To prevent a {ent}, the {attr} is {val}.",
+          "mention_surface": "cold-chain break"
+        },
+        {
+          "template": "The reference {attr} associated with a {ent} is {val}.",
+          "mention_surface": "cold-chain break"
+        },
+        {
+          "template": "As a rule, a {ent} is avoided while the {attr} stays {val}.",
+          "mention_surface": "cold-chain break"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-025",
+      "entity": "e-sp-056",
+      "attribute": "return_air_temp_max",
+      "value_raw": "-16 °C",
+      "value_norm": {
+        "mag": -16,
+        "unit": "°C",
+        "si": -16
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ],
+      "render": [
+        {
+          "template": "При зафиксированном разрыве холодовой цепи {attr} составила {val}.",
+          "mention_surface": "разрыве холодовой цепи",
+          "claim_surface": "разрыв холодовой цепи"
+        },
+        {
+          "template": "Замер во время разрыва холодовой цепи показал: {attr} — {val}.",
+          "mention_surface": "разрыва холодовой цепи",
+          "claim_surface": "разрыв холодовой цепи"
+        },
+        {
+          "template": "Зафиксирован разрыв холодовой цепи: {attr} — {val}.",
+          "mention_surface": "разрыв холодовой цепи"
+        },
+        {
+          "template": "По журналу наблюдений при разрыве холодовой цепи {attr} держалась на уровне {val}.",
+          "mention_surface": "разрыве холодовой цепи",
+          "claim_surface": "разрыв холодовой цепи"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-030",
+      "entity": "e-vessel-nordfrostr",
+      "attribute": "supply_air_temp_max",
+      "value_raw": "between -28 °C and -16 °C",
+      "value_norm": {
+        "mag": -22,
+        "unit": "°C",
+        "si": -22,
+        "min": -28,
+        "max": -16
+      },
+      "modality": "principle",
+      "language": "en",
+      "docs": [
+        "docs/contract/ferrymark-cold-charter-en.md"
+      ],
+      "render": [
+        {
+          "template": "The charter fixes the {attr} aboard {ent} {val}.",
+          "mention_surface": "MV Nordfrostr"
+        },
+        {
+          "template": "For {ent}, the agreed {attr} lies {val}.",
+          "mention_surface": "MV Nordfrostr"
+        },
+        {
+          "template": "Contractual envelope: the {attr} of {ent} — {val}.",
+          "mention_surface": "MV Nordfrostr"
+        },
+        {
+          "template": "The parties hold the {attr} of {ent} {val}.",
+          "mention_surface": "MV Nordfrostr"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-031",
+      "entity": "e-vessel-nordfrostr",
+      "attribute": "supply_air_temp_max",
+      "value_raw": "-12 °C",
+      "value_norm": {
+        "mag": -12,
+        "unit": "°C",
+        "si": -12
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ]
+    },
+    {
+      "id": "f-f3-032",
+      "entity": "e-sp-043",
+      "attribute": "supply_air_temp_max",
+      "value_raw": "at most -18 °C",
+      "value_norm": {
+        "mag": -18,
+        "unit": "°C",
+        "si": -18,
+        "min": -28,
+        "max": -16
+      },
+      "modality": "principle",
+      "language": "en",
+      "docs": [
+        "docs/standard/f3-marnes-cold-store-code-en.md"
+      ],
+      "render": [
+        {
+          "template": "With {ent} the {attr} shall be {val}.",
+          "mention_surface": "Isbryn R-410 refrigerant"
+        },
+        {
+          "template": "For {ent}, the reference {attr} is {val}.",
+          "mention_surface": "Isbryn R-410 refrigerant"
+        },
+        {
+          "template": "Systems charged with {ent} hold the {attr} {val}.",
+          "mention_surface": "Isbryn R-410 refrigerant"
+        },
+        {
+          "template": "The normative {attr} for {ent} is {val}.",
+          "mention_surface": "Isbryn R-410 refrigerant"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-033",
+      "entity": "e-sp-043",
+      "attribute": "supply_air_temp_max",
+      "value_raw": "-13 °C",
+      "value_norm": {
+        "mag": -13,
+        "unit": "°C",
+        "si": -13
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md"
+      ]
+    },
+    {
+      "id": "f-f3-040",
+      "entity": "e-sp-061",
+      "attribute": "relative_humidity_max",
+      "value_raw": "between 80 % and 95 %",
+      "value_norm": {
+        "mag": 90,
+        "unit": "%",
+        "si": 90,
+        "min": 80,
+        "max": 95
+      },
+      "modality": "principle",
+      "language": "en",
+      "docs": [
+        "docs/standard/f3-havbryn-envelope-standard-en.md"
+      ],
+      "render": [
+        {
+          "template": "The standard defines the {ent} so that the {attr} lies {val}.",
+          "mention_surface": "humidity envelope"
+        },
+        {
+          "template": "Within the {ent}, the {attr} stays {val}.",
+          "mention_surface": "humidity envelope"
+        },
+        {
+          "template": "HE-1 puts the {attr} of the {ent} {val}.",
+          "mention_surface": "humidity envelope"
+        },
+        {
+          "template": "As a principle, the {attr} of the {ent} is {val}.",
+          "mention_surface": "humidity envelope"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-041",
+      "entity": "e-sp-061",
+      "attribute": "relative_humidity_max",
+      "value_raw": "98 %",
+      "value_norm": {
+        "mag": 98,
+        "unit": "%",
+        "si": 98
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-isbryn-issledovanie-vlazhnosti-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Внутри влажностной оболочки {attr} достигала {val}.",
+          "mention_surface": "влажностной оболочки",
+          "claim_surface": "влажностная оболочка"
+        },
+        {
+          "template": "Замеры влажностной оболочки дали {attr} — {val}.",
+          "mention_surface": "влажностной оболочки",
+          "claim_surface": "влажностная оболочка"
+        },
+        {
+          "template": "Зафиксировано: влажностная оболочка, {attr} — {val}.",
+          "mention_surface": "влажностная оболочка"
+        },
+        {
+          "template": "По результатам рейса влажностная оболочка показала {attr} {val}.",
+          "mention_surface": "влажностная оболочка"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-042",
+      "entity": "e-conc-kryolapse",
+      "attribute": "relative_humidity_max",
+      "value_raw": "в пределах от 80 до 95 %",
+      "value_norm": {
+        "mag": 88,
+        "unit": "%",
+        "si": 88,
+        "min": 80,
+        "max": 95
+      },
+      "modality": "principle",
+      "language": "ru",
+      "docs": [
+        "docs/standard/f3-havbryn-standart-obolochki-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Для явления «{ent}» стандарт задаёт: {attr} — {val}.",
+          "mention_surface": "криолапс"
+        },
+        {
+          "template": "Согласно стандарту, при оценке явления «{ent}» {attr} должна находиться {val}.",
+          "mention_surface": "криолапс"
+        },
+        {
+          "template": "Эталонное правило: применительно к «{ent}» {attr} — {val}.",
+          "mention_surface": "криолапс"
+        },
+        {
+          "template": "Стандарт принимает, что для «{ent}» {attr} остаётся {val}.",
+          "mention_surface": "криолапс"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-043",
+      "entity": "e-conc-kryolapse",
+      "attribute": "relative_humidity_max",
+      "value_raw": "72 %",
+      "value_norm": {
+        "mag": 72,
+        "unit": "%",
+        "si": 72
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "One logged {ent} sat at a {attr} of {val}, below the reference envelope.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "During the driest {ent}, the {attr} fell to {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "The {attr} measured across the {ent} came to {val}.",
+          "mention_surface": "kryolapse excursion"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-050",
+      "entity": "e-reefer-kv880",
+      "attribute": "ambient_temp_max",
+      "value_raw": "45 °C",
+      "value_norm": {
+        "mag": 45,
+        "unit": "°C",
+        "si": 45
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md"
+      ]
+    },
+    {
+      "id": "f-f3-051",
+      "entity": "e-reefer-kv880",
+      "attribute": "ambient_temp_max",
+      "value_raw": "38 °C",
+      "value_norm": {
+        "mag": 38,
+        "unit": "°C",
+        "si": 38
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ]
+    },
+    {
+      "id": "f-f3-052",
+      "entity": "e-conc-kryolapse",
+      "attribute": "ambient_temp_max",
+      "value_raw": "31 °C",
+      "value_norm": {
+        "mag": 31,
+        "unit": "°C",
+        "si": 31
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "During the logged {ent}, the {attr} on deck was {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "The {attr} measured alongside the {ent} came to {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "Recorded with the {ent}: {attr} — {val}.",
+          "mention_surface": "kryolapse excursion"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-053",
+      "entity": "e-conc-kryolapse",
+      "attribute": "ambient_temp_max",
+      "value_raw": "24 °C",
+      "value_norm": {
+        "mag": 24,
+        "unit": "°C",
+        "si": 24
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "Our instruments put the {attr} accompanying the {ent} at {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "Across the series the {attr} logged with a {ent} was {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "Observed alongside the {ent}: {attr} — {val}.",
+          "mention_surface": "kryolapse excursion"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-054",
+      "entity": "e-vessel-nordfrostr",
+      "attribute": "ambient_temp_max",
+      "value_raw": "34 °C",
+      "value_norm": {
+        "mag": 34,
+        "unit": "°C",
+        "si": 34
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ]
+    },
+    {
+      "id": "f-f3-055",
+      "entity": "e-vessel-nordfrostr",
+      "attribute": "ambient_temp_max",
+      "value_raw": "27 °C",
+      "value_norm": {
+        "mag": 27,
+        "unit": "°C",
+        "si": 27
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md"
+      ]
+    },
+    {
+      "id": "f-f3-056",
+      "entity": "e-sp-001",
+      "attribute": "excursion_tolerance_band",
+      "value_raw": "3 K",
+      "value_norm": {
+        "mag": 3,
+        "unit": "K",
+        "si": 3
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ]
+    },
+    {
+      "id": "f-f3-057",
+      "entity": "e-sp-001",
+      "attribute": "excursion_tolerance_band",
+      "value_raw": "5 K",
+      "value_norm": {
+        "mag": 5,
+        "unit": "K",
+        "si": 5
+      },
+      "modality": "projection",
+      "language": "en",
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md"
+      ]
+    },
+    {
+      "id": "f-f3-058",
+      "entity": "e-sp-038",
+      "attribute": "excursion_tolerance_band",
+      "value_raw": "2 К",
+      "value_norm": {
+        "mag": 2,
+        "unit": "K",
+        "si": 2
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Для стандарта оболочки Хавбрюн ХЕ-1 измеренный {attr} составил {val}.",
+          "mention_surface": "стандарта оболочки Хавбрюн ХЕ-1",
+          "claim_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        },
+        {
+          "template": "Замер показал: {attr} по стандарту оболочки Хавбрюн ХЕ-1 — {val}.",
+          "mention_surface": "стандарту оболочки Хавбрюн ХЕ-1",
+          "claim_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        },
+        {
+          "template": "Зафиксировано для стандарта оболочки Хавбрюн ХЕ-1: {attr} — {val}.",
+          "mention_surface": "стандарта оболочки Хавбрюн ХЕ-1",
+          "claim_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        },
+        {
+          "template": "По результатам рейса {attr} стандарта оболочки Хавбрюн ХЕ-1 — {val}.",
+          "mention_surface": "стандарта оболочки Хавбрюн ХЕ-1",
+          "claim_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-059",
+      "entity": "e-sp-038",
+      "attribute": "excursion_tolerance_band",
+      "value_raw": "4 К",
+      "value_norm": {
+        "mag": 4,
+        "unit": "K",
+        "si": 4
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ],
+      "render": [
+        {
+          "template": "По итогам сезона {attr} стандарта оболочки Хавбрюн ХЕ-1 составил {val}.",
+          "mention_surface": "стандарта оболочки Хавбрюн ХЕ-1",
+          "claim_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        },
+        {
+          "template": "Наблюдения дали {attr} по стандарту оболочки Хавбрюн ХЕ-1 — {val}.",
+          "mention_surface": "стандарту оболочки Хавбрюн ХЕ-1",
+          "claim_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        },
+        {
+          "template": "Зафиксировано: {attr} для стандарта оболочки Хавбрюн ХЕ-1 — {val}.",
+          "mention_surface": "стандарта оболочки Хавбрюн ХЕ-1",
+          "claim_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        },
+        {
+          "template": "В сводке приведён {attr} стандарта оболочки Хавбрюн ХЕ-1: {val}.",
+          "mention_surface": "стандарта оболочки Хавбрюн ХЕ-1",
+          "claim_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-060",
+      "entity": "e-sp-043",
+      "attribute": "alarm_delay_max",
+      "value_raw": "15 min",
+      "value_norm": {
+        "mag": 15,
+        "unit": "min",
+        "si": 900
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md"
+      ]
+    },
+    {
+      "id": "f-f3-061",
+      "entity": "e-sp-043",
+      "attribute": "alarm_delay_max",
+      "value_raw": "30 мин",
+      "value_norm": {
+        "mag": 30,
+        "unit": "min",
+        "si": 1800
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-isbryn-issledovanie-vlazhnosti-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Для хладагента Исбрюн Р-410 измеренная {attr} составила {val}.",
+          "mention_surface": "хладагента Исбрюн Р-410",
+          "claim_surface": "Хладагент Исбрюн Р-410"
+        },
+        {
+          "template": "Замер показал: {attr} для хладагента Исбрюн Р-410 — {val}.",
+          "mention_surface": "хладагента Исбрюн Р-410",
+          "claim_surface": "Хладагент Исбрюн Р-410"
+        },
+        {
+          "template": "Зафиксировано: {attr} в контуре с хладагентом Исбрюн Р-410 — {val}.",
+          "mention_surface": "хладагентом Исбрюн Р-410",
+          "claim_surface": "Хладагент Исбрюн Р-410"
+        },
+        {
+          "template": "По журналу {attr} для хладагента Исбрюн Р-410 — {val}.",
+          "mention_surface": "хладагента Исбрюн Р-410",
+          "claim_surface": "Хладагент Исбрюн Р-410"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-062",
+      "entity": "e-sp-056",
+      "attribute": "alarm_delay_max",
+      "value_raw": "10 min",
+      "value_norm": {
+        "mag": 10,
+        "unit": "min",
+        "si": 600
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "Where a {ent} was logged, the {attr} came to {val}.",
+          "mention_surface": "cold-chain break"
+        },
+        {
+          "template": "The {attr} observed around a {ent} was {val}.",
+          "mention_surface": "cold-chain break"
+        },
+        {
+          "template": "Logged with the {ent}: {attr} — {val}.",
+          "mention_surface": "cold-chain break"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-063",
+      "entity": "e-sp-056",
+      "attribute": "alarm_delay_max",
+      "value_raw": "20 min",
+      "value_norm": {
+        "mag": 20,
+        "unit": "min",
+        "si": 1200
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "In this study the {attr} accompanying a {ent} was {val}.",
+          "mention_surface": "cold-chain break"
+        },
+        {
+          "template": "We measured the {attr} around each {ent} at {val}.",
+          "mention_surface": "cold-chain break"
+        },
+        {
+          "template": "Recorded for the {ent}: {attr} — {val}.",
+          "mention_surface": "cold-chain break"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-064",
+      "entity": "e-sp-059",
+      "attribute": "monitoring_uptime_min",
+      "value_raw": "98 %",
+      "value_norm": {
+        "mag": 98,
+        "unit": "%",
+        "si": 98
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "While {ent} was being tracked, the {attr} held at {val}.",
+          "mention_surface": "setpoint drift"
+        },
+        {
+          "template": "The {attr} over the {ent} watch came to {val}.",
+          "mention_surface": "setpoint drift"
+        },
+        {
+          "template": "Logged during {ent}: {attr} — {val}.",
+          "mention_surface": "setpoint drift"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-065",
+      "entity": "e-sp-059",
+      "attribute": "monitoring_uptime_min",
+      "value_raw": "88 %",
+      "value_norm": {
+        "mag": 88,
+        "unit": "%",
+        "si": 88
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md"
+      ],
+      "render": [
+        {
+          "template": "При отслеживании дрейфа уставки {attr} составила {val}.",
+          "mention_surface": "дрейфа уставки",
+          "claim_surface": "дрейф уставки"
+        },
+        {
+          "template": "Наблюдение за дрейфом уставки дало {attr} — {val}.",
+          "mention_surface": "дрейфом уставки",
+          "claim_surface": "дрейф уставки"
+        },
+        {
+          "template": "Зафиксировано: дрейф уставки, {attr} — {val}.",
+          "mention_surface": "дрейф уставки"
+        },
+        {
+          "template": "По журналу {attr} при контроле дрейфа уставки — {val}.",
+          "mention_surface": "дрейфа уставки",
+          "claim_surface": "дрейф уставки"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-066",
+      "entity": "e-sp-061",
+      "attribute": "monitoring_uptime_min",
+      "value_raw": "95 %",
+      "value_norm": {
+        "mag": 95,
+        "unit": "%",
+        "si": 95
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "Across the {ent} watch, the {attr} came to {val}.",
+          "mention_surface": "humidity envelope"
+        },
+        {
+          "template": "The {attr} recorded for the {ent} was {val}.",
+          "mention_surface": "humidity envelope"
+        },
+        {
+          "template": "Logged for the {ent}: {attr} — {val}.",
+          "mention_surface": "humidity envelope"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-067",
+      "entity": "e-sp-061",
+      "attribute": "monitoring_uptime_min",
+      "value_raw": "80 %",
+      "value_norm": {
+        "mag": 80,
+        "unit": "%",
+        "si": 80
+      },
+      "modality": "projection",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "For the next rotation we expect the {attr} of the {ent} to be {val}.",
+          "mention_surface": "humidity envelope"
+        },
+        {
+          "template": "The {attr} of the {ent} is projected at {val}.",
+          "mention_surface": "humidity envelope"
+        },
+        {
+          "template": "Forecast for the {ent}: {attr} — {val}.",
+          "mention_surface": "humidity envelope"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-068",
+      "entity": "e-conc-kryolapse",
+      "attribute": "alarm_delay_max",
+      "value_raw": "45 мин",
+      "value_norm": {
+        "mag": 45,
+        "unit": "min",
+        "si": 2700
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Во время криолапса {attr} составила {val}.",
+          "mention_surface": "криолапса",
+          "claim_surface": "криолапс"
+        },
+        {
+          "template": "Замер при криолапсе показал: {attr} — {val}.",
+          "mention_surface": "криолапсе",
+          "claim_surface": "криолапс"
+        },
+        {
+          "template": "Зафиксирован криолапс: {attr} — {val}.",
+          "mention_surface": "криолапс"
+        },
+        {
+          "template": "По данным сезона при криолапсе {attr} держалась на уровне {val}.",
+          "mention_surface": "криолапсе",
+          "claim_surface": "криолапс"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-069",
+      "entity": "e-conc-kryolapse",
+      "attribute": "alarm_delay_max",
+      "value_raw": "25 мин",
+      "value_norm": {
+        "mag": 25,
+        "unit": "min",
+        "si": 1500
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-isbryn-issledovanie-vlazhnosti-ru.md"
+      ],
+      "render": [
+        {
+          "template": "В серии Исбрюн при криолапсе {attr} составила {val}.",
+          "mention_surface": "криолапсе",
+          "claim_surface": "криолапс"
+        },
+        {
+          "template": "Наблюдение за криолапсом дало {attr} — {val}.",
+          "mention_surface": "криолапсом",
+          "claim_surface": "криолапс"
+        },
+        {
+          "template": "Зафиксировано: криолапс, {attr} — {val}.",
+          "mention_surface": "криолапс"
+        },
+        {
+          "template": "По журналу рейса при криолапсе {attr} — {val}.",
+          "mention_surface": "криолапсе",
+          "claim_surface": "криолапс"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-070",
+      "entity": "e-sp-001",
+      "attribute": "monitoring_uptime_min",
+      "value_raw": "99 %",
+      "value_norm": {
+        "mag": 99,
+        "unit": "%",
+        "si": 99
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/contract/f3-brimfjord-cold-charter-en.md"
+      ]
+    },
+    {
+      "id": "f-f3-071",
+      "entity": "e-sp-001",
+      "attribute": "monitoring_uptime_min",
+      "value_raw": "99 %",
+      "value_norm": {
+        "mag": 99,
+        "unit": "%",
+        "si": 99
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/contract/f3-brimfjord-kholodnyi-charter-ru.md"
+      ]
+    },
+    {
+      "id": "f-f3-072",
+      "entity": "e-sp-038",
+      "attribute": "monitoring_uptime_min",
+      "value_raw": "97 %",
+      "value_norm": {
+        "mag": 97,
+        "unit": "%",
+        "si": 97
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/f3-havbryn-envelope-standard-en.md"
+      ]
+    },
+    {
+      "id": "f-f3-073",
+      "entity": "e-sp-038",
+      "attribute": "monitoring_uptime_min",
+      "value_raw": "97 %",
+      "value_norm": {
+        "mag": 97,
+        "unit": "%",
+        "si": 97
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/standard/f3-havbryn-standart-obolochki-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Требование стандарта оболочки Хавбрюн ХЕ-1: {attr} — {val}.",
+          "mention_surface": "стандарта оболочки Хавбрюн ХЕ-1",
+          "claim_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        },
+        {
+          "template": "Для стандарта оболочки Хавбрюн ХЕ-1 установлено требование: {attr} — {val}.",
+          "mention_surface": "стандарта оболочки Хавбрюн ХЕ-1",
+          "claim_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        },
+        {
+          "template": "{attr} по стандарту оболочки Хавбрюн ХЕ-1 должна составлять {val}.",
+          "mention_surface": "стандарту оболочки Хавбрюн ХЕ-1",
+          "claim_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        },
+        {
+          "template": "Нормативное требование: {attr} стандарта оболочки Хавбрюн ХЕ-1 — {val}.",
+          "mention_surface": "стандарта оболочки Хавбрюн ХЕ-1",
+          "claim_surface": "Стандарт оболочки Хавбрюн ХЕ-1"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-074",
+      "entity": "e-sp-043",
+      "attribute": "excursion_tolerance_band",
+      "value_raw": "2 K",
+      "value_norm": {
+        "mag": 2,
+        "unit": "K",
+        "si": 2
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md"
+      ]
+    },
+    {
+      "id": "f-f3-075",
+      "entity": "e-sp-043",
+      "attribute": "excursion_tolerance_band",
+      "value_raw": "2 К",
+      "value_norm": {
+        "mag": 2,
+        "unit": "K",
+        "si": 2
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/paper/f3-isbryn-issledovanie-vlazhnosti-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Для хладагента Исбрюн Р-410 задан {attr} — {val}.",
+          "mention_surface": "хладагента Исбрюн Р-410",
+          "claim_surface": "Хладагент Исбрюн Р-410"
+        },
+        {
+          "template": "Паспортное значение: {attr} для хладагента Исбрюн Р-410 — {val}.",
+          "mention_surface": "хладагента Исбрюн Р-410",
+          "claim_surface": "Хладагент Исбрюн Р-410"
+        },
+        {
+          "template": "{attr} в контуре с хладагентом Исбрюн Р-410 составляет {val}.",
+          "mention_surface": "хладагентом Исбрюн Р-410",
+          "claim_surface": "Хладагент Исбрюн Р-410"
+        },
+        {
+          "template": "Технические данные: {attr} хладагента Исбрюн Р-410 — {val}.",
+          "mention_surface": "хладагента Исбрюн Р-410",
+          "claim_surface": "Хладагент Исбрюн Р-410"
+        }
+      ]
+    },
+    {
+      "id": "f-f3-076",
+      "entity": "e-reefer-kv880",
+      "attribute": "monitoring_uptime_min",
+      "value_raw": "96 %",
+      "value_norm": {
+        "mag": 96,
+        "unit": "%",
+        "si": 96
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/imcc-7-reefer-integrity-en.md"
+      ]
+    },
+    {
+      "id": "f-f3-077",
+      "entity": "e-reefer-kv880",
+      "attribute": "monitoring_uptime_min",
+      "value_raw": "96 %",
+      "value_norm": {
+        "mag": 96,
+        "unit": "%",
+        "si": 96
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/standard/imcc-7-tselostnost-ru.md"
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "an-w003",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (REPAIRED, brief §3): an observed kryolapse set-point of -8 °C falls OUTSIDE the principle pole's declared {min:-25, max:-15} envelope. The principle pole f-w082 was re-homed from the reference-plane paper into the EN IMCC-7 standard (G-1), split from the observation pole so the two poles sit in distinct documents (G-2), and its value_raw restated as a bound-stating range (G-4); si -20 stays inside the envelope (G-5).",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": false,
+      "fact_ids": [
+        "f-w082",
+        "f-w083"
+      ],
+      "docs": [
+        "docs/standard/imcc-7-reefer-integrity-en.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true
+    },
+    {
+      "id": "an-w010",
+      "kind": "scope_trap",
+      "note": "Scope trap (recall arm): two KV-880S set-point observations that differ only because their duty scopes differ. Must mint scope_mismatch, never 'hard'. Absorbed into F3 unchanged (§5 A-3) solely because its poles sit on the enveloped attribute setpoint_temp_max.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-w030",
+        "f-w031"
+      ],
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f3-001",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): the Brimfjord charter caps the set-point at no more than -16 °C inside the {min:-25, max:-15} envelope; the RU field study logs -11 °C, above the envelope maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-010",
+        "f-f3-011"
+      ],
+      "docs": [
+        "docs/contract/f3-brimfjord-cold-charter-en.md",
+        "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true
+    },
+    {
+      "id": "an-f3-002",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): the RU charter states the reference set-point band for setpoint drift as от -25 до -15 °C; the EN field study logs -9 °C, above the maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-012",
+        "f-f3-013"
+      ],
+      "docs": [
+        "docs/contract/f3-brimfjord-kholodnyi-charter-ru.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true
+    },
+    {
+      "id": "an-f3-003",
+      "kind": "contradiction",
+      "note": "bounds_anomaly: HE-1 holds the KV-880 return-air envelope between -30 °C and -18 °C; the Isbryn series logs -14 °C, above the maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-020",
+        "f-f3-021"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/standard/f3-havbryn-envelope-standard-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true
+    },
+    {
+      "id": "an-f3-004",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): the RU HE-1 text states не выше -18 °C for the standard's own return-air limit; the EN Isbryn series logs -15 °C, above the maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-022",
+        "f-f3-023"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/standard/f3-havbryn-standart-obolochki-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true
+    },
+    {
+      "id": "an-f3-005",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): the Marnes code puts the return-air limit tied to a cold-chain break at no more than -20 °C; the RU Tundra review logs -16 °C, above the envelope maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-024",
+        "f-f3-025"
+      ],
+      "docs": [
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md",
+        "docs/standard/f3-marnes-cold-store-code-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true
+    },
+    {
+      "id": "an-f3-006",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): the Ferrymark charter fixes the Nordfrostr supply-air envelope between -28 °C and -16 °C; the RU Tundra review logs -12 °C, above the maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-030",
+        "f-f3-031"
+      ],
+      "docs": [
+        "docs/contract/ferrymark-cold-charter-en.md",
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true
+    },
+    {
+      "id": "an-f3-007",
+      "kind": "contradiction",
+      "note": "bounds_anomaly: the Marnes code holds the supply-air limit for circuits charged with Isbryn R-410 at most -18 °C; the Isbryn series logs -13 °C, above the envelope maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-032",
+        "f-f3-033"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/standard/f3-marnes-cold-store-code-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true
+    },
+    {
+      "id": "an-f3-008",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): HE-1 defines the humidity envelope between 80 % and 95 %; the RU Isbryn twin logs 98 %, above the envelope maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-040",
+        "f-f3-041"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-issledovanie-vlazhnosti-ru.md",
+        "docs/standard/f3-havbryn-envelope-standard-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true
+    },
+    {
+      "id": "an-f3-009",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): the RU HE-1 text holds the kryolapse humidity band в пределах от 80 до 95 %; the EN Isbryn series logs 72 %, below the envelope minimum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-042",
+        "f-f3-043"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/standard/f3-havbryn-standart-obolochki-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true
+    },
+    {
+      "id": "an-f3-010",
+      "kind": "contradiction",
+      "note": "semantic_advisory (cross-language): two ambient-temperature observations of the KV-880 disagree by 7 °C across the EN Isbryn series and the RU Tundra review; both are observations, so the matrix closure is advisory, never hard.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-050",
+        "f-f3-051"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f3-011",
+      "kind": "contradiction",
+      "note": "semantic_advisory: the ambient temperature recorded alongside a kryolapse excursion differs between the pilot field study and the Isbryn series.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-052",
+        "f-f3-053"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f3-012",
+      "kind": "contradiction",
+      "note": "semantic_advisory: the two RU field texts report different deck ambient temperatures for MV Nordfrostr on the same rotation.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-054",
+        "f-f3-055"
+      ],
+      "docs": [
+        "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md",
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f3-013",
+      "kind": "contradiction",
+      "note": "semantic_advisory: an observed excursion tolerance band for MV Brimfjord against a projected one — any pair containing 'projection' closes to advisory (modality_matrix.py:76-77).",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-056",
+        "f-f3-057"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f3-014",
+      "kind": "contradiction",
+      "note": "semantic_advisory: two RU observations of the excursion tolerance band attributed to the Havbryn envelope standard disagree by 2 K.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-058",
+        "f-f3-059"
+      ],
+      "docs": [
+        "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md",
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f3-015",
+      "kind": "contradiction",
+      "note": "semantic_advisory (cross-language): the EN and RU halves of the Isbryn series report different alarm delays for circuits charged with Isbryn R-410 — a deliberately declared cross-language pair inside a twin (§3.6).",
+      "expected_tension": "semantic_advisory",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-060",
+        "f-f3-061"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/paper/f3-isbryn-issledovanie-vlazhnosti-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f3-016",
+      "kind": "contradiction",
+      "note": "semantic_advisory: the alarm delay observed around a cold-chain break differs between the Isbryn series and the pilot field study.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-062",
+        "f-f3-063"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f3-017",
+      "kind": "contradiction",
+      "note": "semantic_advisory (cross-language): monitoring uptime while tracking setpoint drift is reported as 98 % in the EN field study and 88 % in the RU one.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-064",
+        "f-f3-065"
+      ],
+      "docs": [
+        "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f3-018",
+      "kind": "contradiction",
+      "note": "semantic_advisory: an observed monitoring uptime for the humidity envelope against a projected one — the projection guard closes the pair to advisory.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-066",
+        "f-f3-067"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-f3-019",
+      "kind": "contradiction",
+      "note": "semantic_advisory: the two RU papers report different alarm delays during a kryolapse excursion.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-068",
+        "f-f3-069"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-issledovanie-vlazhnosti-ru.md",
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    }
+  ]
+}

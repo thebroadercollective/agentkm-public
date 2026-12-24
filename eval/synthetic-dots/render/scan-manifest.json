@@ -1,0 +1,198 @@
+{
+  "seed": 20260921,
+  "page_cap": 20,
+  "dpi_range": [
+    200,
+    300
+  ],
+  "generated_by": "eval/tools/render_scan_sim.py",
+  "documents": [
+    {
+      "source_basename": "d1-duty-matrix-en.pdf",
+      "source_ext": "pdf",
+      "output_filename": "d1-duty-matrix-en.pdf",
+      "output_kind": "pdf",
+      "dpi": 284,
+      "degradation_tier": "light",
+      "native_page_count": 1,
+      "pages_emitted": 1,
+      "capped": false,
+      "seed": 20260921,
+      "single_page_reason": null,
+      "output_sha256": "77eb383d530d2547b3ef278372facfe385c5189fdc18d8fc62bbd3f560a011fc",
+      "scan_of_sha256": "08f996b1a9b2427d8b46b7c195149b49f4913c3e5a1cc90ec79192dca5136cc1",
+      "page_images": [
+        "pages/d1-duty-matrix-en/1.png"
+      ],
+      "tier_applied": "light",
+      "degrade_fallback_pages": [],
+      "degrade_retries_total": 0
+    },
+    {
+      "source_basename": "d2-references-en.pdf",
+      "source_ext": "pdf",
+      "output_filename": "d2-references-en.pdf",
+      "output_kind": "pdf",
+      "dpi": 241,
+      "degradation_tier": "light",
+      "native_page_count": 2,
+      "pages_emitted": 2,
+      "capped": false,
+      "seed": 20260919,
+      "single_page_reason": null,
+      "output_sha256": "3a2085fb6e1b8750fdef8cda780c59c3c4c11e8354c4f5c19d0020529e832de9",
+      "scan_of_sha256": "1edc1af8e78aa399ae7ff9375120cdb8012eb5694891ce17b3fd50f58f470d37",
+      "page_images": [
+        "pages/d2-references-en/1.png",
+        "pages/d2-references-en/2.png"
+      ],
+      "tier_applied": "light",
+      "degrade_fallback_pages": [],
+      "degrade_retries_total": 0
+    },
+    {
+      "source_basename": "d3-figure-columns-en.pdf",
+      "source_ext": "pdf",
+      "output_filename": "d3-figure-columns-en.pdf",
+      "output_kind": "pdf",
+      "dpi": 281,
+      "degradation_tier": "light",
+      "native_page_count": 2,
+      "pages_emitted": 2,
+      "capped": false,
+      "seed": 20260923,
+      "single_page_reason": null,
+      "output_sha256": "5eba46e997600facd9eba6efa3f033841bdb0c390dc1af7fa345392ecc168ea3",
+      "scan_of_sha256": "108ba5c11a18f52ef74a320211982919933b16f337a2be1b00331926950e94df",
+      "page_images": [
+        "pages/d3-figure-columns-en/1.png",
+        "pages/d3-figure-columns-en/2.png"
+      ],
+      "tier_applied": "light",
+      "degrade_fallback_pages": [],
+      "degrade_retries_total": 0
+    },
+    {
+      "source_basename": "d4-matritsa-ru.pdf",
+      "source_ext": "pdf",
+      "output_filename": "d4-matritsa-ru.pdf",
+      "output_kind": "pdf",
+      "dpi": 262,
+      "degradation_tier": "light",
+      "native_page_count": 1,
+      "pages_emitted": 1,
+      "capped": false,
+      "seed": 20260919,
+      "single_page_reason": null,
+      "output_sha256": "a179bb7208b810f94faa474b2618194507486962e516de425f2470b0d8dae987",
+      "scan_of_sha256": "8633b7dc25fbcc7d07d7a127dd23f3c2fe75f3aa46909878f5d010f05bd05680",
+      "page_images": [
+        "pages/d4-matritsa-ru/1.png"
+      ],
+      "tier_applied": "light",
+      "degrade_fallback_pages": [],
+      "degrade_retries_total": 0
+    },
+    {
+      "source_basename": "d5-spisok-ru.pdf",
+      "source_ext": "pdf",
+      "output_filename": "d5-spisok-ru.pdf",
+      "output_kind": "pdf",
+      "dpi": 238,
+      "degradation_tier": "light",
+      "native_page_count": 2,
+      "pages_emitted": 2,
+      "capped": false,
+      "seed": 20260925,
+      "single_page_reason": null,
+      "output_sha256": "1a13dda20be3c84b8a49b6a01d2cedddcf024e13a70864bd00e697244ac03ea5",
+      "scan_of_sha256": "b00c2bb0512b2769e5e79966581b795235c0a76c1dc1407036a79c89869e5fce",
+      "page_images": [
+        "pages/d5-spisok-ru/1.png",
+        "pages/d5-spisok-ru/2.png"
+      ],
+      "tier_applied": "light",
+      "degrade_fallback_pages": [],
+      "degrade_retries_total": 0
+    },
+    {
+      "source_basename": "d6-shema-ru.pdf",
+      "source_ext": "pdf",
+      "output_filename": "d6-shema-ru.pdf",
+      "output_kind": "pdf",
+      "dpi": 224,
+      "degradation_tier": "light",
+      "native_page_count": 2,
+      "pages_emitted": 2,
+      "capped": false,
+      "seed": 20260927,
+      "single_page_reason": null,
+      "output_sha256": "dbba87b5df60b5d89df1863f197f18a9581514d37a8ab4f6df3918393be15b9b",
+      "scan_of_sha256": "047488b3420e4c3f08f8e943a98427160567139a06ed09560cd754d59cb86aa1",
+      "page_images": [
+        "pages/d6-shema-ru/1.png",
+        "pages/d6-shema-ru/2.png"
+      ],
+      "tier_applied": "light",
+      "degrade_fallback_pages": [],
+      "degrade_retries_total": 0
+    }
+  ],
+  "runs": [
+    {
+      "index": 1,
+      "at": "2026-09-19T15:16:58+00:00",
+      "seed": 20260919,
+      "page_cap": 20,
+      "dpi_range": [
+        200,
+        300
+      ],
+      "documents": 1
+    },
+    {
+      "index": 2,
+      "at": "2026-09-19T15:17:03+00:00",
+      "seed": 20260923,
+      "page_cap": 20,
+      "dpi_range": [
+        200,
+        300
+      ],
+      "documents": 1
+    },
+    {
+      "index": 3,
+      "at": "2026-09-19T15:17:06+00:00",
+      "seed": 20260919,
+      "page_cap": 20,
+      "dpi_range": [
+        200,
+        300
+      ],
+      "documents": 1
+    },
+    {
+      "index": 4,
+      "at": "2026-09-19T15:17:10+00:00",
+      "seed": 20260925,
+      "page_cap": 20,
+      "dpi_range": [
+        200,
+        300
+      ],
+      "documents": 1
+    },
+    {
+      "index": 5,
+      "at": "2026-09-19T15:17:13+00:00",
+      "seed": 20260927,
+      "page_cap": 20,
+      "dpi_range": [
+        200,
+        300
+      ],
+      "documents": 1
+    }
+  ]
+}

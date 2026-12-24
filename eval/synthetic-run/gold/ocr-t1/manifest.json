@@ -1,0 +1,23 @@
+{
+  "suite": "ocr-t1-calibration",
+  "version": "1.0.0-synthetic-calibration+oi288",
+  "provenance": "synthetic",
+  "content_hash": "33ce63fafa46abb5a331b810f3661eb8da6786663030b88c2782b6b1bbcb423b",
+  "item_count": 30,
+  "strata_counts": {
+    "synthetic-scan": 30
+  },
+  "annotation": {
+    "trust_level": "T1",
+    "trust_note": "T1 / CONSTRUCTED. The transcript is EXACTLY the text render_scan_sim drew onto the page, so the only way this gold can be wrong is a renderer bug. It is the CALIBRATION CEILING for the T2 differential suite, never a substitute for it (D-12: never pooled).",
+    "hand_transcription": 0,
+    "reference_root": "/home/user/source/agentkm/eval/synthetic-run/render/scan-transcripts",
+    "role": "calibration ceiling for eval/real/gold/ocr-differential (D-12: never pooled)",
+    "denominators": {
+      "cer_pages": 60,
+      "pairs": 30,
+      "excluded_transcript_pages": 0
+    }
+  },
+  "created": "2026-08-01"
+}

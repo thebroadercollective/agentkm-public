@@ -1,0 +1,42 @@
+[
+  {
+    "path": "docs/email/gt80-warranty-dispute-en.eml",
+    "sha256": "d7c9a8ea0bf62345c78c9f14456ca2516bbaf9b816b996140d8d1d27ceb951ea",
+    "source_type": "email",
+    "language": "en",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/email/orion-commissioning-re1-en.eml",
+    "sha256": "4f5b5fef07228b55a55e989acfbadd8b4e21fdc9725091fbfb6c4a991d43526a",
+    "source_type": "email",
+    "language": "en",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/email/orion-commissioning-re3-en.eml",
+    "sha256": "508113c2a96f7db848011a94f0184d07ddbe8a41cd02a556c60638fe098d3525",
+    "source_type": "email",
+    "language": "en",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/email/perenos-sroka-orion-ru.eml",
+    "sha256": "bf969613b5e90319b3319e1f97a8654246a2783ae1006c758cb7e06d217b924b",
+    "source_type": "email",
+    "language": "ru",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/email/priemka-orion-otvet-ru.eml",
+    "sha256": "4ec9796df4c7b411e945f7588fdf9498aa5a0d7ae5304a537eec4ced6f7d91ac",
+    "source_type": "email",
+    "language": "ru",
+    "format": "text",
+    "provenance": "synthetic"
+  }
+]

@@ -1,0 +1,62 @@
+PREREG-w1-matcher REVISION 3 — DATED REVISION NOTE 2026-11-17 (an AMENDMENT RECORD; the measured population is UNCHANGED)
+Session 142, lane P3SUITE (branch s142-p3suite off s142-psp-hversion ccfed7bf5); controller D-117 / D-125
+(eval/reports/session-142/CONTROLLER-DECISIONS-20261111-wave6.txt on the controller's branch); OI-686 Track B.
+
+WHAT THIS NOTE IS. PREREG-w1-matcher-r3.txt is TAGGED (m-prereg-w1-matcher-r3, sha256 47c7a089…) and is NOT edited:
+its bytes are checked by eval/packs/fact-match/pin-g-r3.json, the held-out read ledger and eval/tools/t1_w1_writer.py
+(PREREG_R3_PATH / PREREG_R3_TAG). module-pin-r3.json (the revision's four instrument files), pin-g-r3.json, bars-r3-fmg.toml
+and the pack of record eval/silver/fact-match-g-r3/ are NOT edited either. This note records ONE change to a tool r3 runs,
+and re-issues that tool's pin in a separate file.
+
+1. WHY. r3 §2 registers the gold as "eval/gold/extraction at content_hash 9720f0256bc4e9cc61ac029a2fe0bb3725f5afa2b70f7f015f41799de2be75f7".
+   The Farsi synthetic pack (84 rows, seven fa cells of 12) is promoted into that suite in the same commit as this note
+   (fa joins languages.first_class with H-VERSION; OI-853's floor needs fa cells in the suite), which moves the suite's
+   content_hash to d1f3297c03244b33b65d243bca96a24573c4123c0bda6d3abaa824dd824a4a76. The draw (G_GOLD_HASH) would then
+   refuse. Controller D-117: keep r3 measuring what it registered by freezing the suite, never by re-pinning r3.
+
+2. THE CHANGE.
+   (a) eval/gold/frozen/extraction-9720f025/extraction/ = the suite's manifest.json and three item files, copied byte for
+       byte from ccfed7bf5:eval/gold/extraction/ (the subdirectories double-annotation/, patches/ and fa-pack/ are not
+       suite content — load_suite and compute_content_hash read only the top-level *.jsonl — and are not copied).
+       compute_content_hash = 9720f025… (= G_GOLD_HASH); load_suite re-verifies it on every draw.
+   (b) eval/tools/fact_match_c0/draw_g.py: new constants G_GOLD_ROOT (the frozen root) and G_CORPUS_ROOT (eval/corpus,
+       passed explicitly: runner.corpus_root_for(G_GOLD_ROOT) finds no sibling corpus and would drop the corpus checks);
+       _gold() reads load_suite(G_GOLD_ROOT, "extraction", corpus_root=G_CORPUS_ROOT) instead of eval/gold. No other
+       line of logic changed; G_GOLD_HASH, G_CENSUS, the seed, the predictions / records pins and the G_MODULE_PIN default
+       are unchanged. _gold() has two readers, both moved by this one line: run_g / restage_lines (the draw) and
+       eval/tools/t1_w1_rescore.load_gold (the B4 T1 re-scorer built on r3, which therefore also keeps scoring the 9720f025
+       gold and records gold_content_hash 9720f025… as before).
+   (c) The en / ru / zh corpus documents the gold anchors in are unchanged (the promotion only APPENDED ten *-fa.md rows to
+       eval/corpus/manifest.json; no existing row or document moved).
+
+3. THE RE-ISSUED PIN. draw_g.py is not one of module-pin-r3.json's four files; its sha256 was recorded only in the draw
+   manifests' module_sha (pack of record: 879eccf54503be7d6db40346131d767e784f6f5473dffe4c5b7b6ae4ae696a35). The new bytes
+   and the frozen suite's four files are pinned in eval/packs/fact-match/module-pin-r3-revnote-20261117.json, in the
+   module-pin format, checked by the same door (fact_match_c0/pins.check_module_pin):
+     eval/tools/fact_match_c0/draw_g.py                                         66bd5cc2a0c335822a35239ea048ba6a6304fe7c44ac1931d69bb42e5cc09307
+     eval/gold/frozen/extraction-9720f025/extraction/manifest.json              3ab10abdfd4ae5a2e40e86018bd4c67f3b7294f89e2f47e7327cabda595771e3
+     eval/gold/frozen/extraction-9720f025/extraction/passages.jsonl             e97bdaf78a78fcc9e53f067a2885e04f41ff2648f76392f5c125f06dfb0ef422
+     eval/gold/frozen/extraction-9720f025/extraction/passages-authored.jsonl    2627d48b289762bbb67c0409db90931b4ad4f99b448b0eddf7bdaf0ed32fb00d
+     eval/gold/frozen/extraction-9720f025/extraction/passages-zh.jsonl          ce69d773dc4ccb5547ef25e69dfb8d1758c257f16e1b3dd991ba61bc3bb900f3
+   Test: tests/unit/eval_tools/test_fact_match_g_draw.py::test_the_revision_note_s_pin_holds_at_the_running_checkout.
+   The draw's own module pin (module-pin-r3.json via G_MODULE_PIN) is unchanged and still checked first.
+
+4. THE POPULATION IS UNCHANGED (executed, zero model calls, no DB). run_g at base ccfed7bf5 (draw_g.py 879eccf5…, live
+   eval/gold at 9720f025…) and at this lane's head (draw_g.py 66bd5cc2…, frozen root, live suite at d1f3297c…), each at
+   seed 136 dry (records=None), seed 7 dry, and seed 136 on the pack-of-record path (records = lane D's d1/suite records,
+   the restage re-run: "equal": true at both):
+     - every DATA file (pairs.jsonl, chunks.jsonl, chunk-docs.jsonl, the label-input shards; SHA256SUMS.txt minus the
+       manifest line) is byte-identical base vs head, in all three runs;
+     - at seed 136 those data files are byte-identical to the committed pack of record eval/silver/fact-match-g-r3/ and to
+       the committed dry run eval/reports/session-136/lanes/trackb/run/g-pack-dryrun/;
+     - draw-manifest.json differs base vs head in exactly one key: module_sha["eval/tools/fact_match_c0/draw_g.py"]
+       879eccf5… -> 66bd5cc2… (the base and head manifests both record src/km/claims/extract.py at today's bytes, which
+       already differed from the pack of record's before this lane: a pre-existing, out-of-pin difference);
+     - the census is G_CENSUS at every run (en 159 / 39 / 8, ru 117 / 36 / 5, zh 53 / 28 / 3).
+   Known-worse, executed: draw_g pointed back at the live eval/gold on this tree REFUSES before writing
+   ("gold content_hash d1f3297c… != pinned 9720f025…"; test_pointed_at_the_live_suite_the_draw_refuses).
+   Pinned by test: test_the_pack_of_record_is_this_code_s_output, test_the_committed_dry_run_is_this_code_s_output,
+   test_the_draw_reads_the_frozen_suite_not_the_live_one.
+
+5. WHOSE. An eval-asset mechanic the controller decided (REV.02; D-13 pattern; D-117 "r3 is not re-pinned"). If a
+   reviewer judges that the frozen copy changes what r3 measures, it is an owner question with OI-686's Q-B6.

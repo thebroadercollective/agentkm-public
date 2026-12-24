@@ -1,0 +1,45 @@
+{
+ "schema": "xp-arms-index/1",
+ "written_by": "python -m xprompt.arms index (DESIGN-XC3 1.3: every arm file checked under the deployed km.toml; nothing typed by hand)",
+ "arms": {
+  "A": {
+   "variant": "xp2a",
+   "arm_file": "eval/tools/xprompt/arms/xp2a-arms.json",
+   "arm_file_sha256": "03b3a844dcebb1f41669c3502d66b36c22507e5093d1b39f1de2b0d96538fd14",
+   "pins_file": "prompts/extractor/xp2a-pins.json",
+   "pins_sha256": "4022bf5f697547652478da43af55c60073718bb1d0f3c1109bdd32ef28fe56b3",
+   "prompt_files_sha256": {
+    "unit": "d2feb69f559d3161ef11f3c115f74a3af995b218dc04fc44a80d7c8c85f7f7ec",
+    "relation_step": "72977a996c74944baa767881abe01af8071baf4b4f24204bb7364455e584e7e3"
+   },
+   "claims_rendered_sha256": "19cf79891c64c04a1829b3762cc3e0a6ef1f692253f6d3a665f2d0704ad49a66",
+   "relation_step_rendered_sha256": "fba096160eddcd26dd4fb0608d0fd759766ff36d530d357991d66ea53f9d2caf"
+  },
+  "B": {
+   "variant": "xp2b",
+   "arm_file": "eval/tools/xprompt/arms/xp2b-arms.json",
+   "arm_file_sha256": "b8459314dc635770eea87d0872b99e9dc188ad79e6aa5f23574ba884e48fc9bf",
+   "pins_file": "prompts/extractor/xp2b-pins.json",
+   "pins_sha256": "9b03a255f2ffd25a2fdefafc493789e06b8634a277cd6bca7d5540ed12f1af39",
+   "prompt_files_sha256": {
+    "unit": "06b7d789d8fc6657b4c3faee19ac9ddc09f84b78635cc2fd3b7f3bcdd9bb6f5f",
+    "relation_step": "c6eb6be8bb704c2aa585dc2f7b856c960cf622623accbbdb5a9f3bae1d6c0a74"
+   },
+   "claims_rendered_sha256": "95a3a8d8ff4a121d35befcc62442e8e054d24619d8e97ef9f7699e2fd91ba271",
+   "relation_step_rendered_sha256": "f07f1f660d264709426c8da02562fbe7c589b1bc2a136071d638f57de61339a3"
+  },
+  "C": {
+   "variant": "xp2c",
+   "arm_file": "eval/tools/xprompt/arms/xp2c-arms.json",
+   "arm_file_sha256": "a68775e4f29651cd82e1898c8e77a8a93bef2889f7fb59820b35808b7238ab19",
+   "pins_file": "prompts/extractor/xp2c-pins.json",
+   "pins_sha256": "9ecaf351b2b61f8af79ebcb8e03011a674c83e35a31ee41653a8f8a8b4900ef0",
+   "prompt_files_sha256": {
+    "unit": "c9bf7a973de05f93d55b424125a475b75095d9ec1c66128b2f9730a6f1a19ce9",
+    "relation_step": "b4068df984fd34ea00ddd6c5210a09ecd78e7cdcb6cb37a0d3a5a7e044bb46e7"
+   },
+   "claims_rendered_sha256": "431f93dd703f881527b8ed07c8457f6e8c5c5d4b90621d5921cc43db1d414b7f",
+   "relation_step_rendered_sha256": "9603b91f2b32d42df06cfdeedd38d2a3119377d3ea70553db79cf9d5401c3301"
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{"item_id": "sc-003", "pass": "B", "fact": "Aggregate plant capacity 11.8 Mt/y attached to a generic 'СПГ-завод' surface", "quote_anchor": "совокупной величиной 11.8 миллиона тонн в год", "scope_key": "location", "scope_value": "Атлантический СПГ"}
+{"item_id": "sc-004", "pass": "B", "fact": "Utilisation 92% excludes capacity in long-term idle", "quote_anchor": "без учёта находящихся в долгосрочном простое", "scope_key": "condition", "scope_value": "без учёта находящихся в долгосрочном простое"}
+{"item_id": "sc-006", "pass": "B", "fact": "Q3 loading volume 6.1 Mt", "quote_anchor": "составили 6.1 миллиона тонн", "scope_key": "period", "scope_value": "третьем квартале"}
+{"item_id": "sc-006", "pass": "B", "fact": "Q2 terminal unloading 637 kt", "quote_anchor": "составила 637 тысячи тонн", "scope_key": "period", "scope_value": "втором квартале"}
+{"item_id": "sc-010", "pass": "B", "fact": "Q2 supply volume 1.9 Mt from Malaysia", "quote_anchor": "Малайзия - 1.9", "scope_key": "source", "scope_value": "Малайзия"}
+{"item_id": "sc-010", "pass": "B", "fact": "Q2 supply volume 1.4 Mt from Qatar", "quote_anchor": "Катар - 1.4", "scope_key": "source", "scope_value": "Катар"}
+{"item_id": "sc-010", "pass": "B", "fact": "Q2 supply volume 1.2 Mt from the USA", "quote_anchor": "США - 1.2", "scope_key": "source", "scope_value": "США"}
+{"item_id": "sc-011", "pass": "A", "fact": "re-exported sub-volume 629 kt of the 3.0 Mt delivered", "quote_anchor": "629 тысяч было реэкспортировано", "scope_key": "condition", "scope_value": "реэкспортировано"}
+{"item_id": "sc-011", "pass": "A", "fact": "bunker-sale sub-volume 164 kt", "quote_anchor": "164 тысяч продано как бункер", "scope_key": "condition", "scope_value": "продано как бункер"}
+{"item_id": "sc-016", "pass": "A", "fact": "datagram split after 256 data octets to form the first fragment", "quote_anchor": "256 data octets", "scope_key": "example", "scope_value": "first fragment"}
+{"item_id": "sc-025", "pass": "A", "fact": "dosage 0.25 mL / 25 ug (Spikevax is 0.5 mL/50 ug in the 12-64 and 65+ tables — product AND table identity discriminate, only the product is in-chunk)", "quote_anchor": "Dosage for Moderna (Spikevax): 0.25 mL/25 ug", "scope_key": "model", "scope_value": "Moderna (Spikevax)"}
+{"item_id": "sc-026", "pass": "A", "fact": "dosage 0.25 mL / 25 ug", "quote_anchor": "‡Dosage for Moderna (Spikevax): 0.25 mL/25 ug", "scope_key": "model", "scope_value": "Moderna (Spikevax)"}
+{"item_id": "sc-030", "pass": "A", "fact": "dosage 0.25 mL / 25 ug", "quote_anchor": "†Dosage for Moderna (Spikevax): 0.25 mL/25 ug", "scope_key": "model", "scope_value": "Moderna (Spikevax)"}
+{"item_id": "sc-033", "pass": "A", "fact": "dosage 0.25 mL / 25 ug", "quote_anchor": "Dosage for Moderna (Spikevax): 0.25 mL/25 ug", "scope_key": "model", "scope_value": "Moderna (Spikevax)"}
+{"item_id": "sc-034", "pass": "A", "fact": "footnote dosage 0.25 mL / 25 ug", "quote_anchor": "‡Dosage for Moderna (Spikevax): 0.25 mL/25 ug", "scope_key": "model", "scope_value": "Moderna (Spikevax)"}
+{"item_id": "sc-035", "pass": "A", "fact": "hospital-admission count 7,445 — per-age-band row", "quote_anchor": "70-79 2,944 59.6 7,445 1", "scope_key": "age_group", "scope_value": "70-79"}
+{"item_id": "sc-035", "pass": "A", "fact": "A&E attendance count 992 / rate 12.8 — per-age-band row", "quote_anchor": "50-59 992 12.8 2,194", "scope_key": "age_group", "scope_value": "50-59"}
+{"item_id": "sc-035", "pass": "B", "fact": "A&E attendance count 473 (rate 17.4)", "quote_anchor": "1-4 473 17.4", "scope_key": "age_group", "scope_value": "1-4"}
+{"item_id": "sc-036", "pass": "A", "fact": "vaccines used include Nuvaxovid XBB 1.5 — per-campaign row", "quote_anchor": "Nuvaxovid XBB 1.5", "scope_key": "period", "scope_value": "Spring 2024"}
+{"item_id": "sc-037", "pass": "B", "fact": "SHA-512 is faster than SHA-256 on 64-bit architectures", "quote_anchor": "на 64-битных архитектурах SHA-512 работает быстрее", "scope_key": "condition", "scope_value": "на 64-битных архитектурах"}
+{"item_id": "sc-040", "pass": "B", "fact": "Initial value h0 = 8C3D37C819544DA2", "quote_anchor": "h0 := 8C3D37C819544DA2", "scope_key": "algorithm", "scope_value": "SHA-512/224"}
+{"item_id": "sc-041", "pass": "A", "fact": "SHA-256 digest of the ALTERED message (dog->cog) = E4C4D8F3… — same algorithm, different input", "quote_anchor": "E4C4D8F3 BF76B692", "scope_key": "example", "scope_value": "The quick brown fox jumps over the lazy cog"}
+{"item_id": "sc-041", "pass": "B", "fact": "Digest of the 'lazy dog' phrase = DD9D67B3…", "quote_anchor": "DD9D67B3", "scope_key": "algorithm", "scope_value": "SHA-512/256"}
+{"item_id": "sc-041", "pass": "B", "fact": "Digest of the 'lazy dog' phrase = 944CD284…", "quote_anchor": "944CD284", "scope_key": "algorithm", "scope_value": "SHA-512/224"}
+{"item_id": "sc-046", "pass": "B", "fact": "Max combined auxiliary prime length ≤ 1007 bits", "quote_anchor": "≤ 1007 bits", "scope_key": "condition", "scope_value": "Probable primes"}
+{"item_id": "sc-047", "pass": "A", "fact": "code point {0x13,0x02}", "quote_anchor": "| TLS_AES_256_GCM_SHA384       | {0x13,0x02} |", "scope_key": "algorithm", "scope_value": "TLS_AES_256_GCM_SHA384"}
+{"item_id": "sc-048", "pass": "B", "fact": "Number of rounds 10/12/14 depends on key size", "quote_anchor": "10/12/14 (зависит от размера ключа)", "scope_key": "condition", "scope_value": "зависит от размера ключа"}
+{"item_id": "sc-051", "pass": "A", "fact": "hard 56100 / brown 4500 — per-country row", "quote_anchor": "| Индия | 56100 | 4500 | 60600 | 6,80 % |", "scope_key": "location", "scope_value": "Индия"}
+{"item_id": "sc-051", "pass": "B", "fact": "Brown coal reserves 52300", "quote_anchor": "| Китай | 62200 | 52300 |", "scope_key": "location", "scope_value": "Китай"}
+{"item_id": "sc-051", "pass": "B", "fact": "Hard coal reserves 37100", "quote_anchor": "| Австралия | 37100 |", "scope_key": "location", "scope_value": "Австралия"}
+{"item_id": "sc-053", "pass": "A", "fact": "LNG import from Qatar 11.12 Mt — South Korea's row (Japan's Qatar figure is 8.34)", "quote_anchor": "11,12 ← Катар", "scope_key": "location", "scope_value": "Юж. Корея"}
+{"item_id": "sc-053", "pass": "B", "fact": "LNG export volume 29,32 Mt", "quote_anchor": "| Россия | 29,32 |", "scope_key": "location", "scope_value": "Россия"}
+{"item_id": "sc-054", "pass": "A", "fact": "delivered volume 43.8 bcm — per-year column", "quote_anchor": "| 43,8 |", "scope_key": "year", "scope_value": "2016"}
+{"item_id": "sc-054", "pass": "A", "fact": "average annual load 106.9% — per-year column", "quote_anchor": "| 106,9 % |", "scope_key": "year", "scope_value": "2018"}
+{"item_id": "sc-054", "pass": "B", "fact": "Average annual load 33 %", "quote_anchor": "| 33 %", "scope_key": "year", "scope_value": "2012"}
+{"item_id": "sc-054", "pass": "B", "fact": "Cumulative volume 205,3 bcm", "quote_anchor": "| 205,3 |", "scope_key": "year", "scope_value": "2017"}
+{"item_id": "sc-076", "pass": "A", "fact": "HMAC-MD5 digest 0x56be3452… — per-test-vector (the 0xDD… 50-byte data case)", "quote_anchor": "0x56be34521d144c88dbb8c733f0e8b3f6", "scope_key": "example", "scope_value": "data_len =    50 bytes"}
+{"item_id": "sc-076", "pass": "B", "fact": "HMAC-MD5 digest 0x56be34521d144c88dbb8c733f0e8b3f6", "quote_anchor": "0x56be34521d144c88dbb8c733f0e8b3f6", "scope_key": "condition", "scope_value": "50 bytes"}
+{"item_id": "sc-077", "pass": "A", "fact": "digest 224, rounds 64 — per-algorithm row", "quote_anchor": "| SHA-224      |    224 |     512 |    32 |   2^64 - 1 |     64 |", "scope_key": "algorithm", "scope_value": "SHA-224"}
+{"item_id": "sc-077", "pass": "B", "fact": "64 rounds", "quote_anchor": "| SHA-256      |    256 |     512 |    32 |   2^64 - 1 |     64 |", "scope_key": "algorithm", "scope_value": "SHA-256"}
+{"item_id": "sc-078", "pass": "B", "fact": "Digest of \"abc\" = ddaf35a1…", "quote_anchor": "ddaf35a193617abacc417349ae20413112e6fa4e89a97ea20a9eeee64b55d39a", "scope_key": "algorithm", "scope_value": "SHA-512"}
+{"item_id": "sc-078", "pass": "B", "fact": "Digest of \"abc\" = 53048e26…", "quote_anchor": "53048e2681941ef99b2e29b76b4c7dabe4c2d0c634fc6d46e0e2f13107e7af23", "scope_key": "algorithm", "scope_value": "SHA-512/256"}
+{"item_id": "sc-079", "pass": "A", "fact": "digest 248d6a61…", "quote_anchor": "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1", "scope_key": "algorithm", "scope_value": "SHA-256"}
+{"item_id": "sc-080", "pass": "A", "fact": "HMAC digest 87aa7cde… — Test Case 1", "quote_anchor": "87aa7cdea5ef619d4ff0b4241a1d6cb02379f4e2ce4ec2787ad0b30545e17cde", "scope_key": "algorithm", "scope_value": "HMAC-SHA-512"}

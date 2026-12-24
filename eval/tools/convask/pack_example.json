@@ -1,0 +1,64 @@
+[
+ {"item_id": "example-en-0001", "language": "en", "kind_tags": ["drilldown_named", "correction", "reshape"],
+  "turns": [
+   {"user_text": "What did the (invented) Lorem harbour survey of 1999 find about silt?",
+    "follow_up_type": "initial",
+    "gold_sources": ["00000000-0000-4000-8000-000000000001", "00000000-0000-4000-8000-000000000002"],
+    "focus_gold_source": null,
+    "checklist": [
+      {"fact_id": "F1", "statement": "The survey measured 4 metres of silt at the north quay.",
+       "excerpt": "silt depth at the north quay was 4 m"},
+      {"fact_id": "F2", "statement": "Dredging was recommended every 3 years.",
+       "excerpt": "dredging is recommended at three-year intervals"}],
+    "expect_kind": "initial"},
+   {"user_text": "Tell me more about what {focus_n} says.",
+    "follow_up_type": "drilldown_named",
+    "gold_sources": ["00000000-0000-4000-8000-000000000002"],
+    "focus_gold_source": "00000000-0000-4000-8000-000000000002",
+    "checklist": [
+      {"fact_id": "F3", "statement": "The dredging estimate was 12,000 cubic metres per cycle.",
+       "excerpt": "an estimated 12 000 m3 per dredging cycle"}],
+    "expect_kind": "drilldown"},
+   {"user_text": "Sorry, I meant the south quay, not the north one.",
+    "follow_up_type": "correction",
+    "gold_sources": ["00000000-0000-4000-8000-000000000003"],
+    "focus_gold_source": null,
+    "checklist": [
+      {"fact_id": "F4", "statement": "The south quay had 2.5 metres of silt.",
+       "excerpt": "south quay: 2.5 m of silt"}],
+    "expect_kind": "new_aspect"},
+   {"user_text": "Put that in a table.",
+    "follow_up_type": "reshape",
+    "gold_sources": [],
+    "focus_gold_source": null,
+    "checklist": [
+      {"fact_id": "F5", "statement": "The south quay had 2.5 metres of silt (table form).",
+       "excerpt": "south quay: 2.5 m of silt"}],
+    "expect_kind": "reshape"}],
+  "consolidate": {"checklist_union": ["F2", "F3", "F4"],
+                  "corrections": [{"turn": 2, "fact_id": "F4", "supersedes": "F1"}]}},
+ {"item_id": "example-ru-0001", "language": "ru", "kind_tags": ["new_aspect", "topic_switch"],
+  "turns": [
+   {"user_text": "Что (вымышленный) отчёт Ипсум 2004 года говорит о мосте?",
+    "follow_up_type": "initial",
+    "gold_sources": ["00000000-0000-4000-8000-000000000011"],
+    "focus_gold_source": null,
+    "checklist": [
+      {"fact_id": "F1", "statement": "Длина моста 120 метров.", "excerpt": "длина моста составляет 120 м"}],
+    "expect_kind": "initial"},
+   {"user_text": "А сколько он стоил?",
+    "follow_up_type": "new_aspect",
+    "gold_sources": ["00000000-0000-4000-8000-000000000012"],
+    "focus_gold_source": null,
+    "checklist": [
+      {"fact_id": "F2", "statement": "Стоимость составила 3 млн.", "excerpt": "стоимость строительства 3 млн"}],
+    "expect_kind": "new_aspect"},
+   {"user_text": "Другой вопрос: когда открылась библиотека?",
+    "follow_up_type": "topic_switch",
+    "gold_sources": ["00000000-0000-4000-8000-000000000013"],
+    "focus_gold_source": null,
+    "checklist": [
+      {"fact_id": "F3", "statement": "Библиотека открылась в 1998 году.", "excerpt": "библиотека открыта в 1998 году"}],
+    "expect_kind": "new_aspect"}],
+  "consolidate": {"checklist_union": ["F1", "F2", "F3"], "corrections": []}}
+]

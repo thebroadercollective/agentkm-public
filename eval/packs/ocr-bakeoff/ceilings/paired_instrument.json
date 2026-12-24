@@ -1,0 +1,27 @@
+{
+  "instrument": "ocr_compare (session 73)",
+  "epsilon": 0.005,
+  "pages_paired": 119,
+  "pack_sha256_match": true,
+  "by_language": {
+    "en": {
+      "pages_paired": 84,
+      "pages_excluded_figure": 0,
+      "worse": 17,
+      "better": 25,
+      "ties": 42,
+      "effective_n": 42
+    },
+    "ru": {
+      "pages_paired": 35,
+      "pages_excluded_figure": 0,
+      "worse": 6,
+      "better": 4,
+      "ties": 25,
+      "effective_n": 10
+    }
+  },
+  "legible_pages_lost": [],
+  "source": "F13 paired_worse_fraction.by_language[L] (NOT a top-level key)",
+  "note": "report-only by ruling D10: ties excluded, effective_n printed, effective_n 0 renders None"
+}

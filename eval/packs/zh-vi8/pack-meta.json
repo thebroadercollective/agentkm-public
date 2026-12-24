@@ -1,0 +1,25 @@
+{
+  "seed": 20260918,
+  "ratios": {
+    "entity_same": 8,
+    "entity_collision": 8,
+    "entity_designator": 5,
+    "entity_cross_script": 4,
+    "claim": 15
+  },
+  "counts": {
+    "entity_same": 8,
+    "entity_collision": 8,
+    "entity_designator": 5,
+    "entity_cross_script": 4,
+    "claim": 15
+  },
+  "arm1_floor": 0.3,
+  "collision_ctype": "C.UTF-8",
+  "zh_documents": 23,
+  "b2_raw_sha256": "2fd0e0ad305413f8b2398d73ce83c000e78b78c37e540afee255e7a4b15d9931",
+  "b2_passages_sha256": "c9e39d6d205b585fc2bceee764c1b16ca76ddbffc360d40901b50456547e88cf",
+  "claim_item_trust_label": "authored zh probe passages under v1.3 (session-65 P-EXTRACT, trust_label: zh probe pack (authored), single-sitting reading), NOT the B6 corpus",
+  "items_sha256": "ba8ec49180b3a06ece487a97055a167efdfc00232a1c874f300964e6293b7923",
+  "key_sha256": "2e706f4f85ef63ae2ffbd4c5559b58311e710856e60a55da2eee5764b9a775e1"
+}

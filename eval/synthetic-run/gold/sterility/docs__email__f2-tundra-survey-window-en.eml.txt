@@ -1,0 +1,16 @@
+From: Oda Mundal <o.mundal@tundra-reefer.example>
+To: Survey planning <survey@tundra-reefer.example>
+Subject: Tundra survey window — agreed outcomes
+Date: Wed, 22 Apr 2026 09:15:00 +0200
+Message-ID: <20260422-tundra-survey-window-01@tundra-reefer.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Team,
+
+Survey window and classification outcomes for Tundra Reefer Line and Frostlinje AS, as agreed on the call.
+
+Kind regards,
+Oda Mundal
+Tundra Reefer Line

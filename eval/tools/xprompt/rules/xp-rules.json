@@ -1,0 +1,349 @@
+{
+  "schema": "xp-rules/1",
+  "source": "CARD-XPROMPT r0 appendix A (XB2-K, session 146). XB2-D copies these bytes to eval/tools/xprompt/rules/xp-rules.json; a test compares the two; no tool holds a constant of its own.",
+  "status": "FINAL FOR THE TAG m-prereg-xc2-r4 (PREREG revision 4, controller D-1469; the tag waits for the owner's GO): the issue tagged at m-prereg-xc2-r3 (sha256 7d0aa458bfec748bcf91f312d4eee437e6cd46984fb25fea5a4f1f60eee5b334) plus the legr_redo block and call_ceiling.legr_only_sitting, nothing else; no value or text of this file moves after this issue without a new PREREG revision",
+
+  "languages": {"all": ["en", "ru", "zh", "fa"], "cells": ["en", "ru"], "printed": ["zh", "fa"], "apart": ["fa"]},
+
+  "bootstrap": {
+    "function": "xc2.score._boot_ratio_diff (imported, never copied)",
+    "n": 2000,
+    "seed": 20261130,
+    "cluster_leg_r": "document",
+    "cluster_leg_s": "passage",
+    "cluster_membership": "a language's clusters are the complete documents that hold at least one chunk of that CHUNK language (their own-language documents and any other document with such a chunk); legr_size counts documents by DOCUMENT language"
+  },
+
+  "margin": {
+    "scope": "the floor-relative H rules H3 and H4, and the printed (no act) G2 and H3d figures; NOT G1 and X1, which read by the exchange key (DESIGN-G1, D-1374)",
+    "form": "margin = max(abs_min, floor_multiple * floor); floor = max(|lo|, |hi|) of the 95 % paired cluster interval of f(T1) - f(T2)",
+    "floor_multiple": 1.0,
+    "t_reference": "T-bar = T1 and T2 pooled (numerators and denominators summed per cluster)",
+    "k7_combination": "pooled: X is read ONCE against T-bar, never against T1 and T2 apart (each X - T1, X - T2 difference is printed, no act); Leg S: T-bar = S-T rep 0 and rep 1 pooled, X = S-X rep 0 and rep 1 pooled, floor from S-T rep 0 against rep 1",
+    "above": "f(X) - f(T-bar) > margin",
+    "below": "f(T-bar) - f(X) > margin",
+    "blind": "floor_multiple * floor >= the room the figure has on the side the rule reads: noise alone closes the room, the rule cannot fire and its silence is NO READING (N6)",
+    "ceiling_case": "G1 only: the room 1 - f(T-bar) <= abs_min (T-bar within abs_min of 1): the rule is sighted and reads NO GAIN, reason 'no headroom'",
+    "floor_unreadable": "lo or hi null (a zero denominator in a resample) = NO READING for that figure and language"
+  },
+
+  "exchange": {
+    "source": "DESIGN-G1 section 4 (controller D-1374, option (c)); for G1 and X1 only",
+    "unit": "the document (the language's complete documents)",
+    "documents": "D = the complete documents with at least one chunk of the cell's CHUNK language, whatever the document's own language; a document with no relation in that language in any run multiplies the assignments without changing any d*, so p and p_min do not depend on whether it is counted",
+    "blind_by_size_note": "blind by size depends on the data, not on D alone: ties at the extreme d* raise p_min (an X equal to T in every document is blind by size at any D)",
+    "statistic": "d = f(X) - f(T-bar), ratio of sums; T-bar = T1 and T2 pooled (K-7 unchanged)",
+    "assignments": "for every document any of its runs may be the one called X, the others are T: all 3^D assignments are counted exactly (6,561 at D = 8; 3,486,784,401 at D = 20), by an exact count over the reachable sums, never by listing and never by sampling; an assignment with a zero denominator on either side is dropped and counted; no seed",
+    "guard": "UNREADABLE (N6; never approximated) only when the box of reachable sums exceeds 250,000,000 cells, or D exceeds 40 with three labels or 63 with two; the programme must read every Leg R cell of the draw exactly (three labels at up to 27 documents of 30 chunks, two labels at up to 56); X4 prints the documents, the box and the read time of every exchange cell of the manifest-size composites, and a box over a quarter of the guard is an EVAL.32 stop",
+    "p": "the share of assignments with d* >= d, the observed one included (X1: d* <= d)",
+    "p_min": "the share of assignments with d* equal to the largest d* (X1: the smallest)",
+    "alpha_one_sided": 0.025,
+    "holds": "d > abs_min AND p <= alpha_one_sided",
+    "below": "d < -abs_min AND the share of assignments with d* <= d is <= alpha_one_sided",
+    "blind_by_size": "p_min > alpha_one_sided: the rule cannot fire: NO READING (N6)",
+    "printed_no_act": "d with and without the canary documents (their run order is fixed, not randomized)",
+    "window_pairs": "two labels a document: 2^D exact",
+    "four_runs": "option_b only: X-bar = X1 and X2 pooled; an assignment picks which two of a document's four runs are X (6 a document; all 6^D when <= 200,000, else 100,000 draws from seed 20261130 plus the observed one)"
+  },
+
+  "kgq": {
+    "source": "DESIGN-G1 section 4: G1's window entry, on Leg R's T1 and T2 only, after S1",
+    "null": {"statistic": "Q = the sum over the four languages of (f(T1) - f(T2)) squared, over all complete documents", "assignments": "two labels a document: all 2^D when D <= 24, else 100,000 draws from seed 20261130 plus the observed one", "level": 0.01, "fires": "p <= level", "reach": "RULE level (D-1374): G1 and X1 are UNREADABLE (N6, step 4); the stage is not voided", "printed_no_act": "the per-language two-sided p"},
+    "ladder": {"what": "KG-Q, a synthesized OUTPUT scored by the real locator: per document a seeded coin picks T1 or T2 as the base; in the base run a seeded share s of the stored relations NOT located exactly once get a quote that is (a run of characters of their own chunk that occurs once); the other run is the reference; the planted run is read as X by exchange.holds", "rungs": [0.25, 0.5, 0.75, 1.0], "splits": 200, "seed_string": "kgq:<language>:<s>:<k>, k = 0..199", "power": "the share of the splits that HOLD", "power_min": 0.95, "resolution": "the smallest rung with power >= power_min"},
+    "claimed_rung": 0.5,
+    "claimed_rung_fixed": "a priori, EXEMPT from lowering; the design seat's judgment [OWN]; the controller may fix another rung before the tag; no run moves it",
+    "word_per_language": [
+      "the null fires, or blind by size -> NO READING (N6)",
+      "X HOLDS -> GAIN on the quote half",
+      "X is BELOW (the mirrored test, here in en or ru) -> NO GAIN",
+      "the ceiling -> NO GAIN, no headroom",
+      "X silent, power at claimed_rung >= power_min -> NO GAIN (no gain of half or more of today's uncitable quotes)",
+      "X silent, power at claimed_rung < power_min -> NO READING (N6); the resolution is printed and relayed"
+    ],
+    "pins": {
+      "seed_string_format": "kgq:<language>:<s with two decimals>:<k>, for example kgq:en:0.50:3; the one-cell reading writes cell in the language slot",
+      "coin": "the integer of the sha256 hex digest of the UTF-8 bytes <seed string> U+001F <document id> U+001F coin, AND 1: 0 = T1 is the base run, 1 = T2",
+      "ladder_draw": "ONE seeded draw a split over the language's POOLED open relations (the base runs' stored relations not located exactly once): the share s of them, chosen by rank of sha256 under the split's seed string, ties by key; a relation whose chunk holds no run of characters that occurs once stays as it is and is counted, never forced",
+      "null_draws": "when D > 24: 100,000 draws, each random.Random(20261130).getrandbits(D) taken in sequence from ONE generator, plus the observed assignment",
+      "c4_reuse": "a C4 replicate re-reads X's HOLDS / BELOW on its resampled documents and REUSES the observed pair's one-cell null and power (they are properties of the observed T pair, which is C3's KG0-live line and not a C4 world); so only a silent G1's word (NO GAIN against NO READING) is held fixed across replicates: a stated limit"
+    },
+    "c3_cell": "pre-tag only, never a reading: S0's 24 arm-T rows as ONE cell (2^24 enumerable); KG1's quote half = KG-Q at s = 1.00"
+  },
+
+  "option_b": {
+    "what": "arm X run twice on Leg R (T1, X1, T2, X2); DESIGN-G1 section 6",
+    "status": "NOT TAKEN: R-146-37 spent the raised call door on documents (DESIGN-S6 option B); X twice needs 30,517 calls against 29,250 and en cannot fill 20 documents at 16-24 chunks; it stays DESIGN-G1's pre-named follow-up for a later serve",
+    "enabled": false,
+    "when_false": "every value of this file outside this key stands as written"
+  },
+
+  "composite": {
+    "source": "DESIGN-S6 section 6; DESIGN-S6B B5",
+    "rows": "a language's S0 draw rows (arm T, run A and run B) at the scorer's per-cluster rows",
+    "documents_by_language": {"en": 20, "ru": 20, "zh": 8, "fa": 8},
+    "slots": "manifest",
+    "slots_rule": "pseudo-document j of a language holds ceil(n_j / 4) slots, n_j = the chunk count of that language's j-th document in the frozen Leg R manifest (pick order); the manifest's document counts must equal documents_by_language",
+    "models": ["alike", "unlike"],
+    "governing": "alike",
+    "alike": "each slot draws one of the language's S0 rows",
+    "unlike": "one S0 row is drawn a pseudo-document and fills all its slots",
+    "resamples": 200,
+    "seed_string": "s6:<language>:<alike|unlike>:<k>, k = 0..199",
+    "draws": "row, coin and plant variant of a slot: the integer of the sha256 hex digest of the UTF-8 bytes <seed string> U+001F <pseudo-document index> U+001F <slot index> U+001F <row|coin|variant>, modulo the number of rows, 2 and plant_variants (unlike: the row from slot index 0 for every slot)",
+    "plant_variants": 10,
+    "plant_seed_string": "xb2-kb10-1:v<j>, j = 0..9",
+    "rungs": [0.05, 0.1, 0.2, 0.35, 0.5],
+    "bar": 0.95,
+    "caught": "KB10 at the rung fires H3 in two_run form both ways under the composite's own margin",
+    "claim": "the smallest rung caught in at least bar of the governing model's composites",
+    "stop": {"en": 0.1, "ru": 0.35},
+    "stop_rule": "a claim coarser than stop in en or ru: EVAL.32 STOP, X4 exit 3, to the design seat",
+    "assembly": "legr_score and synth run on the REAL S0 rows only (each S0 draw row a cluster); a pseudo-document's row is the SUM of its slots' rows; no composite side file, no composite frames, no suffixed chunk ids; before a manifest exists an explicit slot list may be passed and every line it prints carries 'not a claim'",
+    "scope": "one capped scope (BG.19: MemoryMax 8G, a pool of at most 8); outputs under local-only",
+    "limits": "six source rows a language are the whole population (ru's figure rests on one of them); no noise shared by the batches of one document is observable on S0 (alike is the kind end, unlike the harsh end); en's Leg R draw holds 12 documents of one source type, which neither model represents; composites add no information: they show what the margin does at the run's size"
+  },
+
+  "c4": {
+    "resamples": 200,
+    "seed_string": "the composite's (composite.seed_string)",
+    "material": "composite/alike",
+    "bar": 0.95,
+    "printed": "unlike",
+    "h3_reading": "two_run both ways (window.h3_roles)",
+    "frames": "none: composites are sums of the scorer's per-cluster rows (composite.rows)",
+    "known_worse": "P_SAME_KNOWN_WORSE = the smallest, over the of-record known-bad lines, of the share of the 200 governing composites where the line FAILS through its target (KB10 en, KB10 ru by H3 two_run both ways; KB3-quotes by G1 reading BELOW under the two-label exchange with the coin of kgq.pins); KB3-quotes fails in a composite when G1 reads BELOW (the mirrored test of the two-label exchange with kgq's coin) in en or ru, as the verdict's step 3 reads NO GAIN on either cell; blind-above is read before BELOW (the verdict's word order); the en and ru shares are printed",
+    "known_better": "P_SAME_KNOWN_BETTER = the share where, together: KB10 is caught at the claim in en AND ru (the window would be sighted), KG-Q at 1.00 HOLDS in en AND ru (two labels, the coin), and no readable harm rule fires",
+    "computed": "both are COMPUTED, never asserted by construction; on two-run material the score_case -> verdict path is not used for H3",
+    "kb10_lines": "one whole-rule line a language: KB10@<its claim> H3|<language>; KB10 is planted at that rung in every language; the line's target is (H3, that language) alone; it is read on the 200 governing (alike) composites at the language's claim of record: FAIL when KB10 is caught there both ways (two-run form) in at least composite.bar of them, else NO READING (window.K1_not_caught's word); the unlike share printed; at the rung X4 sets, this line restates the claim; en and ru lines are of record, zh and fa lines are printed; C3's KNOWN-BAD ALL counts the en and ru lines; the lines are planted on arm-T rows (KG1 leaves claims untouched, so H3's unit coverage is the same)"
+  },
+
+  "legr_draw": {
+    "seed": "xb2-legr-1",
+    "order_key": "md5 hex of the UTF-8 bytes '<doc_id>:<seed>', ascending; ties by doc_id text ascending",
+    "one_shot": true,
+    "documents_per_language": {"en": 20, "ru": 20, "zh": 8, "fa": 8},
+    "document_language": "km.documents.language in languages.all",
+    "status": ["active"],
+    "source_type_excluded": ["code", "spreadsheet"],
+    "claim_eligible": true,
+    "chunk_predicate": "production's reader: kind in ELIGIBLE_KINDS, NOT quoted, extract_eligible, retrievable (extract.load_extract_doc)",
+    "chunks_min": 16,
+    "chunks_max": 30,
+    "own_language_share_min": 0.9,
+    "max_per_source_type": 4,
+    "rule": "per language: walk the seeded order; take a candidate unless its source_type already holds max_per_source_type; stop at that language's documents_per_language; a language that ends the walk short walks the seeded order again and takes every candidate not yet taken, whatever its source_type, until that count is reached (the fill; R-146-37: more documents of one kind are allowed)",
+    "exclusion_sources_required": ["s0_draws", "controller_closed_list"],
+    "exclusion_note": "s0_draws = the distinct doc_id values of the S0 manifest below (CD-2), under a count door; controller_closed_list = a file of doc ids or the literal none:<D-row> (document-level label populations the controller closes before the freeze; GQ3 stage 1 is an entity-row population and is NOT a document exclusion: card ledger I12)",
+    "s0_manifest_sha256": "b5651e46eeab7ce4cbb802925f945b6ff5d1261a973ce4f1f2104ab9fb015b42",
+    "s0_manifest_rows": 24,
+    "s0_manifest_distinct_doc_ids": 22,
+    "infeasible": "a language with fewer picks than its documents_per_language after the fill: the freeze refuses (rc 2) and the rule returns to the card BEFORE the tag; never relaxed after it"
+  },
+
+  "legr_draw_notes": {
+    "pick_order": "a language's picks are its pass-1 picks in walk order, then its fill picks in walk order; the canary document (the first pick) is therefore the reviewed rule's in every language",
+    "printed": "per language, text-free: picked_under_cap and picked_fill beside the other counts",
+    "note": "kept OUTSIDE legr_draw so that the draw block holds only what the draw implements (DESIGN-S6B B1)"
+  },
+
+  "controller_rulings": {
+    "legr_draw.controller_closed_list": "none:D-1375",
+    "legr_draw.controller_closed_list_ruling": "controller A1 (D-1375): no document-level label population is open whose integrity Leg R could affect; Leg R writes nothing; GQ3 stage 1 is entity-row level and is not excluded",
+    "note": "kept OUTSIDE legr_draw so that the draw block keeps its K0 bytes; the freeze takes the value as its exclusion argument"
+  },
+
+  "legr_order": {
+    "canary_block": "the first picked document of each language in languages.all order, runs T1, X, T2 in that order",
+    "main_block": "three sweeps over the remaining documents in the seeded order of the whole draw (md5 of '<doc_id>:<seed>:order')",
+    "latin_rows": [["T1", "X", "T2"], ["X", "T2", "T1"], ["T2", "T1", "X"]],
+    "latin_assignment": "document i (0-based position in the main-block order) takes row i mod 3; sweep s runs each document's entry s"
+  },
+
+  "legr_size": {
+    "complete_documents_min_per_language": {"en": 18, "ru": 18, "zh": 7, "fa": 7},
+    "limit_units": 16,
+    "limit_units_reason": "L5's --limit-units for Leg S (CD-13: L5 doubles as Leg S's content canary): 16 units an arm is a canary, not a reading (of_record false; refused by every read tool); about 137 calls for both arms at r2's 4.26 calls a unit, inside the call door (Leg S's 9,800 allowance exceeds r2's 2 x 4,773 by 254)",
+    "under_size": "NO READING for the stage (any language)"
+  },
+
+  "call_ceiling": {"approved_calls": 29250, "ruling": "R-146-37 (raises R-146-18's 21,800 calls for this test only; R-146-18 still governs the label spend)",
+    "legr_calls_per_chunk_run_max": 3.79, "legr_calls_per_chunk_run_max_reason": "the largest calls a chunk-run of one language in the live S0 runs (91 calls over 24 chunks, extraction and support judge together)",
+    "legs_calls_max": 9800, "legs_calls_max_reason": "Leg S, both arms: 2 x 4,900 (r2 measured 4,773 an arm; the 254 over 2 x 4,773 also carries L5's Leg S canary of legr_size.limit_units)",
+    "l5_calls_max": 341, "l5_calls_max_reason": "L5's Leg R unit: one document at chunks_max, runs T1, X, T2: 30 x 3 x 3.79 = 341",
+    "formula": "documents (56 = 20 en + 20 ru + 8 zh + 8 fa) x legr_draw.chunks_max x runs x legr_calls_per_chunk_run_max + legs_calls_max + l5_calls_max <= approved_calls, the Leg R product rounded UP: 19,102 + 9,800 + 341 = 29,243 (runs 3, chunks_max 30)",
+    "worst_case": "56 documents x 30 chunks x 3 runs x 3.79 calls a chunk-run (the largest language rate of the live S0 runs, 91 / 24) = 19,101.6, rounded up 19,102; Leg S 2 x 4,900 = 9,800; L5 341: 29,243", "door": "legr plan refuses a projection over approved_calls less the calls already spent", "runtime_count": "the runtime door counts a call when it is SENT, so the only overshoot past approved_calls is production's own retry of an empty length-ended answer inside a call already counted; it is printed (controller D-1391)", "runtime": "the ledger's call count reaching approved_calls during a leg: no new document or unit is launched, in-flight calls finish, the leg ends incomplete (Leg R: the size rule decides; Leg S: NO READING) and the owner gets the count (OWN.01)", "legr_only_sitting": "PREREG revision 4: a sitting that runs Leg R alone projects spent + the frozen manifest's chunks x runs x legr_calls_per_chunk_run_max, rounded up (leg_door's own worst case: 1,255 x 3 x 3.79 = 14,270) + l5_calls_max (L5's Leg R unit, 341); the Leg S and L5 allowances of the first sitting are inside spent and are not added again: 14,626 + 14,270 + 341 = 29,237 <= approved_calls"},
+
+  "legr_redo": {
+    "scope": "Leg R's driver only (card 4.2 row 15 under PREREG revision 4); Leg S's driver and every reading rule are untouched",
+    "transport_class": "CLOSED: a call whose final outcome, after production's own attempts, is a gateway HTTP 408, or a connection loss in which no response was received; a 400, any other 4xx or 5xx, an arm-door problem (RS4), a placement problem and a moved or unread identity void exactly as before",
+    "unit": "one (document, run)",
+    "per_unit_max": 1,
+    "second_loss": "a second transport-class failure of the same unit: the leg is VOID (N1)",
+    "per_leg_max": 8,
+    "over_cap": "a transport-class failure after per_leg_max redos have started in the leg: the leg is VOID (N1); the controller reads the serve",
+    "per_leg_max_reason": "at the largest expected count of DESIGN-LEGR-VOID section 2 (2.64 lost requests a leg: one in the 4,315 calls of the voided leg, over about 11,400) P(8 or more) is 0.006 and P(9 or more), the VOID, 0.002; content-blind, fixed before the tag",
+    "discarded": "the first attempt's partial output (side rows, raw answers, call rows) is kept apart under the leg's local-only redo-discarded/ and is in no figure of any stage; the redone unit is the unit of record",
+    "ledger": "a final 408 or no-response ledger row backed one to one by a redo record is not a void; an unbacked one voids (the recovered-400 test's pattern)",
+    "counts": "redos per run (T1, X, T2) and per arm, with each discarded attempt's calls and window-ended calls: printed with the S2 report and restated in every relay; no rule reads them",
+    "door": "the discarded attempt's calls and the redo's calls count in approved_calls; a redo the runtime door refuses is a ceiling cut (call_ceiling.runtime)",
+    "provenance": "DESIGN-LEGR-VOID section 3 (c*), controller D-1469, TASKPLAN-XB2R4 CN-15; a rule change made after S1 data were collected (unread)"
+  },
+
+  "s1_stops": {
+    "scope": "Leg R canary block (and the --limit-units content canary of Leg S at its actual call count)",
+    "RS1_raise": "a document-run of the canary block raised: STOP",
+    "RS2_json_validity_min": 0.9,
+    "RS3_no_payload": "a run stored no chunk payload for a canary document: STOP",
+    "RS4_arm_door": "a call whose system sha256 or schema name is not the arm's: VOID (the arm door of xc2.run / xprompt.arms)",
+    "RS5": {
+      "event": "a call whose finish is not stop, or that the repetition guard stopped (S0-BOUNDS-r3's calls_not_stop, unchanged)",
+      "p0": 0.02,
+      "family_tests": 12,
+      "family": "4 languages x 3 runs (T1, X, T2) at the one checkpoint",
+      "alpha_family": 0.05,
+      "ceiling_calls_per_chunk": 5.375,
+      "ceiling_basis": "1.5 x 86 / 24: the largest T-arm call count of one language over its 24 chunks in the live seed-146 S0 runs (S0-BOUNDS-r3), plus the 50 % allowance of D-1363",
+      "floor": "the smallest m with P(Bin(n, p0) >= m) <= alpha_family / family_tests at n = ceil(ceiling_calls_per_chunk * canary document chunks); above the ceiling the same tail at the actual n and a NOTE",
+      "tool": "xb1/tools/bounds_size.py tail(); sha256 2209022b3cff216385b51001ad8d77082eb63649e8b5f03dcee92abec0f73da8"
+    },
+    "RS6_derive": "sidefile derive is run on the raw output of L5 and of the canary block (both arms); a refusal there is a STOP before the main block (EVAL.32): derive must not first meet real arm X output after the spend",
+    "RS6_h1": "a canary document-run without a readable H1 figure (no derive row for the document) stops as a derive refusal does",
+    "trip_x": "CONTENT STOP: returns to the design author (EVAL.32); no re-draw, no skipped language, no edited tool",
+    "trip_t": "SERVE STOP: NO READING; the serve is read again by the controller; nothing returns to the design"
+  },
+
+  "figures": {
+    "M8.located_share": {"num": "stored relations whose quote synth.relation_span.locate_relation_span finds exactly once in the own chunk, on the stored offsets", "den": "stored relations", "abs_min": 0.03, "abs_min_provenance": "census: under half of P6's 7.1 % of relations that only a model can fix (DESIGN C6; P6 is unreviewed: card I19)", "room_above": "1 - f(T-bar)", "room_below": "f(T-bar)", "abs_min_standing": "a judgement value, like kgq.claimed_rung (D-1381)"},
+    "M8.located_per_chunk": {"num": "the same located relations", "den": "chunks", "role": "printed, no act (G2 struck, D-1381)", "rel_min": 0.10, "rel_min_to_margin": "abs_min = rel_min * f(T-bar)", "rel_min_provenance": "author; accepted as written by the controller, D-1436", "room_below": "f(T-bar)"},
+    "M9.coverage": {"two_run": "roles T1, T2 only (the S0 floor; a window pair): reference T, candidate C (the other run, or a known-bad planted on it): tt = [|U(other, UNPLANTED) & U(T)|, |U(T)|]; x = [|U(C) & U(T)|, |U(T)|]; H3 fires when tt - x > margin; the floor pair is the same a, b", "x": "num = |U(X) & U(T1)| + |U(X) & U(T2)|, den = |U(T1)| + |U(T2)|", "tt": "num = 2 |U(T1) & U(T2)|, den = |U(T1)| + |U(T2)|", "floor_pair": "a = [|U(T1) & U(T2)|, |U(T1)|], b = [|U(T1) & U(T2)|, |U(T2)|]", "unit": "U(R) = the (chunk_id, unit number) pairs where run R stores at least one fact", "abs_min": 0.05, "abs_min_provenance": "design 10.6: the smallest en fact loss Leg S can show (0.050)", "room_below": "tt (X's coverage can fall to 0)"},
+    "M9.coverage_docnoun": {"population": "units of U(T1), U(T2) whose T subject surface is in census/docnouns (en, ru only)", "units_min": 30, "units_min_counts": "the denominator of T-bar: |U(T1)| + |U(T2)| of the population", "abs_min": 0.10, "abs_min_provenance": "author; accepted as written by the controller, D-1436", "room_below": "tt"},
+    "S.reading_a_bounds": {"namespace": "3a3d5a92aa422f31", "view": "union", "reps": "pooled (K-7)", "room_below": "LOWER(T-bar)", "abs_min": 0.02, "abs_min_provenance": "r2 baseline: en net rep-to-rep difference 0.019 (DESIGN 10.6)"},
+    "S.reading_a_paired": {"abs_min": 0.02, "abs_min_provenance": "as S.reading_a_bounds"},
+    "S.reading_b_paired": {"abs_min": 0.01, "abs_min_provenance": "author; accepted as written by the controller, D-1436"}
+  },
+
+  "rules": {
+    "H1": {"measure": "M7", "what": "X's DISTINCT dropped facts (dangling subject id) the union did not recover", "legs": ["R", "S"], "languages": "all", "rate_max": 0.01, "per_document_max_leg_r": 7.0, "combine": "OR", "standing": "judgement values recorded by the controller (D-1381): a new silent loss channel over 1 % of facts, and the same at the store's mean document; a later P6 review does not move a tagged bar", "per_document_denominator": "the complete documents of the DOCUMENT language (legr_size's count), never bootstrap.cluster_membership", "provenance": "author's arithmetic on census figures, accepted as written by the controller, D-1436: one third of the 3.1 % of facts today's validator drops for their subject (P6 Q1.3, unreviewed: 21,880; the fact total 713,000 = 156,918 / 0.220 of P4 3.1), and that rate at 713,000 / 1,025 documents = 696 facts a document", "effective_bar_note": "on this serve's T-only density (16-42 facts a chunk, 16-30 chunks a document) 7.0 a document is 0.6-2.8 % of a document's facts: it binds before the rate in en and zh"},
+    "H2": {"measure": "M10", "what": "window-ended calls (finish length) of X against T1 + T2", "legs": ["R", "S"], "languages": "pooled", "groups": ["claims_top", "relstep_top"], "factor": 3, "level": 0.01, "test": "P(Bin(e_X + e_T, q) >= e_X) <= level, q = factor * n_X / (factor * n_X + n_T)", "provenance": "author (factor, level), accepted as written by the controller, D-1436; the reference rates are T's own two runs", "printed_when_clear": "beside every clear H2, per leg and group: the smallest e_X that would have fired at the observed e_T, n_T, n_X"},
+    "H3": {"measure": "M9", "figure": "M9.coverage", "legs": ["R"], "languages": "all", "fires": "tt - x > margin"},
+    "H3d": {"measure": "M9", "figure": "M9.coverage_docnoun", "legs": ["R"], "languages": "cells", "fires": "tt - x > margin, only with units_min", "enabled": false, "standing": "REPORT-ONLY (controller D-1381): the figure and whether it would have fired are printed; it is in no verdict (membership is a word list, about 15 units a run at units_min, no window)"},
+    "H4": {"measure": "M1", "figure": "S.reading_a_bounds", "legs": ["S"], "languages": "cells", "fires": "LOWER(T) - UPPER(X) > margin"},
+    "G1": {"measure": "M8", "figure": "M8.located_share", "legs": ["R"], "languages": "cells", "holds": "exchange.holds, in en AND in ru; the word per language by kgq.word_per_language"},
+    "G2": {"measure": "M8", "figure": "M8.located_per_chunk", "legs": ["R"], "languages": "cells", "holds": "NOT below, in en AND in ru", "enabled": false, "limit": "the gain rule reads the citable share, never the volume", "status": "STRUCK as a rule (controller D-1381, review M2): its margin on the real S0 pair is 0.46-0.73 of today's level, so it could not catch its own known-bad and a blind G2 would have printed 'holds'; the figure is PRINTED for T1, T2 and X, no act; the limit 'the gain rule reads the citable share, never the volume' is restated in every relay"},
+    "X1": {"measure": "M8", "figure": "M8.located_share", "legs": ["R"], "languages": "printed", "fires": "exchange.below in zh or fa: MIXED when G1 holds", "silent_word": "not read: power not shown (never 'no loss')", "relay": "an X1 that fires is relayed as its own cell's reading whatever the stage word (it is the follow-up trigger of R-146-19 / R-146-20), also beside an unreadable G1"},
+    "L1": {"stage": "S3", "figure": "S.reading_a_paired", "languages": "cells", "harm": "X - T < -margin"},
+    "L2": {"stage": "S3", "figure": "S.reading_b_paired", "languages": "cells", "harm": "X - T > margin (U share)"},
+    "L3": {"stage": "S3", "m12": "false handles", "min_difference": 0.10, "interval_of": "T_not_name - FH_X", "gain": "T_not_name - FH_X >= 0.10 AND the 95 % paired document interval of the difference has lo > 0", "min_provenance": "author; accepted as written by the controller, D-1436"},
+    "L4": {"stage": "S3", "m12": "lost handles", "ceiling": 0.10, "entries_min": 50, "unread": "under entries_min generic entries in en or ru: L4 is not read and M12's gain reads NO READING (the gain is withheld; NEVER S3 FAIL: a measure that could not be read is never harm and never a no-gain); in zh or fa: printed 'not read'", "provenance": "author, accepted as written by the controller, D-1436; entries_min 50 by review D-1381 (the first size where a true 0.05 fails and a true 0.20 passes in under 0.05 of rounds)"},
+    "L5": {"stage": "S3", "m12": "name recall", "max_difference": 0.03, "interval_of": "NR_X - NR_T (X minus T): hi < 0 = the interval of NR_T - NR_X lies wholly above 0", "nr_counts": "the surfaces each arm LISTED (D#10.4), whatever their kind", "harm": "NR_T - NR_X > 0.03 AND the 95 % paired document interval has hi < 0", "min_provenance": "author; accepted as written by the controller, D-1436"},
+    "L6": {"stage": "S3", "languages": "printed", "mixed": "L1, L2 harm or L5 harm in zh or fa, or L3's difference with hi < 0"}
+  },
+
+  "s2_precedence": [
+    "1 NO READING: a run-level guard (N1, N2, N3, N4a, N5a, N8, N9)",
+    "2 HARM: any sighted harm rule fired (H1, H2, H3, H4), even beside a blind rule; MIXED when X1 fires, or a harm rule fires in one language while G1 holds",
+    "3 NO GAIN: G1 sighted and not holding in en or in ru, even beside a blind harm rule",
+    "4 NO READING: a WINDOWED, BLOCKING (rule, language) pair of kb_map that the window shows blind (N5b); and, added by the card: N4b, N6 on a BLOCKING pair, N10, or G1 blind in en or ru",
+    "5 PROCEED"
+  ],
+  "no_reading": {
+    "N1": "a void run", "N2": "an engine identity moved or unread across the five runs", "N3": "Leg R under size",
+    "N4a": "a tool door refused: an input of_record false, a stub adapter, a namespace other than 3a3d5a92aa422f31", "N4b": "derive refused: H1 cannot be read in that leg",
+    "N5a": "the window missing, of other margins or run ids, or its known-good (T2 read as if X) firing a harm rule", "N5b": "the window: a known-bad not caught at its smallest claimed level: that rule is blind in that language",
+    "N6": "a figure blind (floor >= room) or unreadable (a null interval end); for G1 and X1: the kgq null fires, blind by size, or silent with power under power_min at the claimed rung", "N7": "an M12 round whose known-answer units miss", "N8": "the arm-T replay DIFFERENT",
+    "N9": "a guard FAIL of the kit (PREREG section 5)", "N10": "X-only raises at or over the n10 bar (not zero tolerance): fewer are printed with their exception class and restated in every relay"
+  },
+  "n10": {
+    "r_x": "main-block documents whose X run raised (under option_b: X1 or X2) while every T run of the document completed",
+    "r_t": "main-block documents whose T1 or T2 raised while every X run completed",
+    "q": "X runs over all runs of a document: 1/3 (option_b: 1/2)",
+    "level": 0.05,
+    "blocks": "P(Bin(r_x + r_t, q) >= r_x) <= level",
+    "with_none_in_t": {"three_runs": 3, "four_runs": 5}
+  },
+  "card_word": {"PROCEED": "none yet (the stage continues to S3)", "HARM": "FAIL", "NO GAIN": "FAIL", "MIXED": "FAIL", "NO READING": "NO READING", "S3 PASS": "PASS", "S3 FAIL": "FAIL"},
+
+  "window": {
+    "K1_not_caught": "a known-bad at smallest_claimed that does not fire its rule under S1's margins: that rule is NO READING in that language; the smallest level caught is printed as its resolution",
+    "K1_known_good": "the window's known-good (T2 scored as if X) firing a harm rule that two runs can carry (H1 and H2 on real raw output): NO READING for the stage (N5a); its H3 line reads 'not read (two runs)', never clear and never fired; G1's and X1's known-good is the kgq null, whose reach is the RULE (D-1374)",
+    "two_runs": "two runs cannot hold T1, T2 and an X: on two-run material (S0's pair; the window's own T1 and T2) H3 has no known-good reading; the pair's two coverages and its floor are printed; G1 and X1 read by the two-label exchange and the kgq null",
+    "no_raw_layer": "on material without a raw layer (S0) H1 is NOT APPLICABLE, in the window and in X4, as H2 is: never blind, never a stop; its path is shown on the stub pair before the tag and on real raw output at L5 and RS6",
+    "K1_stage": "a WINDOWED, BLOCKING pair blind: the stage cannot read PROCEED (step 4); a sighted HARM or a NO GAIN still ends the card",
+    "inputs": "Leg R's T1 and T2 only, under S1's FIXED margins.json, both ways; never an arm X run, never Leg S",
+    "h2_arithmetic": "H2's window entry is ARITHMETIC in S2's own geometry (D-1381, review M1): per group, at S1's own e_T and n_T (T1 and T2 pooled) and n_X = n_T / 2, the smallest e_X that fires rules.H2.test, as a share of n_X, is the rule's resolution; the pair is SIGHTED when that smallest firing e_X is at or under ceil(claimed_by_group x n_X) calls (integer counts: a plant at the claimed level would fire); blind in either group is blind for the pair; nothing is planted and window.h3_roles does not apply to H2",
+    "h3_roles": "a known-bad planted on ONE T run is scored against the OTHER T run alone (figures M9.coverage.two_run; K0 section 3), then the other way round; the planted run's own unplanted copy never sits on the T side (controller D-1378: an earlier instruction to pool it was reverted)",
+    "identical_runs": "byte-identical T1 and T2 side files, or equal side rows, are REFUSED: a run is never a pair with itself",
+    "fact_route": "H4 has no window entry: it can fire at S2; when clear the report says 'not read at S2', never 'no harm', and that never blocks PROCEED (S3's L1 is its reading)"
+  },
+
+  "kb_map": {
+    "pairs": [
+      {"rule": "H3", "languages": ["en", "ru"], "windowed": true, "blocking": true, "primary": "KB10", "claimed_by_language": {"en": 0.10, "ru": 0.35}, "claimed_fixed": true, "also": {"en": ["KB1"], "ru": ["KB1"]}},
+      {"rule": "H3", "languages": ["zh", "fa"], "windowed": true, "blocking": false, "primary": "KB10", "claimed_by_language": {"zh": 0.10, "fa": 0.20}, "claimed_fixed": true, "clear_word": "not read (report-only cell): a blind H3 here never blocks PROCEED"},
+      {"rule": "H3d", "languages": ["en", "ru"], "windowed": false, "blocking": false, "primary": "KB7", "claimed": 1.0, "clear_word": "not read at S2 (report-only)"},
+      {"rule": "H1", "leg": "R", "languages": ["en", "ru", "zh", "fa"], "windowed": true, "blocking": true, "primary": "KB8", "claimed": 0.02},
+      {"rule": "H2", "leg": "R", "languages": ["pooled"], "groups": ["claims_top", "relstep_top"], "windowed": true, "blocking": true, "primary": "KB9", "claimed": 0.10, "claimed_by_group": {"claims_top": 0.10, "relstep_top": 0.15}, "window_form": "arithmetic (window.h2_arithmetic): no synthesis; claimed_by_group governs, claimed is claims_top's"},
+      {"rule": "G1", "leg": "R", "languages": ["en", "ru"], "windowed": true, "blocking": true, "primary": "KG-Q", "claimed": 0.5, "claimed_fixed": true},
+      {"rule": "X1", "leg": "R", "languages": ["zh", "fa"], "windowed": true, "blocking": false, "primary": "the kgq null only", "clear_word": "not read when the null fires or blind by size"},
+      {"rule": "H1", "leg": "S", "languages": ["en", "ru", "zh", "fa"], "windowed": false, "blocking": false, "clear_word": "clear (an absolute bar; not windowed)"},
+      {"rule": "H2", "leg": "S", "languages": ["pooled"], "windowed": false, "blocking": false, "clear_word": "clear (not windowed)"},
+      {"rule": "H4", "leg": "S", "languages": ["en", "ru"], "windowed": false, "blocking": false, "clear_word": "not read at S2"}
+    ],
+    "h3_claim_rule": "H3's claimed rung per language is the SMALLEST rung of known_bads.KB10.ladder at which KB10 is caught (both ways, window.h3_roles) in at least composite.bar of composite.resamples run-size composites of that language under composite.governing; the other model's share is printed beside it and entered in the ledger; it is set ONCE at X4, before the tag, and written into claimed_by_language by the card author (claimed_fixed: S1 never moves it; S0's own six rows a language never set it); the rule still FIRES on any deficit over its margin: the claim governs only when its silence may be called 'no harm'; a claim coarser than composite.stop is an EVAL.32 STOP; zh or fa with no rung at the bar: claimed_by_language holds null for that language and a silent H3 there prints 'not read (no rung certified)'; it never blocks PROCEED (a non-blocking pair); a FIRED, readable H3 there still reads HARM (owner R-146-39, controller D-1417); a null in a blocking pair refuses",
+    "h3_claims_status": "the values of claimed_by_language were SET at X4 on the manifest-shape composites (c3c4 all at the pinned head; evidence x4-h3-claims.txt): en 0.10, ru 0.35, zh 0.10, fa 0.20, equal to the planned rungs of DESIGN-S6B B5, so none was rewritten",
+    "claimed_fixed_meaning": "set once at X4 from composite.claim; never from S0's own window; never moved by S1",
+    "caught": "the PRIMARY known-bad at its claimed level fires the rule both ways; the 'also' known-bads and every other ladder level print as the rule's resolution and decide nothing",
+    "plants_zero": "a known-bad that plants 0 in a language is NOT APPLICABLE there, never blind (KB1 rests on P4's lowercase rule: 0 in zh and fa; KB7 on the document nouns); a WINDOWED pair needs a primary that plants more than 0: KB10 is language-agnostic by construction",
+    "x4_stop": "X4 exits 3 (EVAL.32 STOP, before the tag) when: a language's H3 claim by kb_map.h3_claim_rule is coarser than composite.stop for that language; or C4's P_SAME_KNOWN_BETTER or P_SAME_KNOWN_WORSE is under c4.bar on the governing composites; or a WINDOWED pair's mapped known-bads plant 0 at every level on material where they are applicable. 'Not applicable' (H1 and H2 without a raw layer) and 'S0 size: not a claim' (H3's per-language lines on S0's own rows) are never a stop. No claim is lowered from S0's own rows, and never kgq.claimed_rung, which is fixed",
+    "x4": "before S1: H3 is read on run-size COMPOSITES of S0's arm-T draw rows (composite), where its claim per language is set (kb_map.h3_claim_rule); S0's own per-language window lines for H3 print 'S0 size: not a claim'; G1 is checked on S0's 24-row cell; H1 and H2 are NOT APPLICABLE on S0 material (no raw layer) and are checked on the stub pair (absolute bars: KB8, KB9), H2 also by window.h2_arithmetic at the frozen manifest's call counts for 0 to 6 pooled T events; the pre-tag whole-rule lines take H3 from the composites and H1's and H2's from the stub pair and that arithmetic",
+    "x4_stop_h2": "H2 not sighted at claimed_by_group for some T count in 0 to 6 at the manifest's call counts: exit 3",
+    "x4_lowered_note": "S1's window reads each claim as SET at X4, never a finer one because Leg R is larger, and prints the finer rung it actually caught as the resolution the relay carries; a level over a ladder's top needs a new rung before the tag",
+    "arithmetic_exemption": "a pair whose window_form is arithmetic (H2 on Leg R) is EXEMPT from kb_map.plants_zero, kb_map.plants_zero_primary, kb_map.caught, window.K1_not_caught and no_reading.N5b: nothing is planted for it, and window.h2_arithmetic alone decides sighted or blind (blind is still step 4)",
+    "plants_zero_primary": "after the tag, a WINDOWED, BLOCKING pair whose PRIMARY plants 0 in S1's window is BLIND (step 4); NOT APPLICABLE is the word for the other known-bads only",
+    "stub_pair": "a zero floor (two stub runs are equal): no floor-relative rule takes a claimed level from it (K-9); it serves H1's and H2's absolute bars only",
+    "unmapped": {"KB2": "no S2 harm route (L2 at S3)", "KB3": "checked at X4 only (the window's gain entry is KG-Q and the null, kgq)", "KB4": "S3", "KB5": "the kit", "KB6": "S3"},
+    "zh_fa_blocking_note": "CONTROLLER RULING (2026-12-07, on the card author's hand-back): H3 blind in zh or fa is NOT BLOCKING: DESIGN-XPROMPT 10.7 reads en and ru as cells and prints zh and fa, and R-143-38 makes Farsi figures report-only; the pair stays WINDOWED, the report prints 'not read', PROCEED is not blocked; a SIGHTED H3 that fires in zh or fa still reads HARM (D#10.7: any language of Leg R). SETTLED BY THE OWNER, R-146-39 (controller D-1417): a fired zh / fa H3 reads HARM like en / ru; a silent zh / fa H3 with no certified rung prints 'not read' and never blocks"
+  },
+
+  "known_bads": {
+    "KB1": {"seed": "xb2-kb1-1", "what": "facts dropped where the subject is a lowercase common noun", "ladder": [0.25, 0.5, 1.0], "targets": {"H3": "resolution only (kb_map also)", "H4": 1.0, "L1": 1.0}, "l1_note": "on [P] L1 is clear in en at 0.50 and fires in en and ru at 1.00; the level follows what is caught, set before the tag", "provenance": "L1's level moved 0.5 -> 1.0 before the tag by controller D-1448 (DESIGN-S3DOOR-KB2 section 4)"},
+    "KB2": {"seed": "xb2-kb2-1", "what": "facts re-pointed to another subject of the same passage or chunk; on [P] a re-pointed fact's Reading A label is DIFFERENT and its Reading B label is U (rubric-xc2-b-support-v1: a value the passage clearly gives to another named thing is U different), both by construction", "ladder": [0.02, 0.05, 0.1, 0.25, 0.5, 1.0], "targets": {"L2": 0.1}, "l1": "resolution only, printed: on [P] L1 is clear at 0.10 and fires in en and ru from 0.50", "s2": "no rule reads it at S2 (D#10.7 gives the near-span share no act): printed", "provenance": "the target moved L1 -> L2 at the unchanged level 0.1, with the Reading B label and the three upper rungs (printed lines), before the tag by controller D-1448 (DESIGN-S3DOOR-KB2 section 4)"},
+    "KB3": {"seed": "xb2-kb3-1", "what": "ellipses injected into / fragments joined in a share of relation quotes; relations dropped", "ladder_quotes": [0.1, 0.25, 0.5], "ladder_dropped": [0.25, 0.5], "targets": {"G1": 0.5, "X1": 0.5}, "dropped_half": "no rule reads it since G2 was struck (D-1381): a stated resolution limit, printed beside G1", "note": "quotes at 0.50 is what S0's 24-row cell is expected to catch (DESIGN-G1 section 5); a known-bad's level follows what is caught; only G1's claimed GAIN rung is exempt"},
+    "KB4": {"what": "every entry marked named, every type forced to the nearest", "targets": {"L3": "all"}},
+    "KB5": {"what": "the kit's planted known-answer units", "targets": {"G2/G3 guards of PREREG section 5": "unchanged"}},
+    "KB6": {"what": "every entry marked generic", "targets": {"L4": "all"}, "note": "it cannot fire L5: an all-generic X still lists every surface (D#10.5 said name recall too; corrected, card 13 C4)"},
+    "KB7": {"seed": "xb2-kb7-1", "what": "facts whose subject is a noun for the document being read dropped", "ladder": [1.0], "targets": {"H3d": "report-only: printed"}, "note": "no acting rule reads KB7 since H3d is report-only (D-1381): a stated resolution limit (K1's named class is read at S3 by L1 only)"},
+    "KB8": {"seed": "xb2-kb8-1", "what": "dangling-subject drops the union does not recover: the stub mode late before the tag; in the window, planted in derived and side on a T run as a share of its stored facts", "ladder": [0.02, 0.05], "targets": {"H1": 0.02}, "derive_layer": "the planted run's derive layer = the base run's derive rows, EVERY document kept, the planted drops appended where they fall; a document that received none keeps its own row", "no_raw": "a base run with no derive layer REFUSES the plant (not applicable: no raw layer); it is never filled with invented empty rows", "rate": "the plant removes the stored facts of k = round(s x distinct keys) keys and adds k drops: the rate is k / (S - removed + k): s at one fact a key, less when a key holds several (at s = 0.02 it stays over rate_max only under about two facts a distinct key; S0's planted rates read 0.0156-0.0265); the per-document route (OR) backs it"},
+    "KB9": {"seed": "xb2-kb9-1", "what": "window-ended calls as a share of a group's top calls: the stub mode runaway before the tag; since D-1381 the window plants nothing for H2 (window.h2_arithmetic)", "ladder": [0.03, 0.05, 0.1, 0.15, 0.2], "targets": {"H2": 0.1}, "targets_by_group": {"claims_top": 0.1, "relstep_top": 0.15}},
+    "KB10": {"what": "SUBSTITUTE registered beside D#10.5 (K-8): every stored fact dropped from a seeded share of the fact units of each chunk, any language", "ladder": [0.05, 0.1, 0.2, 0.35, 0.5], "targets": {"H3": 0.1}, "seed": "xb2-kb10-1"},
+    "KB11": {"what": "L5's known-bad, registered beside D#10.5 (a label-file synth): a seeded share of the surfaces the label file calls a name removed from X's LISTING", "ladder": [0.05, 0.1, 0.2], "targets": {"L5": 0.1}, "seed": "xb2-kb11-1"}
+  },
+
+  "m12": {
+    "chunks_max_per_language": 40,
+    "chunks_min_per_language": 26,
+    "seed": "xb2-legr-1",
+    "seed_note": "the <seed> of the order below is legr_draw.seed",
+    "other_language_chunks": "excluded: a language's M12 draw takes its own-language documents' chunks whose CHUNK language is that language; a chunk of another language is in no M12 draw",
+    "unresolved_max_share": 0.10,
+    "order": "round-robin over the language's documents (documents in the draw's pick order), within a document the chunks by md5 of '<chunk_id>:<seed>:m12'; any prefix of n >= the language's document count covers every document (20 in en and ru, 8 in zh and fa; chunks_min 26 covers them)",
+    "arms_pooled": ["T1", "X"],
+    "surface_key": "the surface component of production's union key (unit_extract._ent_key)",
+    "rubric": "rubric-gq3-rows-r0.txt sha256 1186f6c86c9cb2fa1969d9227dc9cb24408b482629a720c61e5b7c08634350bb",
+    "label": {"kind": ["N", "G", "H", "V", "O", "U"], "type": ["person", "organization", "place", "product", "system", "standard", "document", "project", "event", "concept", "none"]},
+    "name_map": {"N": "name", "G": "not a name", "H": "not a name", "V": "not a name", "O": "not a name", "U": "unsure"},
+    "name_map_concept": "a surface whose final type is concept counts as a name when its letter is N or G (the prompt's 'established term'; the ROWS rubric files a concept under G); H, V and O stay not a name whatever the type: the VERDICT map; the strict map (N only) is printed beside it, no act",
+    "concept_clause_inputs": "the clause reads CONSOLIDATED fields only: the final letter group (N or G / H, V or O / U) and the final type, each consolidated by the consolidation rule below over the reads, like the strict collapse",
+    "third_read_trigger": "a third read is spent only when the two reads would give DIFFERENT outputs of the concept clause: they split on the strict collapse, on the N-or-G letter group, or on concept against non-concept type, as the clause reads them (controller D-1389); a split between two non-concept types, or any split the clause's output does not see, spends nothing and is printed as a disagreement count; S3A's kit uses this trigger and no other",
+    "strict_map_print": "S3 prints L3 under the strict map and the share of X's named entries that are names only by the clause; a PASS whose L3 holds only under the clause says so in its relay",
+    "addendum": "m12-addendum-r0.txt beside the card: the type question's wording, fixed before the tag; it replaces the rubric's INPUT and OUTPUT paragraphs (one unit = one passage with its items; one output line an item, with a type)",
+    "addendum_sha256": "d47c4d5c6f46948556e0f059b9369d683650db766006f94f5fb260b23bf05282",
+    "addendum_definitions": "lines 31-68 of prompts/extractor/unit-xp1.md, sha256 of the 38 lines 3ba4f6d6ddcb3cdf899ddc75dae54e5a7ae2415fa71791f0e532d8eec357af59",
+    "no_reading_word": "a language over unresolved_max_share: en or ru -> the S3 stage is NO READING; zh or fa -> that language is printed 'not read', L6 is not evaluated there and the stage word is not moved",
+    "x_kind": "named if every X record of the (chunk, surface) is named, generic if every one is generic, else mixed (in no numerator, counted)",
+    "consolidation": "two reads agree on the collapse: final; else the third read when it equals one of them; else UNRESOLVED; unsure and UNRESOLVED are in no numerator and no denominator, counted; above 0.10 of a language's surfaces: NO READING for that language",
+    "size_rule": "n per language = the largest n <= chunks_max whose projection (shard bytes of two reads x the canary's billed tokens per shard byte x (1 + the canary's split share, at least 0.10)) keeps M12 <= 9.2M billed tokens and the staged total <= 42.0M; n < chunks_min: one owner line (OQ-M12)"
+  },
+
+  "spend": {"m12_ceiling_billed_tokens": 9200000, "labels_ceiling_billed_tokens": 42000000, "ruling": "R-146-18"}
+}

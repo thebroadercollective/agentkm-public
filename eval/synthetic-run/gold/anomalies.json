@@ -1,0 +1,3926 @@
+{
+  "worldspec_version": "0.2.0-spine",
+  "profile": "w2",
+  "run_gold": true,
+  "anomalies": [
+    {
+      "id": "an-f1-001",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction: FL-2 (EN) requires a 6 h pull-down for itself, the RU twin requires 9 ч. Same requirement plane, same duty, incompatible limits.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-001",
+        "f-f1-002"
+      ],
+      "docs": [
+        "docs/standard/f1-fl2-reefer-integrity-en.md",
+        "docs/standard/f1-fl2-tselostnost-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0001"
+      ]
+    },
+    {
+      "id": "an-f1-002",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction: the FL-2 defrost interval is 8 h in the EN standard and 12 ч in its RU twin.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-003",
+        "f-f1-004"
+      ],
+      "docs": [
+        "docs/standard/f1-fl2-reefer-integrity-en.md",
+        "docs/standard/f1-fl2-tselostnost-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0002"
+      ]
+    },
+    {
+      "id": "an-f1-003",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction on the principle plane: FL-2 (EN) states a 5 h holdover as general practice, the RU twin states 3 ч.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-005",
+        "f-f1-006"
+      ],
+      "docs": [
+        "docs/standard/f1-fl2-reefer-integrity-en.md",
+        "docs/standard/f1-fl2-tselostnost-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0003"
+      ]
+    },
+    {
+      "id": "an-f1-004",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction: the Nordfrost Carriage Code requires a 7 h pull-down in EN and 11 ч in the RU twin.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-007",
+        "f-f1-008"
+      ],
+      "docs": [
+        "docs/standard/f1-nordfrost-carriage-code-en.md",
+        "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0004"
+      ]
+    },
+    {
+      "id": "an-f1-005",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction: the Nordfrost condenser-pressure ceiling is 24 bar in EN and 28 бар in the RU twin.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-009",
+        "f-f1-010"
+      ],
+      "docs": [
+        "docs/standard/f1-nordfrost-carriage-code-en.md",
+        "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0005"
+      ]
+    },
+    {
+      "id": "an-f1-006",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction on the principle plane: the Nordfrost code puts the compressor-speed ceiling at 3600 rpm in EN and 4200 об/мин in the RU twin.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-011",
+        "f-f1-012"
+      ],
+      "docs": [
+        "docs/standard/f1-nordfrost-carriage-code-en.md",
+        "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0006"
+      ]
+    },
+    {
+      "id": "an-f1-007",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction between two survey findings: the EN Skerry annex reports a 6 h holdover, the RU twin annex reports 4 ч.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-013",
+        "f-f1-014"
+      ],
+      "docs": [
+        "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md",
+        "docs/standard/f1-skerry-survey-rules-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0007"
+      ]
+    },
+    {
+      "id": "an-f1-008",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction, finding × principle: the EN Skerry annex finds a 9 h defrost interval where the RU twin states 6 ч as the accepted rule.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-015",
+        "f-f1-016"
+      ],
+      "docs": [
+        "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md",
+        "docs/standard/f1-skerry-survey-rules-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0008"
+      ]
+    },
+    {
+      "id": "an-f1-009",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction: the KT-500 datasheet specifies a 5 h pull-down, the RU passport specifies 8 ч.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-017",
+        "f-f1-018"
+      ],
+      "docs": [
+        "docs/techdoc/f1-kryotek-kt500-datasheet-en.md",
+        "docs/techdoc/f1-kryotek-kt500-pasport-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0009"
+      ]
+    },
+    {
+      "id": "an-f1-010",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction: the KT-500 datasheet specifies 12.5 kW, the RU passport specifies 15,0 кВт.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-019",
+        "f-f1-020"
+      ],
+      "docs": [
+        "docs/techdoc/f1-kryotek-kt500-datasheet-en.md",
+        "docs/techdoc/f1-kryotek-kt500-pasport-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0010"
+      ]
+    },
+    {
+      "id": "an-f1-011",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction: the KT-500 compressor-speed ceiling is 3200 rpm on the EN datasheet and 3800 об/мин in the RU passport.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-021",
+        "f-f1-022"
+      ],
+      "docs": [
+        "docs/techdoc/f1-kryotek-kt500-datasheet-en.md",
+        "docs/techdoc/f1-kryotek-kt500-pasport-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0011"
+      ]
+    },
+    {
+      "id": "an-f1-012",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction: the HB-2 sensor manual specifies 0.4 kW, the RU manual specifies 0,7 кВт.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-023",
+        "f-f1-024"
+      ],
+      "docs": [
+        "docs/techdoc/f1-havbryn-hb2-rukovodstvo-ru.md",
+        "docs/techdoc/f1-havbryn-hb2-sensor-manual-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0012"
+      ]
+    },
+    {
+      "id": "an-f1-013",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction: the HB-2 backup holdover is 72 h in the EN manual and 48 ч in the RU manual.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-025",
+        "f-f1-026"
+      ],
+      "docs": [
+        "docs/techdoc/f1-havbryn-hb2-rukovodstvo-ru.md",
+        "docs/techdoc/f1-havbryn-hb2-sensor-manual-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0013"
+      ]
+    },
+    {
+      "id": "an-f1-014",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction: the PW-3 gateway manual specifies 0.9 kW, the RU manual specifies 1,4 кВт.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-027",
+        "f-f1-028"
+      ],
+      "docs": [
+        "docs/techdoc/f1-polarwatch-gateway-manual-en.md",
+        "docs/techdoc/f1-polarwatch-shlyuz-rukovodstvo-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0014"
+      ]
+    },
+    {
+      "id": "an-f1-015",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction on the requirement plane: the PW-3 installation chapter requires a 24 h backup holdover in EN and 36 ч in the RU twin.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f1-029",
+        "f-f1-030"
+      ],
+      "docs": [
+        "docs/techdoc/f1-polarwatch-gateway-manual-en.md",
+        "docs/techdoc/f1-polarwatch-shlyuz-rukovodstvo-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0015"
+      ]
+    },
+    {
+      "id": "an-f1-016",
+      "kind": "contradiction",
+      "note": "Same-language hard contradiction: two EN standards require different pull-down ceilings for the same KV-940 unit (FL-2 6 h vs the Nordfrost code 9 h).",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f1-031",
+        "f-f1-032"
+      ],
+      "docs": [
+        "docs/standard/f1-fl2-reefer-integrity-en.md",
+        "docs/standard/f1-nordfrost-carriage-code-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0016"
+      ]
+    },
+    {
+      "id": "an-f1-017",
+      "kind": "contradiction",
+      "note": "Same-language hard contradiction, principle × finding: FL-2 states 22 bar as the accepted KV-940 condenser ceiling, the Skerry survey annex found 26 bar.",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f1-033",
+        "f-f1-034"
+      ],
+      "docs": [
+        "docs/standard/f1-fl2-reefer-integrity-en.md",
+        "docs/standard/f1-skerry-survey-rules-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0017"
+      ]
+    },
+    {
+      "id": "an-f1-018",
+      "kind": "contradiction",
+      "note": "Same-language hard contradiction: the Nordfrost code requires a 4 h FL-6 defrost interval, the Skerry rules require 7 h.",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f1-035",
+        "f-f1-036"
+      ],
+      "docs": [
+        "docs/standard/f1-nordfrost-carriage-code-en.md",
+        "docs/standard/f1-skerry-survey-rules-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0018"
+      ]
+    },
+    {
+      "id": "an-f1-019",
+      "kind": "contradiction",
+      "note": "Same-language hard contradiction (RU): the KT-500 passport specifies 2,5 кВт for the fitted FL-6 evaporator, the Tundra line tech card specifies 3,4 кВт.",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f1-037",
+        "f-f1-038"
+      ],
+      "docs": [
+        "docs/techdoc/f1-kryotek-kt500-pasport-ru.md",
+        "docs/techdoc/f1-tundra-liniya-tekhkarta-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0019"
+      ]
+    },
+    {
+      "id": "an-f1-020",
+      "kind": "contradiction",
+      "note": "Same-language hard contradiction (RU): the KT-500 passport specifies an 18 бар condenser ceiling for the FL-6, the Tundra line tech card specifies 23 бар.",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f1-039",
+        "f-f1-040"
+      ],
+      "docs": [
+        "docs/techdoc/f1-kryotek-kt500-pasport-ru.md",
+        "docs/techdoc/f1-tundra-liniya-tekhkarta-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0020"
+      ]
+    },
+    {
+      "id": "an-f1-021",
+      "kind": "contradiction",
+      "note": "Same-language hard contradiction (RU): the FL-2 standard requires a 4 ч KV-880S holdover, the Nordfrost code requires 7 ч.",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f1-041",
+        "f-f1-042"
+      ],
+      "docs": [
+        "docs/standard/f1-fl2-tselostnost-ru.md",
+        "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0021"
+      ]
+    },
+    {
+      "id": "an-f1-022",
+      "kind": "contradiction",
+      "note": "Same-language hard contradiction (RU), finding × principle: the Skerry annex found a 10 ч KV-880S defrost interval where FL-2 states 6 ч as the rule.",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f1-043",
+        "f-f1-044"
+      ],
+      "docs": [
+        "docs/standard/f1-fl2-tselostnost-ru.md",
+        "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0022"
+      ]
+    },
+    {
+      "id": "an-f1-023",
+      "kind": "contradiction",
+      "note": "Same-language hard contradiction (RU) on the principle plane: the Nordfrost code puts the KV-940 compressor ceiling at 3400 об/мин, the Skerry rules at 4100 об/мин.",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f1-045",
+        "f-f1-046"
+      ],
+      "docs": [
+        "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md",
+        "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0023"
+      ]
+    },
+    {
+      "id": "an-f1-024",
+      "kind": "contradiction",
+      "note": "Contradiction-kind row typed scope_mismatch (A-1, tension_types_covered=6): two KT-500 condenser-pressure specifications that share the scope key 'mode' with DIFFERENT values (transit vs defrost) — incompatible scopes, so the scope gate fires before the modality matrix and the pair must mint scope_mismatch, never 'hard'.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f1-047",
+        "f-f1-048"
+      ],
+      "docs": [
+        "docs/techdoc/f1-kryotek-kt500-datasheet-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0024"
+      ]
+    },
+    {
+      "id": "an-f1-025",
+      "kind": "contradiction",
+      "note": "Contradiction-kind row typed scope_mismatch (A-1, second form): two KV-940 power-draw specifications whose scopes are BOTH non-empty and have DISJOINT keys (leg vs cargo) — 'incomparable' under scope_compatibility, which is also scope_mismatch.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f1-049",
+        "f-f1-050"
+      ],
+      "docs": [
+        "docs/techdoc/f1-tundra-liniya-tekhkarta-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0025"
+      ]
+    },
+    {
+      "id": "an-f2-001",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap: the EN slot charter requires 600 TEU of reefer slot capacity from Nordfrost Line, the RU twin specifies 720 TEU.",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-001",
+        "f-f2-002"
+      ],
+      "docs": [
+        "docs/contract/f2-nordfrost-dogovor-slotov-ru.md",
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0026"
+      ]
+    },
+    {
+      "id": "an-f2-002",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap: the EN charter requires 18,000 t of cold store for Nordfrost Line, the RU twin observes 14 500 т in service.",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-003",
+        "f-f2-004"
+      ],
+      "docs": [
+        "docs/contract/f2-nordfrost-dogovor-slotov-ru.md",
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0027"
+      ]
+    },
+    {
+      "id": "an-f2-003",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap: the EN lease requires 480 TEU from Selvag Cold Logistics, the RU twin specifies 560 TEU.",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-005",
+        "f-f2-006"
+      ],
+      "docs": [
+        "docs/contract/f2-selvag-arenda-kholodilnika-ru.md",
+        "docs/contract/f2-selvag-cold-store-lease-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0028"
+      ]
+    },
+    {
+      "id": "an-f2-004",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap on a date: the EN lease requires the Selvag survey by 15 March 2027, the RU twin specifies 30 июня 2027 — 107 days apart, well outside the ±30-day band.",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-007",
+        "f-f2-008"
+      ],
+      "docs": [
+        "docs/contract/f2-selvag-arenda-kholodilnika-ru.md",
+        "docs/contract/f2-selvag-cold-store-lease-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0029"
+      ]
+    },
+    {
+      "id": "an-f2-005",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap: the EN quay agreement specifies 9,200 t of Marnes cold store, the RU twin observes 7 400 т.",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-009",
+        "f-f2-010"
+      ],
+      "docs": [
+        "docs/contract/f2-marnes-dogovor-prichala-ru.md",
+        "docs/contract/f2-marnes-quay-service-agreement-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0030"
+      ]
+    },
+    {
+      "id": "an-f2-006",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap on a date: the EN agreement requires Marnes certification by 10 February 2026, the RU twin specifies 20 мая 2026 (99 days apart).",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-011",
+        "f-f2-012"
+      ],
+      "docs": [
+        "docs/contract/f2-marnes-dogovor-prichala-ru.md",
+        "docs/contract/f2-marnes-quay-service-agreement-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0031"
+      ]
+    },
+    {
+      "id": "an-f2-007",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap: the EN carriage contract requires 350 TEU from Tundra Reefer Line, the RU twin observes 412 TEU actually carried.",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-013",
+        "f-f2-014"
+      ],
+      "docs": [
+        "docs/contract/f2-tundra-dogovor-perevozki-ru.md",
+        "docs/contract/f2-tundra-line-carriage-contract-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0032"
+      ]
+    },
+    {
+      "id": "an-f2-008",
+      "kind": "contradiction",
+      "note": "Cross-language requirement_gap on a date: the EN contract specifies the Tundra survey for 20 January 2027, the RU twin observes 5 апреля 2027 (75 days apart).",
+      "expected_tension": "requirement_gap",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-015",
+        "f-f2-016"
+      ],
+      "docs": [
+        "docs/contract/f2-tundra-dogovor-perevozki-ru.md",
+        "docs/contract/f2-tundra-line-carriage-contract-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0033"
+      ]
+    },
+    {
+      "id": "an-f2-009",
+      "kind": "contradiction",
+      "note": "Same-language requirement_gap: the slot charter requires 12,000 t of Kaltvind Marine cold store, the cold store lease specifies 15,000 t.",
+      "expected_tension": "requirement_gap",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-017",
+        "f-f2-018"
+      ],
+      "docs": [
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md",
+        "docs/contract/f2-selvag-cold-store-lease-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0034"
+      ]
+    },
+    {
+      "id": "an-f2-010",
+      "kind": "contradiction",
+      "note": "Same-language (RU) requirement_gap: the lease specifies 240 TEU of Brimfjord operator slot capacity, the quay agreement observes 300 TEU.",
+      "expected_tension": "requirement_gap",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-019",
+        "f-f2-020"
+      ],
+      "docs": [
+        "docs/contract/f2-marnes-dogovor-prichala-ru.md",
+        "docs/contract/f2-selvag-arenda-kholodilnika-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0035"
+      ]
+    },
+    {
+      "id": "an-f2-011",
+      "kind": "contradiction",
+      "note": "Same-language (RU) requirement_gap on a date: the carriage contract requires the Frostlinje certification by 1 сентября 2026, the alliance notice observes 15 декабря 2026 (105 days apart).",
+      "expected_tension": "requirement_gap",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-021",
+        "f-f2-022"
+      ],
+      "docs": [
+        "docs/contract/f2-tundra-dogovor-perevozki-ru.md",
+        "docs/email/f2-havbryn-uvedomlenie-ru.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0036"
+      ]
+    },
+    {
+      "id": "an-f2-012",
+      "kind": "contradiction",
+      "note": "Cross-language governance: the EN approval thread decides Selvag Cold Logistics is approved, the RU twin thread decides «приостановлено».",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-023",
+        "f-f2-024"
+      ],
+      "docs": [
+        "docs/email/f2-selvag-approval-thread-en.eml",
+        "docs/email/f2-selvag-soglasovanie-ru.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0037"
+      ]
+    },
+    {
+      "id": "an-f2-013",
+      "kind": "contradiction",
+      "note": "Cross-language governance: the EN approval thread decides reefer class A for Selvag, the RU twin specifies «класс B».",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-025",
+        "f-f2-026"
+      ],
+      "docs": [
+        "docs/email/f2-selvag-approval-thread-en.eml",
+        "docs/email/f2-selvag-soglasovanie-ru.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0038"
+      ]
+    },
+    {
+      "id": "an-f2-014",
+      "kind": "contradiction",
+      "note": "Cross-language governance: the EN slot board decides Marnes Shipping is approved, the RU twin decides «отозвано».",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-027",
+        "f-f2-028"
+      ],
+      "docs": [
+        "docs/email/f2-marnes-reshenie-po-slotam-ru.eml",
+        "docs/email/f2-marnes-slot-decision-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0039"
+      ]
+    },
+    {
+      "id": "an-f2-015",
+      "kind": "contradiction",
+      "note": "Cross-language governance on a date: the EN slot board decides the Marnes charter starts 1 April 2026, the RU twin restates a contractual requirement of 15 июля 2026 (105 days apart).",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-029",
+        "f-f2-030"
+      ],
+      "docs": [
+        "docs/email/f2-marnes-reshenie-po-slotam-ru.eml",
+        "docs/email/f2-marnes-slot-decision-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0040"
+      ]
+    },
+    {
+      "id": "an-f2-016",
+      "kind": "contradiction",
+      "note": "Cross-language governance: the EN survey thread decides Tundra Reefer Line is provisional, the RU twin specifies «согласовано».",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-031",
+        "f-f2-032"
+      ],
+      "docs": [
+        "docs/email/f2-tundra-okno-osvidetelstvovaniya-ru.eml",
+        "docs/email/f2-tundra-survey-window-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0041"
+      ]
+    },
+    {
+      "id": "an-f2-017",
+      "kind": "contradiction",
+      "note": "Cross-language governance on a date: the EN survey thread decides the Tundra decommissioning for 1 May 2031, the RU twin decides 1 февраля 2032.",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-033",
+        "f-f2-034"
+      ],
+      "docs": [
+        "docs/email/f2-tundra-okno-osvidetelstvovaniya-ru.eml",
+        "docs/email/f2-tundra-survey-window-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0042"
+      ]
+    },
+    {
+      "id": "an-f2-018",
+      "kind": "contradiction",
+      "note": "Cross-language governance: the EN slot charter records Nordfrost Line as approved, the RU twin records «приостановлено».",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-035",
+        "f-f2-036"
+      ],
+      "docs": [
+        "docs/contract/f2-nordfrost-dogovor-slotov-ru.md",
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0043"
+      ]
+    },
+    {
+      "id": "an-f2-019",
+      "kind": "contradiction",
+      "note": "Cross-language governance on a date: the EN charter decides the Nordfrost charter starts 1 March 2026, the RU twin requires 10 июня 2026 (101 days apart).",
+      "expected_tension": "governance",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f2-037",
+        "f-f2-038"
+      ],
+      "docs": [
+        "docs/contract/f2-nordfrost-dogovor-slotov-ru.md",
+        "docs/contract/f2-nordfrost-reefer-slot-charter-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0044"
+      ]
+    },
+    {
+      "id": "an-f2-020",
+      "kind": "contradiction",
+      "note": "Same-language governance: the approval thread decides Kaltvind Marine is approved, the cold store lease requires it to be listed as provisional.",
+      "expected_tension": "governance",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-039",
+        "f-f2-040"
+      ],
+      "docs": [
+        "docs/contract/f2-selvag-cold-store-lease-en.md",
+        "docs/email/f2-selvag-approval-thread-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0045"
+      ]
+    },
+    {
+      "id": "an-f2-021",
+      "kind": "contradiction",
+      "note": "Same-language (RU) governance: the Havbryn alliance notice decides «класс C» for itself, the quay agreement specifies «класс A».",
+      "expected_tension": "governance",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-041",
+        "f-f2-042"
+      ],
+      "docs": [
+        "docs/contract/f2-marnes-dogovor-prichala-ru.md",
+        "docs/email/f2-havbryn-uvedomlenie-ru.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0046"
+      ]
+    },
+    {
+      "id": "an-f2-022",
+      "kind": "contradiction",
+      "note": "Same-language governance on a date: the slot board decides the Brimfjord operator decommissioning for 1 August 2030, the quay agreement specifies 15 January 2031.",
+      "expected_tension": "governance",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-043",
+        "f-f2-044"
+      ],
+      "docs": [
+        "docs/contract/f2-marnes-quay-service-agreement-en.md",
+        "docs/email/f2-marnes-slot-decision-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0047"
+      ]
+    },
+    {
+      "id": "an-f2-023",
+      "kind": "contradiction",
+      "note": "Same-language governance: the survey thread decides reefer class B for Frostlinje AS, the carriage contract decides reefer class C.",
+      "expected_tension": "governance",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f2-045",
+        "f-f2-046"
+      ],
+      "docs": [
+        "docs/contract/f2-tundra-line-carriage-contract-en.md",
+        "docs/email/f2-tundra-survey-window-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0048"
+      ]
+    },
+    {
+      "id": "an-f3-001",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): the Brimfjord charter caps the set-point at no more than -16 °C inside the {min:-25, max:-15} envelope; the RU field study logs -11 °C, above the envelope maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-010",
+        "f-f3-011"
+      ],
+      "docs": [
+        "docs/contract/f3-brimfjord-cold-charter-en.md",
+        "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0049"
+      ]
+    },
+    {
+      "id": "an-f3-002",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): the RU charter states the reference set-point band for setpoint drift as от -25 до -15 °C; the EN field study logs -9 °C, above the maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-012",
+        "f-f3-013"
+      ],
+      "docs": [
+        "docs/contract/f3-brimfjord-kholodnyi-charter-ru.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0050"
+      ]
+    },
+    {
+      "id": "an-f3-003",
+      "kind": "contradiction",
+      "note": "bounds_anomaly: HE-1 holds the KV-880 return-air envelope between -30 °C and -18 °C; the Isbryn series logs -14 °C, above the maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-020",
+        "f-f3-021"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/standard/f3-havbryn-envelope-standard-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0051"
+      ]
+    },
+    {
+      "id": "an-f3-004",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): the RU HE-1 text states не выше -18 °C for the standard's own return-air limit; the EN Isbryn series logs -15 °C, above the maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-022",
+        "f-f3-023"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/standard/f3-havbryn-standart-obolochki-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0052"
+      ]
+    },
+    {
+      "id": "an-f3-005",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): the Marnes code puts the return-air limit tied to a cold-chain break at no more than -20 °C; the RU Tundra review logs -16 °C, above the envelope maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-024",
+        "f-f3-025"
+      ],
+      "docs": [
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md",
+        "docs/standard/f3-marnes-cold-store-code-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0053"
+      ]
+    },
+    {
+      "id": "an-f3-006",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): the Ferrymark charter fixes the Nordfrostr supply-air envelope between -28 °C and -16 °C; the RU Tundra review logs -12 °C, above the maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-030",
+        "f-f3-031"
+      ],
+      "docs": [
+        "docs/contract/ferrymark-cold-charter-en.md",
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0054"
+      ]
+    },
+    {
+      "id": "an-f3-007",
+      "kind": "contradiction",
+      "note": "bounds_anomaly: the Marnes code holds the supply-air limit for circuits charged with Isbryn R-410 at most -18 °C; the Isbryn series logs -13 °C, above the envelope maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-032",
+        "f-f3-033"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/standard/f3-marnes-cold-store-code-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0055"
+      ]
+    },
+    {
+      "id": "an-f3-008",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): HE-1 defines the humidity envelope between 80 % and 95 %; the RU Isbryn twin logs 98 %, above the envelope maximum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-040",
+        "f-f3-041"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-issledovanie-vlazhnosti-ru.md",
+        "docs/standard/f3-havbryn-envelope-standard-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0056"
+      ]
+    },
+    {
+      "id": "an-f3-009",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (cross-language): the RU HE-1 text holds the kryolapse humidity band в пределах от 80 до 95 %; the EN Isbryn series logs 72 %, below the envelope minimum.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-042",
+        "f-f3-043"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/standard/f3-havbryn-standart-obolochki-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0057"
+      ]
+    },
+    {
+      "id": "an-f3-010",
+      "kind": "contradiction",
+      "note": "semantic_advisory (cross-language): two ambient-temperature observations of the KV-880 disagree by 7 °C across the EN Isbryn series and the RU Tundra review; both are observations, so the matrix closure is advisory, never hard.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-050",
+        "f-f3-051"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0058"
+      ]
+    },
+    {
+      "id": "an-f3-011",
+      "kind": "contradiction",
+      "note": "semantic_advisory: the ambient temperature recorded alongside a kryolapse excursion differs between the pilot field study and the Isbryn series.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-052",
+        "f-f3-053"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0059"
+      ]
+    },
+    {
+      "id": "an-f3-012",
+      "kind": "contradiction",
+      "note": "semantic_advisory: the two RU field texts report different deck ambient temperatures for MV Nordfrostr on the same rotation.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-054",
+        "f-f3-055"
+      ],
+      "docs": [
+        "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md",
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0060"
+      ]
+    },
+    {
+      "id": "an-f3-013",
+      "kind": "contradiction",
+      "note": "semantic_advisory: an observed excursion tolerance band for MV Brimfjord against a projected one — any pair containing 'projection' closes to advisory (modality_matrix.py:76-77).",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-056",
+        "f-f3-057"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0061"
+      ]
+    },
+    {
+      "id": "an-f3-014",
+      "kind": "contradiction",
+      "note": "semantic_advisory: two RU observations of the excursion tolerance band attributed to the Havbryn envelope standard disagree by 2 K.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-058",
+        "f-f3-059"
+      ],
+      "docs": [
+        "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md",
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0062"
+      ]
+    },
+    {
+      "id": "an-f3-015",
+      "kind": "contradiction",
+      "note": "semantic_advisory (cross-language): the EN and RU halves of the Isbryn series report different alarm delays for circuits charged with Isbryn R-410 — a deliberately declared cross-language pair inside a twin (§3.6).",
+      "expected_tension": "semantic_advisory",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-060",
+        "f-f3-061"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/paper/f3-isbryn-issledovanie-vlazhnosti-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0063"
+      ]
+    },
+    {
+      "id": "an-f3-016",
+      "kind": "contradiction",
+      "note": "semantic_advisory: the alarm delay observed around a cold-chain break differs between the Isbryn series and the pilot field study.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-062",
+        "f-f3-063"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0064"
+      ]
+    },
+    {
+      "id": "an-f3-017",
+      "kind": "contradiction",
+      "note": "semantic_advisory (cross-language): monitoring uptime while tracking setpoint drift is reported as 98 % in the EN field study and 88 % in the RU one.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f3-064",
+        "f-f3-065"
+      ],
+      "docs": [
+        "docs/paper/f3-kryolapse-polevoe-issledovanie-ru.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0065"
+      ]
+    },
+    {
+      "id": "an-f3-018",
+      "kind": "contradiction",
+      "note": "semantic_advisory: an observed monitoring uptime for the humidity envelope against a projected one — the projection guard closes the pair to advisory.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-066",
+        "f-f3-067"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-humidity-study-en.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0066"
+      ]
+    },
+    {
+      "id": "an-f3-019",
+      "kind": "contradiction",
+      "note": "semantic_advisory: the two RU papers report different alarm delays during a kryolapse excursion.",
+      "expected_tension": "semantic_advisory",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f3-068",
+        "f-f3-069"
+      ],
+      "docs": [
+        "docs/paper/f3-isbryn-issledovanie-vlazhnosti-ru.md",
+        "docs/paper/f3-tundra-obzor-perevozok-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0067"
+      ]
+    },
+    {
+      "id": "an-f4-001",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): frozen vs chilled defrost cycle length — shared key 'cargo' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-001",
+        "f-f4-002"
+      ],
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0068"
+      ]
+    },
+    {
+      "id": "an-f4-002",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): ocean vs inland leg — shared key 'leg' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-003",
+        "f-f4-004"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0069"
+      ]
+    },
+    {
+      "id": "an-f4-003",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): pull-down ventilation differs by cargo state — shared key 'cargo' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-005",
+        "f-f4-006"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0070"
+      ]
+    },
+    {
+      "id": "an-f4-004",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): pull-down vs standby door discipline — shared key 'mode' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-007",
+        "f-f4-008"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0071"
+      ]
+    },
+    {
+      "id": "an-f4-005",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): on-deck vs in-hold door limit — shared key 'stow' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-009",
+        "f-f4-010"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0072"
+      ]
+    },
+    {
+      "id": "an-f4-006",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): quay supply vs clip-on genset move rate — shared key 'plug' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-011",
+        "f-f4-012"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0073"
+      ]
+    },
+    {
+      "id": "an-f4-007",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): ocean vs inland leg duration — shared key 'leg' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-013",
+        "f-f4-014"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0074"
+      ]
+    },
+    {
+      "id": "an-f4-008",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): frozen vs chilled fresh-air rate — shared key 'cargo' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-015",
+        "f-f4-016"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0075"
+      ]
+    },
+    {
+      "id": "an-f4-009",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): two-key scopes agreeing on 'stow' but differing on 'plug' — incompatible.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-017",
+        "f-f4-018"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/email/f4-brimfjord-scope-thread-en.eml"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0076"
+      ]
+    },
+    {
+      "id": "an-f4-010",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): DISJOINT non-empty scopes (mode vs plug) — incomparable, RU/RU.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-019",
+        "f-f4-020"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0077"
+      ]
+    },
+    {
+      "id": "an-f4-011",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): DISJOINT non-empty scopes (stow vs cargo) — incomparable, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-021",
+        "f-f4-022"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0078"
+      ]
+    },
+    {
+      "id": "an-f4-012",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): same cargo, different leg — shared key 'leg' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-023",
+        "f-f4-024"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0079"
+      ]
+    },
+    {
+      "id": "an-f4-013",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): standby vs transit move rate — shared key 'mode' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-025",
+        "f-f4-026"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0080"
+      ]
+    },
+    {
+      "id": "an-f4-014",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): frozen vs chilled defrost duration — shared key 'cargo' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-027",
+        "f-f4-028"
+      ],
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0081"
+      ]
+    },
+    {
+      "id": "an-f4-015",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): DISJOINT non-empty scopes (plug vs stow) — incomparable, RU/RU.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-029",
+        "f-f4-030"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0082"
+      ]
+    },
+    {
+      "id": "an-f4-016",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): same mode, different stowage — shared key 'stow' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-031",
+        "f-f4-032"
+      ],
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0083"
+      ]
+    },
+    {
+      "id": "an-f4-017",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): same power source, different cargo state — shared key 'cargo' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-033",
+        "f-f4-034"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0084"
+      ]
+    },
+    {
+      "id": "an-f4-018",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): genset vs quay supply defrost interval — shared key 'plug' differs.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-035",
+        "f-f4-036"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0085"
+      ]
+    },
+    {
+      "id": "an-f4-019",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): same leg, different duty mode — shared key 'mode' differs, cross-language.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-037",
+        "f-f4-038"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0086"
+      ]
+    },
+    {
+      "id": "an-f4-020",
+      "kind": "scope_trap",
+      "note": "Scope trap (DISCRIMINATION arm): DISJOINT non-empty scopes (cargo vs mode) — incomparable, RU/RU.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-039",
+        "f-f4-040"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0087"
+      ]
+    },
+    {
+      "id": "an-f4-021",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, EN/RU surfaces 3.2 % apart — inside the 5 % band, mints nothing.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-041",
+        "f-f4-042"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0088"
+      ]
+    },
+    {
+      "id": "an-f4-022",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): SUBSET scope (chilled ⊂ chilled+deck) is comparable; 2.0 % apart.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-043",
+        "f-f4-044"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0089"
+      ]
+    },
+    {
+      "id": "an-f4-023",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, informal EN/RU watch transcripts 2.7 % apart.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-045",
+        "f-f4-046"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/chat/vakhta-reefer-ru.txt"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0090"
+      ]
+    },
+    {
+      "id": "an-f4-024",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): SUBSET scope, spec vs observation, 2.4 % apart — no tension.",
+      "expected_tension": "none",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-047",
+        "f-f4-048"
+      ],
+      "docs": [
+        "docs/techdoc/f4-kv880-duty-matrix-en.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0091"
+      ]
+    },
+    {
+      "id": "an-f4-025",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 2.4 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-049",
+        "f-f4-050"
+      ],
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0092"
+      ]
+    },
+    {
+      "id": "an-f4-026",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, techdoc vs chat, 2.9 % apart.",
+      "expected_tension": "none",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-051",
+        "f-f4-052"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0093"
+      ]
+    },
+    {
+      "id": "an-f4-027",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): scoped vs UNSCOPED (subset) — comparable by design; 2.8 % apart, mints nothing.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-053",
+        "f-f4-054"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0094"
+      ]
+    },
+    {
+      "id": "an-f4-028",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 3.2 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-055",
+        "f-f4-056"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0095"
+      ]
+    },
+    {
+      "id": "an-f4-029",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): SUBSET scope, 3.3 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-057",
+        "f-f4-058"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0096"
+      ]
+    },
+    {
+      "id": "an-f4-030",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, chat vs techdoc, 3.8 % apart.",
+      "expected_tension": "none",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-059",
+        "f-f4-060"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0097"
+      ]
+    },
+    {
+      "id": "an-f4-031",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 2.7 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-061",
+        "f-f4-062"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0098"
+      ]
+    },
+    {
+      "id": "an-f4-032",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): SUBSET scope, 3.2 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-063",
+        "f-f4-064"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0099"
+      ]
+    },
+    {
+      "id": "an-f4-033",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 1.3 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-065",
+        "f-f4-066"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0100"
+      ]
+    },
+    {
+      "id": "an-f4-034",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 2.4 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-067",
+        "f-f4-068"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md",
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0101"
+      ]
+    },
+    {
+      "id": "an-f4-035",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): SUBSET scope, email vs techdoc, 2.0 % apart.",
+      "expected_tension": "none",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f4-069",
+        "f-f4-070"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-scope-thread-en.eml",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0102"
+      ]
+    },
+    {
+      "id": "an-f4-036",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 2.7 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-071",
+        "f-f4-072"
+      ],
+      "docs": [
+        "docs/techdoc/f4-genset-gx40-rukovodstvo-rezhimov-ru.md",
+        "docs/techdoc/f4-kv880-duty-matrix-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0103"
+      ]
+    },
+    {
+      "id": "an-f4-037",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 4.0 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-073",
+        "f-f4-074"
+      ],
+      "docs": [
+        "docs/techdoc/f4-kv880-matritsa-rezhimov-ru.md",
+        "docs/techdoc/f4-polarwatch-scope-notes-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0104"
+      ]
+    },
+    {
+      "id": "an-f4-038",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): SUBSET scope, informal EN/RU watch transcripts 2.2 % apart.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-075",
+        "f-f4-076"
+      ],
+      "docs": [
+        "docs/chat/f4-quay-scope-watch-en.txt",
+        "docs/chat/vakhta-reefer-ru.txt"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0105"
+      ]
+    },
+    {
+      "id": "an-f4-039",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): identical scope, 2.3 % apart, cross-language.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-f4-077",
+        "f-f4-078"
+      ],
+      "docs": [
+        "docs/email/f4-brimfjord-oblast-primeneniya-ru.eml",
+        "docs/techdoc/f4-genset-gx40-scope-manual-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0106"
+      ]
+    },
+    {
+      "id": "an-f5-001",
+      "kind": "cross_script_twin",
+      "note": "MV Nordfrostr is registered in Latin script and appears as the Cyrillic alias Нордфростр in the RU carriage documents.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-vessel-nordfrostr"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-002",
+      "kind": "cross_script_twin",
+      "note": "MV Brimfjord carries the Latin short form Brimfjord and the Cyrillic alias Бримфьорд.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-001"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-003",
+      "kind": "cross_script_twin",
+      "note": "MV Skerry Dawn appears as Skerry Dawn in the EN register standard and as Скерри Доон in its RU twin.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-003"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-004",
+      "kind": "cross_script_twin",
+      "note": "MV Polar Reach appears as Polar Reach in Latin script and as Полар Рич in the RU naming correspondence.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-004"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-005",
+      "kind": "cross_script_twin",
+      "note": "MV Tundraskaal has a Latin canonical name but is written only as Тундраскооль on the RU side.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-005"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-006",
+      "kind": "cross_script_twin",
+      "note": "MV Havbryn Star appears in Latin script in the EN registry thread and as Хавбрюн Стар in the RU register.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-008"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-007",
+      "kind": "cross_script_twin",
+      "note": "The Vaskehavn cold terminal is written in Latin script in EN rotation mail and as Васкехавн in RU watch traffic.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-term-vaskehavn"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-008",
+      "kind": "cross_script_twin",
+      "note": "Brimfjord cold store appears in Latin script in EN contracts and as Бримфьордский холодильный склад in RU.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-009"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-009",
+      "kind": "cross_script_twin",
+      "note": "Marnes Bay terminal appears in Latin script in EN documents and as Терминал Марнес-Бей in RU.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-010"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-010",
+      "kind": "cross_script_twin",
+      "note": "Tundra Gate cold hub appears in Latin script in EN documents and as Холодовый хаб Тундра-Гейт in RU.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-013"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-011",
+      "kind": "cross_script_twin",
+      "note": "Kryotek KT-500 is written KT-500 in EN techdocs and Криотек КТ-500 in the RU passport.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-017"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-012",
+      "kind": "cross_script_twin",
+      "note": "Havbryn HB-2 sensor is written HB-2 in EN and Хавбрюн ХБ-2 in the RU manual.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-018"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-013",
+      "kind": "cross_script_twin",
+      "note": "Kaltvind KV-940 is written KV-940 in EN and Кальтвинд КВ-940 in RU.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-020"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-014",
+      "kind": "cross_script_twin",
+      "note": "Frostlinje FL-6 evaporator is written FL-6 in EN and Фростлинье ФЛ-6 in RU.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-024"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-015",
+      "kind": "cross_script_twin",
+      "note": "Nordfrost Line AS appears in Latin script in EN contracts and as Нордфрост Лайн in RU.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-026"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-016",
+      "kind": "cross_script_twin",
+      "note": "Selvag Cold Logistics appears in Latin script in EN leases and as Сельвог Колд Лоджистикс in RU.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-028"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-017",
+      "kind": "cross_script_twin",
+      "note": "Vaskehavn Port Authority appears in Latin script in EN mail and as Администрация порта Васкехавн in RU.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-031"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-018",
+      "kind": "cross_script_twin",
+      "note": "Frostlinje AS appears in Latin script in EN standards traffic and as Фростлинье АС in RU.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-034"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-019",
+      "kind": "cross_script_twin",
+      "note": "IMCC-7 is cited in Latin script in the EN integrity standard and as ИМКК-7 in its RU twin.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-std-imcc7"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-020",
+      "kind": "cross_script_twin",
+      "note": "Frostlinje FL-2 reefer integrity standard is cited as FL-2 in EN and as Фростлинье ФЛ-2 in RU.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-035"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-021",
+      "kind": "cross_script_twin",
+      "note": "Havbryn Envelope Standard HE-1 is cited as HE-1 in EN and as Стандарт оболочки Хавбрюн ХЕ-1 in RU.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-038"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-022",
+      "kind": "cross_script_twin",
+      "note": "Isbryn R-410 refrigerant is written R-410 in EN and Хладагент Исбрюн Р-410 in RU.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-043"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-023",
+      "kind": "cross_script_twin",
+      "note": "Kryomix K-22 refrigerant is written K-22 in the EN registry thread and Хладагент Криомикс К-22 in RU.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-044"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-024",
+      "kind": "alias_variant",
+      "note": "Variant axis: trailing model-suffix letter. KV-880 vs KV-880S in Latin script, Кальтвинд КВ-880 vs Кальтвинд КВ-880С in Cyrillic — one character apart in BOTH scripts, and the RU suffix С is Cyrillic where the EN S is Latin. Distinct units; must not be merged on surface similarity.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-reefer-kv880",
+        "e-reefer-kv880s"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-025",
+      "kind": "alias_variant",
+      "note": "Variant axis: model number inside a shared vendor stem. Kaltvind KV-880 vs Kaltvind KV-940 (Кальтвинд КВ-880 vs Кальтвинд КВ-940) — identical vendor prefix, different product. Distinct units.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-reefer-kv880",
+        "e-sp-020"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-026",
+      "kind": "alias_variant",
+      "note": "Variant axis: trailing -r / -р on a shared stem. MV Nordfrostr (Нордфростр) vs the Nordfrost NF-12 genset and Nordfrost Line AS (Нордфрост) — a single-letter difference separates a vessel, a component and an operator.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-vessel-nordfrostr",
+        "e-sp-019",
+        "e-sp-026"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-027",
+      "kind": "alias_variant",
+      "note": "Variant axis: type-code digit within one product family. Frostlinje FL-6 evaporator vs the Frostlinje FL-2 reefer integrity standard (Фростлинье ФЛ-6 vs Фростлинье ФЛ-2) — a component and a standard one digit apart.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-024",
+        "e-sp-035"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-028",
+      "kind": "alias_variant",
+      "note": "Variant axis: same Latin stem, different container noun and RU word order. Polar Watch PW-3 datalogger (Полар Вотч ПВ-3) vs the Polar Watch monitoring platform (Платформа мониторинга Полар Вотч) — a device and the system it reports into.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-022",
+        "e-sp-047"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-029",
+      "kind": "alias_variant",
+      "note": "Variant axis: joined vs hyphenated vs spaced rendering of the Tundra stem. MV Tundraskaal (Тундраскооль), Tundra Gate cold hub (Тундра-Гейт) and Tundra Reefer Line (Тундра Рифер Лайн).",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-005",
+        "e-sp-013",
+        "e-sp-030"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-030",
+      "kind": "alias_variant",
+      "note": "Variant axis: soft sign inserted by transliteration, plus RU word-order inversion. Latin Selvag has no soft sign; RU renders Сельвог — MV Selvag Frost (Сельвог Фрост), Selvag quay 4 (Причал 4 Сельвог) and Selvag Cold Logistics (Сельвог Колд Лоджистикс).",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-006",
+        "e-sp-011",
+        "e-sp-028"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-031",
+      "kind": "alias_variant",
+      "note": "Variant axis: shared Kryo- / Крио- prefix over unrelated stems. Kryotek KT-500 (Криотек КТ-500), Kryomix K-22 refrigerant (Криомикс К-22) and the kryolapse excursion (криолапс) — a component, a substance and a phenomenon.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-017",
+        "e-sp-044",
+        "e-conc-kryolapse"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-032",
+      "kind": "alias_variant",
+      "note": "Variant axis: two-letter designation code on one vendor stem. Havbryn HB-2 sensor (Хавбрюн ХБ-2) vs Havbryn Envelope Standard HE-1 (Стандарт оболочки Хавбрюн ХЕ-1) — HB vs HE in Latin, ХБ vs ХЕ in Cyrillic.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-018",
+        "e-sp-038"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f5-033",
+      "kind": "alias_variant",
+      "note": "Variant axis: one Isbryn / Исбрюн stem across three code families. Isbryn IB-9 compressor (Исбрюн ИБ-9), Isbryn R-410 refrigerant (Хладагент Исбрюн Р-410) and the Isbryn Telemetry Grid (Телеметрическая сеть Исбрюн).",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-023",
+        "e-sp-043",
+        "e-sp-048"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-001",
+      "kind": "homonym",
+      "note": "Shared surface 'Nordfrost' over 4 distinct entities (vessel / genset / operator / carriage code). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/paper/f6-homonym-survey-en.md",
+        "docs/paper/f6-obzor-omonimov-ru.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-vessel-nordfrostr",
+        "e-sp-019",
+        "e-sp-026",
+        "e-sp-037"
+      ],
+      "surface": "Nordfrost",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-002",
+      "kind": "homonym",
+      "note": "Shared surface 'Vaskehavn' over 2 distinct entities (cold terminal / port authority). Split-over-merge: the correct resolver outcome is 2 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/paper/f6-homonym-survey-en.md",
+        "docs/paper/f6-obzor-omonimov-ru.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-term-vaskehavn",
+        "e-sp-031"
+      ],
+      "surface": "Vaskehavn",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-003",
+      "kind": "homonym",
+      "note": "Shared surface 'Kaltvind' over 4 distinct entities (three reefer units / their builder). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/paper/f6-homonym-survey-en.md",
+        "docs/paper/f6-obzor-omonimov-ru.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-reefer-kv880",
+        "e-reefer-kv880s",
+        "e-sp-020",
+        "e-sp-027"
+      ],
+      "surface": "Kaltvind",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-004",
+      "kind": "homonym",
+      "note": "Shared surface 'Brimfjord' over 3 distinct entities (vessel / cold store / terminal operator). Split-over-merge: the correct resolver outcome is 3 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/paper/f6-homonym-survey-en.md",
+        "docs/paper/f6-obzor-omonimov-ru.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-001",
+        "e-sp-009",
+        "e-sp-033"
+      ],
+      "surface": "Brimfjord",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-005",
+      "kind": "homonym",
+      "note": "Shared surface 'Halvard' over 3 distinct entities (vessel / berth / surveyor (a person)). Split-over-merge: the correct resolver outcome is 3 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/paper/f6-homonym-survey-en.md",
+        "docs/paper/f6-obzor-omonimov-ru.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-002",
+        "e-sp-014",
+        "e-sp-051"
+      ],
+      "surface": "Halvard",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-006",
+      "kind": "homonym",
+      "note": "Shared surface 'Isbryn' over 3 distinct entities (compressor / refrigerant / telemetry grid). Split-over-merge: the correct resolver outcome is 3 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/paper/f6-homonym-survey-en.md",
+        "docs/paper/f6-obzor-omonimov-ru.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-023",
+        "e-sp-043",
+        "e-sp-048"
+      ],
+      "surface": "Isbryn",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-007",
+      "kind": "homonym",
+      "note": "Shared surface 'Selvag' over 4 distinct entities (vessel / quay / operator / slot planner). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/paper/f6-homonym-survey-en.md",
+        "docs/paper/f6-obzor-omonimov-ru.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-006",
+        "e-sp-011",
+        "e-sp-028",
+        "e-sp-050"
+      ],
+      "surface": "Selvag",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-008",
+      "kind": "homonym",
+      "note": "Shared surface 'Frostlinje' over 3 distinct entities (evaporator / company / integrity standard). Split-over-merge: the correct resolver outcome is 3 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/textbook/f6-cold-chain-primer-en.md",
+        "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-024",
+        "e-sp-034",
+        "e-sp-035"
+      ],
+      "surface": "Frostlinje",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-009",
+      "kind": "homonym",
+      "note": "Shared surface 'Kryo' over 4 distinct entities (excursion phenomenon / reefer unit / refrigerant / principle — a concept-instance mix). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/textbook/f6-cold-chain-primer-en.md",
+        "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-conc-kryolapse",
+        "e-sp-017",
+        "e-sp-044",
+        "e-sp-063"
+      ],
+      "surface": "Kryo",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-010",
+      "kind": "homonym",
+      "note": "Shared surface 'Marnes' over 4 distinct entities (vessel / terminal / shipping company / environmental order). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/textbook/f6-cold-chain-primer-en.md",
+        "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-007",
+        "e-sp-010",
+        "e-sp-029",
+        "e-sp-041"
+      ],
+      "surface": "Marnes",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-011",
+      "kind": "homonym",
+      "note": "Shared surface 'Tundra' over 5 distinct entities (vessel / cold hub / line / transit rule / route concept). Split-over-merge: the correct resolver outcome is 5 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/textbook/f6-cold-chain-primer-en.md",
+        "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-005",
+        "e-sp-013",
+        "e-sp-030",
+        "e-sp-042",
+        "e-sp-060"
+      ],
+      "surface": "Tundra",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-012",
+      "kind": "homonym",
+      "note": "Shared surface 'Skerry' over 4 distinct entities (vessel / reefer yard / door seal / survey rules). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/textbook/f6-reefer-terminology-reader-en.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-003",
+        "e-sp-012",
+        "e-sp-025",
+        "e-sp-036"
+      ],
+      "surface": "Skerry",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-013",
+      "kind": "homonym",
+      "note": "Shared surface 'Havbryn' over 6 distinct entities (vessel / transit store / sensor / alliance / envelope standard / chain ledger). Split-over-merge: the correct resolver outcome is 6 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/textbook/f6-reefer-terminology-reader-en.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-008",
+        "e-sp-016",
+        "e-sp-018",
+        "e-sp-032",
+        "e-sp-038",
+        "e-sp-049"
+      ],
+      "surface": "Havbryn",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f6-014",
+      "kind": "homonym",
+      "note": "Shared surface 'Polar' over 4 distinct entities (vessel / cold terminal / datalogger / monitoring platform). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/textbook/f6-reefer-terminology-reader-en.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-sp-004",
+        "e-sp-015",
+        "e-sp-022",
+        "e-sp-047"
+      ],
+      "surface": "Polar",
+      "divergence": null,
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f7-001",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P1: two revisions of the same KT-500 service bulletin, near-identical prose, with EXACTLY ONE planted divergence — the maximum PTI duration of the Isbryn IB-9 compressor reads 4 h in revision A and 6 h in revision B (50 % apart, well outside the 5 % band). Both members share f-f7-001 and f-f7-002 verbatim, so dedupe and corroboration clustering are both exercised. Companion pair anomaly: an-f7-002.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/techdoc/f7-kt500-service-bulletin-a-en.md",
+        "docs/techdoc/f7-kt500-service-bulletin-b-en.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [],
+      "surface": null,
+      "divergence": "value",
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f7-002",
+      "kind": "contradiction",
+      "note": "FIX-4 companion of an-f7-001: the P1 value divergence declared as a pair anomaly. Two specification-plane poles on e-sp-023 | pti_duration_max, same duty, same language, incompatible values (4 h vs 6 h) -> hard.",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-003",
+        "f-f7-004"
+      ],
+      "docs": [
+        "docs/techdoc/f7-kt500-service-bulletin-a-en.md",
+        "docs/techdoc/f7-kt500-service-bulletin-b-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0107"
+      ]
+    },
+    {
+      "id": "an-f7-003",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P2: two issues of the same HB-2 installation guide, near-identical prose, with EXACTLY ONE planted divergence — the hire-charter commencement from which the install duty runs reads 1 March 2026 in issue A and 1 June 2026 in issue B (92 days apart, outside the +/-30-day band). Both members share f-f7-005 and f-f7-006. Companion: an-f7-004.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/techdoc/f7-hb2-install-guide-a-en.md",
+        "docs/techdoc/f7-hb2-install-guide-b-en.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [],
+      "surface": null,
+      "divergence": "date",
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f7-004",
+      "kind": "contradiction",
+      "note": "FIX-4 companion of an-f7-003: the P2 date divergence declared as a pair anomaly. Issue A states the charter commencement as a requirement, issue B as a specification (requirement x specification -> requirement_gap); the dates are 92 days apart. The modality shift is inherent to requirement_gap — every recipe row for that type pairs two DIFFERENT modalities — and is the only difference beyond the date itself.",
+      "expected_tension": "requirement_gap",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-007",
+        "f-f7-008"
+      ],
+      "docs": [
+        "docs/techdoc/f7-hb2-install-guide-a-en.md",
+        "docs/techdoc/f7-hb2-install-guide-b-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0108"
+      ]
+    },
+    {
+      "id": "an-f7-005",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P3: two revisions of the same RU KT-500 service bulletin, near-identical prose, with EXACTLY ONE planted divergence — the maximum door-open time of the Скерри СК-2 door seal reads 6 мин in редакция А and 9 мин in редакция Б (50 % apart). Both members share f-f7-009 and f-f7-010. Companion: an-f7-006. | coverage flipped to declared-only 2026-08-01: independent fact-rendering diverges (32-60% sim); T-W7 paired-render mode restores 'rendered' (the F7 pack's recorded reversal condition).",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-a-ru.md",
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-b-ru.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [],
+      "surface": null,
+      "divergence": "value",
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f7-006",
+      "kind": "contradiction",
+      "note": "FIX-4 companion of an-f7-005: the P3 value divergence declared as a pair anomaly. Two specification-plane RU poles on e-sp-025 | door_open_time_max with incompatible values (6 мин vs 9 мин) -> hard. Same language on both sides, so cross_language=false.",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-011",
+        "f-f7-012"
+      ],
+      "docs": [
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-a-ru.md",
+        "docs/techdoc/f7-kt500-servisnyi-byulleten-b-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0109"
+      ]
+    },
+    {
+      "id": "an-f7-007",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P4: two drafts of the same FL-2 amendment, near-identical prose, with EXACTLY ONE planted divergence — the PRD-3 logging duty is stated for quay supply in draft A and for clip-on genset supply in draft B. The VALUE is identical (20 min) in both; only the scope moves, which is what makes this a scope divergence and not a value one. Both members share f-f7-013, f-f7-014 and f-f7-015. Companion: an-f7-008. | coverage flipped to declared-only 2026-08-01: independent fact-rendering diverges (32-60% sim); T-W7 paired-render mode restores 'rendered' (the F7 pack's recorded reversal condition).",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/standard/f7-fl2-amendment-a-en.md",
+        "docs/standard/f7-fl2-amendment-b-en.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [],
+      "surface": null,
+      "divergence": "scope",
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f7-008",
+      "kind": "scope_trap",
+      "note": "FIX-4 companion of an-f7-007: the P4 scope divergence declared as a pair anomaly. The two poles share the scope key 'plug' with DIFFERENT values (quay vs genset) -> incompatible, not a subset, so scope_compatibility gates first and the engine mints scope_mismatch even though the magnitudes agree.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-016",
+        "f-f7-017"
+      ],
+      "docs": [
+        "docs/standard/f7-fl2-amendment-a-en.md",
+        "docs/standard/f7-fl2-amendment-b-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0110"
+      ]
+    },
+    {
+      "id": "an-f7-009",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P5: two drafts of the same RU FL-2 amendment, near-identical prose, with EXACTLY ONE planted divergence — the ССР-14 maximum logging interval reads 15 мин in проект А and 30 мин in проект Б (100 % apart). Both members share f-f7-018, f-f7-019 and f-f7-020. Companion: an-f7-010. | coverage flipped to declared-only 2026-08-01: independent fact-rendering diverges (32-60% sim); T-W7 paired-render mode restores 'rendered' (the F7 pack's recorded reversal condition).",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/standard/f7-fl2-popravka-a-ru.md",
+        "docs/standard/f7-fl2-popravka-b-ru.md"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [],
+      "surface": null,
+      "divergence": "value",
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f7-010",
+      "kind": "contradiction",
+      "note": "FIX-4 companion of an-f7-009: the P5 value divergence declared as a pair anomaly. Two requirement-plane RU poles on e-sp-039 | logging_interval_max with incompatible values (15 мин vs 30 мин) -> hard.",
+      "expected_tension": "hard",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-021",
+        "f-f7-022"
+      ],
+      "docs": [
+        "docs/standard/f7-fl2-popravka-a-ru.md",
+        "docs/standard/f7-fl2-popravka-b-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0111"
+      ]
+    },
+    {
+      "id": "an-f7-011",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P6: an EN slot-confirmation email and its reissue, identical body prose, with EXACTLY ONE planted divergence — the board's decision on the quay charter commencement reads 12 January 2026 in the first send and 16 March 2026 in the reissue (63 days apart, outside the +/-30-day band). Both members share f-f7-023 and f-f7-024. Companion: an-f7-012. | coverage flipped to declared-only 2026-08-01: independent fact-rendering diverges (32-60% sim); T-W7 paired-render mode restores 'rendered' (the F7 pack's recorded reversal condition).",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/email/f7-slot-confirmation-a-en.eml",
+        "docs/email/f7-slot-confirmation-b-en.eml"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [],
+      "surface": null,
+      "divergence": "date",
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f7-012",
+      "kind": "contradiction",
+      "note": "FIX-4 companion of an-f7-011: the P6 date divergence declared as a pair anomaly. Two decision-plane poles on e-sp-031 | charter_start_date (a board minute and its reissue) with conflicting dates 63 days apart -> governance.",
+      "expected_tension": "governance",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-025",
+        "f-f7-026"
+      ],
+      "docs": [
+        "docs/email/f7-slot-confirmation-a-en.eml",
+        "docs/email/f7-slot-confirmation-b-en.eml"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0112"
+      ]
+    },
+    {
+      "id": "an-f7-013",
+      "kind": "near_dupe",
+      "note": "Near-dupe pair P7: two copies of the same RU quay watch summary, near-identical transcripts, with EXACTLY ONE planted divergence — the Port Authority's door-open limit is stated for frozen cargo in копия А and for chilled cargo in копия Б. The VALUE is identical (5 мин) in both; only the scope moves. Both members share f-f7-027 and f-f7-028. Companion: an-f7-014. | coverage flipped to declared-only 2026-08-01: independent fact-rendering diverges (32-60% sim); T-W7 paired-render mode restores 'rendered' (the F7 pack's recorded reversal condition).",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [
+        "docs/chat/f7-vakhta-dubl-a-ru.txt",
+        "docs/chat/f7-vakhta-dubl-b-ru.txt"
+      ],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [],
+      "surface": null,
+      "divergence": "scope",
+      "coverage": "rendered",
+      "realized_by": []
+    },
+    {
+      "id": "an-f7-014",
+      "kind": "scope_trap",
+      "note": "FIX-4 companion of an-f7-013: the P7 scope divergence declared as a pair anomaly. The two poles share the scope key 'cargo' with DIFFERENT values (frozen vs chilled) -> incompatible; scope gates before value, so scope_mismatch is minted despite equal magnitudes.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-f7-029",
+        "f-f7-030"
+      ],
+      "docs": [
+        "docs/chat/f7-vakhta-dubl-a-ru.txt",
+        "docs/chat/f7-vakhta-dubl-b-ru.txt"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0113"
+      ]
+    },
+    {
+      "id": "an-w001",
+      "kind": "contradiction",
+      "note": "Cross-document requirement_gap: IMCC-7 requires <= 6 h pull-down, the KV-880 datasheet specifies 8 h.",
+      "expected_tension": "requirement_gap",
+      "cross_language": false,
+      "fact_ids": [
+        "f-w010",
+        "f-w011"
+      ],
+      "docs": [
+        "docs/standard/imcc-7-reefer-integrity-en.md",
+        "docs/techdoc/kv880-datasheet-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0114"
+      ]
+    },
+    {
+      "id": "an-w002",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction (absorbed pilot row): the EN KV-880S datasheet specifies 7 h pull-down, the RU IMCC-7 standard specifies 10 ч.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-w060",
+        "f-w061"
+      ],
+      "docs": [
+        "docs/standard/imcc-7-tselostnost-ru.md",
+        "docs/techdoc/kv880s-datasheet-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0115"
+      ]
+    },
+    {
+      "id": "an-w003",
+      "kind": "contradiction",
+      "note": "bounds_anomaly (REPAIRED, brief §3): an observed kryolapse set-point of -8 °C falls OUTSIDE the principle pole's declared {min:-25, max:-15} envelope. The principle pole f-w082 was re-homed from the reference-plane paper into the EN IMCC-7 standard (G-1), split from the observation pole so the two poles sit in distinct documents (G-2), and its value_raw restated as a bound-stating range (G-4); si -20 stays inside the envelope (G-5).",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": false,
+      "fact_ids": [
+        "f-w082",
+        "f-w083"
+      ],
+      "docs": [
+        "docs/standard/imcc-7-reefer-integrity-en.md",
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0116"
+      ]
+    },
+    {
+      "id": "an-w010",
+      "kind": "scope_trap",
+      "note": "Scope trap (recall arm): two KV-880S set-point observations that differ only because their duty scopes differ. Must mint scope_mismatch, never 'hard'. Absorbed into F3 unchanged (§5 A-3) solely because its poles sit on the enveloped attribute setpoint_temp_max.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-w030",
+        "f-w031"
+      ],
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0117"
+      ]
+    },
+    {
+      "id": "an-w011",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): cross-language terminal draw that LOOKS contradictory (42.0 kW vs 43,0 кВт, one scoped one not) but agrees within the engine's own tolerance. Must mint NOTHING.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-w020",
+        "f-w021"
+      ],
+      "docs": [
+        "docs/chat/reefer-watch-en.txt",
+        "docs/chat/vakhta-reefer-ru.txt"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false,
+      "entities": [],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": [
+        "con-0118"
+      ]
+    },
+    {
+      "id": "an-w030",
+      "kind": "cross_script_twin",
+      "note": "Kaltvind KV-880 appears as a Latin canonical name and a Cyrillic RU alias across the twinned datasheet/passport pair.",
+      "expected_tension": null,
+      "cross_language": null,
+      "fact_ids": [],
+      "docs": [],
+      "scope_compatible": null,
+      "bounds_exceeded": null,
+      "entities": [
+        "e-reefer-kv880"
+      ],
+      "surface": null,
+      "divergence": null,
+      "coverage": null,
+      "realized_by": []
+    }
+  ]
+}

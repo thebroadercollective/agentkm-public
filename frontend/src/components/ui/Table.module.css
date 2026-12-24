@@ -1,0 +1,59 @@
+/* Dense data table: no zebra, hairline row rules, sticky header. The sticky
+   header sticks within the nearest scrolling ancestor (the content pane). */
+.wrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--font-size-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: 7px var(--space-3);
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+
+.table thead th {
+  background: var(--surface);
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  font-weight: 500;
+  white-space: nowrap;
+  border-bottom-color: var(--rule-strong);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.right {
+  text-align: right !important;
+}
+
+.clickable tbody tr {
+  cursor: pointer;
+}
+
+.clickable tbody tr:hover td {
+  background: var(--verdigris-hover);
+}
+
+.clickable tbody tr:focus-visible {
+  outline-offset: -2px;
+}
+
+.empty {
+  text-align: center !important;
+  color: var(--muted);
+  padding: var(--space-6) var(--space-3) !important;
+}

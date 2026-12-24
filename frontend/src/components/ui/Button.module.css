@@ -1,0 +1,99 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-2);
+  font-weight: 500;
+  line-height: 1.25;
+  min-height: 32px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--rule-strong);
+  padding: 0 var(--space-3);
+  cursor: pointer;
+  transition:
+    background var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.sm {
+  min-height: 26px;
+  padding: 0 var(--space-2);
+  font-size: var(--font-size-1);
+  gap: var(--space-1);
+}
+
+.lg {
+  min-height: 40px;
+  padding: 0 var(--space-4);
+}
+
+.secondary {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.secondary:hover:not(:disabled) {
+  background: var(--surface-raised);
+  border-color: var(--muted);
+}
+
+.primary {
+  background: var(--verdigris);
+  border-color: var(--verdigris);
+  color: var(--on-accent);
+}
+
+.primary:hover:not(:disabled) {
+  background: var(--verdigris-strong);
+  border-color: var(--verdigris-strong);
+}
+
+.danger {
+  background: var(--surface);
+  border-color: color-mix(in srgb, var(--signal-red) 45%, var(--rule));
+  color: var(--signal-red);
+}
+
+.danger:hover:not(:disabled) {
+  background: var(--signal-red-tint);
+  border-color: var(--signal-red);
+}
+
+.ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--ink);
+}
+
+.ghost:hover:not(:disabled) {
+  background: var(--ink-hover);
+}
+
+/* IconButton: square, icon-only. */
+.icon {
+  padding: 0;
+  width: 32px;
+  color: var(--muted);
+}
+
+.icon:hover:not(:disabled) {
+  color: var(--ink);
+}
+
+.icon.sm {
+  width: 26px;
+}
+
+.icon.lg {
+  width: 40px;
+}

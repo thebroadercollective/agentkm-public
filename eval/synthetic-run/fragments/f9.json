@@ -1,0 +1,1636 @@
+{
+  "lane": "f9",
+  "documents": [
+    {
+      "path": "docs/chat/f9-slot-planning-watch-en.txt",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F9] EN slot-planning watch transcript — untwinned EN; cell/tag filler and the generator-side dual-home for the EN telemetry-parser code row (FIX-3).",
+      "render": {
+        "narratives": [
+          {
+            "text": "Slot planning watch — anything from the Selvag Slot Planner feed or the Brimfjord cold store board?",
+            "mentions": [
+              [
+                "e-sp-050",
+                "Selvag Slot Planner"
+              ],
+              [
+                "e-sp-009",
+                "Brimfjord cold store"
+              ]
+            ]
+          },
+          {
+            "text": "Log anything the planner rejects before handover.",
+            "mentions": []
+          }
+        ],
+        "chat": {
+          "nicks": [
+            "h.sund",
+            "h.larsen",
+            "t.brekke"
+          ],
+          "fillers": [
+            "ack",
+            "noted",
+            "on it"
+          ]
+        },
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/chat/f9-terminal-filler-watch-en.txt",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F9] EN terminal watch transcript — untwinned EN; cell/tag filler and the generator-side dual-home for the EN power-draw spreadsheet row (FIX-3).",
+      "render": {
+        "narratives": [
+          {
+            "text": "Terminal watch, tundra transit corridor rotation — anything on the Brimfjord cold store?",
+            "mentions": [
+              [
+                "e-sp-060",
+                "tundra transit corridor"
+              ],
+              [
+                "e-sp-009",
+                "Brimfjord cold store"
+              ]
+            ]
+          },
+          {
+            "text": "Next round starts after the shift brief.",
+            "mentions": []
+          }
+        ],
+        "chat": {
+          "nicks": [
+            "a.orlova",
+            "i.mundal",
+            "t.brekke"
+          ],
+          "fillers": [
+            "copy",
+            "logged",
+            "standing by"
+          ]
+        },
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b), re-authored in the session-20 G-F sterility repair wave (D-B): the scaffold names entities and points at sections/other documents but carries no predicative assertion or numeral about an entity, so a facts-removed rendering is expected to yield zero claims. Residual per-draw leak risk is reported by the wave, not claimed to be zero."
+        }
+      }
+    },
+    {
+      "path": "docs/textbook/f9-cold-chain-workbook-en.md",
+      "source_type": "textbook",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F9] EN cold-chain workbook — thin-cell filler for textbook/en; worked exercises built around the F9 watch-keepers. Twinned by the RU workbook.",
+      "render": {
+        "title": "# Cold-Chain Planning Workbook",
+        "sections": [
+          "## 1. Reading a Slot Plan",
+          "## 2. Worked Exercises",
+          "## 3. Corridor Figures"
+        ],
+        "narratives": [
+          {
+            "text": "This workbook rehearses the planning arithmetic a cold-chain controller performs before signing a slot on the tundra transit corridor.",
+            "mentions": [
+              [
+                "e-sp-060",
+                "tundra transit corridor"
+              ]
+            ]
+          },
+          {
+            "text": "The exercises are written around five watch-keepers — Halvard Sund, Hedda Larsen, Tore Brekke, Anna Orlova and Ivar Mundal — so that each figure belongs to a named duty rather than to the corridor as a whole.",
+            "mentions": [
+              [
+                "e-sp-051",
+                "Halvard Sund"
+              ],
+              [
+                "e-sp-052",
+                "Hedda Larsen"
+              ],
+              [
+                "e-sp-053",
+                "Tore Brekke"
+              ],
+              [
+                "e-sp-054",
+                "Anna Orlova"
+              ],
+              [
+                "e-sp-055",
+                "Ivar Mundal"
+              ]
+            ]
+          },
+          {
+            "text": "Where a figure is quoted from the Selvag Slot Planner or from the Brimfjord cold store board, the student should record which of the two it came from before using it.",
+            "mentions": [
+              [
+                "e-sp-050",
+                "Selvag Slot Planner"
+              ],
+              [
+                "e-sp-009",
+                "Brimfjord cold store"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile",
+          "note": "§2.1.1(b): the scaffolding introduces the exercise cast and the two sources of figures; it asserts no value, so a facts-removed rendering yields zero claims."
+        }
+      }
+    },
+    {
+      "path": "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md",
+      "source_type": "textbook",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "[F9] RU cold-chain workbook — twin of the EN workbook; thin-cell filler for textbook/ru and the HOST of the labelled OI-157 multiplier-word stratum (f-f9-oi157-1…6).",
+      "twin_of": "docs/textbook/f9-cold-chain-workbook-en.md",
+      "render": {
+        "title": "# Рабочая тетрадь по планированию холодовой цепи",
+        "sections": [
+          "## 1. Как читать план слотов",
+          "## 2. Задачи",
+          "## 3. Показатели коридора"
+        ],
+        "narratives": [
+          {
+            "text": "Рабочая тетрадь отрабатывает расчёты, которые диспетчер холодовой цепи выполняет до подтверждения слота на маршруте «тундровый транзитный коридор».",
+            "mentions": [
+              [
+                "e-sp-060",
+                "тундровый транзитный коридор"
+              ]
+            ],
+            "claims": [
+              {
+                "quote": "Рабочая тетрадь отрабатывает расчёты, которые диспетчер холодовой цепи выполняет до подтверждения слота на маршруте «тундровый транзитный коридор»",
+                "entity_surface": "Рабочая тетрадь",
+                "attribute_surface": "назначение",
+                "value_type": "text",
+                "value_raw": "отрабатывает расчёты, которые диспетчер холодовой цепи выполняет до подтверждения слота на маршруте «тундровый транзитный коридор»",
+                "value_norm": null,
+                "modality": "specification"
+              }
+            ]
+          },
+          {
+            "text": "Задачи построены вокруг пяти дежурных — это Хальвард Сунд, Хедда Ларсен, Торе Брекке, Анна Орлова и Ивар Мундал, — чтобы каждое значение относилось к конкретному участку, а не к коридору целиком.",
+            "mentions": [
+              [
+                "e-sp-051",
+                "Хальвард Сунд"
+              ],
+              [
+                "e-sp-052",
+                "Хедда Ларсен"
+              ],
+              [
+                "e-sp-053",
+                "Торе Брекке"
+              ],
+              [
+                "e-sp-054",
+                "Анна Орлова"
+              ],
+              [
+                "e-sp-055",
+                "Ивар Мундал"
+              ]
+            ],
+            "claims": [
+              {
+                "quote": "Задачи построены вокруг пяти дежурных",
+                "entity_surface": "Рабочая тетрадь",
+                "attribute_surface": "состав задач",
+                "value_type": "text",
+                "value_raw": "построены вокруг пяти дежурных",
+                "value_norm": null,
+                "modality": "specification"
+              },
+              {
+                "quote": "пяти дежурных — это Хальвард Сунд",
+                "entity_surface": "Хальвард Сунд",
+                "attribute_surface": "роль",
+                "value_type": "text",
+                "value_raw": "дежурных",
+                "value_norm": "дежурный",
+                "modality": "specification"
+              },
+              {
+                "quote": "дежурных — это Хальвард Сунд, Хедда Ларсен",
+                "entity_surface": "Хедда Ларсен",
+                "attribute_surface": "роль",
+                "value_type": "text",
+                "value_raw": "дежурных",
+                "value_norm": "дежурный",
+                "modality": "specification"
+              },
+              {
+                "quote": "дежурных — это Хальвард Сунд, Хедда Ларсен, Торе Брекке",
+                "entity_surface": "Торе Брекке",
+                "attribute_surface": "роль",
+                "value_type": "text",
+                "value_raw": "дежурных",
+                "value_norm": "дежурный",
+                "modality": "specification"
+              },
+              {
+                "quote": "дежурных — это Хальвард Сунд, Хедда Ларсен, Торе Брекке, Анна Орлова",
+                "entity_surface": "Анна Орлова",
+                "attribute_surface": "роль",
+                "value_type": "text",
+                "value_raw": "дежурных",
+                "value_norm": "дежурный",
+                "modality": "specification"
+              },
+              {
+                "quote": "дежурных — это Хальвард Сунд, Хедда Ларсен, Торе Брекке, Анна Орлова и Ивар Мундал",
+                "entity_surface": "Ивар Мундал",
+                "attribute_surface": "роль",
+                "value_type": "text",
+                "value_raw": "дежурных",
+                "value_norm": "дежурный",
+                "modality": "specification"
+              },
+              {
+                "quote": "каждое значение относилось к конкретному участку, а не к коридору целиком",
+                "entity_surface": "Рабочая тетрадь",
+                "attribute_surface": "детализация значений",
+                "value_type": "text",
+                "value_raw": "каждое значение относилось к конкретному участку, а не к коридору целиком",
+                "value_norm": null,
+                "modality": "specification"
+              }
+            ]
+          },
+          {
+            "text": "Если значение взято из системы «Планировщик слотов Сельвог» или с табло объекта «Бримфьордский холодильный склад», источник следует записать до начала расчёта.",
+            "mentions": [
+              [
+                "e-sp-050",
+                "Планировщик слотов Сельвог"
+              ],
+              [
+                "e-sp-009",
+                "Бримфьордский холодильный склад"
+              ]
+            ],
+            "claims": [
+              {
+                "quote": "Если значение взято из системы «Планировщик слотов Сельвог» или с табло объекта «Бримфьордский холодильный склад», источник следует записать до начала расчёта",
+                "entity_surface": "Планировщик слотов Сельвог",
+                "attribute_surface": "порядок указания источника",
+                "value_type": "text",
+                "value_raw": "источник следует записать до начала расчёта",
+                "value_norm": null,
+                "modality": "requirement"
+              },
+              {
+                "quote": "или с табло объекта «Бримфьордский холодильный склад», источник следует записать до начала расчёта",
+                "entity_surface": "Бримфьордский холодильный склад",
+                "attribute_surface": "порядок указания источника",
+                "value_type": "text",
+                "value_raw": "источник следует записать до начала расчёта",
+                "value_norm": null,
+                "modality": "requirement"
+              },
+              {
+                "quote": "значение взято из системы «Планировщик слотов Сельвог»",
+                "entity_surface": "Планировщик слотов Сельвог",
+                "attribute_surface": "тип источника",
+                "value_type": "text",
+                "value_raw": "системы",
+                "value_norm": "система",
+                "modality": "specification"
+              },
+              {
+                "quote": "с табло объекта «Бримфьордский холодильный склад»",
+                "entity_surface": "Бримфьордский холодильный склад",
+                "attribute_surface": "тип источника",
+                "value_type": "text",
+                "value_raw": "табло объекта",
+                "value_norm": null,
+                "modality": "specification"
+              }
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "declared",
+          "note": "§2.1.1(b) carve-out, authored in the session-20 G-F sterility repair wave (D-B): this workbook's framing prose IS the fixture — it introduces the exercise cast and the two sources of figures that the OI-157 multiplier-word stratum hangs on — so it is enumerated rather than rewritten. Every quote below is a verbatim substring of a single narrative (G-E gate); the enumeration is the UNION of both session-20 census rounds, so some entries are expected never to be produced on any one draw."
+        }
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-f9-a01",
+      "entity": "e-sp-009",
+      "attribute": "cold_store_capacity",
+      "value_raw": "9600 t",
+      "value_norm": {
+        "mag": 9600,
+        "unit": "t",
+        "si": 9600000
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/contract/sp-b01-selvag-lease-annex-en.docx",
+        "docs/contract/sp-s24-selvag-lease-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a02",
+      "entity": "e-sp-009",
+      "attribute": "holdover_time_min",
+      "value_raw": "12 h",
+      "value_norm": {
+        "mag": 12,
+        "unit": "h",
+        "si": 43200
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/contract/sp-s23-brimfjord-charter-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a03",
+      "entity": "e-sp-060",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "34 h",
+      "value_norm": {
+        "mag": 34,
+        "unit": "h",
+        "si": 122400
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/contract/sp-b19-nordfrost-legacy-charter-en.doc",
+        "docs/standard/sp-s04-nordfrost-code-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a04",
+      "entity": "e-sp-009",
+      "attribute": "logging_interval_max",
+      "value_raw": "15 min",
+      "value_norm": {
+        "mag": 15,
+        "unit": "min",
+        "si": 900
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/sp-b05-fl2-annex-en.docx",
+        "docs/standard/sp-s01-fl2-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a05",
+      "entity": "e-sp-060",
+      "attribute": "holdover_time_min",
+      "value_raw": "16 h",
+      "value_norm": {
+        "mag": 16,
+        "unit": "h",
+        "si": 57600
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/sp-s02-he1-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a06",
+      "entity": "e-sp-060",
+      "attribute": "logging_interval_max",
+      "value_raw": "10 min",
+      "value_norm": {
+        "mag": 10,
+        "unit": "min",
+        "si": 600
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/sp-s03-skerry-rules-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a07",
+      "entity": "e-sp-050",
+      "attribute": "logging_interval_max",
+      "value_raw": "5 min",
+      "value_norm": {
+        "mag": 5,
+        "unit": "min",
+        "si": 300
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/sp-b03-kt500-service-manual-en.docx",
+        "docs/techdoc/sp-s09-kt500-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a08",
+      "entity": "e-sp-009",
+      "attribute": "power_draw",
+      "value_raw": "2400 kW",
+      "value_norm": {
+        "mag": 2400,
+        "unit": "kW",
+        "si": 2400000
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/sp-b07-reefer-training-deck-en.pptx",
+        "docs/techdoc/sp-s11-kv940-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a09",
+      "entity": "e-sp-050",
+      "attribute": "cold_store_capacity",
+      "value_raw": "7200 t",
+      "value_norm": {
+        "mag": 7200,
+        "unit": "t",
+        "si": 7200000
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/sp-b09-terminal-ops-deck-en.pptx"
+      ]
+    },
+    {
+      "id": "f-f9-a10",
+      "entity": "e-sp-050",
+      "attribute": "power_draw",
+      "value_raw": "45 kW",
+      "value_norm": {
+        "mag": 45,
+        "unit": "kW",
+        "si": 45000
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/sp-s10-hb2-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a11",
+      "entity": "e-sp-050",
+      "attribute": "holdover_time_min",
+      "value_raw": "8 h",
+      "value_norm": {
+        "mag": 8,
+        "unit": "h",
+        "si": 28800
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/sp-s12-gx40-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a12",
+      "entity": "e-sp-009",
+      "attribute": "logging_interval_max",
+      "value_raw": "15 min",
+      "value_norm": {
+        "mag": 15,
+        "unit": "min",
+        "si": 900
+      },
+      "modality": "finding",
+      "language": "en",
+      "docs": [
+        "docs/paper/sp-s17-humidity-study-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a13",
+      "entity": "e-sp-060",
+      "attribute": "holdover_time_min",
+      "value_raw": "16 h",
+      "value_norm": {
+        "mag": 16,
+        "unit": "h",
+        "si": 57600
+      },
+      "modality": "finding",
+      "language": "en",
+      "docs": [
+        "docs/paper/sp-s18-corridor-study-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a14",
+      "entity": "e-sp-009",
+      "attribute": "holdover_time_min",
+      "value_raw": "12 h",
+      "value_norm": {
+        "mag": 12,
+        "unit": "h",
+        "si": 43200
+      },
+      "modality": "finding",
+      "language": "en",
+      "docs": [
+        "docs/paper/sp-s19-excursion-study-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a15",
+      "entity": "e-sp-060",
+      "attribute": "cold_store_capacity",
+      "value_raw": "26000 t",
+      "value_norm": {
+        "mag": 26000,
+        "unit": "t",
+        "si": 26000000
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/textbook/sp-s27-cold-chain-primer-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a16",
+      "entity": "e-sp-050",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "30 h",
+      "value_norm": {
+        "mag": 30,
+        "unit": "h",
+        "si": 108000
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/textbook/sp-s28-terminology-reader-scan-en.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-a17",
+      "entity": "e-sp-050",
+      "attribute": "cold_store_capacity",
+      "value_raw": "7200 t",
+      "value_norm": {
+        "mag": 7200,
+        "unit": "t",
+        "si": 7200000
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/email/sp-b15-selvag-attachment-thread-en.eml"
+      ]
+    },
+    {
+      "id": "f-f9-a18",
+      "entity": "e-sp-060",
+      "attribute": "logging_interval_max",
+      "value_raw": "10 min",
+      "value_norm": {
+        "mag": 10,
+        "unit": "min",
+        "si": 600
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/email/sp-b17-tundra-slot-notice-en.eml"
+      ]
+    },
+    {
+      "id": "f-f9-a19",
+      "entity": "e-sp-060",
+      "attribute": "cold_store_capacity",
+      "value_raw": "26000 t",
+      "value_norm": {
+        "mag": 26000,
+        "unit": "t",
+        "si": 26000000
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/spreadsheet/sp-b11-reefer-slot-register-en.xlsx",
+        "docs/textbook/f9-cold-chain-workbook-en.md"
+      ]
+    },
+    {
+      "id": "f-f9-a20",
+      "entity": "e-sp-009",
+      "attribute": "power_draw",
+      "value_raw": "2400 kW",
+      "value_norm": {
+        "mag": 2400,
+        "unit": "kW",
+        "si": 2400000
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/spreadsheet/sp-b13-power-draw-log-en.xlsx",
+        "docs/chat/f9-terminal-filler-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f9-a21",
+      "entity": "e-sp-050",
+      "attribute": "logging_interval_max",
+      "value_raw": "5 min",
+      "value_norm": {
+        "mag": 5,
+        "unit": "min",
+        "si": 300
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/code/sp-b21-reefer-telemetry-parser-en.py",
+        "docs/chat/f9-slot-planning-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f9-b01",
+      "entity": "e-sp-009",
+      "attribute": "cold_store_capacity",
+      "value_raw": "9600 т",
+      "value_norm": {
+        "mag": 9600,
+        "unit": "t",
+        "si": 9600000
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/contract/sp-b02-marnes-prilozhenie-ru.docx",
+        "docs/contract/sp-s26-selvag-arenda-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b02",
+      "entity": "e-sp-009",
+      "attribute": "holdover_time_min",
+      "value_raw": "12 ч",
+      "value_norm": {
+        "mag": 12,
+        "unit": "h",
+        "si": 43200
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/contract/sp-s25-brimfjord-charter-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b03",
+      "entity": "e-sp-060",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "34 ч",
+      "value_norm": {
+        "mag": 34,
+        "unit": "h",
+        "si": 122400
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/contract/sp-b20-tundra-staryi-dogovor-ru.doc",
+        "docs/standard/sp-s08-nordfrost-kodeks-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b04",
+      "entity": "e-sp-060",
+      "attribute": "holdover_time_min",
+      "value_raw": "16 ч",
+      "value_norm": {
+        "mag": 16,
+        "unit": "h",
+        "si": 57600
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/standard/sp-b06-he1-prilozhenie-ru.docx",
+        "docs/standard/sp-s06-he1-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b05",
+      "entity": "e-sp-009",
+      "attribute": "logging_interval_max",
+      "value_raw": "15 мин",
+      "value_norm": {
+        "mag": 15,
+        "unit": "min",
+        "si": 900
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/standard/sp-s05-fl2-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b06",
+      "entity": "e-sp-060",
+      "attribute": "logging_interval_max",
+      "value_raw": "10 мин",
+      "value_norm": {
+        "mag": 10,
+        "unit": "min",
+        "si": 600
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/standard/sp-s07-skerry-pravila-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b07",
+      "entity": "e-sp-050",
+      "attribute": "logging_interval_max",
+      "value_raw": "5 мин",
+      "value_norm": {
+        "mag": 5,
+        "unit": "min",
+        "si": 300
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/sp-s13-kt500-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b08",
+      "entity": "e-sp-050",
+      "attribute": "power_draw",
+      "value_raw": "45 кВт",
+      "value_norm": {
+        "mag": 45,
+        "unit": "kW",
+        "si": 45000
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/sp-b04-hb2-rukovodstvo-ru.docx",
+        "docs/techdoc/sp-s14-hb2-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b09",
+      "entity": "e-sp-009",
+      "attribute": "power_draw",
+      "value_raw": "2400 кВт",
+      "value_norm": {
+        "mag": 2400,
+        "unit": "kW",
+        "si": 2400000
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/sp-b08-obuchenie-refkonteinery-ru.pptx",
+        "docs/techdoc/sp-s15-kv940-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b10",
+      "entity": "e-sp-050",
+      "attribute": "cold_store_capacity",
+      "value_raw": "7200 т",
+      "value_norm": {
+        "mag": 7200,
+        "unit": "t",
+        "si": 7200000
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/sp-b10-terminal-operatsii-ru.pptx"
+      ]
+    },
+    {
+      "id": "f-f9-b11",
+      "entity": "e-sp-050",
+      "attribute": "holdover_time_min",
+      "value_raw": "8 ч",
+      "value_norm": {
+        "mag": 8,
+        "unit": "h",
+        "si": 28800
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/sp-s16-gx40-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b12",
+      "entity": "e-sp-009",
+      "attribute": "logging_interval_max",
+      "value_raw": "15 мин",
+      "value_norm": {
+        "mag": 15,
+        "unit": "min",
+        "si": 900
+      },
+      "modality": "finding",
+      "language": "ru",
+      "docs": [
+        "docs/paper/sp-s20-issledovanie-vlazhnosti-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b13",
+      "entity": "e-sp-060",
+      "attribute": "holdover_time_min",
+      "value_raw": "16 ч",
+      "value_norm": {
+        "mag": 16,
+        "unit": "h",
+        "si": 57600
+      },
+      "modality": "finding",
+      "language": "ru",
+      "docs": [
+        "docs/paper/sp-s21-issledovanie-koridora-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b14",
+      "entity": "e-sp-009",
+      "attribute": "holdover_time_min",
+      "value_raw": "12 ч",
+      "value_norm": {
+        "mag": 12,
+        "unit": "h",
+        "si": 43200
+      },
+      "modality": "finding",
+      "language": "ru",
+      "docs": [
+        "docs/paper/sp-s22-issledovanie-otklonenii-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b15",
+      "entity": "e-sp-060",
+      "attribute": "cold_store_capacity",
+      "value_raw": "26000 т",
+      "value_norm": {
+        "mag": 26000,
+        "unit": "t",
+        "si": 26000000
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/sp-s29-uchebnik-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b16",
+      "entity": "e-sp-050",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "30 ч",
+      "value_norm": {
+        "mag": 30,
+        "unit": "h",
+        "si": 108000
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/sp-s30-slovar-skan-ru.pdf"
+      ]
+    },
+    {
+      "id": "f-f9-b17",
+      "entity": "e-sp-050",
+      "attribute": "cold_store_capacity",
+      "value_raw": "7200 т",
+      "value_norm": {
+        "mag": 7200,
+        "unit": "t",
+        "si": 7200000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/email/sp-b16-marnes-vlozhenie-ru.eml"
+      ]
+    },
+    {
+      "id": "f-f9-b18",
+      "entity": "e-sp-060",
+      "attribute": "logging_interval_max",
+      "value_raw": "10 мин",
+      "value_norm": {
+        "mag": 10,
+        "unit": "min",
+        "si": 600
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/email/sp-b18-havbryn-uvedomlenie-ru.eml"
+      ]
+    },
+    {
+      "id": "f-f9-b19",
+      "entity": "e-sp-060",
+      "attribute": "cold_store_capacity",
+      "value_raw": "26000 т",
+      "value_norm": {
+        "mag": 26000,
+        "unit": "t",
+        "si": 26000000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/spreadsheet/sp-b12-reestr-slotov-ru.xlsx",
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ]
+    },
+    {
+      "id": "f-f9-b20",
+      "entity": "e-sp-009",
+      "attribute": "power_draw",
+      "value_raw": "2400 кВт",
+      "value_norm": {
+        "mag": 2400,
+        "unit": "kW",
+        "si": 2400000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/spreadsheet/sp-b14-zhurnal-moshchnosti-ru.xlsx",
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ]
+    },
+    {
+      "id": "f-f9-b21",
+      "entity": "e-sp-050",
+      "attribute": "logging_interval_max",
+      "value_raw": "5 мин",
+      "value_norm": {
+        "mag": 5,
+        "unit": "min",
+        "si": 300
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/code/sp-b22-analizator-telemetrii-ru.py",
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ]
+    },
+    {
+      "id": "f-f9-c01",
+      "entity": "e-sp-050",
+      "attribute": "power_draw",
+      "value_raw": "45 kW",
+      "value_norm": {
+        "mag": 45,
+        "unit": "kW",
+        "si": 45000
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/chat/f9-slot-planning-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f9-c02",
+      "entity": "e-sp-009",
+      "attribute": "holdover_time_min",
+      "value_raw": "12 h",
+      "value_norm": {
+        "mag": 12,
+        "unit": "h",
+        "si": 43200
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/chat/f9-slot-planning-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f9-c03",
+      "entity": "e-sp-051",
+      "attribute": "logging_interval_max",
+      "value_raw": "20 min",
+      "value_norm": {
+        "mag": 20,
+        "unit": "min",
+        "si": 1200
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/chat/f9-slot-planning-watch-en.txt"
+      ],
+      "render": [
+        {
+          "template": "Watch supervisor {ent} logs the reefer round at {a_attr} of {val}.",
+          "mention_surface": "Halvard Sund",
+          "claim_surface": "Halvard Sund"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-c04",
+      "entity": "e-sp-060",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "34 h",
+      "value_norm": {
+        "mag": 34,
+        "unit": "h",
+        "si": 122400
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/chat/f9-terminal-filler-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-f9-c05",
+      "entity": "e-sp-053",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "18 h",
+      "value_norm": {
+        "mag": 18,
+        "unit": "h",
+        "si": 64800
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/chat/f9-terminal-filler-watch-en.txt"
+      ],
+      "render": [
+        {
+          "template": "{ent} signed off the inland leg with {a_attr} of {val}.",
+          "mention_surface": "Tore Brekke",
+          "claim_surface": "Tore Brekke"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-c06",
+      "entity": "e-sp-055",
+      "attribute": "holdover_time_min",
+      "value_raw": "14 h",
+      "value_norm": {
+        "mag": 14,
+        "unit": "h",
+        "si": 50400
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/chat/f9-terminal-filler-watch-en.txt"
+      ],
+      "render": [
+        {
+          "template": "{ent} plans the cold-store round around {a_attr} of {val}.",
+          "mention_surface": "Ivar Mundal",
+          "claim_surface": "Ivar Mundal"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-c07",
+      "entity": "e-sp-009",
+      "attribute": "cold_store_capacity",
+      "value_raw": "9600 t",
+      "value_norm": {
+        "mag": 9600,
+        "unit": "t",
+        "si": 9600000
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/textbook/f9-cold-chain-workbook-en.md"
+      ]
+    },
+    {
+      "id": "f-f9-c08",
+      "entity": "e-sp-060",
+      "attribute": "logging_interval_max",
+      "value_raw": "10 min",
+      "value_norm": {
+        "mag": 10,
+        "unit": "min",
+        "si": 600
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/textbook/f9-cold-chain-workbook-en.md"
+      ]
+    },
+    {
+      "id": "f-f9-c09",
+      "entity": "e-sp-050",
+      "attribute": "cold_store_capacity",
+      "value_raw": "7200 t",
+      "value_norm": {
+        "mag": 7200,
+        "unit": "t",
+        "si": 7200000
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/textbook/f9-cold-chain-workbook-en.md"
+      ]
+    },
+    {
+      "id": "f-f9-c10",
+      "entity": "e-sp-060",
+      "attribute": "holdover_time_min",
+      "value_raw": "16 h",
+      "value_norm": {
+        "mag": 16,
+        "unit": "h",
+        "si": 57600
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/textbook/f9-cold-chain-workbook-en.md"
+      ]
+    },
+    {
+      "id": "f-f9-c11",
+      "entity": "e-sp-051",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "22 h",
+      "value_norm": {
+        "mag": 22,
+        "unit": "h",
+        "si": 79200
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/textbook/f9-cold-chain-workbook-en.md"
+      ],
+      "render": [
+        {
+          "template": "Exercise 2: {ent} books a corridor slot with {a_attr} of {val}.",
+          "mention_surface": "Halvard Sund",
+          "claim_surface": "Halvard Sund"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-c12",
+      "entity": "e-sp-052",
+      "attribute": "logging_interval_max",
+      "value_raw": "12 min",
+      "value_norm": {
+        "mag": 12,
+        "unit": "min",
+        "si": 720
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/textbook/f9-cold-chain-workbook-en.md"
+      ],
+      "render": [
+        {
+          "template": "Exercise 3: {ent} keeps her district records at {a_attr} of {val}.",
+          "mention_surface": "Hedda Larsen",
+          "claim_surface": "Hedda Larsen"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-c13",
+      "entity": "e-sp-054",
+      "attribute": "logging_interval_max",
+      "value_raw": "30 min",
+      "value_norm": {
+        "mag": 30,
+        "unit": "min",
+        "si": 1800
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/textbook/f9-cold-chain-workbook-en.md"
+      ],
+      "render": [
+        {
+          "template": "Exercise 4: the shift {ent} takes over records readings at {a_attr} of {val}.",
+          "mention_surface": "Anna Orlova",
+          "claim_surface": "Anna Orlova"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-c14",
+      "entity": "e-sp-055",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "28 h",
+      "value_norm": {
+        "mag": 28,
+        "unit": "h",
+        "si": 100800
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/textbook/f9-cold-chain-workbook-en.md"
+      ],
+      "render": [
+        {
+          "template": "Exercise 5: {ent} plans the return leg for {a_attr} of {val}.",
+          "mention_surface": "Ivar Mundal",
+          "claim_surface": "Ivar Mundal"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-c15",
+      "entity": "e-sp-053",
+      "attribute": "holdover_time_min",
+      "value_raw": "11 h",
+      "value_norm": {
+        "mag": 11,
+        "unit": "h",
+        "si": 39600
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/textbook/f9-cold-chain-workbook-en.md"
+      ],
+      "render": [
+        {
+          "template": "Exercise 6: {ent} checks the store against {a_attr} of {val}.",
+          "mention_surface": "Tore Brekke",
+          "claim_surface": "Tore Brekke"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-d01",
+      "entity": "e-sp-009",
+      "attribute": "cold_store_capacity",
+      "value_raw": "9600 т",
+      "value_norm": {
+        "mag": 9600,
+        "unit": "t",
+        "si": 9600000
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ]
+    },
+    {
+      "id": "f-f9-d02",
+      "entity": "e-sp-060",
+      "attribute": "logging_interval_max",
+      "value_raw": "10 мин",
+      "value_norm": {
+        "mag": 10,
+        "unit": "min",
+        "si": 600
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ]
+    },
+    {
+      "id": "f-f9-d03",
+      "entity": "e-sp-050",
+      "attribute": "cold_store_capacity",
+      "value_raw": "7200 т",
+      "value_norm": {
+        "mag": 7200,
+        "unit": "t",
+        "si": 7200000
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ]
+    },
+    {
+      "id": "f-f9-d04",
+      "entity": "e-sp-060",
+      "attribute": "holdover_time_min",
+      "value_raw": "16 ч",
+      "value_norm": {
+        "mag": 16,
+        "unit": "h",
+        "si": 57600
+      },
+      "modality": "requirement",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ]
+    },
+    {
+      "id": "f-f9-d05",
+      "entity": "e-sp-051",
+      "attribute": "transit_leg_duration_max",
+      "value_raw": "22 ч",
+      "value_norm": {
+        "mag": 22,
+        "unit": "h",
+        "si": 79200
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Задача 2. {ent} бронирует слот в коридоре: {attr} — {val}.",
+          "mention_surface": "Хальвард Сунд",
+          "claim_surface": "Хальвард Сунд"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-d06",
+      "entity": "e-sp-052",
+      "attribute": "logging_interval_max",
+      "value_raw": "12 мин",
+      "value_norm": {
+        "mag": 12,
+        "unit": "min",
+        "si": 720
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Задача 3. На участке, который ведёт {ent}, {attr} составляет {val}.",
+          "mention_surface": "Хедда Ларсен",
+          "claim_surface": "Хедда Ларсен"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-d07",
+      "entity": "e-sp-054",
+      "attribute": "logging_interval_max",
+      "value_raw": "30 мин",
+      "value_norm": {
+        "mag": 30,
+        "unit": "min",
+        "si": 1800
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Задача 4. В смене, которую принимает {ent}, {attr} составляет {val}.",
+          "mention_surface": "Анна Орлова",
+          "claim_surface": "Анна Орлова"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-oi157-1",
+      "entity": "e-sp-060",
+      "attribute": "annual_reefer_throughput",
+      "value_raw": "1,2 млн TEU",
+      "value_norm": {
+        "mag": 1200000,
+        "unit": "TEU",
+        "si": 1200000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Задача 7. {attr_cap} маршрута «{ent}» составляет {val}.",
+          "mention_surface": "тундровый транзитный коридор",
+          "claim_surface": "тундровый транзитный коридор"
+        },
+        {
+          "template": "Задача 7а. По сводке за год маршрут «{ent}» показал {attr} {val}.",
+          "mention_surface": "тундровый транзитный коридор",
+          "claim_surface": "тундровый транзитный коридор"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-oi157-2",
+      "entity": "e-sp-009",
+      "attribute": "annual_reefer_throughput",
+      "value_raw": "0,64 млн TEU",
+      "value_norm": {
+        "mag": 640000,
+        "unit": "TEU",
+        "si": 640000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Задача 8. {attr_cap} объекта «{ent}» равен {val}.",
+          "mention_surface": "Бримфьордский холодильный склад",
+          "claim_surface": "Бримфьордский холодильный склад"
+        },
+        {
+          "template": "Задача 8а. За отчётный год объект «{ent}» обработал {val} ({attr}).",
+          "mention_surface": "Бримфьордский холодильный склад",
+          "claim_surface": "Бримфьордский холодильный склад"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-oi157-3",
+      "entity": "e-sp-050",
+      "attribute": "annual_reefer_throughput",
+      "value_raw": "0,31 млн TEU",
+      "value_norm": {
+        "mag": 310000,
+        "unit": "TEU",
+        "si": 310000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Задача 9. По плану системы «{ent}» {attr} составляет {val}.",
+          "mention_surface": "Планировщик слотов Сельвог",
+          "claim_surface": "Планировщик слотов Сельвог"
+        },
+        {
+          "template": "Задача 9а. Система «{ent}» забронировала за год {val} ({attr}).",
+          "mention_surface": "Планировщик слотов Сельвог",
+          "claim_surface": "Планировщик слотов Сельвог"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-oi157-4",
+      "entity": "e-sp-052",
+      "attribute": "annual_reefer_throughput",
+      "value_raw": "0,18 млн TEU",
+      "value_norm": {
+        "mag": 180000,
+        "unit": "TEU",
+        "si": 180000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Задача 10. {attr_cap} участка, который ведёт {ent}, составляет {val}.",
+          "mention_surface": "Хедда Ларсен",
+          "claim_surface": "Хедда Ларсен"
+        },
+        {
+          "template": "Задача 10а. Участок под управлением {ent} обработал за год {val}.",
+          "mention_surface": "Хедды Ларсен",
+          "claim_surface": "Хедда Ларсен"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-oi157-5",
+      "entity": "e-sp-054",
+      "attribute": "annual_reefer_throughput",
+      "value_raw": "0,27 млн TEU",
+      "value_norm": {
+        "mag": 270000,
+        "unit": "TEU",
+        "si": 270000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Задача 11. Для участка под управлением {ent} {attr} составляет {val}.",
+          "mention_surface": "Анны Орловой",
+          "claim_surface": "Анна Орлова"
+        },
+        {
+          "template": "Задача 11а. По итогам года участок, который ведёт {ent}, принял {val}.",
+          "mention_surface": "Анна Орлова",
+          "claim_surface": "Анна Орлова"
+        }
+      ]
+    },
+    {
+      "id": "f-f9-oi157-6",
+      "entity": "e-sp-055",
+      "attribute": "annual_reefer_throughput",
+      "value_raw": "0,42 млн TEU",
+      "value_norm": {
+        "mag": 420000,
+        "unit": "TEU",
+        "si": 420000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/textbook/f9-rabochaya-tetrad-kholodovoi-tsepi-ru.md"
+      ],
+      "render": [
+        {
+          "template": "Задача 12. {attr_cap} смены, которую принимает {ent}, — {val}.",
+          "mention_surface": "Ивар Мундал",
+          "claim_surface": "Ивар Мундал"
+        },
+        {
+          "template": "Задача 12а. Смена {ent} пропустила за год {val}.",
+          "mention_surface": "Ивара Мундала",
+          "claim_surface": "Ивар Мундал"
+        }
+      ]
+    }
+  ],
+  "anomalies": []
+}

@@ -1,0 +1,10 @@
+ADDITIONAL RULE — HOLD EVERY SENTENCE TO THE BLOCK IT CITES. It applies to every fact sentence, list item and table row of the answer. Where a rule above about how a cited sentence is written, or about combining blocks in one sentence, conflicts with it, this rule wins. Every other rule above stands unchanged: the language of the answer, its format, when to refuse, what to say when the blocks do not cover the question, and the `> ⚖ **Conflicting sources:**` callouts with their `[[claim:…]]` pole lines, which keep exactly the form the rules above give them and never take an `[n]`.
+
+A citation `[n]` on a sentence is a statement that block `n` itself says EVERYTHING in that sentence: every clause, name, number, date, unit, role, cause, comparison and qualifier.
+
+- **One sentence, one cited block.** Write each fact sentence from ONE block and end it with that block's `[n]`. Before you close the sentence, re-read block `n` and remove from the sentence anything that block does not state.
+- **Never join facts from different blocks in one sentence.** A fact from block 2 and a fact from block 5 are two sentences, each with its own citation: `… [2].` then `… [5].` Do not write `… [2], and … [5].` and do not write one sentence that needs both blocks to be true.
+- **Two markers on one sentence (`[2][5]`) only when EACH of those blocks states the whole sentence by itself.**
+- **Never attach an unstated clause to a cited one.** No background, explanation, consequence, time frame, relationship or description ("because …", "which led to …", "at the time …", "his colleague …", "also known as …", "the largest …") unless block `n` states exactly that.
+- **If a block states only part of what you wanted to say, write only that part.** A shorter sentence that the block fully states is always better than a longer one with one part the block does not state.
+- **Tables and lists.** Each list item follows the same rule. In a table, each cell carries the `[n]` of the block that states that cell's content; a row never states more than its cited blocks state.

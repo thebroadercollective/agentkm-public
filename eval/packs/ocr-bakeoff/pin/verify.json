@@ -1,0 +1,366 @@
+{
+  "artefact": "pin/verify.json",
+  "prereg": "eval/packs/ocr-bakeoff/PREREG-oi11.md `[OPEN-7]` (§9, §9b), §3, §3b",
+  "act": "every sha below was RE-READ off disk by this script at the pin. A sha copied from a PREREG revision is not the pin.",
+  "generated_utc": "2026-09-19T07:46:56Z",
+  "recorded_head": "2d4cab85241052a9d4f55473b61d459f9d599959",
+  "recorded_head_note": "provenance only — HEAD moves with every commit including the pin commit, so --expect does NOT compare it. What must not move is `artefacts` and `scorer_commits`.",
+  "artefacts": [
+    {
+      "key": "p1_manifest",
+      "pack": "P1",
+      "path": "eval/real/gold/ocr-differential/manifest.json",
+      "sha256": "eacfc3b03a0be19aab7ac64f70ca105a896156bff04d8d8d740be8f9dd2be31b",
+      "fields": {
+        "content_hash": "7fa6d37753f0963075d36e85cf96b76be1600c692954149796ff169bf5bd0b7f"
+      }
+    },
+    {
+      "key": "p1_pairs",
+      "pack": "P1",
+      "path": "eval/real/gold/ocr-differential/pairs.json",
+      "sha256": "1dbfe93ea300d5784658e293d6c74ea1da2d1508600ac23db447e9d245413875"
+    },
+    {
+      "key": "p2_sample_manifest",
+      "pack": "P2",
+      "path": "eval/silver/ocr-fable-ru/sample-manifest.jsonl",
+      "sha256": "a2d6c65d93f1e4cbb0ce746967ebf4c02cbaecc3cab9293ab6846fcd35e9cd13"
+    },
+    {
+      "key": "p3_sample_manifest",
+      "pack": "P3",
+      "path": "eval/silver/ocr-1b-lightmedium/sample-manifest.jsonl",
+      "sha256": "f9c1b60369c6df68c2023daa083acea81534e33380fc90e78fb04cc83e6fc406"
+    },
+    {
+      "key": "p4a_pages",
+      "pack": "P4a",
+      "path": "eval/packs/ocr-bakeoff/p4a-pages.jsonl",
+      "sha256": "2869f22cadd7ca87f0736dd370ff9143edde3e476b985690ad5f6e6241dc7a02"
+    },
+    {
+      "key": "p4b_manifest",
+      "pack": "P4b",
+      "path": "eval/packs/ocr-bakeoff/p4b/manifest.json",
+      "sha256": "fb184d30133b37230f670aa4f4de0e96f5f0e174043347e4a8b1be0fe15c21e6"
+    },
+    {
+      "key": "p4b_reference_cells",
+      "pack": "P4b",
+      "path": "eval/packs/ocr-bakeoff/p4b/reference-cells.json",
+      "sha256": "965c1202b8465c978c84073b8d7691b94ca5b15332a326563e85912eb7caf8c0"
+    },
+    {
+      "key": "arm_b_reference",
+      "pack": "arm B",
+      "path": "eval/packs/ocr-bakeoff/arm-b-reference.jsonl",
+      "sha256": "f136bffbd9db8c2f6b7fea0daa494a0e4fe9b7849003a18d233163d2c94fcc95"
+    },
+    {
+      "key": "pilot_manifest",
+      "pack": "pilot",
+      "path": "eval/packs/ocr-bakeoff/pilot/manifest.json",
+      "sha256": "0d6649a52e6fd52a7a4fc4611efb2bb7e154d72881d5ce0e96eb7cd050b9863a"
+    }
+  ],
+  "scorer_commits": {
+    "eval/tools/ocr_silver_score.py": "26df21e21c2ea39148529afcb3ffc68bda640466",
+    "src/km/evalx/scoring/ocr.py": "3437c63972665b5aff0747ce0bb2b52566d1cd36",
+    "eval/tools/score_ocr_differential.py": "39c721949f070e3c8180a88bc37d604ec6ea42d9",
+    "src/km/ingest/pagetext.py": "63f7cb6ad83763c11a75a338d71298df28434238"
+  },
+  "scorer_commits_note": "the last commit touching each file the pinned readings go through: CER/WER via ocr_silver_score.py + km.evalx.scoring.ocr, the claim differential via score_ocr_differential.py + km.ingest.pagetext",
+  "attestations": [
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/incumbent-rehearsal/attest/attestation-km-ocr-after.json",
+      "sha256": "cef72095ae6e685ac46c953aa2453e2fc2a7060438453b76b9e000a4830c8fa1"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/incumbent-rehearsal/attest/attestation-km-ocr-before.json",
+      "sha256": "b3430f56e64401cd9076e8bb22084642bb635436dc00de9f8f607cecd62a50e2"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/incumbent-rehearsal/attest/attestation-km-ocr-dots-after.json",
+      "sha256": "35d9caa54e8f9caf5b13bc36923486f68c22908bf7c36bb8ab54f50cfb1b62c0"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/incumbent-rehearsal/attest/attestation-km-ocr-dots-before.json",
+      "sha256": "c41f5d3d7a71bce5e1d1e3942d44046cbc9c0621f057248174a37e7c9bae137e"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/rep1/attest/attestation-km-ocr-after.json",
+      "sha256": "cddf1ad0c510a762c467230ac1af875dfed731a89f3fbf469111ecee76d49719"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/rep1/attest/attestation-km-ocr-before.json",
+      "sha256": "938f1441c4d4ad53c68ee090789228af316516871193234c1455f6c2061ec02f"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/rep1/attest/attestation-km-ocr-dots-after.json",
+      "sha256": "0cf275fc9a298c3ab838b7e60c6689abf044e175fd975ddbc2bb6d96dd7415e3"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/rep1/attest/attestation-km-ocr-dots-before.json",
+      "sha256": "2b30fc46b47be49a1f948fa883598e2677957c9ecd8fa7bea0a9592a59d06f61"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/rep1.interrupted-20260919T024959Z/attest/attestation-km-ocr-before.json",
+      "sha256": "aa66926a1e981f451beb5486cfb6fd80b0f65003ff7869e24ee125b75e55e943"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/rep1.interrupted-20260919T024959Z/attest/attestation-km-ocr-dots-before.json",
+      "sha256": "252b74a9393441d1c7893ccedbba2ab1fd52118772639cc9207255465d7e04b8"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/rep2/attest/attestation-km-ocr-after.json",
+      "sha256": "9f8b66643cede138324b010559f23ed1ed5f85f62cf330bf89a581adc9c3f623"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/rep2/attest/attestation-km-ocr-before.json",
+      "sha256": "c4261be33df33bb848be808dacdbad1db198accac95365790cc89826dc98a82e"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/rep2/attest/attestation-km-ocr-dots-after.json",
+      "sha256": "d4f260f9c44cc80b84f47c65034fe51fc43caff1966317501a7beb8db8211148"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/claim-arms/rep2/attest/attestation-km-ocr-dots-before.json",
+      "sha256": "81011f5d96157e4d7e31849c49ef638e08312e5cbfc4789296c3b951baaceb50"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E0b-hybrid-rehearsal/attest/attestation-km-ocr-after.json",
+      "sha256": "ee0bcd5a950e14f59b21f54e67846d3b588f2ade81d95ed9ca9c278625914086"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E0b-hybrid-rehearsal/attest/attestation-km-ocr-before.json",
+      "sha256": "779c0ea2c8c9e751fbc203c149061c25123ecaa46c69ea3b58e6c37f66d89a69"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E0b-hybrid-rehearsal/attest/attestation-km-ocr-dots-after.json",
+      "sha256": "72a5eb131f0be28bdbf01f853f2ce8dafa6bd3a3692537db9e742515247d6f00"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E0b-hybrid-rehearsal/attest/attestation-km-ocr-dots-before.json",
+      "sha256": "619cdcd25dae4f05d9d6dc267f47aa8af9a1b91b6d5725844426d7d99f220727"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E1-incumbent-set-k/attest/attestation-km-ocr-after.json",
+      "sha256": "37afc7c187fda4b5a465c98b17b06238307c11c6ec56c596eddccaf57c49ec1d"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E1-incumbent-set-k/attest/attestation-km-ocr-before.json",
+      "sha256": "28453a6541e45091a4b06af579c0080b6e46ccb785f156e17087c08514b0eabf"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E1-incumbent-set-k/attest/attestation-km-ocr-dots-after.json",
+      "sha256": "d5b0baf763056f059370d0ff086352ad46becf6452bb7eb2682bda760d88c16e"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E1-incumbent-set-k/attest/attestation-km-ocr-dots-before.json",
+      "sha256": "86b4217762b595a012b959e379342be4c2ddb47d933e9ce43179274aab4a8f9f"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E2-hybrid-union/attest/attestation-km-ocr-after.json",
+      "sha256": "a63af1053d5b91061e3f565debcb59f34fdfe5b5a67aca151a17a87f2c042a25"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E2-hybrid-union/attest/attestation-km-ocr-before.json",
+      "sha256": "4a9197fb3bffa87c73c19036ec287533257b90671ae6e1f4893339b4bd701dfe"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E2-hybrid-union/attest/attestation-km-ocr-dots-after.json",
+      "sha256": "ba4f0cdc550bac367d0b09601ecf2be9dd675348fe0dabbe64fc1ea9dfb55084"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E2-hybrid-union/attest/attestation-km-ocr-dots-before.json",
+      "sha256": "02db82dff94fa4c8471c450c3a88dc4d01379d1bf2b491e9eb7cf3601d271f76"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p2-light-rep1/attest/attestation-km-ocr-after.json",
+      "sha256": "4eaf8908b07829d81b71c1021ec51efea57fdfb93e549aafb6efbc9fe26e0914"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p2-light-rep1/attest/attestation-km-ocr-before.json",
+      "sha256": "ba60947f3607ffcb5ef7b8639e340a7d18285a63a8e8ee12ec263f96e86e188c"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p2-light-rep1/attest/attestation-km-ocr-dots-after.json",
+      "sha256": "a6f766ad8b6447928a699fe23e14f176f2a58fc484bf7867116b77c3d2a4b266"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p2-light-rep1/attest/attestation-km-ocr-dots-before.json",
+      "sha256": "46c91d4f44baeea857f42335399ce2cb2d2faee54d9e68d9a0c67107f0025346"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p2-light-rep2/attest/attestation-km-ocr-after.json",
+      "sha256": "5e1d6f1b09d27ddeaaa156d3ccb6d63b5404d81316dbd6d7127f0db5b16e0fcb"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p2-light-rep2/attest/attestation-km-ocr-before.json",
+      "sha256": "c07e3149eb879eca0559417d2dc0d7e6be7d10e524546c5b5c4df19d08e8187d"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p2-light-rep2/attest/attestation-km-ocr-dots-after.json",
+      "sha256": "29fc46291f2f52853e79df69638b21a18125a007dbb8879e3ebe08b233e4d334"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p2-light-rep2/attest/attestation-km-ocr-dots-before.json",
+      "sha256": "0e06e308093099baf668400f1a9282cc219d294f579c59c80665f499e0518345"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-en-rep1/attest/attestation-km-ocr-after.json",
+      "sha256": "b807e960609d126fac7a0e85e7f8d03113fec8c608e21fcf382929c920a7fc57"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-en-rep1/attest/attestation-km-ocr-before.json",
+      "sha256": "8464a74d37af2bf1a950703e2e63a2fd5295619159a1d84f88a78ce267dee9e3"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-en-rep1/attest/attestation-km-ocr-dots-after.json",
+      "sha256": "ca30ad54a841d59e8b959ac2e07ec941115c10a47cb9bc913300e738ddb1f816"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-en-rep1/attest/attestation-km-ocr-dots-before.json",
+      "sha256": "d87ac627f5c5ce111346fe642c4810107b0ea2e338835b6cf319079495e85146"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-en-rep2/attest/attestation-km-ocr-after.json",
+      "sha256": "2ee8ac70ee6be7d9d0c04c3a53ecd2f2471847ca954736ecb0fa9071df100537"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-en-rep2/attest/attestation-km-ocr-before.json",
+      "sha256": "72905cf6e8254bf49ae45c9b75ad8d6349e4c121d9582962559a91ba556630a9"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-en-rep2/attest/attestation-km-ocr-dots-after.json",
+      "sha256": "0b08c3d21a9ee5126ec95ab3ebd1acb75abd122a42cf4d57b7e1c6dc4004be50"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-en-rep2/attest/attestation-km-ocr-dots-before.json",
+      "sha256": "b38d4a002596f44c158013f7ac57e50773a83e13abca8e17a9e2dc346ad8cb82"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-ru-rep1/attest/attestation-km-ocr-after.json",
+      "sha256": "2ceefe3969db7fcc272f8760f888a2d161d44ca36f0ae7c21f225e249142eb3d"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-ru-rep1/attest/attestation-km-ocr-before.json",
+      "sha256": "f0d135d113e58cff1a08af3c4dcc73ca6517643adb4f42679fe009553bd54a11"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-ru-rep1/attest/attestation-km-ocr-dots-after.json",
+      "sha256": "05ce5225fc10cabee7d07eb8a021cb630522d2657e49bec73577e0a02e4bde34"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-ru-rep1/attest/attestation-km-ocr-dots-before.json",
+      "sha256": "e38737bf4e3e5ca10b99cb97690016cd70cf3bc75cb9d6556d92e7f8edf575cd"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-ru-rep2/attest/attestation-km-ocr-after.json",
+      "sha256": "8a5b519d020fc79a38c8ba4e7c05c5f35573c24a4741657081c2e0445c9bb792"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-ru-rep2/attest/attestation-km-ocr-before.json",
+      "sha256": "aad733c43439e0308c529873a52d7b3219ebf22257895ad939e7c619f4236e63"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-ru-rep2/attest/attestation-km-ocr-dots-after.json",
+      "sha256": "0488114435c7d5b95fa8f52a26616f27bb05bfec97cc2a15a26e65ec03de8234"
+    },
+    {
+      "path": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-ru-rep2/attest/attestation-km-ocr-dots-before.json",
+      "sha256": "18d1376df0bc21e3c243f413d3d783d1a07df9cdeb834b98bb6d3d45ab0a139d"
+    }
+  ],
+  "attestations_glob": "eval/reports/session-97/w8-4/step2b/**/attest/*.json",
+  "attestations_note": "the instrument's arm register (plan Rev 2.1 §2.8). An EMPTY list means no run root exists yet and is a legitimate recorded state; a pinned attestation that later moves, disappears or is joined by an unpinned one is a refusal.",
+  "run_roots": [
+    {
+      "run_root": "eval/reports/session-97/w8-4/step2b/claim-arms/incumbent-rehearsal",
+      "summary": "eval/reports/session-97/w8-4/step2b/claim-arms/incumbent-rehearsal/arm-summary.json",
+      "sha256": "2591cbd4033da96008f8db15569f576bd51c89b527200b600019bed2cb4f0098",
+      "ended_utc": "2026-09-19T02:01:13Z"
+    },
+    {
+      "run_root": "eval/reports/session-97/w8-4/step2b/claim-arms/rep1",
+      "summary": "eval/reports/session-97/w8-4/step2b/claim-arms/rep1/arm-summary.json",
+      "sha256": "2d77a67e8c1ae93332eed0b3e81a1ea36adc951f1e472b73efe7051d90e67077",
+      "ended_utc": "2026-09-19T05:11:13Z"
+    },
+    {
+      "run_root": "eval/reports/session-97/w8-4/step2b/claim-arms/rep2",
+      "summary": "eval/reports/session-97/w8-4/step2b/claim-arms/rep2/arm-summary.json",
+      "sha256": "e0125f44503cda013dc9c12a45158cf006b643510f5f52c2f23fd0866bca557a",
+      "ended_utc": "2026-09-19T07:30:11Z"
+    },
+    {
+      "run_root": "eval/reports/session-97/w8-4/step2b/legs/E0b-hybrid-rehearsal",
+      "summary": "eval/reports/session-97/w8-4/step2b/legs/E0b-hybrid-rehearsal/summary.json",
+      "sha256": "cab9b7d17757fd65f0b241da71a6eeef9bad9892372c430c06970cc2564b4a15",
+      "ended_utc": "2026-09-19T01:50:43.099599+00:00"
+    },
+    {
+      "run_root": "eval/reports/session-97/w8-4/step2b/legs/E1-incumbent-set-k",
+      "summary": "eval/reports/session-97/w8-4/step2b/legs/E1-incumbent-set-k/summary.json",
+      "sha256": "6e3906979fb835cfebde4b9a25f3ff20adc01d25f914e1bbca5ab7d7d70ba5d2",
+      "ended_utc": "2026-09-19T00:25:32.192755+00:00"
+    },
+    {
+      "run_root": "eval/reports/session-97/w8-4/step2b/legs/E2-hybrid-union",
+      "summary": "eval/reports/session-97/w8-4/step2b/legs/E2-hybrid-union/summary.json",
+      "sha256": "fb8e8247589d4df46ff88ca23250c93729634c6830d266f67649bc5ab24f0cbc",
+      "ended_utc": "2026-09-19T01:53:43.607498+00:00"
+    },
+    {
+      "run_root": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p2-light-rep1",
+      "summary": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p2-light-rep1/summary.json",
+      "sha256": "3a00c492cb4619c1c0759f22b15105d0b9c748ce3b95b1849fc86949ffd071a5",
+      "ended_utc": "2026-09-19T00:48:54.012653+00:00"
+    },
+    {
+      "run_root": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p2-light-rep2",
+      "summary": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p2-light-rep2/summary.json",
+      "sha256": "d5bfa47b16bd4d96134609c5e2cfc24eb38bd758ae3d3de16de603ea629af758",
+      "ended_utc": "2026-09-19T00:51:06.414506+00:00"
+    },
+    {
+      "run_root": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-en-rep1",
+      "summary": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-en-rep1/summary.json",
+      "sha256": "2298bfbf896fda2a67a1d4898dd8ab19a37bed61ccce38ee5f3c75492dfb2370",
+      "ended_utc": "2026-09-19T00:52:39.292231+00:00"
+    },
+    {
+      "run_root": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-en-rep2",
+      "summary": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-en-rep2/summary.json",
+      "sha256": "a9b62a2d267ce081deb43ed369f2aae0d1d63f70e17bca06e35c4d7c27bf55cb",
+      "ended_utc": "2026-09-19T00:54:43.600055+00:00"
+    },
+    {
+      "run_root": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-ru-rep1",
+      "summary": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-ru-rep1/summary.json",
+      "sha256": "3c335d3735f7961406c5c6463648e72920d5d4813ba7b14a4bfe76cedf0c192c",
+      "ended_utc": "2026-09-19T00:40:21.732388+00:00"
+    },
+    {
+      "run_root": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-ru-rep2",
+      "summary": "eval/reports/session-97/w8-4/step2b/legs/E3-rep-p3-ru-rep2/summary.json",
+      "sha256": "183bb0a4598aa3aaa59df07c40f804634dfab1e39b0258a0444361bb53830fb6",
+      "ended_utc": "2026-09-19T00:46:41.834456+00:00"
+    }
+  ],
+  "run_roots_glob": "eval/reports/session-97/w8-4/step2b/**/summary.json",
+  "run_roots_note": "each replicate run root's summary.json and its `ended_utc`. With --tag-date, --expect refuses any leg that ENDED after the tag was cut (the pinned_utc stamp rule). A run root present at the pin must also keep its sha256 — a summary rewritten with an unchanged ended_utc would otherwise be invisible. A run root appearing AFTER the pin is a new leg and is not a refusal here; --tag-date owns it.",
+  "p4a_rule": {
+    "rule": "every row of P2's and P3's sample-manifest.jsonl whose layout_class == 'table'",
+    "prereg": "eval/packs/ocr-bakeoff/PREREG-oi11.md §3b (P4a), §5.8",
+    "packs": {
+      "P2": "eval/silver/ocr-fable-ru",
+      "P3": "eval/silver/ocr-1b-lightmedium"
+    },
+    "order": "pack (P2 then P3), then (sha256, page)",
+    "expected_n": 14,
+    "reference": "the Fable-silver transcripts of those pages — which §5.8 records as carrying ZERO parsable GFM tables, so the P4a reading is incidence and the structural fact only",
+    "report_only": true
+  }
+}

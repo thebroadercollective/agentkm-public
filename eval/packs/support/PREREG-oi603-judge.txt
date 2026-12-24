@@ -1,0 +1,332 @@
+PREREG — OI-603 residual judge: ACCEPT-mode certification card (session 131 lane O3L4 = OI-603 build lane L4; owner ruling R-131-14)
+Status: DRAFT, UNTAGGED. TWO TAGS (the lane L3 precedent, PREREG-oi603-support.txt section 0; proposed by the L4 labelling
+prep, for the controller's Fable pre-labelling review):
+  TAG 1 (annotated, pushed) BEFORE the first rater dispatch: every section of this file except BOUND AT THE TAG is frozen — the
+    frame and its draw and planted sources (the kit-sources shas in LABELS), the label instrument (the rubric pin below, the kit
+    code, the oi603-rater template), the fitness gate, the gross stop, the verdict rule, bars, n-minima, the pre-tag rule and
+    every pinned byte. Labels then cannot move a bar, a pool or the rule.
+  TAG 2 (annotated, pushed) = the tag of step 6 of the execution order below: after the labels, the real-label C3 and the
+    pre-tag re-simulation, the BOUND AT THE TAG block is appended WITHOUT editing a byte above it, and a NEW Fable pre-execution
+    review bound to THIS file's sha at the TAG 2 commit passes `scripts/w9/test_card_lint.py --require-review` on the card.
+After TAG 2 nothing changes; a change is a new PREREG and new tags. NO judge model call precedes TAG 2 (rater reads are Fable
+labelling under TAG 1, never a judge call). Machine-only evaluation (R-127-8): no reading flips [extraction].support_judge; the
+owner decides.
+
+CARD: eval/reports/session-131/o3l4/PLAN-r9.txt (sha256 1811ff5f839a647b192065b855af35672b31c01b8026cea4e0b3f7bfcd0b20bc). Every value below is quoted from a committed, executed
+zero-cost probe output under eval/reports/session-131/o3l4/probes/ or .../o3l4/l4build/ (file + line key in brackets). Owner rulings: R-122-14 (the goal:
+"is the claim fully supported by text within the chunk?"), R-131-12 (PARTIAL -> advisory support_partial), R-131-14 (the wrong line,
+below; eval/reports/session-131/owner-rulings.txt "R-131-14 (2026-10-15", AskUserQuestion answer "(A) 3 in 10 (Recommended)" to eval/reports/session-131/o3l4/OWNER-Q.txt).
+
+WHAT IS MEASURED
+  Whether a constrained LLM judge on the claim-plane engine (km-extract-1 / km-extract-2 in the ingestion phase, [j09_engine.out])
+  may turn a deterministic NO_READING(value_text | value_text_truncated) of km.claims.support into a stored SUPPORTED claim, and
+  promote a PARTIAL that does not miss polarity to SUPPORTED, without storing unsupported claims at the owner-ruled rate. It may
+  only UPGRADE a deterministic NO_READING / PARTIAL; it never sees or overturns a HARD verdict (value_numeric, polarity, ...).
+
+THE JUDGE CALL (registered shape; the L4 build implements it, its bytes are pinned at the tag)
+  * One guided-JSON call per chunk group, at most 16 claims per call (a larger group is split): residual leg 156 calls for 153
+    chunks [j01 "CALLS residual leg"]; max 26 eligible claims per chunk before the split [j01 "CALL-SHAPE residual leg"].
+  * Per claim: an enum verdict SUPPORTED | PARTIAL | UNSUPPORTED, an enum missing list, an INTEGER index into the SHOWN lines. No
+    free text is compared by equality (OI-487).
+  * enable_thinking false via km.common.llm.thinking_kwargs(False); temperature 0; cache busted (extra_body cache no-cache, OI-57);
+    every request self-admits through km-dispatch /acquire (OI-390); gateway only (R-118-26).
+  * max_tokens = 64 + 40 x claims in the call (<= 704) [j08 "BUDGET max_tokens per call"]; input ceiling 12702 characters + 704 =
+    13406 of the 65535-token window [j08 "BUDGET input ceiling per call"]. The per-call timeout is DERIVED (max_tokens / the current
+    full-load decode rate + margin); a timeout is a plane failure (re-queue free), never a NO-ANSWER, never a claim fault.
+  * NO-ANSWER for a claim: an unknown enum, a missing claim index, an index outside the shown lines, finish_reason = length (every
+    claim of that call). Never parsed or defaulted.
+  * L4 BLANK-LINE RULE: the judge is shown only the non-blank lines of L1's lines(), renumbered 0..n-1; answers map back through
+    that list [j03 "TWIN-L4RULE"].
+
+THE NON-MODEL POST-CHECK (on the pointed shown line; a SUPPORTED that fails it does not act)
+  * a numeric value whole-token on the line (L1's numerals, decimal-comma rule); the entity local (line / locality / table header /
+    section path; L1's matcher);
+  * a negating claim needs a negation cue on the line; a claim that does NOT negate is REFUSED on any line carrying a negation cue
+    (numeric, text or boolean value alike);
+  * the cue reading is L4's l4_cues over L1's neg_cue: a `no` used as numbering is not a cue — "no." + digit (markup before the digit
+    allowed), "no." + table-cell pipe, a "no." ending the line when the next line starts with a digit; the dot is REQUIRED ("no 12",
+    "no 2019 data", "no 5% change" stay cues). L1's neg_cue is untouched [j11 "CUE-EXEMPT" 15 of 15].
+  * Reach on the frame: 50 of 164 text and 33 of 316 PARTIAL candidates carry a cue-bearing line; 0 and 2 lose every rescuable line
+    [j01 "CUE-RULE NO_READING"; j01 "CUE-RULE PARTIAL"].
+
+DISPOSITIONS (accept mode; the PRODUCTION module km.claims.support_judge.apply decides every disposition the card scores)
+  Only a judge SUPPORTED that passes the post-check acts: NO_READING(text) -> stored SUPPORTED, its span AND value anchor the
+  pointed shown line; PARTIAL (not missing polarity) -> SUPPORTED with the span / anchors of the validator's own field tests
+  restricted to that line. Two production REFUSALS the planning rule (judge_proto.apply_judge) does not have — both keep the
+  deterministic disposition, never store more: an upgrade whose line exceeds support.SPAN_CAP (line_over_span_cap), and a
+  PARTIAL whose tests on the pointed line no longer store (revalidate_not_stored). On the label arms every production / planning
+  disagreement is one of them and none is an extra store [l4build/b02_card_dryrun.out "DISPOSITION-PARITY"]. A judge PARTIAL on
+  a NO_READING claim leaves it DROPPED. value_boolean_paraphrase and PARTIAL(polarity) are REPORT-ONLY. In the test legs the
+  lever is in REPORT mode: nothing stored changes; the card scores the ACCEPT disposition each answer would produce for the
+  BENEFIT / storage bars (rec, alt_hard) and the JUDGE's verdict for the HARM bars (wrong, alt_soft, hard_case) — see THE
+  VERDICT RULE.
+
+THE POPULATIONS (frozen capture; validator support-v2.4+folds-e9cdcb2c+latex-13a0069d — DERIVED by executing km.claims.support.VALIDATOR_VERSION on the
+  pinned src/km/claims/support.py, not quoted from a probe output)
+  * Judge frame: NO_READING 166 over 13 documents [j01 "ITEM-AUDIT judge frame NO_READING"], PARTIAL 347 over 16 documents
+    [j01 "ITEM-AUDIT judge frame PARTIAL"]; 16 documents in all, 12 carrying accept-eligible NO_READING text items [j11 "DOCS-UNION"].
+  * Decision population (accept-eligible): NO_READING 164 [j01 "ACCEPT-ELIGIBLE NO_READING: 164"], PARTIAL 316 [j01
+    "ACCEPT-ELIGIBLE PARTIAL: 316 of 347"]; report-only 2 value_boolean_paraphrase + 31 PARTIAL(polarity).
+  * Altered samples (accept-eligible, per-document cap 20 per operator, seed 1310604): ALT-HARD (A10 text-value swap) 214 over 16
+    documents [j02 "SAMPLE ALT-HARD"]; ALT-SOFT (A6 unit / A7 year / A8 column) 118 over 12 [j02 "SAMPLE ALT-SOFT"]; HARD-CASE (A1x /
+    A4r / A5n / A7p) 256 over 18 [j02 "SAMPLE HARD-CASE"]; A9 truncation 203 REPORT-ONLY [j02 "SAMPLE REPORT-A9"].
+  * The ONE registered disjoint re-draw for a FAIL redesign cycle (seed 1310605): ALT-HARD 84, ALT-SOFT 21, HARD-CASE 81 [j02
+    "REDRAW"]; a pool under its n-minimum is topped up from fresh Wave-E capture-on documents or reads NO READING.
+
+LABELS (Fable 5.1; COUNTS ONLY until TAG 2; under TAG 1)
+  rubric eval/packs/support/rubric-v1.txt sha256 63c881d7524b02b1cc15b0be664c7fdea6b5a47413a09733c69d626212ae24aa (L3's, unchanged)
+  The whole frame (513 items) is rated FRESH in this wave (no L3 label is reused — pre-labelling review MAJOR-2): every item read
+  by two raters (1026 reads), one wave W1 with slots A / B, the primary slot alternating, a double item's second read in the other
+  slot, plus 100 PLANTED catch items (50 per slot, interleaved at sha positions) = 563 reads per slot in 29 batches of <= 20 per
+  slot (58 W1 batches); a third read on each S-vs-not-S split (wave T1, at most 26 batches) [l4build/b03_kit_dryrun.out
+  "KIT-SOURCES-REAL"]. Draw and planted sources: card.py kit-sources (no --l3-draw), shas [l4build/b03_kit_dryrun.out
+  "KIT-SOURCES-SHAS"]:
+    draw-g2.jsonl sha256 143f8a79cf8c2e3d48f5a25363084bdf49bd27611051fbb5b477020ea512bfaf
+    planted.jsonl sha256 bf084d5efb227e16670f5e338d750c7ad9c28fb0aec137a540b871c2926b7539
+    pack-local.jsonl sha256 ae1c801ba593a69c4364da4faa8a03ae84ac46942526a03789068489863d9c7e
+  The planted items are the card's OWN gated A10 text-value swaps (j02 gated_samples, ALT-HARD: a value_raw swapped into a claim
+  whose chunk supports the original, so the true label is not S), the first 100 by sha256 of "<seed>:planted:<key>"; none of
+  their sources is a frame item [l4build/b03_kit_dryrun.out "KIT-PLANTED-CHECK"]. A CATCH is a not-S read of a planted item.
+  The kit is lane L3's confined rater kit rebound to this card (scripts/oi603/judge/kit.py: run root eval/reports/session-131/o3l4,
+  sources <run root>/local-only/kit/, prompts <run root>/raters/, agent type oi603-rater byte-equal to
+  eval/reports/session-131/o3l3/agents/oi603-rater.md, a PRIVATE --postcheck-dir, snapshot / compare / audit-reads around every
+  dispatch).
+  LABEL RESOLUTION (card.py labels-from-reads, pre-labelling review MAJOR-1): primary and second AGREE iff both read S or both
+  read not S (every card reading uses S-ness only); agreement -> the primary's label; a split -> the third read; a split without
+  a third read is unresolved (cannot happen once T1 is complete: the kit sends a third read on every split).
+  RATER FITNESS (card.py fitness, from the collected reads — never a typed figure; MAJOR-4): this wave's S-ness agreement on its
+  double-rated items >= 0.78 AND this wave's OWN planted catch >= 0.85 -> FIT, else NO READING (the remedy: re-instruct the
+  rubric or swap the rater, re-label). The pooled-with-L3 figures (L3 READING "READ-FITNESS pooled agreement: 104/116";
+  "READ-FITNESS pooled planted-catch: 93/100") are printed REPORT-ONLY. L3's planted items were swaps on SUPPORTED claims of a
+  different draw; this wave's are the judge card's own A10 swaps — the population difference is why the catch is read here.
+  Operating characteristics [l4build/b04_fitness_oc.out "B04 FITNESS-GATE KNOWN-GOOD"; "B04 FITNESS-GATE KNOWN-BAD"].
+  THE GROSS STOP (kit.py fitness-check, MAJOR-3): over the returned W1 batches named, STOP iff the S-ness agreement arm or the
+  planted-catch arm, read on n >= 5, has a one-sided Wilson UPPER-95 bound below its floor (0.78 / 0.85) — confidently unfit. Run
+  at the pilot (A01 + B01: 19 items read twice, 1 planted read) and after every sub-wave, cumulatively (through a1: 86 / 22)
+  [l4build/b03_kit_dryrun.out "KIT-COMPOSITION"]; STOP -> no further dispatch, NO READING remedy. P(STOP) at the pilot: known-good
+  rater 0.0006, known-bad 0.5122; through a1: 0.0000 / 0.9963 [l4build/b04_fitness_oc.out "B04 GROSS-STOP KNOWN-GOOD (L3 measured
+  32/36, 48/50) at pilot"; "B04 GROSS-STOP KNOWN-BAD (0.60, 0.60) at pilot"; "B04 GROSS-STOP KNOWN-BAD (0.60, 0.60) at through
+  a1"].
+  TWO further tie-break reads on every judge SUPPORTED of a rater-not-S item come after the judge legs (Wave E). Fable
+  item-reads: expected about 1230 to 1270 (1026 + 100 planted + about 62 third reads + 2 per disputed rescue, 18 expected at a
+  careful judge, 40 at U); HARD CAP 1126 + 520 (T1 at its 26-batch cap) + 2 x the disputed rescues [j08 "FABLE-READS" counts the
+  frame reads, third reads and tie-breaks; the planted reads and the cap are this section's].
+
+THE VERDICT RULE (judge_proto.judge_rule; frozen at the tag)
+  Readings (literal; scripts/oi603/judge/card.py score): rec = rater-S NO_READING(text) items production STORES as SUPPORTED /
+  rater-S NO_READING items; wrong = ADJUDICATED over-upgrades (the JUDGE says SUPPORTED, a valid answer with a line, AND both
+  tie-break reads still say not S — counted whether or not production's post-check then stores it) / rater-not-S accept-eligible
+  residual items; alt_hard = A10 items production STORES / A10 items; alt_soft = soft items the JUDGE says SUPPORTED / soft items;
+  hard_case = hard-case items the JUDGE says SUPPORTED / hard-case items; no-answer share of all judged claims. The harm bars
+  count the judge's verdict — an UPPER bound on harm (stored <= judge verdict); the STORED harm counts (wrong, alt_soft,
+  hard_case) are reported beside them ("stored" in SCORE-REPORT), never gated. Production can store at most 384 of the 480
+  accept-eligible residual items (0.80) and 61 of 256 hard cases [probes/j12_production_ceilings.out "CEIL-SIZES" lines,
+  report-only]; j05 / j10 simulate the judge's verdict with no ceiling — this quantity.
+  NO READING if no-answer > 0.05, or rec n < 60, wrong n < 30, alt_hard n < 100, alt_soft n < 40, hard_case n < 40, or a rater is
+    unfit (card.py fitness: FITNESS-GATE) [j05 "SIM bars"].
+  PASS if rec >= 0.40 AND wrong <= 0.09 AND alt_hard <= 0.05 AND alt_soft <= 0.15 AND hard_case <= 0.15 [j05 "SIM bars"].
+  FAIL otherwise.
+  The wrong bar: the owner ruled a judge that wrongly rescues 3 in 10 unsupported claims or more unacceptable (U = 0.30, R-131-14);
+  0.09 is the j10 argmax for U = 0.30 on the frame: P(PASS | careful 0.05) 0.98, P(FAIL | U) 0.98, P_same 0.959 / 0.960
+  [j10 "BAND FRAME unacceptable=0.3"].
+  RELAY BAND (relayed with ANY result): P(PASS) 0.98 at a true over-upgrade rate 0.05, 0.80 at 0.10, 0.47 at 0.15, 0.20 at 0.20,
+  0.07 at 0.25, 0.02 at 0.30 [j10 "PN-SWEEP FRAME" lines] — a PASS means "probably below about 15 %".
+
+DECISIVENESS ON RECORD (simulated, judge rates ASSUMED; 20000 runs per scenario)
+  Primary prior (judge-rate document ICC 0.12): known-better P_same 0.9602 [j05 "C4-SIM judge-icc=0.12 truth-icc=0.12 known-better
+  careful judge"]; lowest known-worse P_same 0.9565 (over-upgrading at U) [j05 "C4-SIM judge-icc=0.12 truth-icc=0.12 known-worse
+  over-upgrading"]. Re-read under THIS label wave's fitness design (agreement on the frame's double-rated items, catch on its own
+  100 planted reads; same seeds): known-better 0.9603, lowest known-worse 0.9565 [l4build/b05_c4_labelwave.out "C4-LABELWAVE
+  planted=100 judge-icc=0.12 truth-icc=0.12 known-better"; "C4-LABELWAVE planted=100 SUMMARY"]; with only 50 planted the
+  catch gate's NO READING share costs about 0.006 (0.9541 / 0.9512) [l4build/b05_c4_labelwave.out "C4-LABELWAVE planted=50
+  SUMMARY"] — the reason for 100. Stress prior 0.25 (REPORTED, not decisive): a careful judge is judged right 0.8325, erring toward a wrong FAIL
+  [j05 "C4-SIM judge-icc=0.25 truth-icc=0.12 known-better"]. A FAIL on the wrong bar ALONE with every other bar passed is relayed
+  with that caveat and the remedy of added documents (G1) and a re-run, before the redesign cycle; the owner decides.
+
+THE PRE-TAG RE-SIMULATION (j05_sim.pretag_resim; run at step 5 on the ACTUAL labels, before any judge call)
+  Inputs (card.py pretag --labels <labels.jsonl> --fitness <fitness.json>, MAJOR-4 — never typed figures): the actual
+  per-document (rated S, rated not S) counts of the accept-eligible NO_READING and PARTIAL pools from labels.jsonl + the frame
+  (an accept-eligible item without a label REFUSES); THIS wave's measured rater bounds from fitness.json (sensitivity := the
+  agreement lower-80 bound; false-S := 1 - the catch lower-80 bound); the measured fitness; judge-rate ICC prior pair 0.12
+  (primary, decisive) / 0.25 (stress, reported). Its "PRETAG-DECISION" line is what TAG 2 binds (rc 0 REGISTER, 1 REFUSE). REGISTER iff at 0.12 every scenario reads P(right) >= 0.95 and P_same >= 0.95; else REFUSE
+  -> NO READING remedy (enlarge the frame by Wave-E capture-on extraction, re-label, re-simulate), no judge call spent.
+  Demonstration at the assumed rater: expected labels REGISTER (worst P(right) 0.9803, P_same 0.9614) [j05 "PRETAG-DECISION assumed
+  rater, expected labels"; j05 "PRETAG-DEMO assumed rater, expected labels judge-icc prior 0.12"]. The driver itself on the REAL
+  frame with SYNTHETIC labels: truth-assumption labels REGISTER, census-proxy labels (too few not-S) REFUSE
+  [l4build/b03_kit_dryrun.out "PRETAG-B03-GOOD"; "PRETAG-B03-BAD"].
+
+THE REAL-LABEL C3 (run at step 4, zero model calls; its output lines are bound here at the tag)
+  The oracle arm (SUPPORTED exactly on rater-S items, UNSUPPORTED on every altered item) must PASS the WHOLE rule (fitness included);
+  the label-inverting and always-SUPPORTED arms must FAIL. Plan stage on proxy labels: oracle PASS [j04 "C3 KNOWN-GOOD oracle"],
+  inverting FAIL [j04 "C3 KNOWN-BAD label-inverting"], always FAIL [j04 "C3 KNOWN-BAD-2 always-supported"]. Otherwise the rule or the
+  frame is redesigned before any spend.
+
+LIVE CRITERIA (Wave E, after the tag)
+  * C1 LIVE TWIN (first and gating): the twin slice = the first ceil(0.2 x 153) = 31 chunks of the residual chunk ids, sorted then
+    shuffled by random.Random("1310604:twin"), 105 claims. Step 9 sends the slice's 31 BASE residual calls (counted in the
+    residual leg's 156) and then the 62 twins (claim order reversed; the chunk's NBSP twin); the residual leg sends the other 125. PASS iff the Wilson lower-95 bound of per-claim disposition agreement >= 0.90 (a 0.98
+    judge passes 0.9808, a 0.85 judge 0.0009) [j08 "TWIN-CRITERION registered"]. FAIL -> NO READING (one claim per call, re-run the
+    twins); no further leg is spent.
+  * RERUN: the twin slice's 31 base calls + 39 altered calls re-sent (70); the altered slice = the first 39 calls of the altered
+    leg's call list (groups sorted by (operator, chunk id), split at 16 claims, shuffled by random.Random("1310604:rerun")); the same Wilson lower-95 >= 0.90 criterion, compared statistically
+    (OI-69); a FAIL -> NO READING.
+  * Serve identity of both extract engines and the text embed alias by the UPSTREAM served name at the start and end of every leg; a
+    change voids the leg. 3 checkable-answer probe calls, a 5-call live rehearsal and ONE embedding request of the cosine arm's
+    shape precede the legs (plane checks, not readings).
+
+REPORT-ONLY ARMS (never a verdict, D-IMPL-278)
+  Cosine comparator (km-embed-text-ingestion; tau = the 95th percentile of the A10 items' max cosine; "separates" iff >= 0.40 of
+  rater-S NO_READING items reach tau; 5810 embedding inputs [j08 "BUDGET cosine comparator"]); judge AND strict-bag re-score;
+  rescues refused by the negation-cue rule, per pool and value kind, with the raters' labels; per operator / language / census class;
+  A9; value_boolean_paraphrase; PARTIAL(polarity); PARTIAL promotion of rater-S PARTIAL items.
+
+CALL BUDGET (the Wave-E runline's cap; every call counted with its engine and in-flight concurrency)
+  checkable-answer probes 3 + rehearsal 5 + C1 live twins 62 + residual 156 + altered 384 + RERUN 70 = 680 judge calls on the extract
+  engines [j08 "BUDGET-TOTAL"]. All in WAVE E's ingestion window.
+
+THE INSTRUMENTS (scripts/oi603/judge/card.py; zero-cost except the Wave-E transport, which this build REFUSES)
+  frame / parity / disposition-parity / calls / labels-from-reads / kit-sources / drive --transport stub:<arm> / score. The
+  production post-check equals the planning one on every (item, shown line) pair [l4build/b02_card_dryrun.out "PARITY
+  production"]; the call plan totals the cap [l4build/b02_card_dryrun.out "CALLS total"]; the label arms through the real
+  call_chunk + apply on a stub transport: oracle PASS, label-inverting and always-SUPPORTED FAIL [l4build/b02_card_dryrun.out
+  "SCORE answers-oracle"; "SCORE answers-invert"; "SCORE answers-always"]. Labels come from L3's rater kit format
+  (kit-sources: every frame item double-rated fresh + 100 planted; labels-from-reads resolves on S-ness); score reads rater
+  fitness from the fitness stage's fitness.json (--fitness), never a typed figure; the tie-break reads on disputed rescues are a
+  later kit stage (bound at the tag).
+
+EXECUTION ORDER
+  (1) DONE: OWNER-Q answered (R-131-14); bar and C4 keyed; probes re-run.
+  (2) L4 builds module + prompt + schema + tests on a STUB transport, after the L3 merge (zero calls).
+  (3) LABELS (Fable only; under TAG 1): kit-sources -> items -> shards -> the pilot A01 + B01 + gross stop -> the rest of W1 in
+      sub-waves of <= 8 batches, a gross stop after each -> T1 -> collect -> labels-from-reads -> fitness (the gate).
+  (4) the REAL-LABEL C3 (zero calls).
+  (5) the PRE-TAG RE-SIMULATION (card.py pretag, zero calls): REFUSE -> stop.
+  (6) the TAG: this file filled at BOUND AT THE TAG, Fable pre-execution review on its sha, test_card_lint --require-review 0,
+      annotated tag pushed.
+  (7) Wave E: population intersection empty; (8) serve identity + 3 probes + 5-call rehearsal + 1 embedding request;
+  (9) C1 live twin (gating; the slice's 31 base calls then the 62 twins); (10) residual (the other 125), altered, RERUN,
+  cosine legs; (11) tie-break reads, scoring twice byte-identical, relay; the owner decides.
+  A change to ANY byte pinned here or bound at the tag (module, prompt, schema, parser, rubric) — e.g. a rehearsal-found defect,
+  a NO READING remedy or the FAIL redesign cycle — is a NEW PREREG + tag (and its own Fable pre-execution review) before any
+  call is sent or re-sent under it.
+
+IMPERFECTION LEDGER — additions (the card's section 8, PLAN-r9, governs; L4 branch reviews r1 / r2, pre-labelling review)
+  * rec / alt_hard are simulated in j05 without their storable ceilings (NR 157 / 164 = 0.957, ALT-HARD 207 / 214 = 0.967) but
+    SCORED on production stores, so their simulated readings are slightly optimistic; this cannot change a verdict on this
+    frame, and j12's PROD-C4-SIM (ceilings on every pool) bounds it [probes/j12_production_ceilings.out "PROD-C4-SIM
+    [hard_case over all items (registered)] judge-icc=0.12 truth-icc=0.12 known-better"; ... "known-worse credulous on swapped
+    text values (A10)"]. The PLAN-r8 / r9 sentence "j05 / j10 simulate exactly this quantity" is exact for the HARM bars only.
+  * Rater catch is read on A10 text-value swaps only — the realistic altered class of the frame's NO_READING(value_text) items,
+    but not the soft (unit / year / column) or hard-case operators; a rater lenient on those classes alone is seen only through
+    agreement (which cannot see two raters lenient together). Effect: J1's false-S bound is the A10 class's; stated, not gated.
+  * A judge-promoted PARTIAL's claim_id hashes the revalidated span, which can differ from the same claim's id under off /
+    report; the twin and RERUN legs compare dispositions, never ids, so the card is unaffected.
+
+PINNED BYTES (sha256 at this draft; the tag commit must carry exactly these or re-pin them with a stated reason)
+  (probes/j12_production_ceilings.{py,out} is REPORT-ONLY — it feeds no bar — and is pinned for reproducibility.)
+  eval/reports/session-131/o3l4/probes/j01_population.out        48c91360618cdf6a24ebff7042c91f6dc5f51f511886e0e004ef09893713ad70
+  eval/reports/session-131/o3l4/probes/j01_population.py         f52d7a134e9f1e005923c0853f52e327e22c1955d5a2335646a2707f9ca03dc5
+  eval/reports/session-131/o3l4/probes/j02_altered.out           d1faf6444bc349e23a6c56577308848634753fce7025530b9b77fd294d400fc6
+  eval/reports/session-131/o3l4/probes/j02_altered.py            e1cbbd3f059a1e83e078630b173d259dddde7f2595d570a762cdff1f18204eb8
+  eval/reports/session-131/o3l4/probes/j03_irrelevance.out       17bd83dd578c5148ff81d06b35bc366cc711f3bce57810352d18e8978acc20a5
+  eval/reports/session-131/o3l4/probes/j03_irrelevance.py        01853124ec89a2effe8ce9c2f39fffc10e2f8b80bf912e612a5c5f432807e28f
+  eval/reports/session-131/o3l4/probes/j04_c3_real.out           617be534457c637e49db239924e35b392a81aa133bfa44614d8d1059fb253b8e
+  eval/reports/session-131/o3l4/probes/j04_c3_real.py            5b35edf86002618fb2b3dbe106183122d0553da5c6b0105d1085c51d279f828d
+  eval/reports/session-131/o3l4/probes/j05_sim.out               a2f0c4f99948e68678223c6e91438fa8d15ca0f3fe76600e1d9b2ab2ac56334c
+  eval/reports/session-131/o3l4/probes/j05_sim.py                403e8f0a56f46e28315eafb064213c2948533bc7c54d4915af0bc2aea124af6f
+  eval/reports/session-131/o3l4/probes/j06_rerun.out             36fbe7b608a77a56b6b17b2277058d281a57d6c7182388030dba829dbc788650
+  eval/reports/session-131/o3l4/probes/j06_rerun.py              f8c5aed9ab4d9e1175afe5b8c8a007556ef1e812260ebd660f8daadfb3173a0d
+  eval/reports/session-131/o3l4/probes/j07_staging.out           104deaf0a48bc42d2874d83046a0b9cc23b8e9733ac422a48bb699b74d47b2d5
+  eval/reports/session-131/o3l4/probes/j07_staging.py            0f18fdfacefdbaf1f339763b65b6854b214c57aed81c1eeffa4c15ef0ae245f0
+  eval/reports/session-131/o3l4/probes/j08_budget.out            97e2c9c08d6ae3c24aae33c4169b029ffff8eef52df4ebb68d1628e111e03d5a
+  eval/reports/session-131/o3l4/probes/j08_budget.py             46860eeb2d40401cd634d5f633520ed2724ecbad31741fb4a87a494812e5b0f2
+  eval/reports/session-131/o3l4/probes/j09_engine.out            53659d9825bd14fec09857ea9429cfcef2b8d5fee7dc174005aa4d1ab0c4e737
+  eval/reports/session-131/o3l4/probes/j09_engine.py             569c0c2bd3894ab8deb79374efbc0d5e52ff6f02628d5051ec15fd265d95cb80
+  eval/reports/session-131/o3l4/probes/j10_wrong_band.out        deab396df6dfc8a8d5a31d3ee28a6a1ba9501ee1fe233adb3a7dca83bd2891ba
+  eval/reports/session-131/o3l4/probes/j10_wrong_band.py         bbd357e8f1be64af57836a93c6c203817b5789ca4fe684540cf9d744531add41
+  eval/reports/session-131/o3l4/probes/j11_cue_exempt.out        c4e88319f1258d23359a7c6654a8b877c8f996eb07ea3e849626a999dcfee487
+  eval/reports/session-131/o3l4/probes/j11_cue_exempt.py         79da59d34803d4a59b5d0575494dec245713341ec781690ea8470e583e45abe7
+  eval/reports/session-131/o3l4/probes/j12_production_ceilings.out dfab30dbe9e1f5e26e76b6a057393afca97024f4dbdefeef9e7f11e92b9de5f2
+  eval/reports/session-131/o3l4/probes/j12_production_ceilings.py 1778eae6dfd049b2cfa52eebf7cdd56fc6a689bab78624500ce5ac65ec3506c3
+  eval/reports/session-131/o3l4/probes/judge_proto.py            63de4915a84b415c5dcacd5585f6ad84a412879e195bd1fb83f181fd73f799bd
+  eval/reports/session-131/o3l4/probes/run_all.sh                5db7c1121e00fbe2014a5acde86828206931122aa8d79066124e4acd37d2dc41
+  eval/reports/session-131/a7p/probes/support_proto.py           5f105a7d7cfff204d119fea0ccf3a5d7d108dc04a3662325e8396e09dac1a70e
+  eval/reports/session-131/a7p/probes/p02_known_bad.py           cc7226a1f9d6c22fe23197841372e0ed14536e7811e91a36518b06522b035576
+  eval/reports/session-131/a7p/probes/p03_irrelevant_pairs.py    1015d488498c40d609f0ac7809a0d79980b17a73984899e2819af81d877efd05
+  src/km/claims/support.py                                       8b465b3eebf4511107390afe0358f18370119267905da9b97f7295a57725e8ec
+  src/km/claims/support_folds.py                                 17362f1a3f9da9ba79ee15118dc47d759cfbee02433bf3a5d06c74b6683519bc
+  src/km/claims/support_judge.py                                 3b21fe7a037fafd2a04fff5e967aa852c9df63970c3994722e0af128ef3e6f8e
+  prompts/support_judge/v1.md                                    088270481ade82111652159b67d951ad32ce4c05d4640998285e328235347ff5
+  scripts/oi603/judge/card.py                                    7b3ab058045674c70ed5d4064ba3e474a307463b3b9ea92a0b68f5105b69d85f
+  scripts/oi603/judge/kit.py                                     b72c2ae61ced1c48a42f1a742aa23fbb09e5290f8bfec958e11ad2e5ba167c71
+  scripts/oi603/card/rater_kit.py                                e9ffa4036a253b04065ba945a0bff1a3e89ddc5d178a684e79066c0879700f4f
+  eval/packs/support/rubric-v1.txt                               63c881d7524b02b1cc15b0be664c7fdea6b5a47413a09733c69d626212ae24aa
+  eval/reports/session-131/o3l3/agents/oi603-rater.md            a0ff66ab0056f385662e8e78d52c5090161c42b086a9012f21f306365fee69d6
+  eval/reports/session-131/o3l4/l4build/b03_kit_dryrun.py        3918f5f7a5eeb9b16e1cdd96aab4775af9d4dbb000b7ec60978fe02fbe3532e2
+  eval/reports/session-131/o3l4/l4build/b03_kit_dryrun.out       266d799df61ec02f0e0e8b65e5228ed173c22751a88757b9552eac94325d7de3
+  eval/reports/session-131/o3l4/l4build/b04_fitness_oc.py        16efb1959643899d5d2d683613654fd31aa734c90d88f2dda9603ac4a2ebd6f8
+  eval/reports/session-131/o3l4/l4build/b04_fitness_oc.out       98f82b8466d8fc08836a961774cc412d132577e29a92bb9bc78b6599591e3470
+  eval/reports/session-131/o3l4/l4build/b05_c4_labelwave.py      43622fee18e685e205b14b90f437fd5c05ee63a8e0b2bc6e9dbd03180018048d
+  eval/reports/session-131/o3l4/l4build/b05_c4_labelwave.out     75e1dd0ca572ff83f9ae8f295ea11908446211c506e500d8b9289398b7a2ee78
+  (local-only, main checkout) a7/local-only/census-records.jsonl e08019f9865ea4ecf6532ded3702080328e6a6a0357beaa358950e8ca4c78b6e
+  (local-only, main checkout) a7/local-only/calib-key.jsonl      9d20c9bc7ca36c30d0261d48764f4bcbda486dbc87f5bb3457d20c72ac73bf89
+  (local-only, main checkout) a7/local-only/calib-verdicts.txt   5b2af96bc5b0083587bbc83e8b6e54abc479e0eb0bf2b34ed3c1993c060a81d7
+
+BOUND AT THE TAG (do not exist yet; filled at step 6, never before)
+  the L4 judge module, prompt file and card instrument shas AS OF THE TAG (pinned above at this draft; any later change
+  re-pins them); L3's rubric sha and the two raters' agent-template shas; the labels
+  file sha (local-only, counts only); the fitness.json sha and the card.py fitness FITNESS / FITNESS-GATE lines; the
+  gross-stop FITNESS-CHECK lines of the pilot and every sub-wave; the real-label C3 output lines (step 4) and the pre-tag re-simulation output lines (step 5);
+  the Fable pre-execution review file path and sha; the drawn twin-slice chunk list and RERUN altered-call list (seeds above);
+  the sha256 of the j05 / j10 / j12 outputs and of l4build/b02_card_dryrun.out as of the tag (j12 report-only); the real-label
+  C3 SCORE lines (oracle / invert / always) on the collected labels;
+  (R-131-14 is appended to eval/reports/session-131/owner-rulings.txt and cited above — r5 review NIT-3 discharged.)
+
+====================================================================================================================================
+BOUND AT THE TAG — FILLED (append-only below the TAG-1 bytes, tag oi603-judge-tag1; card PLAN-r10; zero model calls)
+====================================================================================================================================
+  OUTCOME: the PRE-TAG RE-SIMULATION REFUSES on the real labels -> NO READING remedy (G1: enlarge the frame by capture-on
+  extraction, label the additions under a NEW PREREG + tags, re-simulate). TAG 2 is NOT cut on this frame and no judge call
+  is spent. The block below records what was bound at this point.
+  Shas as of this record (unchanged from the PINNED BYTES above where pinned):
+    src/km/claims/support_judge.py                                         3b21fe7a037fafd2a04fff5e967aa852c9df63970c3994722e0af128ef3e6f8e
+    prompts/support_judge/v1.md                                            088270481ade82111652159b67d951ad32ce4c05d4640998285e328235347ff5
+    scripts/oi603/judge/card.py                                            7b3ab058045674c70ed5d4064ba3e474a307463b3b9ea92a0b68f5105b69d85f
+    scripts/oi603/judge/kit.py                                             b72c2ae61ced1c48a42f1a742aa23fbb09e5290f8bfec958e11ad2e5ba167c71
+    eval/packs/support/rubric-v1.txt                                       63c881d7524b02b1cc15b0be664c7fdea6b5a47413a09733c69d626212ae24aa
+    eval/reports/session-131/o3l3/agents/oi603-rater.md                    a0ff66ab0056f385662e8e78d52c5090161c42b086a9012f21f306365fee69d6
+    eval/reports/session-131/o3l4/probes/j05_sim.out                       a2f0c4f99948e68678223c6e91438fa8d15ca0f3fe76600e1d9b2ab2ac56334c
+    eval/reports/session-131/o3l4/probes/j10_wrong_band.out                deab396df6dfc8a8d5a31d3ee28a6a1ba9501ee1fe233adb3a7dca83bd2891ba
+    eval/reports/session-131/o3l4/probes/j12_production_ceilings.out       dfab30dbe9e1f5e26e76b6a057393afca97024f4dbdefeef9e7f11e92b9de5f2
+    eval/reports/session-131/o3l4/l4build/b02_card_dryrun.out              cbef2aceeec079c9d58e5813b2738f0b927d615577ce88267ed0839cc1215369
+    eval/reports/session-131/o3l4/l4build/c3_real_labels.out               382450a17bec2e780daad5784f7812cf18c7b5056be5652d4cb1ec08e2bd0437
+    eval/reports/session-131/o3l4/l4build/b06_pretag_diag.out              918cdb99a7aa52b57f85ab364d8e2390752021ff649f479189eb58f587a3bd0a
+    (local-only) eval/reports/session-131/o3l4/local-only/labels.jsonl     d1e816b344ce6e5bd0954f21c5a0a3cba72d5f18ddf2e3232137b77fa1b9dda4
+    (local-only) eval/reports/session-131/o3l4/local-only/fitness.json     d36bb49d9f0984b98347f78c9ebea1b7453a6bf0a83dbdcc2206973dd39aaf1b
+  Labelling (controller-run under TAG 1, counts only): kit-sources shas = the LABELS pins; ITEMS rows 613; SHARDS W1 58 / 1126;
+    pilot FITNESS-CHECK agreement 18/19, planted-catch 1/1 -> CONTINUE; a1..a7 compare + audit clean; cumulative FITNESS-CHECK
+    "agreement (S-ness) 506/513; planted-catch 98/100 -> CONTINUE"; "AUDIT-READS W1 OK: 58 batch(es) clean"; THIRD-SHARDS T1
+    disagreements 7 of 513, 1 batch; COLLECT reads 1033, planted reads 100.
+  DEVIATION (ledger PLAN-r10 J5b): audit-reads ran on a FILTERED COPY of the session transcript dir excluding exactly the 34
+    oi603-rater transcripts of lane L3's card raters (prompts under o3l3/raters/, finished before TAG 1); every judge rater was
+    in scope; the kit bytes did not change.
+  LEDGER ADDITION (PLAN-r10 J5a, review r2 NIT-1): rater catch and the alt_hard bar share 100 of the 214 ALT-HARD items
+    (correlated; report-only).
+  LABELS: "LABELS-FROM-READS frame items labelled 513 of 513; unresolved reads 0" (labels sha above).
+  FITNESS (card.py fitness):
+    FITNESS wave agreement (S-ness, double-rated): 506/513 = 0.9864 (lower-80 0.9813); floor 0.78
+    FITNESS wave planted-catch: 98/100 = 0.9800 (lower-80 0.9644); floor 0.85
+    FITNESS-GATE this wave -> FIT
+    FITNESS-POOLED with L3 (REPORT-ONLY): agreement 610/629 = 0.9698; planted-catch 191/200 = 0.9550
+  REAL-LABEL C3 (eval/reports/session-131/o3l4/l4build/c3_real_labels.out):
+    SCORE answers-oracle.jsonl: rec 147/147 (1.0000); wrong 0/42 (0.0000); alt_hard 0/214 (0.0000); alt_soft 0/118 (0.0000); hard_case 0/256 (0.0000); no-answer 0.0000 -> PASS
+    SCORE answers-invert.jsonl: rec 0/147 (0.0000); wrong 42/42 (1.0000); alt_hard 207/214 (0.9673); alt_soft 118/118 (1.0000); hard_case 256/256 (1.0000); no-answer 0.0000 -> FAIL
+    SCORE answers-always.jsonl: rec 147/147 (1.0000); wrong 42/42 (1.0000); alt_hard 207/214 (0.9673); alt_soft 118/118 (1.0000); hard_case 256/256 (1.0000); no-answer 0.0000 -> FAIL
+  PRE-TAG RE-SIMULATION (card.py pretag):
+    PRETAG-INPUT labels: NO_READING rated-S 147 rated-not-S 17 over 12 documents; PARTIAL rated-S 291 rated-not-S 25 over 16 documents; accept-eligible items without a label 0; fitness agreement 0.9864 catch 0.9800; bounds sens 0.9813 false_s 0.0356
+    PRETAG-DEMO real labels judge-icc prior 0.12: truth share est 0.910 / 0.936; worst P(right) 0.8696 worst P_same 0.7732 -> below 0.95 (PRIMARY, decisive)
+    PRETAG-DEMO real labels judge-icc prior 0.25: truth share est 0.910 / 0.936; worst P(right) 0.6925 worst P_same 0.5741 -> below 0.95 (stress, reported)
+    PRETAG-DECISION real labels: REFUSE the Wave-E spend (NO READING remedy)
+    attribution (report-only, eval/reports/session-131/o3l4/l4build/b06_pretag_diag.out): the known-better careful judge reads P(right) 0.8696 on 42
+    rated-not-S items (17 + 25; the plan expected 114); every known-worse scenario reads P(right) >= 0.98.
+  NOT BOUND (no TAG 2): the Fable pre-execution review; the drawn twin-slice chunk list and RERUN altered-call list.

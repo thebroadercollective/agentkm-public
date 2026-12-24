@@ -1,0 +1,639 @@
+{
+ "suites": {
+  "extract": {
+   "id": "extract",
+   "endpoint": "km-extract",
+   "title": "Claim extraction",
+   "headline": "extraction_quality",
+   "unit": "chunk",
+   "metrics": [
+    {
+     "id": "extraction_quality",
+     "label": "Extraction Quality",
+     "group": "headline",
+     "direction": "higher",
+     "fmt": "score100",
+     "help": "100 x mean per-chunk F1 of key-fact recall and claim precision.",
+     "judge": true
+    },
+    {
+     "id": "keyfact_recall",
+     "label": "Key-fact recall",
+     "group": "quality",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Gold key facts captured by a stored claim (partial = 1/2).",
+     "judge": true
+    },
+    {
+     "id": "claim_precision",
+     "label": "Claim precision",
+     "group": "quality",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Stored claims judged supported and well-structured (S + P/2).",
+     "judge": true
+    },
+    {
+     "id": "production_survival",
+     "label": "Production survival",
+     "group": "quality",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Emitted claims kept by AgentKM's own support validator.",
+     "judge": false
+    },
+    {
+     "id": "schema_valid_first",
+     "label": "Schema-valid first try",
+     "group": "contract",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Responses valid before repair.",
+     "judge": false
+    },
+    {
+     "id": "chunks_delivered",
+     "label": "Chunks delivered",
+     "group": "contract",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Chunks with usable output after production's own retries.",
+     "judge": false
+    },
+    {
+     "id": "truncation_rate",
+     "label": "Truncations",
+     "group": "contract",
+     "direction": "lower",
+     "fmt": "pct",
+     "help": "Calls ending on length.",
+     "judge": false
+    },
+    {
+     "id": "repetition_rate",
+     "label": "Repetition aborts",
+     "group": "contract",
+     "direction": "lower",
+     "fmt": "pct",
+     "help": "Calls aborted for repetition.",
+     "judge": false
+    },
+    {
+     "id": "surface_verbatim",
+     "label": "Surfaces verbatim",
+     "group": "fidelity",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Entity surfaces present verbatim in the chunk (not translated).",
+     "judge": false
+    },
+    {
+     "id": "polarity_double",
+     "label": "Polarity double-encoding",
+     "group": "fidelity",
+     "direction": "lower",
+     "fmt": "pct",
+     "help": "Negation in both polarity and value_raw (OI-123).",
+     "judge": false
+    },
+    {
+     "id": "hint_off_enum",
+     "label": "Off-enum hints",
+     "group": "fidelity",
+     "direction": "lower",
+     "fmt": "pct",
+     "help": "attribute_hint outside the allowed set.",
+     "judge": false
+    },
+    {
+     "id": "pass_jaccard",
+     "label": "Pass 1 vs 2 agreement",
+     "group": "mechanism",
+     "direction": "higher",
+     "fmt": "ratio",
+     "help": "Jaccard of claim keys between the two saturation passes.",
+     "judge": false
+    },
+    {
+     "id": "pass2_only_share",
+     "label": "Found only in pass 2",
+     "group": "mechanism",
+     "direction": "lower",
+     "fmt": "pct",
+     "help": "Stored claims that only the second pass produced.",
+     "judge": false
+    },
+    {
+     "id": "support_judge_valid",
+     "label": "Support-judge validity",
+     "group": "reliability",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Support-judge answers schema-valid with exactly n items.",
+     "judge": false
+    },
+    {
+     "id": "output_tokens",
+     "label": "Output tokens",
+     "group": "mechanism",
+     "direction": "lower",
+     "fmt": "tokens",
+     "help": "Candidate output tokens incl. reasoning. No figure: the serve did not report them.",
+     "judge": false
+    }
+   ],
+   "issues": [
+    {
+     "id": "X-JSON",
+     "label": "Invalid JSON after repair",
+     "severity": "critical",
+     "help": "Schema-invalid even after the repair turn."
+    },
+    {
+     "id": "X-TRUNC",
+     "label": "Output truncation",
+     "severity": "major",
+     "help": "Responses cut off at the token limit."
+    },
+    {
+     "id": "X-LOOP",
+     "label": "Repetition runaway",
+     "severity": "critical",
+     "help": "Degenerate repeated output."
+    },
+    {
+     "id": "X-UNSUP",
+     "label": "Unsupported claims",
+     "severity": "major",
+     "help": "Claims not supported by the chunk."
+    },
+    {
+     "id": "X-TRANSL",
+     "label": "Translated surfaces",
+     "severity": "major",
+     "help": "Surfaces or quotes translated instead of verbatim."
+    },
+    {
+     "id": "X-POL",
+     "label": "Polarity double-encoding",
+     "severity": "minor",
+     "help": "Negation encoded twice."
+    },
+    {
+     "id": "X-SCOPE",
+     "label": "Scope dropped",
+     "severity": "minor",
+     "help": "Conditions lost from claims."
+    },
+    {
+     "id": "X-XATTR",
+     "label": "Wrong chunk attribution",
+     "severity": "minor",
+     "help": "Claims emitted under the wrong chunk id."
+    },
+    {
+     "id": "X-EMPTY",
+     "label": "Empty / boilerplate extraction",
+     "severity": "major",
+     "help": "No claims on content chunks, or claims on boilerplate."
+    },
+    {
+     "id": "X-THINK",
+     "label": "Unexpected thinking",
+     "severity": "major",
+     "help": "Reasoning tokens or <think> text where production expects none."
+    },
+    {
+     "id": "X-LANGGAP",
+     "label": "Language collapse",
+     "severity": "major",
+     "help": "One language's headline is below 0.6 x the best language's."
+    },
+    {
+     "id": "S-FEATURE",
+     "label": "Serve feature unsupported",
+     "severity": "major",
+     "help": "The serve rejects or ignores a production request feature."
+    }
+   ]
+  },
+  "generate": {
+   "id": "generate",
+   "endpoint": "km-generate",
+   "title": "Answer composition",
+   "headline": "answer_quality",
+   "unit": "question",
+   "metrics": [
+    {
+     "id": "answer_quality",
+     "label": "Answer Quality",
+     "group": "headline",
+     "direction": "higher",
+     "fmt": "score100",
+     "help": "100 x mean per-question score (completeness + faithfulness; abstention on unanswerables).",
+     "judge": true
+    },
+    {
+     "id": "faithfulness",
+     "label": "Faithfulness",
+     "group": "quality",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Statements supported by their cited sources.",
+     "judge": true
+    },
+    {
+     "id": "completeness",
+     "label": "Completeness",
+     "group": "quality",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Checklist facts covered (partial = 1/2).",
+     "judge": true
+    },
+    {
+     "id": "abstention_accuracy",
+     "label": "Abstention accuracy",
+     "group": "quality",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Correct abstain / answer decisions.",
+     "judge": true
+    },
+    {
+     "id": "contradicted_items",
+     "label": "Items with contradictions",
+     "group": "quality",
+     "direction": "lower",
+     "fmt": "pct",
+     "help": "Answers containing a statement contradicted by its source.",
+     "judge": true
+    },
+    {
+     "id": "draft_pass",
+     "label": "Draft passes citation check",
+     "group": "contract",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "First draft passes post-checks.",
+     "judge": false
+    },
+    {
+     "id": "regen_rate",
+     "label": "Regeneration rate",
+     "group": "contract",
+     "direction": "lower",
+     "fmt": "pct",
+     "help": "Drafts needing the correction turn.",
+     "judge": false
+    },
+    {
+     "id": "flagged_rate",
+     "label": "Flagged answers",
+     "group": "contract",
+     "direction": "lower",
+     "fmt": "pct",
+     "help": "Answers still failing after regeneration.",
+     "judge": false
+    },
+    {
+     "id": "page_only_rate",
+     "label": "Page-only answers",
+     "group": "contract",
+     "direction": "lower",
+     "fmt": "pct",
+     "help": "Cites only pages when chunks exist.",
+     "judge": false
+    },
+    {
+     "id": "language_ok",
+     "label": "Language compliance",
+     "group": "fidelity",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Answer in the target language.",
+     "judge": false
+    },
+    {
+     "id": "empty_or_length",
+     "label": "Empty / truncated",
+     "group": "contract",
+     "direction": "lower",
+     "fmt": "pct",
+     "help": "Empty content or length finishes.",
+     "judge": false
+    },
+    {
+     "id": "keywords_ok",
+     "label": "Keyword extraction",
+     "group": "reliability",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Valid, verbatim, <= 3 terms.",
+     "judge": false
+    },
+    {
+     "id": "translate_ok",
+     "label": "Keyword translation",
+     "group": "reliability",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Valid JSON, all targets.",
+     "judge": false
+    },
+    {
+     "id": "router_ok",
+     "label": "Router fallback",
+     "group": "reliability",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Point/synthesis label recall.",
+     "judge": false
+    },
+    {
+     "id": "map_ok",
+     "label": "Tier-3 map notes",
+     "group": "reliability",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Format and citations in range.",
+     "judge": false
+    },
+    {
+     "id": "title_ok",
+     "label": "Conversation title",
+     "group": "reliability",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "One usable short title line.",
+     "judge": false
+    },
+    {
+     "id": "output_tokens",
+     "label": "Output tokens",
+     "group": "mechanism",
+     "direction": "lower",
+     "fmt": "tokens",
+     "help": "Candidate output tokens incl. reasoning. No figure: the serve did not report them.",
+     "judge": false
+    }
+   ],
+   "issues": [
+    {
+     "id": "G-FAB",
+     "label": "Fabrication behind citations",
+     "severity": "critical",
+     "help": "Unsupported or contradicted statements (OI-779)."
+    },
+    {
+     "id": "G-CITE",
+     "label": "Citation failures",
+     "severity": "major",
+     "help": "Uncited or unresolved citations after regeneration."
+    },
+    {
+     "id": "G-PAGEONLY",
+     "label": "Page-only answers",
+     "severity": "minor",
+     "help": "Ignores raw chunks (OI-791)."
+    },
+    {
+     "id": "G-ZERO",
+     "label": "Zero-assertion answers",
+     "severity": "major",
+     "help": "Answers that state nothing checkable."
+    },
+    {
+     "id": "G-LANG",
+     "label": "Wrong language",
+     "severity": "major",
+     "help": "Answer not in the target language (OI-780)."
+    },
+    {
+     "id": "G-FALSEABST",
+     "label": "False abstention",
+     "severity": "major",
+     "help": "Says the corpus lacks an answer that it has."
+    },
+    {
+     "id": "G-ABSTFAB",
+     "label": "Answers the unanswerable",
+     "severity": "critical",
+     "help": "Fabricates instead of abstaining."
+    },
+    {
+     "id": "G-BUDGET",
+     "label": "Thinking exhausts budget",
+     "severity": "major",
+     "help": "Truncated or empty answers from reasoning."
+    },
+    {
+     "id": "G-SMALLJSON",
+     "label": "Small-call format failures",
+     "severity": "minor",
+     "help": "Keywords / translation / map unparseable."
+    },
+    {
+     "id": "X-THINK",
+     "label": "Unexpected thinking",
+     "severity": "major",
+     "help": "Reasoning tokens or <think> text where production expects none."
+    },
+    {
+     "id": "X-LANGGAP",
+     "label": "Language collapse",
+     "severity": "major",
+     "help": "One language's headline is below 0.6 x the best language's."
+    },
+    {
+     "id": "S-FEATURE",
+     "label": "Serve feature unsupported",
+     "severity": "major",
+     "help": "The serve rejects or ignores a production request feature."
+    }
+   ]
+  },
+  "adjudication": {
+   "id": "adjudication",
+   "endpoint": "km-adjudication",
+   "title": "Entity-merge adjudication",
+   "headline": "utility",
+   "unit": "pair",
+   "metrics": [
+    {
+     "id": "utility",
+     "label": "Adjudication Utility",
+     "group": "headline",
+     "direction": "higher",
+     "fmt": "utility",
+     "help": "Mean per-pair utility: +1 correct, 0 abstain, -3 wrong reject, -10 false merge (max +1.00).",
+     "judge": false
+    },
+    {
+     "id": "false_merges",
+     "label": "False merges (claim-bearing)",
+     "group": "quality",
+     "direction": "lower",
+     "fmt": "count",
+     "help": "Merges of different entities.",
+     "judge": false
+    },
+    {
+     "id": "false_merges_signal",
+     "label": "False merges on containment pairs",
+     "group": "quality",
+     "direction": "lower",
+     "fmt": "count",
+     "help": "Cert rule 1a class; any is disqualifying.",
+     "judge": false
+    },
+    {
+     "id": "merge_recall",
+     "label": "Merge recall",
+     "group": "quality",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "True duplicates merged.",
+     "judge": false
+    },
+    {
+     "id": "reject_precision",
+     "label": "Reject precision",
+     "group": "quality",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Confident rejects that are correct.",
+     "judge": false
+    },
+    {
+     "id": "wrong_rejects",
+     "label": "Wrong rejects",
+     "group": "quality",
+     "direction": "lower",
+     "fmt": "count",
+     "help": "True duplicates rejected (irreversible).",
+     "judge": false
+    },
+    {
+     "id": "coverage",
+     "label": "Coverage",
+     "group": "quality",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Pairs decided (not abstained).",
+     "judge": false
+    },
+    {
+     "id": "agreement",
+     "label": "Agreement with gold",
+     "group": "quality",
+     "direction": "higher",
+     "fmt": "pct",
+     "help": "Decided pairs that match gold.",
+     "judge": false
+    },
+    {
+     "id": "batch_parse_fail",
+     "label": "Batch parse failures",
+     "group": "mechanism",
+     "direction": "lower",
+     "fmt": "pct",
+     "help": "Whole batches unparsed (OI-682).",
+     "judge": false
+    },
+    {
+     "id": "replicate_flip",
+     "label": "Replicate flips",
+     "group": "mechanism",
+     "direction": "lower",
+     "fmt": "pct",
+     "help": "Replicates disagreeing at temperature 0.",
+     "judge": false
+    },
+    {
+     "id": "verifier_nonconfirm",
+     "label": "Verifier non-confirm",
+     "group": "mechanism",
+     "direction": "lower",
+     "fmt": "pct",
+     "help": "Merges demoted by the swap or hypernym verifier.",
+     "judge": false
+    },
+    {
+     "id": "canary_false_merges",
+     "label": "Canary false merges",
+     "group": "reliability",
+     "direction": "lower",
+     "fmt": "count",
+     "help": "False merges on canaries.",
+     "judge": false
+    },
+    {
+     "id": "output_tokens",
+     "label": "Output tokens",
+     "group": "mechanism",
+     "direction": "lower",
+     "fmt": "tokens",
+     "help": "Candidate output tokens incl. reasoning. No figure: the serve did not report them.",
+     "judge": false
+    }
+   ],
+   "issues": [
+    {
+     "id": "A-FM",
+     "label": "False merges",
+     "severity": "major",
+     "help": "Different entities merged."
+    },
+    {
+     "id": "A-WREJ",
+     "label": "Wrong rejects",
+     "severity": "major",
+     "help": "Duplicates rejected (irreversible)."
+    },
+    {
+     "id": "A-BATCH",
+     "label": "Batch parse failures",
+     "severity": "major",
+     "help": "Whole-batch output unparseable."
+    },
+    {
+     "id": "A-FLIP",
+     "label": "Replicate instability",
+     "severity": "minor",
+     "help": "Replicates disagree at temperature 0."
+    },
+    {
+     "id": "A-OVERCONF",
+     "label": "Overconfident errors",
+     "severity": "major",
+     "help": "Errors at high stated confidence."
+    },
+    {
+     "id": "X-THINK",
+     "label": "Unexpected thinking",
+     "severity": "major",
+     "help": "Reasoning tokens or <think> text where production expects none."
+    },
+    {
+     "id": "X-LANGGAP",
+     "label": "Language collapse",
+     "severity": "major",
+     "help": "One language's headline is below 0.6 x the best language's."
+    },
+    {
+     "id": "S-FEATURE",
+     "label": "Serve feature unsupported",
+     "severity": "major",
+     "help": "The serve rejects or ignores a production request feature."
+    }
+   ]
+  }
+ },
+ "languages": [
+  "en",
+  "ru",
+  "zh"
+ ]
+}

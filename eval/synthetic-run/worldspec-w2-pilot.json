@@ -1,0 +1,1016 @@
+{
+  "version": "0.1.0-pilot",
+  "profile": "w2-pilot",
+  "domain": "Fictional maritime cold-chain logistics (reefer containers, refrigeration units, vessels, port terminals, a fictional standards body). PILOT FRAGMENT of the R14 run-corpus world W2 (plan §1.4, owner decision D-2) — 10 of the eventual 150 documents. Every proper noun is invented and is verified disjoint from the real corpus by eval/tools/w2_domain_isolation.py (T-W3).",
+  "render": {
+    "scope_phrases": [
+      {
+        "key": "mode",
+        "value": "transit",
+        "en": "duty: transit",
+        "ru": "режим: транзит"
+      },
+      {
+        "key": "mode",
+        "value": "defrost",
+        "en": "duty: defrost",
+        "ru": "режим: оттайка"
+      }
+    ],
+    "date_frames": {
+      "specification/ru": [
+        "Согласно настоящему стандарту, {attr} для {ent} — {val}.",
+        "{attr_cap} {ent} — {val}.",
+        "Установлено: {attr} для {ent} — {val}."
+      ]
+    },
+    "cell_renders": {
+      "techdoc/en": 3,
+      "techdoc/ru": 3
+    }
+  },
+  "documents": [
+    {
+      "path": "docs/contract/ferrymark-cold-charter-en.md",
+      "source_type": "contract",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "EN cold charter agreement (tier 1) — certification date requirement.",
+      "render": {
+        "title": "# Cold Charter Agreement No. FMK-2026-04",
+        "sections": [
+          "## 1. Subject of the Agreement",
+          "## 2. Certification and Acceptance"
+        ],
+        "narratives": [
+          {
+            "text": "This Cold Charter Agreement is concluded between the operator of the Vaskehavn cold terminal and the charterer of MV Nordfrostr for reefer capacity on the northern rotation.",
+            "mentions": [
+              [
+                "e-term-vaskehavn",
+                "Vaskehavn cold terminal"
+              ],
+              [
+                "e-vessel-nordfrostr",
+                "MV Nordfrostr"
+              ]
+            ]
+          },
+          {
+            "text": "Commissioning support for the Kaltvind KV-880 reefer unit is available from the Vaskehavn cold terminal.",
+            "mentions": [
+              [
+                "e-reefer-kv880",
+                "Kaltvind KV-880 reefer unit"
+              ],
+              [
+                "e-term-vaskehavn",
+                "Vaskehavn cold terminal"
+              ]
+            ],
+            "claims": [
+              {
+                "quote": "Commissioning support for the Kaltvind KV-880 reefer unit is available",
+                "entity_surface": "Kaltvind KV-880 reefer unit",
+                "attribute_surface": "commissioning support",
+                "value_type": "boolean",
+                "value_raw": "Commissioning support for the Kaltvind KV-880 reefer unit is available",
+                "value_norm": "true",
+                "modality": "specification"
+              }
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "declared",
+          "note": "§2.1.1(b) carve-out: the availability sentence is a genuine grounded boolean claim, enumerated here and excluded from the precision denominator by name."
+        }
+      }
+    },
+    {
+      "path": "docs/standard/imcc-7-reefer-integrity-en.md",
+      "source_type": "standard",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "EN standard (tier 1) — the requirement pole of the requirement_gap anomaly.",
+      "render": {
+        "title": "# IMCC-7. Reefer Integrity Requirements for Maritime Cold Chain",
+        "sections": [
+          "## 1. Scope",
+          "## 4. Pull-down Requirements"
+        ],
+        "narratives": [
+          {
+            "text": "This standard, IMCC-7, states integrity requirements for container-mounted reefer units in maritime cold-chain service.",
+            "mentions": [
+              [
+                "e-std-imcc7",
+                "IMCC-7"
+              ]
+            ]
+          },
+          {
+            "text": "The Kaltvind KV-880 reefer unit falls within the scope of IMCC-7.",
+            "mentions": [
+              [
+                "e-reefer-kv880",
+                "Kaltvind KV-880 reefer unit"
+              ],
+              [
+                "e-std-imcc7",
+                "IMCC-7"
+              ]
+            ],
+            "relations": [
+              [
+                "Kaltvind KV-880 reefer unit",
+                "conforms_to",
+                "IMCC-7"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/kv880-datasheet-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "EN datasheet (tier 2) — the specification pole of the requirement_gap anomaly; twinned by the RU passport.",
+      "render": {
+        "title": "# Kaltvind KV-880 Reefer Unit — Technical Datasheet",
+        "sections": [
+          "## Overview",
+          "## Thermal Performance"
+        ],
+        "narratives": [
+          {
+            "text": "The Kaltvind KV-880 is a container-mounted reefer unit built for maritime cold-chain service.",
+            "mentions": [
+              [
+                "e-reefer-kv880",
+                "Kaltvind KV-880"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/kv880s-datasheet-en.md",
+      "source_type": "techdoc",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "EN datasheet for the shallow-plenum variant — near-dupe partner of the KV-880 datasheet.",
+      "render": {
+        "title": "# Kaltvind KV-880S Reefer Unit — Technical Datasheet",
+        "sections": [
+          "## Overview",
+          "## Thermal Performance"
+        ],
+        "narratives": [
+          {
+            "text": "The Kaltvind KV-880S is the shallow-plenum variant of the Kaltvind KV-880 reefer unit and carries its own datasheet.",
+            "mentions": [
+              [
+                "e-reefer-kv880s",
+                "Kaltvind KV-880S"
+              ],
+              [
+                "e-reefer-kv880",
+                "Kaltvind KV-880 reefer unit"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/email/vaskehavn-pulldown-en.eml",
+      "source_type": "email",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "EN rotation email (tier 4).",
+      "render": {
+        "narratives": [
+          {
+            "text": "Here is the pull-down summary from this morning's rotation at the Vaskehavn cold terminal.",
+            "mentions": [
+              [
+                "e-term-vaskehavn",
+                "Vaskehavn cold terminal"
+              ]
+            ]
+          }
+        ],
+        "email": {
+          "From": "Hedda Larsen <h.larsen@vaskehavn-terminal.example>",
+          "To": "Reefer rotation group <rotation@vaskehavn-terminal.example>",
+          "Subject": "Vaskehavn rotation — pull-down and draw",
+          "Date": "Mon, 09 Mar 2026 09:20:00 +0100",
+          "Message-ID": "<20260309-vaskehavn-pulldown-01@vaskehavn-terminal.example>",
+          "greeting": "Team,",
+          "signature": "Regards,\nHedda Larsen\nVaskehavn cold terminal"
+        },
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/chat/reefer-watch-en.txt",
+      "source_type": "chat",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "EN reefer watch transcript (tier 4) — the scoped pole of the 'none' scope trap.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Reefer watch handover for MV Nordfrostr is done.",
+            "mentions": [
+              [
+                "e-vessel-nordfrostr",
+                "MV Nordfrostr"
+              ]
+            ]
+          }
+        ],
+        "chat": {
+          "nicks": [
+            "h.larsen",
+            "t.brekke",
+            "o.mundal"
+          ],
+          "fillers": [
+            "ack",
+            "noted",
+            "will do"
+          ]
+        },
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/paper/kryolapse-field-study-en.md",
+      "source_type": "paper",
+      "language": "en",
+      "format": "text",
+      "owner": "generator",
+      "description": "EN field study (tier 3) — carries both poles of the scope_mismatch trap.",
+      "render": {
+        "title": "# Kryolapse Excursions in Maritime Reefer Rotations: A Two-Terminal Study",
+        "sections": [
+          "## Abstract",
+          "## Method",
+          "## Results"
+        ],
+        "narratives": [
+          {
+            "text": "We report field observations collected aboard MV Nordfrostr and at the Vaskehavn cold terminal.",
+            "mentions": [
+              [
+                "e-vessel-nordfrostr",
+                "MV Nordfrostr"
+              ],
+              [
+                "e-term-vaskehavn",
+                "Vaskehavn cold terminal"
+              ]
+            ]
+          },
+          {
+            "text": "A kryolapse excursion is the loss of set-point control that this study measures.",
+            "mentions": [
+              [
+                "e-conc-kryolapse",
+                "kryolapse excursion"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/techdoc/kv880-pasport-ru.md",
+      "source_type": "techdoc",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "twin_of": "docs/techdoc/kv880-datasheet-en.md",
+      "description": "RU passport — the RU/EN twin of the KV-880 datasheet (same fact, both languages).",
+      "render": {
+        "title": "# Паспорт изделия. Рефрижераторная установка Кальтвинд КВ-880",
+        "sections": [
+          "## Общие сведения",
+          "## Тепловые характеристики"
+        ],
+        "narratives": [
+          {
+            "text": "Кальтвинд КВ-880 — контейнерная рефрижераторная установка для морской холодовой цепи.",
+            "mentions": [
+              [
+                "e-reefer-kv880",
+                "Кальтвинд КВ-880"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/standard/imcc-7-tselostnost-ru.md",
+      "source_type": "standard",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "RU standard (tier 1) — the RU pole of the cross-language hard contradiction.",
+      "render": {
+        "title": "# ИМКК-7. Требования к целостности рефрижераторных установок",
+        "sections": [
+          "## 1. Область применения",
+          "## 4. Требования к выходу на режим"
+        ],
+        "narratives": [
+          {
+            "text": "Настоящий стандарт ИМКК-7 распространяется на контейнерные рефрижераторные установки морской холодовой цепи.",
+            "mentions": [
+              [
+                "e-std-imcc7",
+                "ИМКК-7"
+              ]
+            ]
+          }
+        ],
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    },
+    {
+      "path": "docs/chat/vakhta-reefer-ru.txt",
+      "source_type": "chat",
+      "language": "ru",
+      "format": "text",
+      "owner": "generator",
+      "description": "RU watch transcript (tier 4) — the unscoped pole of the 'none' scope trap.",
+      "render": {
+        "narratives": [
+          {
+            "text": "Приняли вахту по рефрижераторам на терминале Васкехавн.",
+            "mentions": [
+              [
+                "e-term-vaskehavn",
+                "Васкехавн"
+              ]
+            ]
+          }
+        ],
+        "chat": {
+          "nicks": [
+            "а.орлова",
+            "в.степанов",
+            "и.голубев"
+          ],
+          "fillers": [
+            "принято",
+            "ок, спасибо",
+            "понял"
+          ]
+        },
+        "scaffold_sterility": {
+          "mode": "sterile"
+        }
+      }
+    }
+  ],
+  "entities": [
+    {
+      "id": "e-reefer-kv880",
+      "canonical_name": "Kaltvind KV-880 reefer unit",
+      "entity_class": "instance",
+      "type": "component",
+      "ru_noun": "установки",
+      "aliases": [
+        {
+          "alias": "KV-880",
+          "language": "en"
+        },
+        {
+          "alias": "Кальтвинд КВ-880",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {
+        "model_no": "KV-880"
+      }
+    },
+    {
+      "id": "e-reefer-kv880s",
+      "canonical_name": "Kaltvind KV-880S reefer unit",
+      "entity_class": "instance",
+      "type": "component",
+      "ru_noun": "установки",
+      "aliases": [
+        {
+          "alias": "KV-880S",
+          "language": "en"
+        },
+        {
+          "alias": "Кальтвинд КВ-880С",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {
+        "model_no": "KV-880S"
+      }
+    },
+    {
+      "id": "e-term-vaskehavn",
+      "canonical_name": "Vaskehavn cold terminal",
+      "entity_class": "instance",
+      "type": "facility",
+      "ru_noun": "терминала",
+      "aliases": [
+        {
+          "alias": "Васкехавн",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-vessel-nordfrostr",
+      "canonical_name": "MV Nordfrostr",
+      "entity_class": "instance",
+      "type": "vessel",
+      "ru_noun": "судна",
+      "aliases": [
+        {
+          "alias": "Нордфростр",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-std-imcc7",
+      "canonical_name": "IMCC-7",
+      "entity_class": "instance",
+      "type": "standard",
+      "ru_noun": "стандарта",
+      "aliases": [
+        {
+          "alias": "ИМКК-7",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    },
+    {
+      "id": "e-conc-kryolapse",
+      "canonical_name": "kryolapse excursion",
+      "entity_class": "concept",
+      "type": "phenomenon",
+      "aliases": [
+        {
+          "alias": "криолапс",
+          "language": "ru"
+        }
+      ],
+      "identifiers": {}
+    }
+  ],
+  "attributes": [
+    {
+      "name": "setpoint_temp_max",
+      "value_type": "quantity",
+      "unit": "°C",
+      "tolerance": {
+        "rel": 0.05
+      },
+      "surface": {
+        "en": "maximum set-point temperature",
+        "ru": "максимальная уставка температуры"
+      },
+      "bounds_envelope": {
+        "min": -25,
+        "max": -15
+      }
+    },
+    {
+      "name": "pulldown_time_max",
+      "value_type": "quantity",
+      "unit": "h",
+      "tolerance": {
+        "rel": 0.05
+      },
+      "surface": {
+        "en": "maximum pull-down time",
+        "ru": "максимальное время выхода на режим"
+      }
+    },
+    {
+      "name": "power_draw",
+      "value_type": "quantity",
+      "unit": "kW",
+      "tolerance": {
+        "rel": 0.05
+      },
+      "surface": {
+        "en": "power draw",
+        "ru": "потребляемая мощность"
+      }
+    },
+    {
+      "name": "holdover_time_min",
+      "value_type": "quantity",
+      "unit": "h",
+      "tolerance": {
+        "rel": 0.05
+      },
+      "surface": {
+        "en": "minimum holdover time",
+        "ru": "минимальное время автономности"
+      }
+    },
+    {
+      "name": "certification_date",
+      "value_type": "date",
+      "tolerance": {
+        "days": 30
+      },
+      "frame_family": "date",
+      "surface": {
+        "en": "certification date",
+        "ru": "дата сертификации"
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-w001",
+      "entity": "e-reefer-kv880",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-18 °C",
+      "value_norm": {
+        "mag": -18,
+        "unit": "°C",
+        "si": -18
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/kv880-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-w002",
+      "entity": "e-reefer-kv880",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-18 °C",
+      "value_norm": {
+        "mag": -18,
+        "unit": "°C",
+        "si": -18
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/techdoc/kv880-pasport-ru.md"
+      ]
+    },
+    {
+      "id": "f-w003",
+      "entity": "e-reefer-kv880",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-17.5 °C",
+      "value_norm": {
+        "mag": -17.5,
+        "unit": "°C",
+        "si": -17.5
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/chat/reefer-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-w010",
+      "entity": "e-reefer-kv880",
+      "attribute": "pulldown_time_max",
+      "value_raw": "6 h",
+      "value_norm": {
+        "mag": 6,
+        "unit": "h",
+        "si": 21600
+      },
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/standard/imcc-7-reefer-integrity-en.md"
+      ]
+    },
+    {
+      "id": "f-w011",
+      "entity": "e-reefer-kv880",
+      "attribute": "pulldown_time_max",
+      "value_raw": "8 h",
+      "value_norm": {
+        "mag": 8,
+        "unit": "h",
+        "si": 28800
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/kv880-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-w020",
+      "entity": "e-term-vaskehavn",
+      "attribute": "power_draw",
+      "value_raw": "42.0 kW",
+      "value_norm": {
+        "mag": 42.0,
+        "unit": "kW",
+        "si": 42000
+      },
+      "modality": "observation",
+      "scope": {
+        "mode": "transit"
+      },
+      "language": "en",
+      "docs": [
+        "docs/chat/reefer-watch-en.txt"
+      ]
+    },
+    {
+      "id": "f-w021",
+      "entity": "e-term-vaskehavn",
+      "attribute": "power_draw",
+      "value_raw": "43,0 кВт",
+      "value_norm": {
+        "mag": 43.0,
+        "unit": "kW",
+        "si": 43000
+      },
+      "modality": "observation",
+      "language": "ru",
+      "docs": [
+        "docs/chat/vakhta-reefer-ru.txt"
+      ]
+    },
+    {
+      "id": "f-w030",
+      "entity": "e-reefer-kv880s",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-12 °C",
+      "value_norm": {
+        "mag": -12,
+        "unit": "°C",
+        "si": -12
+      },
+      "modality": "observation",
+      "scope": {
+        "mode": "defrost"
+      },
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ]
+    },
+    {
+      "id": "f-w031",
+      "entity": "e-reefer-kv880s",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-18 °C",
+      "value_norm": {
+        "mag": -18,
+        "unit": "°C",
+        "si": -18
+      },
+      "modality": "observation",
+      "scope": {
+        "mode": "transit"
+      },
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ]
+    },
+    {
+      "id": "f-w040",
+      "entity": "e-reefer-kv880",
+      "attribute": "power_draw",
+      "value_raw": "9.4 kW",
+      "value_norm": {
+        "mag": 9.4,
+        "unit": "kW",
+        "si": 9400
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/email/vaskehavn-pulldown-en.eml"
+      ]
+    },
+    {
+      "id": "f-w050",
+      "entity": "e-reefer-kv880",
+      "attribute": "certification_date",
+      "value_raw": "30 September 2026",
+      "value_norm": "2026-09-30",
+      "modality": "requirement",
+      "language": "en",
+      "docs": [
+        "docs/contract/ferrymark-cold-charter-en.md"
+      ]
+    },
+    {
+      "id": "f-w051",
+      "entity": "e-std-imcc7",
+      "attribute": "certification_date",
+      "value_raw": "15 января 2026",
+      "value_norm": "2026-01-15",
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/standard/imcc-7-tselostnost-ru.md"
+      ]
+    },
+    {
+      "id": "f-w060",
+      "entity": "e-reefer-kv880s",
+      "attribute": "pulldown_time_max",
+      "value_raw": "7 h",
+      "value_norm": {
+        "mag": 7,
+        "unit": "h",
+        "si": 25200
+      },
+      "modality": "specification",
+      "language": "en",
+      "docs": [
+        "docs/techdoc/kv880s-datasheet-en.md"
+      ]
+    },
+    {
+      "id": "f-w061",
+      "entity": "e-reefer-kv880s",
+      "attribute": "pulldown_time_max",
+      "value_raw": "10 ч",
+      "value_norm": {
+        "mag": 10,
+        "unit": "h",
+        "si": 36000
+      },
+      "modality": "specification",
+      "language": "ru",
+      "docs": [
+        "docs/standard/imcc-7-tselostnost-ru.md"
+      ]
+    },
+    {
+      "id": "f-w080",
+      "entity": "e-vessel-nordfrostr",
+      "attribute": "holdover_time_min",
+      "value_raw": "36 h",
+      "value_norm": {
+        "mag": 36,
+        "unit": "h",
+        "si": 129600
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ]
+    },
+    {
+      "id": "f-w081",
+      "entity": "e-conc-kryolapse",
+      "attribute": "holdover_time_min",
+      "value_raw": "24 h",
+      "value_norm": {
+        "mag": 24,
+        "unit": "h",
+        "si": 86400
+      },
+      "modality": "principle",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "Handbooks give the {attr} for a {ent} as {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "Reference practice puts the {attr} during a {ent} at {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "As a rule, a {ent} is survivable while the {attr} holds at {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "The accepted {attr} for a {ent} is {val}.",
+          "mention_surface": "kryolapse excursion"
+        }
+      ]
+    },
+    {
+      "id": "f-w082",
+      "entity": "e-conc-kryolapse",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-20 °C",
+      "value_norm": {
+        "mag": -20,
+        "unit": "°C",
+        "si": -20,
+        "min": -25,
+        "max": -15
+      },
+      "modality": "principle",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "The reference envelope for a {ent} centres the {attr} on {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "Handbooks place the {attr} for a {ent} at {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "For a {ent}, the accepted {attr} is {val}.",
+          "mention_surface": "kryolapse excursion"
+        }
+      ]
+    },
+    {
+      "id": "f-w083",
+      "entity": "e-conc-kryolapse",
+      "attribute": "setpoint_temp_max",
+      "value_raw": "-8 °C",
+      "value_norm": {
+        "mag": -8,
+        "unit": "°C",
+        "si": -8
+      },
+      "modality": "observation",
+      "language": "en",
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "render": [
+        {
+          "template": "One logged {ent} sat at a {attr} of {val}, outside the reference envelope.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "During the worst {ent}, the {attr} reached {val}.",
+          "mention_surface": "kryolapse excursion"
+        },
+        {
+          "template": "The most severe {ent} recorded a {attr} of {val}.",
+          "mention_surface": "kryolapse excursion"
+        }
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "an-w001",
+      "kind": "contradiction",
+      "note": "Cross-document requirement_gap: IMCC-7 requires <= 6 h pull-down, the KV-880 datasheet specifies 8 h.",
+      "expected_tension": "requirement_gap",
+      "cross_language": false,
+      "fact_ids": [
+        "f-w010",
+        "f-w011"
+      ],
+      "docs": [
+        "docs/standard/imcc-7-reefer-integrity-en.md",
+        "docs/techdoc/kv880-datasheet-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-w002",
+      "kind": "contradiction",
+      "note": "Cross-language hard contradiction: the EN KV-880S datasheet specifies 7 h pull-down, the RU standard specifies 10 ч.",
+      "expected_tension": "hard",
+      "cross_language": true,
+      "fact_ids": [
+        "f-w060",
+        "f-w061"
+      ],
+      "docs": [
+        "docs/techdoc/kv880s-datasheet-en.md",
+        "docs/standard/imcc-7-tselostnost-ru.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-w010",
+      "kind": "scope_trap",
+      "note": "Scope trap (recall arm): two KV-880S set-point observations that differ only because their duty scopes differ. Must mint scope_mismatch, never 'hard'.",
+      "expected_tension": "scope_mismatch",
+      "cross_language": false,
+      "fact_ids": [
+        "f-w030",
+        "f-w031"
+      ],
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": false,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-w011",
+      "kind": "scope_trap",
+      "note": "Scope trap (PRECISION arm): cross-language terminal draw that LOOKS contradictory (42.0 kW vs 43,0 кВт, one scoped one not) but agrees within the engine's own tolerance. Must mint NOTHING.",
+      "expected_tension": "none",
+      "cross_language": true,
+      "fact_ids": [
+        "f-w020",
+        "f-w021"
+      ],
+      "docs": [
+        "docs/chat/reefer-watch-en.txt",
+        "docs/chat/vakhta-reefer-ru.txt"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": false
+    },
+    {
+      "id": "an-w020",
+      "kind": "near_dupe",
+      "note": "DECLARATION-ONLY (review wave 1, M3). The KV-880 and KV-880S datasheets are related, not near-identical: they share ZERO facts and ~32% shingle similarity, so this row exercises NEITHER dedupe NOR corroboration clustering — it only proves the near_dupe kind validates and registers. The paired render mode that makes a near-dupe measurable (base document + one declared divergence) is T-W7, wave 2. Nothing may be scored against this row as if near-dupe behaviour had been measured.",
+      "divergence": "value",
+      "docs": [
+        "docs/techdoc/kv880-datasheet-en.md",
+        "docs/techdoc/kv880s-datasheet-en.md"
+      ],
+      "coverage": "declared-only"
+    },
+    {
+      "id": "an-w030",
+      "kind": "cross_script_twin",
+      "note": "Kaltvind KV-880 appears as a Latin canonical name and a Cyrillic RU alias across the twinned datasheet/passport pair.",
+      "entities": [
+        "e-reefer-kv880"
+      ]
+    },
+    {
+      "id": "an-w003",
+      "kind": "contradiction",
+      "note": "bounds_anomaly: an observed kryolapse set-point of -8 °C falls OUTSIDE the principle pole's declared {min:-25, max:-15} envelope. Exercises WsAttribute.bounds_envelope and the principle-pole min/max value_norm.",
+      "expected_tension": "bounds_anomaly",
+      "cross_language": false,
+      "fact_ids": [
+        "f-w082",
+        "f-w083"
+      ],
+      "docs": [
+        "docs/paper/kryolapse-field-study-en.md"
+      ],
+      "scope_compatible": true,
+      "bounds_exceeded": true
+    }
+  ]
+}

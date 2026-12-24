@@ -1,0 +1,14 @@
+{
+ "files": {
+  "eval/gold/frozen/extraction-9720f025/extraction/manifest.json": "3ab10abdfd4ae5a2e40e86018bd4c67f3b7294f89e2f47e7327cabda595771e3",
+  "eval/gold/frozen/extraction-9720f025/extraction/passages-authored.jsonl": "2627d48b289762bbb67c0409db90931b4ad4f99b448b0eddf7bdaf0ed32fb00d",
+  "eval/gold/frozen/extraction-9720f025/extraction/passages-zh.jsonl": "ce69d773dc4ccb5547ef25e69dfb8d1758c257f16e1b3dd991ba61bc3bb900f3",
+  "eval/gold/frozen/extraction-9720f025/extraction/passages.jsonl": "e97bdaf78a78fcc9e53f067a2885e04f41ff2648f76392f5c125f06dfb0ef422",
+  "eval/tools/fact_match_c0/draw_g.py": "365e4570c1a7bb5d2ff465a59856fb7f73f5752163451459a843ee81593570eb"
+ },
+ "note": "eval/packs/fact-match/PREREG-w1-matcher-r3-REVNOTE-20261222.txt",
+ "revision": "r3 revision note 2026-12-22",
+ "supersedes_for_draw_g": {
+  "eval/tools/fact_match_c0/draw_g.py": "66bd5cc2a0c335822a35239ea048ba6a6304fe7c44ac1931d69bb42e5cc09307"
+ }
+}

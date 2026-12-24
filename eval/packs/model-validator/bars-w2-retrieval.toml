@@ -1,0 +1,423 @@
+# E6 model-stack validator — PRE-REGISTERED BARS for window `w2-retrieval`.
+#
+# SHAPES now. Copied from `bars-template.toml` and shipped UNPINNED and INERT on purpose: this
+# window has not been pre-registered yet, and an unpinned file must never be mistakable for a
+# pinned one. The numbers are pinned at that window's D-IMPL-183 pre-execution review, AFTER its
+# incumbent baseline exists and BEFORE any candidate `arm-register`, in a commit tagged
+# `e6-pin-w2-retrieval`.
+#
+# One file per window, because the pin is anchored in git: `check_git_freeze` refuses any commit
+# after a window's tag that touches THAT window's bars or overlay. Writing this window's numbers
+# into another window's file would be exactly such a commit, and would make every future render
+# of the earlier window refuse ([B1]/[V5]/[N4]).
+#
+# Its comparator is `oi144-scope/aliases-overlay-w2-retrieval.json`, shipped EMPTY (`{}`)
+# for the same reason. `[meta].overlay_sha256` is the sha of that file at the pin.
+#
+# The prose statement of every rule below is `PREREG-e6.md`; where the two disagree, THIS FILE is
+# what the code reads and the prose is the defect.
+
+[meta]
+# ---- PIN AUTHORED, session 88 (2026-09-14), lane P. ⚠ THE PIN IS NOT COMPLETE: with this
+# `[meta]`, `bars.require_pinned` still REFUSES, naming five `[tier2]` rows that hold their
+# shipped inert value and are not named below — the ONE gated row
+# (`task_language_policy_violations`, owner ruling R8) whose PREREG-e6-w2 §4.3 (c) and (d) are
+# recorded as OWED, and the four `report_only` rows an inert naming would strip the numbers off.
+# Both are recorded in `PREREG-e6-w2.md` §6 "pin record (session 88)" as findings P-1 and P-2,
+# and neither is a bound this lane may move. The tag is the CONTROLLER's act after a Fable
+# verify; it is not created or pushed here.
+#
+# The pin record — every citation behind the values
+# below — is `PREREG-e6-w2.md` §6 "pin record (session 88)". This block, and ONLY this block,
+# is what the pin commit changes: no bound, no `[soak]` number, no `[verdict]` key and no
+# `[gates]` row moves at the pin (owner rulings R7/R8 stand as landed, and S88-R3 keeps the
+# file's R7 shape). The gated set stays exactly R8's.
+pinned = true
+pinned_utc = "2026-09-14T22:16:16Z"   # RFC-3339 UTC, TZ-AWARE; every incumbent number must be scored BEFORE this
+                             #   Incumbent legs, all earlier: tier0 15:31:47Z, retrieval 17:12:43Z,
+                             #   task 17:12:44Z, surge 17:33:52Z (their own `ran_utc`/`scored_utc`).
+                             #   `ceiling_probe.py --all` ran between the last leg and this stamp and
+                             #   REFUSED by design — the w2 file is `[scope]` schema 1 and the probes
+                             #   are a schema-2 refusal (plan §2.5 [Y4]); carrier
+                             #   `eval/reports/session-88/e6/w2-retrieval/ceiling-probe-incumbent.log`.
+pinned_commit = "2f99de0701c64118c7d817e823da7d81110faabd"
+                             # the PARENT of the pin commit — main's HEAD when this line was written
+                             #   (the pin commit is made ON TOP of it), and an ancestor of every
+                             #   candidate arm record's `commit`
+pin_tag = "e6-pin-w2-retrieval"
+                             # the ANNOTATED tag on the pin commit: `e6-pin-<window>`, e.g.
+                             #   `e6-pin-w2-retrieval`. This is the freeze's anchor outside the run root
+baseline_run = "eval/reports/session-88/e6/w2-retrieval/w2-retrieval/incumbent"
+                             # …/w2-retrieval/incumbent — the ONE baseline this pin was set against.
+                             #   Spelled in FULL, arm directory included: `scorecard._same_run_dir`
+                             #   compares this string against the incumbent ARM directory actually
+                             #   read, and a trailing `<window>/<arm>` match was withdrawn (Fable B1).
+                             #   The doubled `w2-retrieval/w2-retrieval` is the run root followed by
+                             #   the window subdirectory, which is how the run root was laid down.
+overlay_sha256 = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+                             # sha256 of oi144-scope/aliases-overlay-w2-retrieval.json at the pin [N-5]
+                             #   — the file is `{}\n`, shipped empty on purpose (this window runs no
+                             #   scope probe, so it has no aliases to overlay).
+baseline_scope_raw_sha256 = ""  # sha256 of the incumbent's scope/raw.jsonl AT THE PIN [M1]. The
+                             #   post-pin scope re-score is exempt from the incumbent stamp rule ONLY
+                             #   against THIS log; without it a `scope --resume` after the pin buys new
+                             #   model time into the baseline and still satisfies the exemption.
+                             #   LEFT BLANK, and that is the pre-registered state for THIS window:
+                             #   window 2 runs no OI-144 scope probe ([verdict].swap_requires_scope_rating
+                             #   is absent), so there is no scope/raw.jsonl to pin and no post-pin
+                             #   re-score exemption to scope. `require_pinned` SKIPS the check by that
+                             #   carrier and prints the skip (audit row 41, owner ruling S88-R3 option
+                             #   (b)); a `"0"*64` sentinel here would assert nothing about anything.
+deliberately_inert = [       # `<section>.<name>` keys knowingly left at their shipped value [M4].
+                             # Each is a bound nothing can breach or a floor nothing can miss, left
+                             # where it is as a WRITTEN ACT. Per-row rationale: PREREG-e6-w2 §6 pin
+                             # record. `bars.is_inert` requires BOTH halves — named here AND at the
+                             # shipped value — so none of these can be a kill switch over a chosen
+                             # number, and none of them is gated (`gated_bars` excludes them).
+    # --- the TEN inherited INGESTION rows. No window-2 leg emits any of them: the extract
+    # engines are not served on this plane at all, and `--legs` on w2 refuses the suites,
+    # stability, realcorpus, ocr and throughput legs before any plane call (lane T4). Owner
+    # ruling S88-R3 option (b): the code honours this naming (status `inert`, no withhold).
+    "tier2.extraction_f1",
+    "tier2.resolution",
+    "tier2.contradiction",
+    "tier2.stability_jaccard",
+    "tier2.realcorpus_floor",
+    "tier2.ocr_clean_median_cer",
+    "tier2.ocr_empty_output_pages",
+    "tier2.ocr_near_blank_pages",
+    "tier2.throughput_per_stream",
+    "tier2.throughput_abs_floor",
+    # --- the surge placeholder, report-only by owner CHARTER (D-IMPL-278 decision 1: the surge
+    # instrument is never a verdict, a threshold or a `km.strata_gates` row). Settled as LEFT
+    # INERT at session 86 lane H2, which the row's own note above records. It renders REPORT,
+    # not INERT — `_as_report` re-stamps it after the inert row is built — so naming it costs
+    # the reader nothing.
+    # NOT named: tier2.surge_placeholder, task_fact_score, task_provenance_score, provenance_verified_fraction,
+    # ttft_p90_ms, task_language_policy_violations — every report_only row keeps its READING (lane P2: naming a
+    # report-only row inert is refused at the pin, because it would delete the reading).
+    #
+    # ⚠ NOT NAMED HERE, and the omission is the written act: `tier2.task_fact_score`,
+    # `tier2.task_provenance_score`, `tier2.provenance_verified_fraction` and
+    # `tier2.ttft_p90_ms`. All four are `report_only = true` by owner ruling R8, and all four
+    # still sit at their shipped inert value — so `require_pinned`'s M4 rule REFUSES this file
+    # naming them. Naming them is nevertheless the WRONG repair: `scorecard._inert_or_foreign_row`
+    # short-circuits on `bars.is_inert` BEFORE the leg is read, so an inert naming renders each
+    # row with `candidate = None` / `incumbent = None` — and R8's own shape, written on the rows
+    # above, is that a report-only row "renders with its numbers and NO verdict word". Naming
+    # them would delete exactly the readings the ruling exists to keep visible (demonstrated:
+    # `test_the_window_2_quality_rows_read_the_leg_the_writer_actually_writes`,
+    # `test_a_report_only_row_renders_no_verdict_word`, `test_the_ttft_row_names_why_no_leg_emits_it`
+    # all fail on the named variant and pass on this one). Choosing a NUMBER is equally closed:
+    # a report-only row has no bar. The exit is a `report_only` exemption in the M4 rule — a CODE
+    # change, and not this lane's to make. Recorded as finding P-2 in `PREREG-e6-w2.md` §6 pin
+    # record and in the lane report.
+    #
+    # --- the three `[scope]` keys. This window runs NO OI-144 scope probe
+    # ([verdict].swap_requires_scope_rating is absent, PREREG-e6-w2 §4.6), so no leg emits a
+    # scope reading, `scorecard._scope_rating` returns NONE and withholds nothing, and
+    # `require_pinned` SKIPS the [M9] `emission_recall_floor_high > 0` refusal by that same
+    # carrier (audit row 42 / OI-416, settled by owner ruling S88-R3 option (b)). Choosing a
+    # number for a bar on a reading nobody takes would be inventing a bar; the M4 rule still
+    # requires the leaving-them-there to be WRITTEN, which is this.
+    "scope.emission_recall_floor_high",
+    "scope.control_leakage_ceiling",
+    "scope.anchor_delta_regression_bound",
+]
+
+[soak]                       # the SERVING SOAK's load (OI-289 / `PREREG-e6-w2.md` [OPEN-2]).
+                             # NOT a bar: no verdict is rendered off it and the scorecard never
+                             # reads it. It is where this window's soak pre-registers the load
+                             # its door compares a `soak.json` against, because the two INGESTION
+                             # windows carry theirs as module constants (`soak.REQUIRED_*` = 16 /
+                             # 8 / 2, PREREG-e6-1b §9 refusals 8 and 10) and those are extraction
+                             # numbers: on this plane `km-extract` is not served at all, so a w2
+                             # soak run against them would either fail for the wrong reason or
+                             # assert nothing. `soak.WINDOW_LOAD["w2-retrieval"]` is None on
+                             # purpose, so `window_load` reads the FOUR keys below (`bars.SOAK_KEYS`)
+                             # and refuses with "UNRULED — owner act 13" if any is missing;
+                             # `bars.require_pinned` refuses a PINNED file in that state. They are
+                             # present and ruled — see the R6 note immediately below.
+                             #
+                             # ⚠ RULED 2026-09-14 (session 87, owner act 13 = ruling R6,
+                             # `eval/reports/session-87/owner-rulings.md`). The numbers below are
+                             # the OWNER's, not a lane's; the two shipped-state tests that
+                             # asserted the section was UNRULED were re-classified in the same
+                             # commit (they now assert these values), as R6 consequence (d)
+                             # requires.
+generate_width = 12          # concurrent composer-shaped requests held on `km-generate`.
+                             #   Owner-RAISED from the recommended 8 (R6): the `km-generate`
+                             #   per-engine DISPATCHER CAP is raised to 12 for the actual
+                             #   window-2 runs too (km.toml [dispatch.engines]."km-generate"
+                             #   cap = 12), so the soak holds the production admission shape and
+                             #   not a narrower one. CONSEQUENCE (b), recorded: a cap above the
+                             #   engine's own `--max-num-seqs` measures vLLM's queue rather than
+                             #   the engine, so BOTH arms are served with `--max-num-seqs 12`
+                             #   (today's serve carries 8 — `eval/reports/session-86/e6-w2/
+                             #   fit-census.md`) and the INCUMBENT is re-served with it before
+                             #   its bracket.
+applied_load_floor = 0.1     # completed generate requests per minute-under-load PER WIDTH UNIT.
+                             #   A RATE, not a count, so one ruled number reads against a
+                             #   0.5-minute dry run and the 120-minute soak alike: the required
+                             #   tally is ceil(R x width x minutes), never below 1. The ingestion
+                             #   door's refusal 9 ("requests.extract == 0") is this floor's
+                             #   degenerate case, and too weak here — one answer in two hours
+                             #   would clear it.
+                             #   ⚠ ARITHMETIC. The RULING is "12 completed requests per width
+                             #   slot over the 120-minute hold" (R6). The code's unit is the
+                             #   RATE, so:
+                             #       R = 12 requests / width / 120 min = 0.1 req/min/width
+                             #   and `soak.required_generate_requests` multiplies it back out:
+                             #       ceil(0.1 x 12 width x 120 min) = ceil(144.0) = 144 requests
+                             #   i.e. exactly 12 per width slot, the ruled floor.
+                             #   It is an APPLIED-LOAD floor and NEVER a speed bar: what it
+                             #   proves is that every width slot was continuously occupied, and
+                             #   it sits deliberately far below any healthy serve (the dry run
+                             #   measured ~0.8 req/min/width; a thinking-heavy candidate
+                             #   spending the whole 8,192-token budget at ~25 tok/s still gives
+                             #   ~0.18 req/min/width, 1.8x this floor). Throughput has its own
+                             #   pre-registered home in [tier2] `min_decode_tps` /
+                             #   `throughput_*`; a floor that failed a healthy-but-slower
+                             #   candidate would be a throughput gate wearing a precondition's
+                             #   clothes. The rate unit is a convenience for reading dry runs,
+                             #   not a throughput claim.
+attested_engines = 4         # how many of the window's four aliases (`km-generate`, `km-rerank`,
+                             #   the two retrieval embedders) the DISPATCHER must report serving.
+                             #   All four: a retrieval answer is composed across the whole plane,
+                             #   and a rerank engine restarted at minute 60 is as much a moved
+                             #   serve as the generator is. Derived from the snapshot at write
+                             #   time, never from the length of a flag (round-3 F1, carried
+                             #   over).
+empty_answer_max_fraction = 0.25   # OI-409, pre-registered NOW (R6). The generation soak tallies
+                             #   `LLMEmptyAnswer` SEPARATELY from transport failures: at the
+                             #   production 51,465-token turn (KEPT at that size by R6) a request
+                             #   can spend the whole 8,192-token reasoning budget on the trace and
+                             #   return EMPTY at finish_reason=length, which km.common.llm's
+                             #   D-IMPL-13 defence raises after one retry. That is a property of
+                             #   the PROMPT SIZE this soak chose, not of whether the serve held.
+                             #   Refusal 7 (any non-zero `requests.errors`) is deliberately NOT
+                             #   relaxed — it stays the WEDGED-serve door and now refuses TRANSPORT
+                             #   failures only. The empty share gets its OWN refusal against this
+                             #   bound: floor(0.25 x requests.generate) tolerated, above it refuses.
+                             #   Measured shape behind the number: both session-86 dry runs recorded
+                             #   1 of 8 = 0.125, so 0.25 is 2x the observed rate and still refuses a
+                             #   serve that has stopped answering usefully at all. A FRACTION, so
+                             #   `bars.load` refuses a value > 1.
+
+[scope]                      # design §1.5
+symmetry_metric = "symmetry_all_labels"  # [N-3] the design-literal variant; `symmetry` (matched >= 1) is reported, never gated
+symmetry_margin_over_incumbent = 0.0     # HIGH: cand.<symmetry_metric> >= inc.<symmetry_metric> + margin
+emission_recall_floor_high = 0.0         # MUST be > 0 at the pin [M9]: symmetry_all_labels counts an
+                                         #   agreeing EMPTY pair as agreement, so a silent model scores
+                                         #   1.0; this floor is the only bar silence fails
+control_leakage_ceiling = 1.0
+anchor_delta_regression_bound = -1.0     # cand.anchor - inc.anchor < bound ⇒ at most MODERATE (design §1.5)
+directional_family_n = 10                # per-family cells below this n are DIRECTIONAL ONLY, and labelled so
+
+[tier1]                      # minimum BENEFIT deltas vs incumbent for a Tier-1 arm to count as a benefit [M10c]
+gfail_fabricated_min_improvement = 0.0    # [M11] on `fabricated_rate` (failed AND absent from canon).
+                                         #   Was `gfail_not_in_canon_min_improvement`, which named a metric
+                                         #   no scorer emits: `not-in-canon` covers BOTH a fabricated quote and
+                                         #   an ambiguous one that IS in canon, and only the first is the defect.
+polarity_double_encoding_min_improvement = 0.0
+collapse_new_binding_kinds_max = 0       # a FLAG threshold, not a benefit
+
+[tier2]                      # each bound carries its OWN tolerance [M10b][rM10]: a breach within `tolerance` of the bound
+                             # is a CONDITION (SWAP-WITH-CONDITIONS eligible); beyond it, a NO-SWAP. abs-max/abs-min: tolerance 0 always.
+                             #
+                             # `file` / `metric` / `higher_is_better` are part of the pin [M5]: WHICH key a
+                             # bound is compared on is itself a bar. Before the review fold they lived in a
+                             # scorecard constant the sha does not cover, so swapping the metric moved a
+                             # pre-registered bar without moving its sha. The scorecard cross-checks the file
+                             # it opened against `file`, and an arm pair whose RESOLVED metric names differ
+                             # is unmeasured (never silently comparable).
+                             #
+                             # The FIELD NAMES below are L5-fix's (session 68): a bound names the exact
+                             # key it reads, and the scorecard voids a row whose file says the reading is
+                             # not evidence (`voided` / `fence_present: false` / `timed_out` /
+                             # `report_is_for_suite: false` on a suite; `chunks_errored` on realcorpus;
+                             # `streams != width` on throughput).
+extraction_f1 = { bound = -1.0, kind = "abs-delta", tolerance = 0.0, file = "tier2/extraction.json", metric = "f1", higher_is_better = true }
+resolution = { bound = -1.0, kind = "abs-delta", tolerance = 0.0, file = "tier2/resolution.json", metric = "false_merge_rate", higher_is_better = false }
+contradiction = { bound = -1.0, kind = "abs-delta", tolerance = 0.0, file = "tier2/contradiction.json", metric = "per_type_accuracy", metric_fallbacks = ["accuracy"], higher_is_better = true }
+# `jaccard_shipped` is the SHIPPED span-bucketed assertion key (`_text_assertion_key`) — the key
+# production's saturation vote counting uses. `jaccard_strict` / `jaccard_divergence` are REPORTED
+# CONTEXT and never gated (L5-fix §4.1).
+stability_jaccard = { bound = 0.0, kind = "abs-min", tolerance = 0.0, file = "tier2/stability.json", metric = "jaccard_shipped", higher_is_better = true }
+# VOID unless both arms report `chunks_errored == 0` and the same `chunks_extracted` (L5-fix §4.4).
+realcorpus_floor = { bound = -1.0, kind = "abs-delta", tolerance = 0.0, file = "tier2/realcorpus.json", metric = "deterministic_floor_recall", higher_is_better = true }
+# PER LANGUAGE (`by_language[L]`), once for each language present in EITHER arm — a pooled CER
+# would hide exactly the RU gap OI-191 exists about. Each language row is its OWN condition for
+# `swap_with_conditions_max_breached_tier2` (PREREG §4/§6).
+# `clean_tier_median_cer` is the PACK-language clean tier; `s61_clean_median_cer` is reported
+# beside it and never gated (L5-fix §4.2).
+# ⚠ shipped inert = a ceiling nothing can breach. The earlier shipped 0.0/0 were the STRICTEST
+# possible ceilings, not inert ones — corrected at the Fable review fold [M4].
+ocr_clean_median_cer = { bound = 1e6, kind = "ratio-max", tolerance = 0.0, file = "tier2/ocr.json", metric = "clean_tier_median_cer", higher_is_better = false }
+# OI-257 is the NEAR-BLANK class; empty output is its strict subset. Both are gated, because a
+# candidate that turns empty pages into three-character pages has not fixed anything (L5-fix §4.3).
+ocr_empty_output_pages = { bound = 1e6, kind = "abs-max", tolerance = 0.0, file = "tier2/ocr.json", metric = "empty_output_pages", higher_is_better = false }
+ocr_near_blank_pages = { bound = 1e6, kind = "abs-max", tolerance = 0.0, file = "tier2/ocr.json", metric = "near_blank_pages", higher_is_better = false }
+# Read at `streams == width == 8 x served engines` (the per-ENGINE cap, D-IMPL-216 — never 2x);
+# a file whose `streams != width` is VOID, not slow (L5-fix §4.5).
+throughput_per_stream = { bound = 0.0, kind = "ratio-min", tolerance = 0.0, file = "tier2/throughput.json", metric = "per_stream_tps_min", higher_is_better = true }
+# An ABSOLUTE decode floor beside the ratio one [minor 7]: a candidate that is 0.95x an already
+# slow incumbent passes the ratio and still misses the production floor that sizes the output cap
+# and the 1,530 s decode deadline. Pin from `km.toml:699 min_decode_tps = 46.5` (tok/s/stream, the
+# gpu-host worst-case decode floor for the whole extract pool) — cited, not invented here.
+# AT THE PIN also set the bare scalar `[tier2].min_decode_tps` to the SAME number: the throughput
+# leg reads that one while it runs (`tier2._decode_floor`), and `bars.load` refuses a file where
+# the two disagree. It is left ABSENT here on purpose — absent means the leg falls back to
+# km.toml's 46.5 for pre-pin dry runs, which an inert 0.0 would silently replace. [m3] The
+# absence is legal ONLY while unpinned: `require_pinned` REFUSES a pinned file that carries the
+# throughput_abs_floor bound without the scalar, so the pin cannot leave the leg reading an
+# admin-editable km.toml value while the scorecard reads the pinned bound.
+throughput_abs_floor = { bound = 0.0, kind = "abs-min", tolerance = 0.0, file = "tier2/throughput.json", metric = "per_stream_tps_min", higher_is_better = true }
+# The window-2 claim-plane leg is a BOUND, not a presence check [M3]. Language policy is
+# zero-tolerance (CLAUDE.md: answers in the query language), and its NON-MODEL mechanism is
+# `tier2.language_policy_count` — a script-level comparison through `km.common.lang`, no model in
+# the loop. Since W8-2 lane H3 the leg CAPTURES its own emitted answers (`capture_leg_answers`) and
+# can report `measured`; `not_measured` (reason given) and `partial` (a pack question with no
+# attributable answer, PREREG-e6-w2 §0) both read as UNMEASURED and therefore WITHHELD — never as
+# a passing check.
+# ⚠ OWNER RULING S88-R4 (2026-09-14, session 88, eval/reports/session-88/owner-rulings.md): this row — R8's ONLY
+# gated bar — is REPORT-ONLY, and the window-2 GATED SET IS EMPTY. Lane C's construct evidence
+# (eval/reports/session-88/lang-bar/evidence.md): the gate's false-positive rate is 0/31 (§G.10), 0/44 (task) and
+# 4/899 comparable (surge), every flag moved by a quoted source span, a short answer or the English-only
+# post_checks.FLAG_NOTE — implementation, not the candidate's language behaviour — so a zero bound carries a
+# ≈ 19 % false-breach chance per 44-question leg and fails D-IMPL-246 (c)/(d). The 1e6 bound is the shipped
+# placeholder and is NOT a bar; the row renders REPORT with both arms' counts and the swap ruling is the owner's
+# act 15 on the paired readings (plan §8.4, empty gated set ⇒ ruling deferred to the owner).
+task_language_policy_violations = { bound = 1e6, kind = "abs-max", tolerance = 0.0, file = "tier2/task.json", window = "w2-retrieval", metric = "language_policy.mismatches", higher_is_better = false, report_only = true, construct_evidence = "S88-R4 (2026-09-14): REPORT-ONLY on eval/reports/session-88/lang-bar/evidence.md — (a) emitted-answer script vs query-language script, non-model (tier2.language_policy_count); (b) quoted source spans, answer length, the English-only post-check note; (c) FP 0/31, 0/44, 4/899, floor share 0.5185, about 19 percent false-breach chance per 44-q leg at bound 0; (d) mis-languaged control caught 31/31, 44/44, 988/992 — the four misses are the four false positives" }
+
+# W8-1 lane C — the `surge` tier-2 leg's INERT PLACEHOLDER. **The name carries NO metric
+# commitment.** It exists so the leg's `tier2/surge.json` has a row to be pinned ON, and so
+# `bars.SHIPPED_INERT` / `test_shipped_placeholders_match_the_constant` cover it from the day
+# the file lands rather than from the day somebody remembers.
+# ⚠ SETTLED, session 86 lane H2 (window plan §7b offered "renamed here — or left inert";
+# MINOR-7 ii asked which): **LEFT INERT.** The surge instrument is REPORT-ONLY by owner charter
+# (D-IMPL-278 decision 1 — never a verdict, a threshold or a `km.strata_gates` row), so there is
+# no bar to rename it to: at the W8-2 pin this key is NAMED IN `[meta].deliberately_inert` and
+# its 1e6 `abs-max` ceiling over a COUNT — a ceiling nothing can breach — stays exactly as it is.
+# `metric` names one of the leg's scalar keys only so the row parses and the file/metric pair is
+# checkable; `classes.hallucination` is a count, never a chosen bar.
+# ⚠ R8 ALSO marks it `report_only`, which is the same fact stated in the reader's own vocabulary:
+# the charter says no verdict, and `report_only` is how a row says so to `gated_bars` and to the
+# scorecard's status word. The 1e6 ceiling and the `[meta].deliberately_inert` naming at the pin
+# both stay — three carriers of one ruling, none of them the only one.
+surge_placeholder = { bound = 1e6, kind = "abs-max", tolerance = 0.0, file = "tier2/surge.json", window = "w2-retrieval", metric = "classes.hallucination", higher_is_better = false, report_only = true, construct_evidence = "D-IMPL-278 decision 1 (owner charter): the surge instrument is REPORT-ONLY — never a verdict, a threshold or a km.strata_gates row; eval/packs/surge/PREREG-w8-surge.md" }
+
+# ---- WINDOW 2 (`w2-retrieval`) — PREREG-e6-w2 §4, `[OPEN-1]` (session 86 lane H2).
+# Every row below is INERT and this commit pins NOTHING: `-1.0` is a delta floor every arm
+# clears, `0.0` an abs-min floor nothing can miss, `1e6` a ceiling nothing can breach. The
+# metric NAMES are the PREREG's, verbatim, and are part of the pin [M5]; the NUMBERS are the
+# W8-2 pin's, after lane B computes each bar's construct-validity (c)/(d) and the owner rules
+# `[OPEN-11]` (whether these are gateable at all) and `[OPEN-7]`.
+#
+# `post_check_strip_rate` (§4.4) is DELIBERATELY ABSENT: it is REPORT-ONLY by construct review
+# — "more sensitive to the implementation than to the model", which by the session-70 rule
+# makes it not a criterion. A report-only reading must have NO row here, because a PASS printed
+# on a report-only bar is not a reading (OI-386) — that is how a diagnostic becomes a bar.
+#
+# `answer_language_violations` (§4.3) is likewise ABSENT AS A NEW ROW: the PREREG's name maps
+# onto `task_language_policy_violations` above, which already points at the GATE instrument
+# (`tier2.language_policy_count`, script-level and model-free — the only non-model mechanism
+# D-IMPL-191 admits behind a zero-tolerance rule). ONE bar, ONE row: the pack's rule-8
+# instrument (`km.ingest.langdetect.predict_top_label`, which calls fastText) is the reported
+# second WITNESS and never a bound. `[OPEN-4]` reconciles the split in both documents.
+#
+# §4.1. GATED only if its (c)/(d) clear; paired over identical questions on the identical frozen
+# pack (PREREG-oi341 §3 rule 9). km.toml's `task_fact_score_min = 0.70` is a SYNTHETIC-gold floor
+# (D-IMPL-176) and must NOT be carried onto this pack; rule 10 forbids re-pinning it from run 1.
+#   ⚠ REPORT-ONLY by owner ruling R8 (2026-09-14, session 87): the window-2 GATED SET is
+#   `answer_language_violations` ONLY — i.e. `task_language_policy_violations` above, the one row
+#   with a non-model enforcement mechanism behind a zero-tolerance rule. Every other quality row
+#   here carries `report_only = true` + its (a)-(d) `construct_evidence`, renders with its numbers
+#   and NO verdict word (`status = REPORT`, never PASS/FAIL — OI-386), and is never a breach, a
+#   condition or a withhold. `task_fact_score`'s session-87 flip is recorded as a SIGN-BLIND
+#   ARTEFACT: 0.0004 margin, wrong direction, composer variance ~ SE.
+task_fact_score = { bound = -1.0, kind = "abs-delta", tolerance = 0.0, file = "tier2/task.json", window = "w2-retrieval", metric = "fact_score", higher_is_better = true, report_only = true, construct_evidence = "eval/reports/session-87/e6-w2/bars-evidence-run2/bars-evidence.md (A5; the TRUE reading is a sign-blind artefact by 0.0004 — report-only)" }
+# §4.2. Set coverage of `required_citation_docs`. Its (c) is OWED and computable before the run;
+# the 22-citation cap (OI-370) mechanically bounds it, so an uncomputed ceiling makes this a bar
+# on the cap. NOT to be confused with `provenance_verified_fraction` below.
+task_provenance_score = { bound = -1.0, kind = "abs-delta", tolerance = 0.0, file = "tier2/task.json", window = "w2-retrieval", metric = "provenance_score", higher_is_better = true, report_only = true, construct_evidence = "eval/reports/session-87/e6-w2/bars-evidence-run2/bars-evidence.md (its (c) ceiling is bounded by the 22-citation cap, OI-370 — a bar on the cap, not on the model)" }
+# §4.2, reported BESIDE the row above and never merged with it: the share of EMITTED citations
+# whose canonical span resolves byte-exactly (a deterministic invariant-1 reading at the answer
+# surface). It is the one quality row in this window with a genuine NON-MODEL enforcement
+# mechanism behind it, which is why it is an `abs-min` rather than a delta. Shipped floor 0.0 —
+# a floor nothing can miss.
+provenance_verified_fraction = { bound = 0.0, kind = "abs-min", tolerance = 0.0, file = "tier2/task.json", window = "w2-retrieval", metric = "provenance_verified_fraction", higher_is_better = true, report_only = true, construct_evidence = "eval/reports/session-86/e6-w2/bars-evidence-repool/bars-evidence.md (unchanged since the re-pool; a deterministic invariant-1 reading, but R8 leaves ONE gated row)" }
+# §4.5, the ONE gated latency row (NFR-4 itself is REPORT-ONLY — the spec says "not hard gates",
+# so quoting it as a bar would invent a requirement). WARNING: NO LEG EMITS THIS KEY TODAY. The
+# throughput leg is the only latency-emitting tier-2 leg and it writes `p50_latency_s` /
+# `p95_latency_s` off a NON-STREAMING `client.generate`, so TTFT is structurally unavailable to
+# it (`km.common.llm` supplies `ttft_ms` on the streaming path alone). Until `[OPEN-5]`'s leg
+# writes `ttft_p90_ms` into this file the row reads UNMEASURED, which WITHHOLDS — never passes.
+# `[OPEN-5]` also owes the tolerance, and lane B its (c) (run 3's `raw.jsonl` + the serial leg's
+# gateway-ledger `ttft_ms` rows) and its (d).
+# ⚠ R8 makes this REPORT-ONLY too, which also settles what its "UNMEASURED" used to cost: a
+# row nobody gates on must not WITHHOLD the whole verdict on its own absence (a diagnostic is
+# not a gate, D-IMPL-278 decision 1). It still renders, still says it has no reading, and no
+# longer holds the window hostage to a key no leg in this build emits.
+ttft_p90_ms = { bound = 1e6, kind = "abs-max", tolerance = 0.0, file = "tier2/throughput.json", window = "w2-retrieval", metric = "ttft_p90_ms", higher_is_better = false, report_only = true, construct_evidence = "eval/reports/session-87/e6-w2/bars-evidence-run2/bars-evidence.md ([OPEN-5]'s leg is unbuilt; NFR-4 itself is report-only — the spec says 'not hard gates')" }
+
+[tier3]                      # the scorecard applies THESE, never census.diff's own constants [M6]
+failed_jobs_max = 0
+advisory_rate_delta_max = 0.05
+
+[verdict]                    # the rules AS DATA [M10d][M10a]; PREREG-e6-w2 §4.6/§7 states them in prose.
+                             # ⚠ THIS IS WINDOW 2's BLOCK, NOT THE INGESTION ONE (`[OPEN-6]`, session 86
+                             # lane H2). Two ingestion keys are DELIBERATELY ABSENT, and their absence is
+                             # the rule — the scorecard reads it, it is not an oversight:
+                             #
+                             #   `swap_requires_scope_rating` — the scope PROBE and its HIGH/MODERATE
+                             #     rating are an INGESTION construct (design §1.5: unscoped fact
+                             #     collisions in extracted claims). Nothing in a generation window emits
+                             #     a scope rating, so a rating gate here would compare against a reading
+                             #     that does not exist. Absent ⇒ the scorecard records "no scope-rating
+                             #     gate in this window" and applies none.
+                             #
+                             #   `claim_plane_requires_task_leg` — `[N-4]`'s rule is "an EXTRACTION
+                             #     candidate is a claim-plane candidate, so its swap is PENDING until
+                             #     window 2's task leg runs". In window 2 the task leg is THIS window's
+                             #     own leg, so the key would make the window pend on itself. Absent ⇒
+                             #     not required; the leg's own `[tier2]` bounds carry it instead, and an
+                             #     unmeasured bound still WITHHOLDS.
+swap_with_conditions_max_breached_tier2 = 1           # exactly one tier-2 bound breached, within ITS tolerance ⇒ SWAP-WITH-CONDITIONS
+tier3_flag_blocks_swap = true                         # PREREG-e6-w2 §4.6: carried UNCHANGED in force — a generation
+                                                      #   swap should move neither tier-3 quantity, so a movement is a flag
+tier3_withheld = true                                 # ⚠ §4.6 + `[OPEN-1]`: window 2's tier-3 readings are WITHHELD, never
+                                                      #   silently passed. `[tier3].failed_jobs_max` / `advisory_rate_delta_max`
+                                                      #   are recorded with their values and named in the WITHHELD list until a
+                                                      #   window-2 tier-3 leg is pre-registered and run. "Not measured is not a
+                                                      #   passing check" (invariant 5) applies to a whole tier exactly as it
+                                                      #   applies to one bound. Set to `false` only when that leg exists.
+open7_ruling = "R5 (2026-09-14, session 87): option 3 — a SWAP is reachable and commissions the synthesis-path build"
+                                                      # PREREG-e6-w2 §7 — the owner's ONE decision (accept the weights
+                                                      #   divergence / refuse it / re-scope), owed AT THE PRE-EXECUTION REVIEW,
+                                                      #   before any candidate leg runs. WHILE THIS IS EMPTY THE VERDICT CEILING
+                                                      #   IS `SWAP-PENDING-OWNER`: a SWAP or SWAP-WITH-CONDITIONS is rendered as
+                                                      #   SWAP-PENDING-OWNER with the reason printed, while NO-SWAP and WITHHELD
+                                                      #   stand (a ceiling never upgrades a verdict). D-IMPL-243 #1 pinned ONE
+                                                      #   weights identity and a generation swap breaks it, which is not a
+                                                      #   defect any scorecard can rule on. Filling this in is an owner act
+                                                      #   recorded in the addendum, and the value is the ruling's name.
+                                                      #
+                                                      # ⚠ RULED 2026-09-14 (session 87, ruling R5,
+                                                      #   `eval/reports/session-87/owner-rulings.md`), so the ceiling is LIFTED
+                                                      #   and a SWAP verdict is reachable. The ruling is NOT "accept the
+                                                      #   divergence": if the 27B is SHOWN BENEFICIAL as the generate endpoint it
+                                                      #   BECOMES `km-generate`, and at that point OPTION 3 is pursued — the 27B
+                                                      #   in a synthesis-path role for `/ask` composition while the CLAIM PLANE
+                                                      #   keeps the incumbent weights in BOTH phases (a separate alias /
+                                                      #   dispatcher engine / routing change, a Wave 8 scope addition). ONLY if
+                                                      #   option 3 proves infeasible is option 2 considered. D-IMPL-243 #1 is
+                                                      #   amended BY CITATION: the one weights identity is preserved for the
+                                                      #   claim plane by option 3, not by refusing the generate swap.
+                                                      #   Every SWAP / SWAP-WITH-CONDITIONS verdict this window renders prints
+                                                      #   that consequence (`scorecard.OPEN7_SWAP_CONSEQUENCE`), and the 27B must
+                                                      #   NOT reach the claim plane on the strength of it. The validator applies
+                                                      #   nothing (design §2.6) and has no `--apply` path at all — pinned by
+                                                      #   `test_the_validator_has_no_apply_path_to_refuse`; the day one is built,
+                                                      #   it refuses without an explicit `--synthesis-only-role-built`
+                                                      #   attestation.

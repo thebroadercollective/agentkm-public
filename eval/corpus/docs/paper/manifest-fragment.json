@@ -1,0 +1,34 @@
+[
+  {
+    "path": "docs/paper/analiz-otkazov-uplotneniy-ru.md",
+    "sha256": "50c6d6506490f18485efa96f343a67b3a9705dc29befd425fd2943a35c81690e",
+    "source_type": "paper",
+    "language": "ru",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/paper/mtbf-field-survey-en.md",
+    "sha256": "2448e683387f06ff596baf1c9e64bb4fea312b211b5b6cee9450b319bd50bf3d",
+    "source_type": "paper",
+    "language": "en",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/paper/polevye-ispytaniya-ns3000m-ru.md",
+    "sha256": "ed42cb9f7b8737ee85ad08f1e078899fe1916ff781bb9f76fdc54985cc04c4e7",
+    "source_type": "paper",
+    "language": "ru",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/paper/vibration-signatures-en.md",
+    "sha256": "2f5e75aa8bed4b33e3810e7e4e3fd758dc5de666956a6fb0ddc733118253ea83",
+    "source_type": "paper",
+    "language": "en",
+    "format": "text",
+    "provenance": "synthetic"
+  }
+]

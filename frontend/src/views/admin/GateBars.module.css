@@ -1,0 +1,38 @@
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.label,
+.value {
+  fill: var(--muted);
+  font-size: 12px;
+  font-family: var(--font-sans);
+}
+
+.value {
+  fill: var(--fg);
+  font-variant-numeric: tabular-nums;
+}
+
+.track {
+  fill: var(--btn-bg);
+  stroke: var(--border);
+  stroke-width: 1;
+}
+
+.pass {
+  fill: color-mix(in srgb, var(--ok) 70%, transparent);
+}
+
+.fail {
+  fill: color-mix(in srgb, var(--error) 70%, transparent);
+}
+
+.threshold {
+  stroke: var(--fg);
+  stroke-width: 2;
+  stroke-dasharray: 3 2;
+}

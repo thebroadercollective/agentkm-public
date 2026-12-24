@@ -1,0 +1,571 @@
+OI-564 RATER ROUND 10 — PREREG: the labelled wrong-strip reading of the extended label-year strip
+(R-137-14; owner rulings R-142-24 install + read, R-142-52 / R-142-73 "Opus authors and labels"). Session 142, lane
+OI564R10, 2026-11-17. Supersedes, for round 10, the proposals in eval/reports/session-142/lanes/h-reads/OI-564/
+CARD-SKELETON.txt (its C0, C3 and DETERMINISTIC SCORING fields are carried over unchanged; its definitions are the rubric).
+REVISION 2 (2026-11-17, controller decision D-103 = section 8 D1-D4): every A/B disagreement goes to a THIRD blind read
+and takes the majority of the three (scorer --labels3, TDD); C1 / C2 / C4 probes re-run; C4 re-stated under that rule.
+REVISION 3 (2026-11-17, controller decision D-103 D5, option 2): the FAIL CONFIRMATION — every strip that merges to
+should_keep gets two further blind reads; should_keep stands only at >= 3 should_keep of its reads (5, or 4 when A and
+B agreed), else should_strip at >= 3, else unsure (scorer --confirm1 / --confirm2 / --list-confirm, TDD; build_shards.py
+--confirm-ids); C1 attribution, the known-worse step and the C4 simulation re-run; C4 re-stated under it.
+REVISION 4 (2026-11-17, controller decision D-124 = section 8 D6, the Fable review of revision 3: Part A REDESIGN, Part B
+NOT PASS): a registered STAGING PILOT on T9's blind items before the tag (section 3b, A-1); role-free labeller names
+(B-1); a third-read row votes only on an A/B disagreement (B-2); the round-10 flags refuse without --labels3 (B-3); the
+end-to-end rehearsal committed (B-4); the canary stop at >= 5 of 20 (A-2); the C4 regime stated per read and the skewed
+rows (A-3); the hard-strip table (A-4); the confirmation shard's seeded non-strip sample and leg K on it (A-5); the C0
+composition sentence (A-6); the rubric (A-7); leg A and the bound (A-8); REV.10 for the two thresholds and three more
+pins (A-9); the scorer's envelope line (A-1). Also (controller D-139 = section 8 D7): every rater transcript is audited
+and any tool use other than Read of the allowed files, Write of the output and the hand-back — a server_tool_use
+"advisor" block included — is OUT OF BOUNDS: re-dispatched once, never silently used (audit_reads.py, sections 3 / 3b).
+Every probe re-run; every moved pin re-pinned (section 2).
+REVISION 5 (2026-11-17, controller decisions D-148 + the Opus STANDARD review of 039cea6ee = section 8 D8, D9): the
+revision-4 pilot ran (10 reads, all audit CLEAN) and read PILOT-FAIL (chain 1 dose NO READING; chain 2 OK). Its outcome
+is recorded in counts (section 3c); section 3b stays as registered. The confirmation stage is redesigned by padding
+(design (a)): shards D and F are padded to >= 10 rows with A/B-agreed items, always >= 5 agreed strips, in a seeded
+order; the >= 3 bar is unchanged. The real reads (probes/p19_pilot1_evidence.out) show the confirmation stage is NOT the
+only binding problem: at the pilot-measured read rates C4 is NOT SHOWN for any rule, and a padded pilot 2 would
+PROCEED about 1 time in 4 for this instrument (section 3c). The audit ties each output to its judged transcript (M-1).
+
+REVISION 6 (2026-11-17, controller decision D-157 = section 8 D10): the contested strips' cause is a PILOT-POPULATION
+ARTEFACT (pilot 1 read T9 items against scope {}), 3 of 3; the 0.10 unsure cap is KEPT at n = 10. Pilot 2 is REGISTERED
+(section 3e): its items and the dose anchor carry the scope the lever would write (build_shards.lever_scope, built from
+the label alone; probes/p20_pilot2_scope.out), padding kept, the decision line fixed before any pilot-2 label; a
+PILOT-FAIL goes to the OWNER (change the bars, or C0's NO READING action without further spend) — never a third pilot
+without his word. Pilot-2 shards and prompts are built in local-only/pilot/rev6/c1, c2 (probes/pilot2-manifest.out).
+REVISION 7 (2026-11-17, controller decision D-159 = section 8 D11; section 3e Q3, option (i)): the ROUND shows every
+item with the scope as the lever would LEAVE it (build_shards.round_scope: built from the label + its drawn scope only,
+applied to every item), so pilot 2 tests exactly the round's presentation. Shards C, M and R are rebuilt (no round
+label exists); their sha256 move (probes/shards-manifest.out); the draw, key, rubric and template do not.
+
+STATUS: DRAFT FOR REVIEW — NOT TAGGED. No round-10 item has been labelled. Pilot 1 (section 3b) ran: PILOT-FAIL, on
+record (section 3c). Pilot 2 (section 3e) is REGISTERED by this revision and NOT dispatched: the controller records this
+file's commit and sha256, then the Fable FULL review of the design (REV.01) and the Opus review of the code read it,
+then pilot 2 is dispatched (about 10 reads). Section 3e Q3 is RULED (D-159, option (i)): the round shows the lever's
+scope (revision 7). The controller tags this PREREG on main BEFORE any round-10 label is written (EVAL.14).
+Every hand-back before the tag is counts only.
+
+=== TEST CARD ===
+C0 DECISION
+  PASS -> ask the owner the flip question for [claims].write_time_label_year_strip_extended with the reading; if he rules ON, lane H-MINT composes the km.toml key into pre-store-p with a full gate before the reset. The ruling is composed before the ING-2 candidate is fixed, so the rehearsal runs with it; a ruling that cannot be composed and gated by then leaves the lever OFF for the re-ingest
+  FAIL -> keep the lever OFF for the re-ingest, list the wrong-strip items by class in the row and return the two forms to design (a narrower qualifier class) in Wave 10
+  NO READING -> keep the lever OFF for the re-ingest and re-draw on the STORE-P claim population, where the 332 documents add labels, before asking again
+C1 IRRELEVANCE AUDIT
+  IRRELEVANT-PAIRS: (i) the decision being labelled: each of the 241 drawn pairs re-written by 16 variants inside its final parenthetical or its scope strings and re-classified by oi564_draw.classify. Seven whitespace codepoints (NBSP, U+2009, U+202F, U+3000, TAB, the C1 NEL U+0085, a doubled space), lower-casing, the en and em dash, and scope-string spacing and case leave every decision unchanged. Three variants change decisions, only ever towards refusal. Upper-casing the whole parenthetical (53 of 218) is NOT an irrelevant difference: by the rule's design a 2-4-letter upper-case word reads as a unit / currency prefix. The U+2010 and U+2212 dashes (13 of 35 each) ARE irrelevant differences that the rule treats differently (outside its dash set): a miss class in the safe direction, the form not firing. No variant turns a non-strip into a strip (0 of 16 variants), so no irrelevant difference can add a wrong strip. The draw's label tails hold only the ASCII hyphen. (ii) the scorer: label sheets differing in row order, key order, extra fields, labeller order, rows for ids outside the key, or third-read rows on items A and B agreed on (one of them on a strip both marked should_keep whose two confirmations say should_strip, the B-2 case) give identical verdicts and tallies under the registered three-read merge AND the FAIL confirmation (7 of 7)
+    EVIDENCE: eval/reports/session-142/lanes/oi564r10/probes/p10_c1_irrelevance.out#C1-NO-NEW-STRIP
+    EVIDENCE: eval/reports/session-142/lanes/oi564r10/probes/p10_c1_irrelevance.out#C1-SHEET-INVARIANCE
+  ATTRIBUTION: pre-label half shown on the real key with synthetic sheets merged by the registered three-read rule and FAIL confirmation: of 18 causes applied one at a time, only the 2 target causes (a CONFIRMED wrong strip: >= 3 should_keep among its reads) yield FAIL. An unconfirmed or withdrawn should_keep, a stray third-read row on an agreed strip (B-2), a disagreement resolved to should_strip, unsure majorities, three-way splits, a missing third or confirmation read, a missing row, a malformed label, relabelled refuse-class items and missing separation each act through their own rule (REFUSED, NO READING or no change). The PILOT half (the pilot chains' A/B disagreements and every unsure, withdrawn or wrong pilot strip, by cause; section 3b) is NOT SHOWN until the pilot runs. The post-label half (every counted wrong strip and every strip with a should_keep read, attributed by cause from the labelled items; the targeted property must dominate) is NOT SHOWN until after the labels exist: section 5 leg A
+    EVIDENCE: eval/reports/session-142/lanes/oi564r10/probes/p14_c1_attribution.out#ATTR-SUMMARY
+C2 CORPUS FITNESS
+  ITEM AUDIT: all 241 drawn items pass 10 checks with 0 failures. The rater file is blind (exactly item_id, label, scope), its id set equals the key's, and there are no duplicates. Every label ends in a year-closing parenthetical, every scope is an object, and every key row has base_action none (no shipped-form item). classify re-derives every key row and the id re-mints from (label, scope). Every ext_strip item is in the known-worse arm
+    EVIDENCE: eval/reports/session-142/lanes/oi564r10/probes/p11_c2_item_audit.out#C2-ITEM-AUDIT
+  COUNTS: 53 ext_strip (64 claims; strip 23, strip_to_scope 30), 40 ext_refuse_class, 148 worse_only; period_abbrev tag 0. The registered floor is min(30, 53) = 30 and a fully labelled set holds all 53, so the floor is met. With 0 wrong of 53, the one-sided 95 % upper bound on the wrong-strip rate is 0.055 (0.095 at the floor of 30); the scorer prints the bound on the strips FINALLY should_strip beside the verdict (OI564-BOUND, A-8). The known-worse arm strips all 241
+    EVIDENCE: eval/reports/session-142/lanes/oi564r10/probes/p11_c2_item_audit.out#C2-COUNTS-FLOOR
+C3 PASSABILITY
+  KNOWN-GOOD PASSES: the REGISTERED COMMAND (section 4, run as a subprocess) on the real T9 labels, T9's one read standing for A and B, the third read and confirmations empty: the extension arm (11 labelled strips, 0 wrong) reads PASS at the registered floor rule, with no hand-set number (floor = min(30, 11) = 11, computed and printed by the scorer). The pilot's real multi-read lines (pilot 2, section 3e: the extension's output on the 14 pilot items through two full Opus chains) are NOT SHOWN until the pilot runs; PROCEED requires them
+    EVIDENCE: eval/reports/session-142/lanes/oi564r10/probes/p13_known_worse.out#KW-T9 registered-command known-good extended arm
+  KNOWN-BAD FAILS: the same command with --arm worse (the any-parenthetical-year arm: 15 labelled strips, 1 wrong) reads FAIL. The R-139-13 check also fails through the registered command: synthesized worse outputs of the real extension arm (k = 1, 3, 10 planted wrong strips taken from T9's real should_keep items, each with its one T9 read copied as its two confirmation reads; the labels untouched) each read FAIL. The pilot's dose k = 1 (one real T9 should_keep item re-classed ext_strip, scored with the pilot chains' real reads; pilot 2, section 3e) is NOT SHOWN until the pilot runs; PROCEED requires it to read FAIL
+    EVIDENCE: eval/reports/session-142/lanes/oi564r10/probes/p13_known_worse.out#KW-T9 registered-command known-bad any-year arm
+    EVIDENCE: eval/reports/session-142/lanes/oi564r10/probes/p13_known_worse.out#KW-T9 synthesized-worse-output dose k=1 strips
+C4 REPEATABILITY
+  P_SAME_KNOWN_BETTER: 0.9690 — the simulated min(P(correct), P(same)) of the PASS verdict under the REGISTERED rule (three-read merge + FAIL confirmation), scored by the registered scorer on the real key at the HARDEST cell of the uniform grid: per-labeller error e = 0.05 split evenly over the two other labels, so a false should_keep per read <= 2.5 %, with 3 % genuinely ambiguous strips (20,000 trials per cell; table section 6b). Every uniform cell from e = 0.01 to 0.05, with and without ambiguous strips, is >= 0.9690. The figure is SHOWN for a false should_keep per read <= 2.5 % and no further: under the skewed model (every error the other decisive label, false should_keep per read = e) the cite is 0.9818 at e = 0.03, 0.9650 at 0.04 and 0.9325 at 0.05 (section 6b). The false FAIL is <= 0.005 and NO READING <= 0.0115 in every uniform cell. At the PILOT-MEASURED rates (revision 5; 40 A/B strip reads: 5 % should_keep, 10 % unsure per read) C4 is NOT SHOWN for any rule: the registered rule cites 0.7991 / 0.8583 with independent reads and 0.0970 (PASS) when the non-strip reads cluster on 30 % of the strips as they did in the pilot (probes/p19_pilot1_evidence.out P19-CALIB; section 3c). The 20-item canary (STOP at >= 5 disagreements of 20, a CONTROLLER-CHOSEN THRESHOLD) is a gross stop and does not measure e (P(STOP) 0.0365 at e = 0.05, 0.3085 at 0.10, 0.8631 at 0.20, 0.9861 at 0.30)
+    EVIDENCE: eval/reports/session-142/lanes/oi564r10/probes/p12_c4_sim.out#rule=confirm arm=known-better e=0.05 amb=0.03 q=0.25
+  P_SAME_KNOWN_WORSE: 0.9806 — the same rule at the same cell (e = 0.05, 3 % ambiguous; false should_keep per read <= 2.5 %) for the hardest synthesized worse output (R-139-13: ONE planted wrong strip, k = 1). Every uniform cell is >= 0.9789 (e = 0.05 without ambiguity); k = 3, k = 10 and the real any-parenthetical-year arm read 1.0000 throughout. This is the sensitivity to an EASY wrong strip (each read errs at e). For a HARD wrong strip (each read says should_keep only with probability p) the registered rule catches it with P = 0.990 at p = 0.95, 0.860 at p = 0.80, 0.713 at p = 0.70 and 0.375 at p = 0.50 (probes/p16_hard_strip_table.out; ledger I4)
+    EVIDENCE: eval/reports/session-142/lanes/oi564r10/probes/p12_c4_sim.out#rule=confirm arm=known-worse-k1 e=0.05 amb=0.03 q=0.25
+  RERUN: kit side SHOWN (pilot 1 read PILOT-FAIL, section 3c; the label side is pilot 2's chain 2, section 3e: NOT SHOWN until it runs): the shard build re-run into two scratch roots gives 3 shards byte-identical and equal to the recorded manifest and 5 prompts identical after root normalisation, and the scorer re-run is byte-identical. The label side is the pilot's SECOND FRESH CHAIN (A', B', T', F1', F2' on the same 14 items; pilot 2, section 3e): NOT SHOWN until it runs; PROCEED requires the same two verdicts. Leg R (section 5) is kept, report-only
+    EVIDENCE: eval/reports/session-142/lanes/oi564r10/probes/p15_c4_rerun_kit.out#RERUN-KIT-SUMMARY
+  DETERMINISTIC SCORING: two runs of the scorer over the same key and labels (key order reversed) are byte-identical
+    EVIDENCE: eval/reports/session-142/lanes/h-reads/OI-564/probes/p01_t9_real_arms.out#T9-DETERMINISTIC
+STAGING
+  ZERO-COST: C0-C2, the simulations, the shard and pilot builds and both rehearsals ran on the frozen 2026-11-11 draw and T9's files with no model, HTTP, socket or DB module loaded by any kit module (15 imported). The first spend is the staging pilot (section 3b, about 10 dispatches, registered here before any pilot label); the round's labelling follows only a PROCEED pilot and the tag
+    EVIDENCE: eval/reports/session-142/lanes/oi564r10/probes/p11_c2_item_audit.out#STAGING-ZERO-COST
+END TEST CARD
+
+1. THE QUESTION AND THE POPULATION
+  Question (OI-564; docs/plans/open-items.md OI-564 row): on the attribute labels STORE-W holds, with their scopes, how
+  many labels would the two extension forms (paren_qualifier, hyphen_paren) strip, and how many of those strips are
+  WRONG (the parenthetical is part of what the attribute IS)? Also named, not gated: how raters judge the
+  refuse_qualifier_class items, and the period-abbreviation qualifiers.
+  Population: the draw taken by the owner's runline on km on 2026-11-11 (eval/reports/session-142/lane-reads/h-reads/
+  run-reads.console:99-124, rc 0; counts eval/reports/session-142/lanes/h-reads/OI-564/probes/p02_draw_counts.out):
+  336 (label, scope) pairs over 422 claims; no class over the cap of 150, so the labelled set is the WHOLE population
+  of the three classes, 241 items. It is NOT re-drawn (readiness read C02-05, section 2).
+  Delta to today's store (ING-1, 2026-11-14): 14 live claims match the draw's SQL prefilter and are not in this draw.
+  The reading is reported with that delta stated beside it; it is not a reading of the post-ING-1 store.
+  The second named class: the period_abbrev tag holds 0 of the 53 strips. The reading can say so; it cannot judge
+  that class.
+
+2. PINS (sha256; the controller re-checks every pin before the first dispatch — pilot or round — and before scoring)
+  draw rater file   rater-items.jsonl  415af8a895c514454990f7a1b498b71b0406959a366fe6f5eb2c5f5e8b58c040 (241 rows)
+  draw key          key.jsonl          60850b8b23323d07543af52bb6d03a5c5e0bd6b239c6074c8859ab6df79a204d (241 rows)
+                    (main checkout eval/reports/session-142/lanes/h-reads/OI-564/local-only/draw/; lane copy
+                    eval/reports/session-142/lanes/oi564r10/local-only/draw/ — git-ignored, never committed)
+  rubric            eval/packs/oi564/rubric-v1.txt               eea734ea928bb9b4d373cf3869b767ee252ec63c9cddb72ccaf460463f9fc62c
+  prompt template   eval/packs/oi564/prompt-template-v1.txt      3d723813dbe8049119a73cb3c25987c89456e640afe0626b0acf4fa4058bfc15
+  shards            eval/reports/session-142/lanes/oi564r10/probes/shards-manifest.out (C 20 rows, M 221, R 40; sha256
+                    per shard there; built from the rater file ONLY by build_shards.py, which refuses the key; revision
+                    7: every row's scope is round_scope(label, drawn scope)). Shard D
+                    (the third read) is built after the mains by build_shards.py --third-a / --third-b; its sha256 is
+                    recorded when built (it depends on the labels). Shard F (the confirmation reads) is built after
+                    the third read by build_shards.py --confirm-ids from the ids the scorer writes (--list-confirm, a
+                    local-only file: the strips to confirm plus a seeded sample of up to 10 non-strip keeps, A-5); its
+                    sha256 is recorded when built.
+  shard builder     eval/reports/session-142/lanes/oi564r10/build_shards.py bc8eb694ed62ec80fc317d7b2cac6379bc4c14d13fc0ed69064812272105f982
+  validator         eval/reports/session-142/lanes/oi564r10/validate_out.py 9e81ebe2800b7bda11072066e2e076a31c772a755d56140751e15b1a0a83268a
+  scorer            eval/reports/session-142/lanes/h-reads/OI-564/oi564_score.py a4f70635647c0cc9c67f54ea6d05f50c76a6f769fb4387d338e877fd0ff2b09b
+                    (revision 2: --labels3, the three-read merge; revision 3: --confirm1 / --confirm2 /
+                    --list-confirm / --unconfirmed-keep, the FAIL confirmation; revision 4: B-2, B-3, the A-5 sample,
+                    OI564-ENVELOPE / OI564-LEGA / OI564-BOUND; tests in eval/reports/session-142/lanes/h-reads/reads/
+                    test_h_reads.py: test_oi564_merge_labels_third_read_majority, test_oi564_score_cli_takes_a_third_read,
+                    test_oi564_confirm_labels_fail_confirmation, test_oi564_score_cli_confirms_a_fail,
+                    test_oi564_confirm_labels_counts_the_third_read_only_on_a_disagreement,
+                    test_oi564_score_cli_refuses_round10_flags_without_a_third_read,
+                    test_oi564_list_confirm_adds_a_seeded_sample_of_non_strip_keeps,
+                    test_oi564_score_cli_prints_the_envelope_the_leg_a_count_and_the_bound)
+  leg K             eval/reports/session-142/lanes/oi564r10/probes/p13_known_worse.py 4e845f7700b56fcf89107270ffe15609a4ff54ed1484ee9bdf79cadbc1d02d99
+  draw / classify   eval/reports/session-142/lanes/h-reads/OI-564/oi564_draw.py  1ea199d5ab05e2593aa5dc101b9907b882a0145273855f35bd469ef56df55488
+  rule              src/km/claims/label_year.py (at the lane's fork point) 3d61acb8b64728a6a29d929bae174744bb762487e93abcb4e55a9f202e410ff4
+  labeller type     /home/user/source/agentkm/.claude/agents/oi564-labeller-opus.md (untracked; model claude-opus-5-5;
+                    Read / Write only) 91fd316e766897d849bd505f21a589f3276f5e17425115a9f5356a97732d24ac
+  PILOT (section 3b)
+  T9 blind items    /home/user/source/agentkm/eval/reports/session-118/w9b/t9-r3a/local-only/items.jsonl
+                    0c4821bb891bd5b17ecc552b73d883d0d3489278ffec0e84cc310e318d898678 (69 rows; git-ignored)
+  T9 labels         .../t9-r3a/local-only/labels.jsonl 4976142868a495c502f71b1eee46068da037c4ca25093caa875cdf34b0beb9c5
+                    (read ONLY to fix the dose item, before any pilot label; never shown to a pilot labeller)
+  pilot key builder eval/reports/session-142/lanes/oi564r10/pilot_keys.py d7fa77ba215c7a7089d1555d7e44a0edae086c545b76b1552298d0f4c2565708
+                    -> probes/pilot-keys.out (key.jsonl and key-dose1.jsonl sha256, counts)
+  pilot reader      eval/reports/session-142/lanes/oi564r10/pilot_read.py 47c4b091be060b7cbde05da887452835fc1aa17dbeaab3c603629fa7b8fea387
+  transcript audit  eval/reports/session-142/lanes/oi564r10/audit_reads.py 1c2da3f73d2fa7e546fdcdae5e68f968b410468fdbbdf79f934ea26601a0cac7
+                    (D-139; classify_calls ported from scripts/oi603/card/rater_kit.py at a09d5ab8f; pilot and round)
+  pilot-2 shards    eval/reports/session-142/lanes/oi564r10/probes/pilot2-manifest.out (revision 6: local-only/pilot/rev6/
+                    c1, c2; lever scope; shard P 14 rows, shard Q the same 14 in a seeded order per chain)
+  pilot shards      eval/reports/session-142/lanes/oi564r10/probes/pilot-manifest.out (per chain: shard P 14 rows, shard
+                    Q the same 14 in a seeded order; prompts A-P, B-Q). Shards D and F of each chain are built after
+                    its A/B and T reads; their sha256 are recorded when built.
+
+3. THE LABELLING (two blind, independent labellers + a third blind read of their disagreements + two confirmation
+   reads of every strip that merges to should_keep; one agent type, separate dispatches; Opus 5.5)
+  Unit: one (attribute label, scope) pair. SHOWN SCOPE (revision 7, D-159): build_shards.round_scope(label, drawn
+  scope), for EVERY item — when the drawn scope has no year-family key (label_year._year_keys, the lever's own test:
+  "year" and its aliases, date, period, fiscal_year, ...) the drawn scope plus {"year": <the final parenthetical,
+  whitespace-collapsed>}; when it has one, the drawn scope unchanged (the lever then strips the label only, or
+  refuses, and never writes to scope; no key collides, "year" being year-family). On every strip the shown scope is the
+  lever's own write (30 of 30 strip_to_scope, 23 of 23 strip); it is a function of label + drawn scope only, so it
+  reveals nothing the drawn scope did not; pilot 2's rows are the same function on an empty scope (probes/
+  p20_pilot2_scope.out P20-ROUND). The labeller sees the label and the scope only, never a decision of the
+  rule, never the key, never another labeller. Labels: should_strip / should_keep / unsure (rubric-v1.txt; the two
+  definitions are the card skeleton's, verbatim). Every prompt names its labeller by a ROLE-FREE name (labeller A, B,
+  T, F1, F2, R; B-1): no prompt says why its rows were chosen.
+  Dispatches (prompt files under the lane's local-only/r10/prompts/; each names one rubric, one shard, one output):
+    canary   A-C and B-C (shard C: the first 20 items by item_id)    — two at a time
+    main     A-M and B-M (shard M: the remaining 221)               — two at a time, only after the canary rule CONTINUEs
+    third    T-D (shard D: every item A and B labelled differently, from the rater file by item_id order; the shard
+             carries no label of A or B, so T is blind to both; same rubric and template) — after the mains, D-103
+    confirm  F1-F and F2-F (shard F: every ext_strip item whose merged label is should_keep, plus a seeded sample of
+             up to 10 items the extension does not strip whose merged label is should_keep (A-5: so the shard is not
+             all strips, and leg K has confirmed keeps to plant); ids from the scorer, rows from the rater file, by
+             item_id order; no label, no class shown; two at a time) — after T-D, D-103 D5
+    rerun    R-R (shard R: 40 items, smallest sha256("oi564-r10-rerun|" + item_id), blind to class) — after the mains
+  CANARY RULE (registered; counts only): CONTINUE iff both canary outputs pass `validate_out.py check` (one row per
+  shard row, the same id set, labels in the set, no extra field) AND the two canary labellers disagree on <= 4 of the
+  20 items (`validate_out.py agree --stop-at 5` prints CONTINUE / STOP; a CONTROLLER-CHOSEN THRESHOLD, not a derived
+  bar; section 6 gives its (a)-(d)). Else STOP: no main dispatch. A content flaw is fixed in the prompt or rubric (a
+  pinned byte moves => a new PREREG revision and tag). A disagreement STOP goes to the CONTROLLER, who reads the 20 on
+  this box and either re-dispatches the canary pair once (fresh agents, same prompts) or revises the rubric under a new
+  revision; it is not C0's NO READING unless the re-dispatched canary STOPs again. The canary's agreement is reported
+  with its limit: 20 items cannot tell e = 0.02 from e = 0.05 (card C4); it is a gross stop and does not discharge C4.
+  MAIN RULE: each main output passes `validate_out.py check` (221 rows) before scoring; a flaw is re-dispatched once with
+  the same prompt; a second flaw stops the round before scoring (no reading is taken; section 4 PROCEDURAL STOPS).
+  THIRD-READ RULE: T-D passes `validate_out.py check` against shard D before scoring (same re-dispatch-once rule). If
+  A and B disagree on no item, shard D is empty, no T dispatch is made and an empty T file is scored.
+  The canary labels ARE part of the reading: labeller A's file = A-C + A-M, labeller B's = B-C + B-M (241 rows each).
+  The canary's disagreements also go to the third read (shard D covers all 241).
+  CONFIRMATION RULE: F1-F and F2-F each pass `validate_out.py check` against shard F (same re-dispatch-once rule). If
+  the scorer lists no id, shard F is empty, no F dispatch is made and two empty files are scored.
+  PADDING (revision 5, D-148): shard D and shard F are each padded to at least 10 rows (build_shards.py PAD_TO) with
+  A/B-AGREED items — agreed should_keep first up to half the padding, then agreed should_strip, never fewer than 5
+  agreed strips (PAD_MIN_STRIPS) when they exist, agreed unsure never — and every row of the shard is in a seeded order.
+  The contested items are never read in near-isolation (pilot 1's dose anchor, alone in its shard F, was read
+  should_strip twice). Padding reads are REPORT-ONLY: the merge never consults a third read on an agreed item (B-2),
+  and the confirmation reads only listed items; the scorer prints OI564-PADDING (padding reads and their agreement with
+  A/B) as a diagnostic. An empty choice (no disagreement, no id listed) stays an empty shard: no padding, no dispatch.
+  The builder reads the blind rater rows and the A/B outputs only (--confirm-ids now also takes --third-a/--third-b).
+  AUDIT RULE (controller D-139; pilot and round, every dispatch): before an output is checked or used, its rater
+  transcript is audited by `audit_reads.py --transcripts <the harness's subagents dir> --prompts <prompts dir>`. In
+  bounds are ONLY a Read of the files its prompt names (the prompt, the rubric, its one input shard), a Write of its one
+  output, and the hand-back. Any other tool use — a server_tool_use block such as "advisor" included (counted once per
+  block id), a Read of any other path, any other tool — or an output with no transcript of type oi564-labeller-opus is
+  an OUT-OF-BOUNDS read. The judged transcript is the LATEST one of type oi564-labeller-opus for that prompt; it must
+  hold a Write to the output and the output's mtime must be >= its start, else "judged transcript did not write the
+  output" (review M-1); a transcript of any other type that wrote the output is flagged. An out-of-bounds read: the
+  output is NEVER used, silently or otherwise; it is re-dispatched once (fresh agent, same
+  prompt) and audited again; a second out-of-bounds read stops the round (section 4 PROCEDURAL STOPS) or the pilot
+  (PILOT STOPPED, section 3b). An EMPTY shard (no disagreement, no id to confirm) is the registered no-dispatch path:
+  an empty output and no transcript read CLEAN. The audit prints counts per prompt only (tests: test_oi564r10_kit.py
+  test_classify_calls_flags_a_server_tool_use_advisor_block_once_per_id, test_audit_reads_judges_every_dispatched_prompt,
+  test_audit_reads_takes_an_empty_shard_without_a_dispatch).
+
+3b. THE STAGING PILOT (EVAL.07; round-10 review A-1, controller D-124). REGISTERED HERE BEFORE ANY PILOT LABEL.
+  Why: no executed real-data evidence existed of the Opus multi-read instrument (C1 / C3 / C4 NOT SHOWN at review). The
+  pilot runs the WHOLE registered chain, through the kit's own commands, on 14 items whose answer is known from an
+  earlier labelled set, twice.
+  Items: T9's BLIND items.jsonl (session 118 W9-B; 69 rows {item_id, label}; pinned, section 2), the rows whose label
+  ends in a parenthetical holding a year (15), minus the one whose label text is also in the round-10 draw = 14; every
+  row gets scope {}. The selection reads the two BLIND files only (build_shards.py --pilot asserts 69 -> 15 -> 14).
+  Classified by the pinned rule (pilot_keys.py, asserted): 10 ext_strip, 4 worse_only. T9's one Fable labeller marked
+  the 10 strips should_strip and 1 of the 4 worse_only items should_keep (probes/pilot-keys.out).
+  Keys (pilot_keys.py, before any pilot label): key.jsonl = the extension's real output on the 14; key-dose1.jsonl =
+  dose k = 1, the one T9 should_keep item re-classed ext_strip (R-139-13: a synthesized worse output; the reads are
+  untouched).
+  Chain (each chain = fresh agents of oi564-labeller-opus, the round's rubric and template; prompts under
+  <lane>/local-only/pilot/c<N>/prompts/):
+    A-P   labeller A on shard P (the 14 by item_id)
+    B-Q   labeller B on shard Q (the same 14 in a seeded order, a different seed per chain)
+    T-D   labeller T on shard D (A/B disagreements; build_shards.py --pilot --third-a/--third-b); none if empty
+    F1-F, F2-F  labellers F1, F2 on shard F (oi564_score.py --list-confirm on the pilot key, then build_shards.py
+          --pilot --confirm-ids: every item that merges to should_keep, whatever its class — the A-5 sample covers all
+          4 non-strip items); none if empty
+  Chain 1 and a SECOND FRESH CHAIN (chain 2: A', B', T', F1', F2' on the same 14, its own seeded order for B) = the
+  RERUN. At most 10 dispatches (re-dispatches aside). Every output's transcript is audited (AUDIT RULE, section 3) and
+  every output is checked by validate_out.check; an out-of-bounds read or an output flaw is re-dispatched once.
+  DECISION LINE (pilot_read.py, pinned; every outcome mapped; registered defaults; never edited after a pilot label):
+    per chain: the REGISTERED COMMAND (section 4) on key.jsonl must read PASS, and on key-dose1.jsonl (with the chain's
+    real confirmation reads of the dose item) must read FAIL.
+    PROCEED     every output passes its check AND both chains read extended PASS and dose FAIL (chain 2 gives the
+                same two verdicts) -> the card's pilot-keyed fields are filled from the pilot's executed lines (C3
+                multi-read lines, C4 RERUN = chain 2, C1 ATTRIBUTION = the pilot's disagreements by cause), the Fable
+                re-review scoped to A-1 reads them, then the tag and the round
+    PILOT-FAIL  either verdict wrong in either chain (extended FAIL, NO READING or a dose PASS / NO READING), or the
+                chains differ -> NO round-10 label is written; the controller reads the pilot on this box and decides
+                rubric revision (a new revision and a new pilot) vs a T9 label error (recorded with its evidence)
+    NO READING  an output's transcript is OUT OF BOUNDS (D-139), an output fails its check, or the scorer REFUSES (a
+                missing or unconfirmed read: a procedural flaw) ->
+                re-dispatch the flawed output once with the same prompt and re-read; a second flaw = PILOT STOPPED: no
+                round label; the controller fixes the flaw and re-registers the pilot
+  Rehearsed at zero cost: probes/p18_pilot_rehearsal.out (7 synthetic scenarios through the same commands, each with
+  synthetic transcripts, 7 read as registered: reference reads -> PROCEED; keep-blind reads, confirmation withdrawing
+  the dose, two unsure strips, chains differing -> PILOT-FAIL; a short output, a transcript calling the advisor ->
+  NO READING).
+  LIMITS (stated on the card's behalf; the pilot catches a BROKEN instrument and nothing finer):
+    - P(dose FAIL) for one should_keep item whose every read says should_keep with probability p (the registered rule;
+      probes/p16_hard_strip_table.out): p 0.95 -> 0.990, 0.90 -> 0.962, 0.80 -> 0.860, 0.70 -> 0.713, 0.50 -> 0.375,
+      0.30 -> 0.110, 0.10 -> 0.005. It cannot tell p = 0.7 from 0.95, and it cannot size e.
+    - With 10 strips, 2 unsure strips already give NO READING (cap 0.10) -> PILOT-FAIL; the round's 53 allow 5.
+    - Separation of the real output and the dose both rest on the SAME single worse_only item merging to should_keep.
+    - T9's labels are one Fable read: a T9 label error is a possible cause of a PILOT-FAIL (hence the controller's
+      reading); the 14 hold no ext_refuse_class item.
+    - The labeller reads the prompt's paths, which name local-only/pilot/c<N>/: the shard is not a round-10 shard.
+
+3c. PILOT 1 OUTCOME AND THE CONFIRMATION REDESIGN (revision 5; controller D-148). COUNTS ONLY.
+  Outcome (pilot_read.py as registered): all 10 reads audit CLEAN; chain 1 extended PASS, dose NO READING -> WRONG;
+  chain 2 extended PASS, dose FAIL -> OK; PILOT-FAIL. No round-10 label was written.
+  What the real reads show (probes/p19_pilot1_evidence.out; n: 14 items, 10 strips, 40 A/B strip reads, ONE anchor):
+    - the dose anchor: 4 of 4 A/B reads should_keep (T9's label); its 4 confirmation reads: keep 1, strip 2, unsure 1.
+      Chain 1's shard F held the anchor alone (strip, strip -> keep 2 of 4 -> unsure); chain 2's held 3 items.
+    - two contested strips in chain 2 merged to should_keep through T (keep, keep) and the confirmation withdrew both
+      (4 of 4 strip); in chain 1 the same two strips' T reads were strip, strip. Both T shards held 2 rows.
+    - the strips' A/B reads pooled: strip 0.85, unsure 0.10, keep 0.05 per read; the non-strip reads sat on 3 of the
+      10 strips; 2 contested strips had an identical read vector across both chains (correlated, ledger I2).
+    - scaled to the round's 53 strips, each chain sits at or over the ENVELOPE (10.6 disagreements; chain 2 10.6 keep
+      votes).
+  Replay of each rule on both chains' real reads (P19-REPLAY): rev3 (registered) c1 WRONG, c2 OK; rev2 (three-read, no
+  confirmation) c1 OK, c2 WRONG (the two contested strips FAIL the real output); two-read: both WRONG (unsure cap);
+  (b) "keep stands at keep >= strip votes": both OK on these reads, but its simulated false FAIL at the measured rates
+  is 0.1883 (P19-CALIB) — it is fitted to one item. Design (a), padding, cannot be replayed: the reads were unpadded.
+  DESIGN CHOICE (revision 5): (a) padding of shards D and F, the >= 3 bar kept (section 3 PADDING). (c) fails the
+  replay; (b) buys the anchor with a false FAIL of about 19 %.
+  WHY THAT IS NOT ENOUGH (P19-RESAMPLE, every read re-drawn from the pilot's own reads of the item, the correlated pair
+  drawn together; 20,000 trials): AS MEASURED P(PROCEED) 0.0754; PADDED (T / F reads drawn from the item's A/B reads)
+  P(PROCEED) 0.2647 (unlinked 0.2245). In the padded world the dose reads FAIL every time; the REAL-OUTPUT arm binds:
+  per chain PASS 0.5111, NO READING 0.4186 (the 0.10 unsure cap on 10 strips: 2 unsure strips void it), FAIL 0.0703.
+  And on the ROUND key at the measured rates (P19-CALIB, 6,000 trials) no rule reaches 0.95: registered rule
+  0.7991 / 0.8583 (independent reads), 0.0970 / 0.8865 (clustered: 30 % hard strips read at the contested strips'
+  rates). C4 is NOT SHOWN in the measured regime (EVAL.08 => REDESIGN at review).
+  LIMITS: n is tiny; the redesign is fitted on the same 14 items; T9 with scope {} may be harder than the draw (no
+  scope cue; the shipped rule's miss population), so the measured rates may overstate the round's.
+  QUESTIONS FOR THE CONTROLLER (before any further spend):
+    Q1 the cause class, by count, of the 3 contested strips (section 3b's PILOT-FAIL action already asks for this
+       read): a rubric-fixable class -> a rubric revision, then pilot 2; genuine ambiguity (3 of 10 strips ambiguous
+       against the 3 % simulated) -> an owner question: change the bars, or take C0's NO READING action without the
+       spend.
+    Q2 whether the pilot's real-output arm keeps the 0.10 unsure cap at n = 10 (an option offered, not taken here: at
+       10 strips two unsure strips void the arm, P(NO READING) 0.42 per chain in the padded world).
+
+3d. PILOT 2 — DRAFT OF REVISION 5 (SUPERSEDED by section 3e, revision 6; kept as the record of the draft).
+  Items, keys and chain as section 3b, under NEW directories <lane>/local-only/pilot/rev5/c1 and c2 (new prompt paths,
+  so the audit never matches a pilot-1 transcript; B's seeded order differs from pilot 1's), with shards D and F
+  padded (section 3 PADDING); the D-139 audit with the M-1 tie; at most 10 dispatches.
+  DECISION LINE (drafted): as section 3b, read by pilot_read.py with precedence INSTRUMENT ERROR (the scorer crashed:
+  fix the kit, re-read, never a re-dispatch) > NO READING (an out-of-bounds read or an output flaw: re-dispatch that
+  prompt once; the controller counts re-dispatches, a second flaw = PILOT STOPPED) > PILOT-FAIL (a wrong verdict in
+  either chain, or the chains differ) > PROCEED (both chains extended PASS and dose FAIL); pilot_read exits 0 only on
+  PROCEED.
+  PRE-REGISTERED MEANING of a second dose failure: if a chain's dose again reads anything but FAIL with the anchor read
+  in a PADDED shard F, the isolation explanation is REJECTED and the anchor is recorded as a split item (its reads
+  divide); it is not re-explained after the fact, and the controller takes the redesign question to the owner.
+  P(PROCEED) of this line for the instrument as measured: 0.2647 (padded, linked; section 3c) — printed here because it
+  is low; the line is not loosened to raise it (that is Q2 above).
+
+3e. PILOT 2 — REGISTERED (revision 6; controller D-157). REGISTERED HERE BEFORE ANY PILOT-2 LABEL; never edited after.
+  Why: pilot 1 read PILOT-FAIL (section 3c). The controller's local read of its 3 contested strips (counts and classes
+  only): each is a date or era parenthetical (1 era qualifier, 2 calendar dates) naming WHICH occurrence or period the
+  value belongs to, read against scope {} — a strip then looks like losing the date, while the lever moves the
+  parenthetical INTO scope. Cause class: pilot-population artefact, 3 of 3 (not a rubric gap, not a T9 label error).
+  Items: the same 14 T9 rows (build_shards.py --pilot, 69 -> 15 -> 14 asserted), each carrying the scope the lever
+  would write: lever_scope(label) = {"year": <the final parenthetical, whitespace-collapsed>}, built from the LABEL ALONE
+  (blind: no class, no key, no label). For all 10 strips it is EXACTLY the extension lever's write on the claim as T9
+  holds it (label_year.decide(label, {}, extended=True) = strip_to_scope and apply_to_record's scope equal, 10 of 10);
+  the 4 worse_only rows (the lever would not strip them; 1 none, 3 refuse_range) get the same construction, so the scope
+  never shows the class. The dose anchor (a worse_only row) likewise. Form: one key "year", a string value, on all 14 —
+  the round's draw carries "year" on 66 of 241 items and string values on 262 of 270 (probes/p20_pilot2_scope.out
+  P20-SCOPE, P20-FORM). The pinned rule on (label, lever_scope) keeps every pilot-key class (P20-CLASS); the keys stay
+  pilot_keys.py's (the lever's decision on the claim as extracted).
+  Directories: <lane>/local-only/pilot/rev6/c1 and c2 (build_shards.PILOT_SCOPE maps rev6 to the lever scope; new
+  prompt paths, so the audit never matches a pilot-1 transcript; B's seeded order differs from pilot 1's and between
+  the chains). Shards P and Q built (probes/pilot2-manifest.out); shards D and F padded (section 3 PADDING) and built
+  after each chain's reads.
+  Chain: as section 3b (A-P, B-Q, T-D, F1-F, F2-F; fresh agents of oi564-labeller-opus; the round's rubric and template;
+  at most 10 dispatches, re-dispatches aside), every output audited (AUDIT RULE, the M-1 tie) and checked.
+  DECISION LINE (pilot_read.py, pinned; precedence as drafted in section 3d; exit 0 only on PROCEED):
+    INSTRUMENT ERROR  the scorer crashed -> no reading; the controller fixes the kit and re-reads (never a re-dispatch)
+    NO READING        an out-of-bounds read, an output flaw, or a scorer REFUSED -> re-dispatch that prompt once; the
+                      controller counts re-dispatches; a second flaw = PILOT STOPPED (the controller reports it)
+    PILOT-FAIL        a wrong verdict in either chain, or the chains differ -> NO round-10 label; the registered next
+                      action is an OWNER QUESTION: change the bars, or take C0's NO READING action without further
+                      spend. NEVER a third pilot without his word. A dose that is not FAIL with the anchor read in a
+                      PADDED shard F also REJECTS the isolation explanation (the anchor is recorded as a split item).
+    PROCEED           both chains read extended PASS and dose FAIL -> the card's pilot-keyed fields (C3 multi-read
+                      lines, C4 RERUN = chain 2, C1 ATTRIBUTION = the pilot's disagreements by cause) are filled from
+                      pilot_read's lines, the Fable re-review scoped to them reads them, then the tag and the round.
+  Rehearsed at zero cost under this layout (probes/p18_pilot_rehearsal.out: 7 scenarios, 7 as registered).
+  WHAT THE EVIDENCE ALLOWS (probes/p20_pilot2_scope.out P20-BOUNDS; pilot 1's reads were taken under scope {}, so no
+  read under the fix exists): if the fix removes the artefact on the 3 contested strips, every resample of pilot 1's
+  remaining reads gives extended PASS and dose FAIL (P(PROCEED) 1.0); if it removes nothing, revision 5's 0.2647 stands.
+  The truth lies between, and pilot 2 is what reads it. C4 under the fix is NOT SHOWN: with the contested strips' reads
+  counted clean, 0 of 40 A/B strip reads err, a one-sided 95 % upper bound of 0.0722 per read — above the simulated
+  grid's 0.05 (not contradicted, not shown).
+  LIMITS: as section 3b, plus: the remedy is fitted on the same 14 items after their reads were seen; one anchor; the
+  cause reading is the controller's local read of 3 items.
+  Q3 (OPEN, for the controller and the review; not acted on here): the round's labellers see the DRAWN scope. Of the 53
+  strips, 23 already show their parenthetical in a year-family key; 30 (strip_to_scope) show a scope without it, 17 of
+  them empty (P20-FORM) — the presentation pilot 1's artefact came from. Pilot 2 tests the lever-scope presentation,
+  which the round's 30 strip_to_scope items do not get. Options: (i) the round shows the scope as the lever would leave
+  it (the drawn scope plus {"year": phrase} where no year-family key exists, built from label + scope only, for every
+  item so no class shows) — a shard change that moves shards C / M / R and needs a new revision; (ii) the round keeps
+  its drawn scope and the reading states that pilot 2 does not cover those 30 items' presentation.
+  RULED (D-159): option (i). Revision 7 builds the round's shards with round_scope (section 3 SHOWN SCOPE).
+
+4. THE VERDICT RULE (the gated set is this and only this — EVAL.26)
+  Gated: the EXTENDED arm's verdict printed by oi564_score.py (pinned) on the draw key with the five files:
+    python -B eval/reports/session-142/lanes/h-reads/OI-564/oi564_score.py --key <draw>/key.jsonl \
+      --labels <A.jsonl> --labels2 <B.jsonl> --labels3 <T.jsonl> --confirm1 <F1.jsonl> --confirm2 <F2.jsonl> \
+      --arm extended   (defaults: --min-strips 30 --max-unsure 0.10)
+  MERGE (D-103): an item A and B agree on takes their label (T is not consulted); an item they disagree on takes the
+  label at least two of A, B, T give (unsure counts as a label); a three-way split is unsure; a disagreement T did not
+  read is unlabelled (so REFUSED if it is a strip). --labels3-missing-unsure is NOT used for the reading.
+  FAIL CONFIRMATION (D-103 D5): every ext_strip item whose merged label is should_keep is re-read twice (F1, F2). Its
+  votes are A, B, T ONLY WHERE A AND B DISAGREE (B-2: a third-read row on an agreed item is never a vote), F1, F2: 5
+  reads, or 4 when A and B agreed. should_keep stands only at >= 3 should_keep votes; else should_strip at >= 3
+  should_strip votes; else unsure. A strip to confirm that lacks either confirmation read REFUSES the verdict.
+  --unconfirmed-keep is NOT used for the reading. The confirmation reads of the non-strip SAMPLE (A-5) are report-only:
+  they never change a label the verdict, the separation gate or the known-worse tally sees.
+  Every round-10 flag (--confirm1/2, --list-confirm, --unconfirmed-keep, --labels3-missing-unsure) REFUSES without
+  --labels3, and --list-confirm REFUSES beside --confirm1/2 (B-3).
+  Order, as the scorer implements it: REFUSED (no verdict) when any item the arm strips is unlabelled or unconfirmed;
+  FAIL at one WRONG strip (an ext_strip item whose CONFIRMED label is should_keep), tested before every NO READING test; NO READING
+  when the arm strips nothing, labelled strips < floor min(30, strips in the key), the FINAL (post-confirmation) unsure share of the arm's
+  labelled strips > 0.10, or the known-worse arm shows 0 wrong strips on the same set (no separation); else PASS. --allow-partial is NOT used for the reading.
+  Report-only, printed beside the verdict and never inside it: OI564-PADDING (revision 5: the padding reads of shards
+  D and F and their agreement with A/B), the scorer's third-read line (OI564-SCORE third_read),
+  its confirmation lines (OI564-SCORE confirm, OI564-SCORE confirm_sample: how many sampled keeps were read and
+  confirmed), OI564-LEGA (the number of strips with at least one should_keep read: leg A reads each), OI564-BOUND (the
+  one-sided 95 % upper bound on the wrong-strip rate at 0 wrong, computed on the strips FINALLY should_strip, beside a
+  PASS), OI564-ENVELOPE (below), the known-worse arm's own verdict (--arm worse), the refuse_qualifier_class items by
+  label, the period_abbrev items by label (0 items), n_claims behind any wrong strip, the canary agreement, legs K / A / R
+  below, and the 14-claim ING-1 delta.
+  ENVELOPE (A-1; printed by the scorer, report-only): the reading is OUTSIDE THE SIMULATED GRID of card C4 when A and B
+  disagree on >= 10 of the 53 strips, or A's and B's should_keep votes on the strips number >= 7 (thresholds registered
+  by the controller, D-124; not derived by a probe). OUTSIDE does not change the verdict; the owner is told beside it that C4's
+  figures do not cover the reading.
+  EVERY OTHER PATH TO "NO VERDICT" (exhaustive; none of them is a verdict of the rule, and none is in the C4 simulation,
+  which scores complete label sets):
+    PROCEDURAL STOPS (before scoring): a main, third-read or confirmation output fails its check twice, or its
+      transcript is out of bounds twice (AUDIT RULE, D-139; section 3); the
+      canary STOPs again after its one re-dispatch (section 3); the pilot reads PILOT-FAIL or PILOT STOPPED (section
+      3b: no round label exists then); a pin of section 2 does not match at dispatch or at scoring. The round is then
+      reported as stopped with its cause, and C0's NO READING action applies.
+    INSTRUMENT SELF-CHECK (leg K): deterministic by construction. A reachable dose that does not read FAIL means the
+      scorer or key that ran is not the registered one: the scored verdict is withdrawn as REFUSED and the cause is
+      reported; C0's NO READING action applies.
+
+5. POST-LABEL LEGS (registered now; run after the tag on the real labels; report-only unless stated)
+  K  KNOWN-WORSE BY SYNTHESIZED OUTPUTS (R-139-13): probes/p13_known_worse.py --key <draw>/key.jsonl --labels <A>
+     --labels2 <B> --labels3 <T> --confirm1 <F1> --confirm2 <F2> --work <lane>/local-only/legk. It plants k = 1, 3, 10
+     wrong strips into the extension's real output — items of the confirmation SAMPLE (A-5) that are CONFIRMED keeps
+     (both confirmation reads present, >= 3 should_keep among their reads) — and scores each synthesized key with the
+     REGISTERED COMMAND on the real files (A-5: a plant without confirmation reads would be REFUSED); the labels are
+     untouched. An INSTRUMENT SELF-CHECK (section 4), not a sensitivity reading: every reachable dose must read FAIL. A
+     dose above the pool of confirmed sample keeps (at most 10) is printed "not reachable" and is no reading for that
+     dose only.
+  A  ATTRIBUTION (C1, post-label half): the controller reads, on this box only, EVERY STRIP WITH AT LEAST ONE
+     should_keep READ (the scorer's OI564-LEGA count: counted wrong strips, unsure strips, strips the third read or
+     the confirmation withdrew, and single keep reads that never reached a majority), and every unsure strip. It
+     assigns each to one cause class: qualifier is identity (the target property) / a unit, currency or model prefix
+     the class test missed / malformed label / labeller error suspected (the rubric misapplied). The tracked record
+     holds counts per class only; the items stay in local-only. A FAIL whose wrong strips are mostly outside the target
+     class is still FAIL (the bar is zero), and the attribution goes to the owner with it.
+  R  RERUN (C4, label side, round leg; KEPT, D-103 D2): labeller R labels shard R. Labeller A's labels on those 40 items
+     are replaced by R's and the set re-scored with T (--labels3 <T> --labels3-missing-unsure: a disagreement the
+     substitution creates has no third read and counts unsure; --unconfirmed-keep: a should_keep strip the
+     substitution creates has no confirmation reads and keeps its label — step R only). REPORT-ONLY: a different
+     verdict does not change the gated verdict; it is reported to the owner beside the reading as a repeatability
+     failure. Agreement R vs A and R vs B on the 40 is printed (counts). The card's C4 RERUN is the pilot's chain 2.
+
+6. CONSTRUCT VALIDITY (REV.10 (a)-(d)) PER CRITERION
+  Zero wrong strips (FAIL at one). (a) It moves when the extension strips a label whose parenthetical is part of what
+     the attribute is: the exact property OI-564 asks about. (b) Also moved by: labeller error that the reads share
+     (correlated, ledger I2: the confirmation reads are the same model too), and the rubric's reading of "named
+     event / edition" (I3). (c) On the real emission, 53 strips; at 0 wrong the bound on the wrong-strip rate is 0.055
+     (C2), printed on the strips finally should_strip. (d) Separates: the real extension and the real any-year arm on
+     T9 through the registered command (C3), synthesized worse outputs at k = 1 / 3 / 10 (C3, C4), and the pilot's
+     dose k = 1 (section 3b).
+  Confirmation threshold >= 3 should_keep of the reads (A-9). (a) Whether a should_keep the merge produced survives two
+     more independent reads: a FAIL needs a keep majority of 4 or 5 reads, not of 2 or 3. (b) Also moved by correlated
+     error (I2: the same model five times) and by genuinely ambiguous strips (each extra read can turn a keep into
+     unsure). (c) On the real emission it binds only the strips that merge to should_keep (shard F; the scorer prints
+     to_confirm / kept / to_strip / to_unsure). (d) It cut the simulated false FAIL from 0.092 (revision 2) to 0.005 at
+     e = 0.05 (section 6b) at a sensitivity cost to a HARD wrong strip of 0.784 -> 0.713 at p = 0.70 (p16; I4).
+  Canary stop >= 5 disagreements of 20 (A-2, A-9). (a) A GROSS instrument failure (a prompt or rubric misread) before
+     the main spend. (b) Also moved by the canary's class mix (5 strips, 13 worse_only, 2 refuse-class) and by sampling
+     noise: P(STOP) is 0.0010 at e = 0.02 and 0.0365 at e = 0.05 (a false STOP), 0.3085 at 0.10, 0.8631 at 0.20,
+     0.9861 at 0.30 (probes/p12_c4_sim.out C4-CANARY-OC). (c) 20 items, so it measures nothing finer than a gross
+     failure; it is not a reading of e. (d) A STOP goes to the controller (section 3), never to the verdict.
+  Floor min(30, strips). (a) The number of judged strips. (b) Coverage only (REFUSED on a gap). (c) 53 of 53 when the
+     set is complete, so it binds only a partial set, which this reading never scores. (d) n/a: it is a size guard.
+  Unsure cap 0.10 (an unresolved strip = unsure: an unsure majority or a three-way split). (a) Agreement of the reads
+     on the strips. (b) Labeller noise and genuinely ambiguous labels, NOT the rule's quality. (c) 5 of 53 is the most
+     it allows. (d) Under the two-read rule it was the main source of NO READING for a good rule; under the registered
+     rule it binds in <= 1.15 % of simulated runs (section 6b). It voids a reading and never flips it, so it is a
+     validity guard, not a quality criterion.
+  Separation gate (the known-worse arm shows >= 1 wrong strip). (a) Whether the labelled set CAN show a wrong strip.
+     (b) The 188 non-strip items' labels; it can rest on refuse-class items alone (p14 shows it). (c) A real 1-of-4
+     worse-only should_keep share (T9) gives separation in every simulated run. (d) p14: with no should_keep outside
+     the strips the rule prints NO READING.
+  Not applicable: EVAL.18, EVAL.19, EVAL.20 and EVAL.25. There is no gateway or model-plane call; the labellers are
+  Claude agents dispatched by the controller, and the scorer is pure.
+
+6b. THE C4 TABLE (probes/p12_c4_sim.out; 20,000 trials per cell; cite = min(P(correct), P(same)); amb = the share
+    of strips that are genuinely ambiguous). UNIFORM noise: a wrong read is either other label with equal chance, so a
+    false should_keep per read is e / 2 (<= 2.5 % on this grid). REGISTERED rule = three-read merge + FAIL
+    confirmation (revisions 3 and 4; B-2 moves no simulated cell: the simulation's third read covers only
+    disagreements). Revision 2 (three-read only) and the original two-read rule are printed for comparison.
+      e     amb    known-better  (p_fail / p_noreading)   known-worse k=1   |  rev 2: better / worse |  two-read: better / worse
+      0.01  0      0.9997  (0.0001 / 0.0000)              0.9989            |  0.9911 / 0.9988       |  0.9961 / 0.9628
+      0.02  0      0.9994  (0.0003 / 0.0000)              0.9963            |  0.9700 / 0.9972       |  0.9550 / 0.9254
+      0.03  0      0.9986  (0.0007 / 0.0000)              0.9939            |  0.9326 / 0.9948       |  0.8168 / 0.8863
+      0.04  0      0.9937  (0.0032 / 0.0000)              0.9886            |  0.8891 / 0.9908       |  0.6221 / 0.8571
+      0.05  0      0.9903  (0.0049 / 0.0000)              0.9789            |  0.8328 / 0.9869       |  0.4823 / 0.8324
+      0.01  0.03   0.9873  (0.0000 / 0.0064)              0.9994            |  0.9793 / 0.9995       |  0.9056 / 0.9612
+      0.02  0.03   0.9897  (0.0001 / 0.0050)              0.9972            |  0.9569 / 0.9981       |  0.7318 / 0.9176
+      0.03  0.03   0.9872  (0.0008 / 0.0056)              0.9940            |  0.9213 / 0.9946       |  0.5560 / 0.8856
+      0.04  0.03   0.9789  (0.0028 / 0.0078)              0.9863            |  0.8708 / 0.9898       |  0.4775 / 0.8523
+      0.05  0.03   0.9690  (0.0043 / 0.0115)              0.9806            |  0.8055 / 0.9855       |  0.3362 / 0.8291
+    SKEWED noise (A-3; the review's c4skew.py reproduced: every wrong read is the OTHER decisive label, so a false
+    should_keep per read is e; registered rule, amb 0, 6,000 trials per cell; probes/p12_c4_sim.out C4-SKEW):
+      e     false keep / read   known-better cite (p_fail)     known-worse k=1 cite
+      0.02  0.02                0.9953 (0.0023)                0.9963
+      0.03  0.03                0.9818 (0.0092)                0.9927
+      0.04  0.04                0.9650 (0.0178)                0.9854
+      0.05  0.05                0.9325 (0.0350)                0.9825
+    Reading: under uniform noise up to e = 0.05 (false should_keep per read <= 2.5 %) both sides are >= 0.95, with or
+    without 3 % ambiguous strips; the confirmation removes most of revision 2's false FAIL (0.092 -> 0.005 at
+    e = 0.05). With every error skewed to the other decisive label the known-better side stays >= 0.95 to a false should_keep per read of 4 % (0.9650) and falls below it at 5 % (0.9325): the C4 figures hold for a false should_keep per read up to about 4 % and no further. The known-worse column measures an EASY wrong strip (each read errs only at e): one is
+    caught in >= 97.89 % of runs. A HARD wrong strip (a read says should_keep only with probability p) is caught far
+    less often, and less often than under revision 2 (probes/p16_hard_strip_table.out; ledger I4): the confirmation
+    trades sensitivity to hard wrong strips for a low false FAIL.
+
+7. IMPERFECTION LEDGER
+  I1 Label noise against a zero bar. Under the registered rule the simulated P_SAME is >= 0.969 both ways for
+     independent per-labeller error up to 5 % split evenly, i.e. a false should_keep per read <= 2.5 % (section 6b).
+     With every error skewed to the other decisive label it holds to a false should_keep per read of 4 % (0.9650) and falls to 0.9325 at 5 %. Beyond that, or with CORRELATED error (I2), it is not shown. The residual false FAIL is <= 0.5 % of
+     uniform runs; leg A reads every strip with a should_keep read. The scorer's ENVELOPE line tells the owner when
+     the reading lies outside the simulated grid.
+  I2 Correlated error. All reads (A, B, T, F1, F2) are the same model on the same rubric. Agreement can be agreement in
+     error, and the simulation assumes independence. Leg R uses a further dispatch of the same type, so it does not
+     remove this. If the reads share a tendency to call a wrong strip should_strip (p = P(a read says should_keep) on
+     such a strip), the registered rule catches it with P(FAIL) = 0.990 / 0.962 / 0.860 / 0.713 / 0.375 at p = 0.95 /
+     0.90 / 0.80 / 0.70 / 0.50; revision 2 would 0.993 / 0.972 / 0.896 / 0.784 / 0.500, two reads 0.902 / 0.810 /
+     0.640 / 0.490 / 0.250 (probes/p16_hard_strip_table.out).
+  I3 Rubric boundary. "Named edition, standard, event, plan" against "dated condition" is a judgement. The rubric's
+     examples are invented and avoid the rule's own refuse classes (unit, currency, model prefix) so as not to cue them;
+     "a model" is dropped from the HOW TO DECIDE list of named things (A-7; the should_keep definition keeps the card
+     skeleton's verbatim wording, "model" included), and one should_strip example carries a
+     capitalised month so a capital letter alone does not read as a name.
+  I4 One-read wrong strip. A should_keep from one of A / B goes to T; a majority keep then goes to F1 / F2 and stands
+     only at >= 3 keep votes. A real wrong strip seen by fewer than 3 reads is therefore not counted (p14). The
+     p-table of I2 (two-read / rev 2 / rev 3) is the size of this: at p = 0.70 a hard wrong strip is caught 0.713 of the
+     time. Leg A reads every strip with a should_keep read (OI564-LEGA).
+  I5 Scope cue. The scope shown is the scope as the lever would leave it (revision 7), so on every strip it holds the
+     phrase: the labeller judges the label with the parenthetical's information kept beside it, which is the question
+     the lever poses. The rubric says the scope does not decide the label. Pilot 2 shows the same construction; pilot 1
+     (scope {}) did not.
+  I6 Population. STORE-W before ING-1 (14 matching claims not drawn). period_abbrev holds 0 items. T9, the C3
+     evidence and the pilot's items, is the shipped rule's miss population, not this draw.
+  I7 C1 variants. Upper-casing changes decisions by design; the U+2010 / U+2212 dashes are a miss class. Both move
+     decisions towards refusal only. The reading covers the glyphs the draw holds (the ASCII hyphen only).
+  I8 Lane disclosure. While building the kit the lane printed 6 drawn items joined to their class (shape inspection),
+     and in revision 4 the first rows of T9's blind item file (shape inspection, no label). No label of the round
+     existed, and nothing of it is in any tracked file.
+  I9 Read blindness. T sees only the disagreed items and F1 / F2 only the listed items, with no label and no class; the
+     selection itself tells nothing to them (the prompts use role-free names and do not say why an item is in shard D
+     or F, B-1), and shard F mixes strips with sampled non-strip keeps (A-5). T, F1, F2 are the same model and rubric
+     as A and B (I2).
+  I10 Uneven confirmation. A strip A and B both mark should_keep has 4 reads (T never read it, and a stray T row is not
+     a vote, B-2), so 1 of the 2 confirmation reads confirms it; a strip the third read made a majority keep has 5 reads
+     and needs 1 of 2 too (A or B + T + one of F). The bar is >= 3 keep votes of its reads (5, or 4 when A and B
+     agreed) in both cases.
+  I12 Measured regime (revision 5). Pilot 1's reads put the instrument outside the simulated grid (5 % keep, 10 %
+     unsure per strip read; non-strip reads clustered on 3 of 10 strips; a correlated pair). C4 is NOT SHOWN there
+     (section 3c). The pilot's items are harder than the draw may be (scope {}), so this may overstate the round.
+  I11 Pilot limits. Section 3b: it catches a broken instrument, not a weak one; 10 strips; one keep item carries both
+     separation and the dose; T9 is one Fable read.
+
+8. CONTROLLER DECISIONS (taken 2026-11-17; recorded as D-103 and D-124 in the controller file)
+  D1 TAKEN: every A/B disagreement goes to a THIRD blind read (a third dispatch of oi564-labeller-opus on only the
+     disagreed items, same rubric and template, blind to A and B) and takes the majority; an item with no majority
+     counts as unsure under the existing 0.10 cap. Implemented in revision 2 (scorer --labels3, tests, probes, card).
+  D2 TAKEN: step R is kept, report-only (section 5 R).
+  D3 TAKEN (revised by D6): the canary stop was >= 3 disagreements of 20; revision 4 sets it at >= 5 (A-2). It is a
+     CONTROLLER-CHOSEN THRESHOLD, a gross stop, not a derived bar (its operating characteristics are in
+     probes/p12_c4_sim.out, C4-CANARY-OC; its (a)-(d) in section 6).
+  D4 TAKEN: the lane's rubric additions are kept (the unsure definition, the HOW TO DECIDE block, invented examples,
+     eight after A-7); the Fable review checks them against the rule's refuse classes.
+  D5 TAKEN (option 2): the FAIL confirmation of revision 3 — every strip that merges to should_keep gets two further
+     blind reads (a further dispatch of oi564-labeller-opus on only those items, blind), and a FAIL stands only at
+     >= 3 should_keep of its reads (5, or 4 when A and B agreed); otherwise the strip counts as should_strip, or unsure
+     with no 3-read majority, under the cap. Implemented in oi564_score.py and build_shards.py, test-first.
+  D6 TAKEN (D-124, the Fable review of revision 3): A-1's minimum change accepted — the registered staging pilot of
+     section 3b (14 T9 items, two chains, about 10 dispatches, decision line registered before any pilot label) — and
+     B-1's fix; A-2..A-10 and B-2..B-5 folded (revision 4). Re-review: Fable scoped to A-1 after the pilot; Opus scoped
+     to the Part B code (the scorer change of revisions 2-4 was reviewed by Fable, not the Opus REV.01 names for code).
+  D7 TAKEN (D-139): in every rater round any tool use other than Read of the allowed files, Write of the output and the
+     hand-back is OUT OF BOUNDS, server_tool_use blocks such as "advisor" included; the pilot and round audit checks it
+     (audit_reads.py, ported classify_calls, with tests) and an out-of-bounds read is re-dispatched once, never silently
+     used (section 3 AUDIT RULE).
+  D8 TAKEN (D-148, revision 5): pilot 1 read PILOT-FAIL; the confirmation stage is redesigned by padding shards D and F
+     with A/B-agreed items (design (a)); the >= 3 bar is kept; the D-139 audit is kept. The p19 evidence shows the
+     real-output arm and the measured read rates bind as well: pilot 2 is drafted and HELD for the controller's ruling
+     on section 3c Q1 / Q2 and the C4 finding.
+  D9 TAKEN (the Opus STANDARD review of 039cea6ee, NOT PASS on one MAJOR): M-1 folded (the output tied to the judged
+     transcript: a Write to the output, mtime >= the transcript's start; test with two transcripts); MINORs folded:
+     pilot_read refuses equal or misnamed chain paths, exits non-zero unless PROCEED, reads a scorer traceback as an
+     INSTRUMENT ERROR; an unknown label is reported by count; the precedence is stated (section 3d); the controller
+     counts re-dispatches; the audit filters by labeller type and flags another type's write; section 4 says "final
+     (post-confirmation) unsure share".
+  D10 TAKEN (D-157, revision 6): Q1 — the 3 contested strips are a pilot-population artefact (empty scope), 3 of 3;
+     pilot 2's items and the dose anchor carry the lever's scope; padding kept. Q2 — the 0.10 unsure cap is KEPT at
+     n = 10 (no bar moves after a result). Pilot 1 stays PILOT-FAIL on record. Pilot 2 is registered in section 3e; a
+     PILOT-FAIL goes to the owner, never to a third pilot without his word.
+  D11 TAKEN (D-159, revision 7; section 3e Q3 option (i)): the round shows every item with the scope as the lever
+     would leave it (round_scope, class-blind, from label + drawn scope); shards C, M, R rebuilt (no round label
+     existed); pilot 2 tests exactly this presentation.
+END OF PREREG

@@ -1,0 +1,19 @@
+{
+  "suite": "task",
+  "version": "1.0.0-w2",
+  "provenance": "synthetic",
+  "content_hash": "749f374b8284efc2d9cb02554a5f4d554d81dd8cd67359be6084a46747827317",
+  "item_count": 30,
+  "strata_counts": {
+    "point": 10,
+    "synthesis": 6,
+    "contradiction": 8,
+    "scaffolding": 6
+  },
+  "annotation": {
+    "trust_level": "T1",
+    "mechanism": "a-synthetic-by-construction",
+    "note": "R14 machine gold; recall/scores on W2 are an UPPER BOUND on real-corpus values, never an estimate of them (trust.json standing limit)."
+  },
+  "created": "2026-08-17"
+}

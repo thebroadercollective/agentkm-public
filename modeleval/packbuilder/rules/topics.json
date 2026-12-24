@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "doc": "kmeval topic rules (DESIGN 4.1 requirement 9). Ordered: the FIRST matching rule wins. Each rule matches on the manifest row's file basename ('name', exact list), the basename by regex ('name_regex', Python re.search, case-insensitive), the manifest bucket ('bucket'), and/or the row title by regex ('title_regex'); every given key must match. 'topic' is the assigned topic. Only hydro, seismo and software are pack topics (present in all three languages); every other topic is carried in the candidate table for counts only. Metadata only: no rule reads document text.",
+  "pack_topics": ["hydro", "seismo", "software"],
+  "rules": [
+    {
+      "id": "override-seismo-misc",
+      "why": "E-bucket paper_/std_ rows whose subject is seismology (title-level judgement from the filename slug)",
+      "name": [
+        "paper_en_plos-broadband-seismometer-enclosures.pdf",
+        "paper_en_usgs-ofr2018-1131-improve-shakealert-eew.pdf",
+        "paper_ru_otsenka-posledstviy-zemletryaseniya-goroda-cyberleninka.pdf",
+        "paper_ru_tektonofizicheskoe-rayonirovanie-tyan-shanya-cyberleninka.pdf",
+        "std_ru_gost-16821-91-seismic-survey-terms.pdf",
+        "std_ru_gost-r-57546-2017-seismic-intensity-scale.pdf"
+      ],
+      "topic": "seismo"
+    },
+    {
+      "id": "override-hydro-misc",
+      "why": "E-bucket paper_ row whose subject is hydropower reservoirs (dam safety at reservoir levels)",
+      "name": ["paper_ru_ges-urovni-vodohranilisch-bezopasnost-cyberleninka.pdf"],
+      "topic": "hydro"
+    },
+    {
+      "id": "override-software-misc",
+      "why": "E-bucket textbook row that is an operating-system administration text (same genre as the zh Linux 101 chapters)",
+      "name": ["textbook_ru_wikibooks-unix-bezopasnost-os.pdf"],
+      "topic": "software"
+    },
+    {"id": "prefix-hydro", "why": "filename topic prefix <topic>_<lang>_", "name_regex": "^hydro_", "topic": "hydro"},
+    {"id": "prefix-seismo", "why": "filename topic prefix (seismo wins over hydro for the dual-tagged USBR ch.13)", "name_regex": "^seismo_", "topic": "seismo"},
+    {
+      "id": "software-docsets",
+      "why": "software documentation / tutorial doc-sets (MDN, React, Kubernetes, Python, Linux kernel, Debian, Rust, Vue, ECharts, Dubbo, ru Wikibooks algorithms + C, zh Linux 101 + wangdoc tutorials)",
+      "name_regex": "^(mdn|react|k8s|python|kernel|debian|rust|vue|echarts|dubbo)[-_]|^wikibooks-ru-(algo|c)-|^s116_zh_(linux101|wangdoc)-",
+      "topic": "software"
+    },
+    {"id": "prefix-polar", "why": "arctic + antarctic merged", "name_regex": "^(arctic|antarctic)_", "topic": "polar"},
+    {
+      "id": "prefix-other-topics",
+      "why": "remaining filename topic prefixes; the topic is the prefix itself (see 'prefix_topics')",
+      "name_regex": "^(coldchain|hsr|quantum|semicon|spaceflight|robotics|volcano|crypto|ukraine|energy|schumacher|skripal|aiinference)_",
+      "topic": "{prefix}"
+    },
+    {"id": "misc-e-bucket", "why": "E-bucket genre prefixes without a subject topic", "name_regex": "^(paper|std|tech|textbook|edge)_", "topic": "misc"},
+    {"id": "rfc", "why": "IETF RFCs (networking standards)", "name_regex": "^rfc\\d+", "topic": "misc"},
+    {"id": "v608-electronics", "why": "S128V/S128O semiconductor vendor documents (not ingested: R-135-4)", "bucket": ["S128V", "S128O"], "title_regex": "espressif|\\bti\\b|microchip|datasheet|raspberry|allegro|diodes|bosch|gigadevice|stmicro|nxp|reference manual", "topic": "electronics"},
+    {"id": "v608-finance", "why": "central-bank reports (not ingested: R-135-4)", "bucket": ["S128V", "S128O"], "title_regex": "bank of|federal reserve|\\bfed\\b|\\bboe\\b|\\bbde\\b|banco de|financial stability", "topic": "finance"},
+    {"id": "v608-climate", "why": "climate reports (not ingested: R-135-4)", "bucket": ["S128V", "S128O"], "title_regex": "ipcc|roshydromet|climat", "topic": "climate"},
+    {"id": "stats", "why": "statistical yearbooks / energy figure pilots", "bucket": ["S128V", "S128O", "S128F", "S128FC"], "topic": "stats"},
+    {"id": "default", "why": "fallback", "topic": "other"}
+  ]
+}

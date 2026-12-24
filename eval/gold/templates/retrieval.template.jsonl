@@ -1,0 +1,4 @@
+# km-eval annotation template — suite 'retrieval', item model RetrievalQuery
+# One JSON object per line (JSONL); Literal fields show their first allowed value.
+# Delete these comment lines before adding items under eval/gold/retrieval/.
+{"id": "", "query": "", "language": "en", "pair": "en-en", "judgments": [{"doc": "", "char_start": 0, "char_end": 0, "grade": 0}]}

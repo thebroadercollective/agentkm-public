@@ -1,0 +1,202 @@
+PREREG — W1 SHARED SEMANTIC CLAIM MATCHER (km.claims.fact_match) — REVISION 2: THE REVISION-2 S MATCHER, READ ONCE ON C1
+STATUS: REVISION 2 — DRAFT FOR THE CONTROLLER'S FABLE REVIEW (session 118, lane R1B; W9-A item A-11). NOT TAGGED. The
+controller freezes it with an annotated, pushed tag m-prereg-w1-matcher-r2; from that tag on this file is never edited (a
+change is a new revision and a new tag). Revision 1 (PREREG-w1-matcher.txt, sha256 615cc198…, tag m-prereg-w1-matcher-r1)
+is NOT edited and stays the record of the C0 calibration and the M4 read.
+Governing plan: eval/reports/session-117/lanes/r1/PLAN.txt row R1.1 (Fable r1 NOT READY -> r2 NOT READY -> r3 GO WITH NITS,
+eval/reports/session-117/reviews/r1-plan-fable-r{1,2,3}.txt). Owner rulings carried, never re-litigated: R-116-33 (nothing
+pinned at M4; re-plan on a revision-2 path; silver readings report-only), R-116-11 (the M4 bar is KEPT — bars.toml is NOT
+changed by this revision), S117-Q123 (OD-R1-1 (a): a NEW silver pass, four languages), S117-Q124 (OD-R1-2 (i): a gold cell
+with B3 report-only — NOT in this revision, see §8), S117-Q125 (OD-R1-3 (a): silver report-only unless something pins),
+S117-Q126 (OD-R1-4 (b): the G.7 packet on the fallback by 2026-12-07 if this revision is not pinned at the W9-E entry), and
+revision 1's R-108-9 / R-108-17 / R-108-24 / R-109-33 / R-109-34 / R-109-35 / R-109-43. Nothing here is a reading; every
+reading is REPORT-ONLY until the owner pins (D-IMPL-278 decision 1).
+
+0. WHAT CHANGES FROM REVISION 1 (each a named departure; everything not listed is revision 1 unchanged)
+   D1 the instrument: policy S gains value_extent_min_ratio = 0.4 (§1). policy.toml's sha moves, so every verdict's policy_sha
+      moves and C0's verdicts are no longer the shipped instrument's — hence a NEW pack (revision 1 §4a).
+   D2 the pack: C1, drawn fresh, population S only, disjoint from C0 by passage (§2).
+   D3 the split: C1 is ALL held-out (no dev half: S has no band to fit). Revision 1 §2's sha-parity split does not apply to C1.
+   D4 the allocation: 100 MATCH / 50 UNDECIDED / 140 NO_MATCH + 10 canaries per language (revision 1: 40/20/40 of 200).
+   D5 the embedder: none. The S read runs with --no-cosines; tier 2 abstains exactly as with an unpinned band (§2, §4).
+   D6 a registered known-worse variant "rev1_value_rule" (the matcher WITHOUT the D1 key) is read beside the matcher (§6).
+   D7 "fresh" is CONTENT-keyed (session-118 controller rulings on lane C1X's finding that 561 of the 619 C0 chunk ids
+      are no longer live ids after re-chunking): the draw's spent door is C1X's five-door `spent_reason` (§2).
+   D8 a CLUSTER-BOOTSTRAP reading (document clusters, stratified by language) is printed beside every pooled B1 / B2
+      reading and every language's B1 (§5a; session-118 controller ruling on C1X's zh geometry: one textbook ~83 %).
+   Bars: UNCHANGED — bars.toml sha256 83b41cd6162dd8e0310894eb9f8a16693105e0263a2282a8c8c9557d78287c7b, byte-identical to
+   revision 1 (R-116-11). The bar VALUE is re-derived mechanically from C1's own pooled agreement (§4c).
+
+1. THE INSTRUMENT (revision 2)
+   km.claims.fact_match at the commit the tag names; the draw-manifest's module_sha records the four files below and must
+   equal them (a mismatch voids the pack):
+     src/km/claims/fact_match.py                    e6b2133ab6188cbedd952089db9cd484b7217368512c8f9fd422469dd80a1174
+     src/km/claims/fact_match_arms.py               f9c62d9c0a1dba2d3641aa9e42d37a2e790270ef58d0972f5d692c34ff9c352c (unchanged)
+     src/km/claims/data/fact_match/policy.toml      1fbefaeaa3a17bae2440da0cf32800bff55ae8da5b34730e7d6fc9ba6a9f5471
+     src/km/claims/data/fact_match/qualifiers.toml  b34af725a48d0df744d9fe516007a93c3fade52bd695625c153b05b1faf71605 (unchanged)
+   THE RULE (D1). src/km/claims/data/fact_match/policy.toml:32 sets value_extent_min_ratio = 0.4 under [policy.S] only; G / X /
+   A carry no key and keep revision 1's value rule byte for byte (key absent = None, src/km/claims/fact_match.py:462). On the
+   TEXT value path (no numeral on either side) a containment or source-overlap AGREE between two UNEQUAL normalised values
+   stands only when the extent ratio reaches 0.4; otherwise the value reads "partial" (src/km/claims/fact_match.py:313), so the
+   pair is UNDECIDED, never NO_MATCH (invariant 4, split over merge). The ratio (`value_extent_ratio`,
+   src/km/claims/fact_match.py:243) is len(shorter)/len(longer) of the normalised values when one contains the other, else the
+   best intersection-over-union of the two values' located source spans. Equal normalised values and the numeral / SI path
+   are untouched. The rule can only move "agree" to "partial": NO_MATCH is invariant and MATCH can only fall (unit pin
+   tests/unit/claims/test_fact_match_extent.py::test_the_key_only_ever_moves_agree_to_partial). An out-of-range or
+   non-numeric ratio refuses at load (load_policies) and at call (value_state).
+   WHY 0.4 (a selection on the C0 DEV half, never evidence — C1 is the only test). The r1 PLAN's D-1 rule (dev Wilson LB of
+   MATCH precision >= 0.90 AND every language point >= 0.90 AND SAME retention >= 0.90 AND B4 dev corrupted MATCH = 0;
+   highest SAME retention among qualifiers) picks ratio_0.4 on the eight-variant sweep (session-117 lane R1 probe p01
+   "q2_variants"; ratio_0.3 fails on LB 0.8913 / en point 32/37). Retention is monotone in the ratio, so the rule picks the
+   lowest swept ratio that clears the floors; the 0.90 floors are conventions (D-IMPL-253).
+   EQUIVALENCE OF THE BUILT KEY AND THE DEMONSTRATION (r1 PLAN R1.1 (b)): eval/reports/session-118/lanes/r1b/probes/
+   q01_p01_equivalence.out.txt scores the C0 DEV half through the SHIPPED code (no monkeypatch): "EQUIVALENT" true,
+   "differences_built_vs_p01_ratio_0.4" [] and "differences_key_off_vs_p01_rev1" [] over 63 leaf keys each
+   ("leaf_keys_compared"), n_dev_pairs 425 — the shipped key reproduces p01's ratio_0.4 row key for key, and the shipped
+   code with the key off reproduces rev1.
+   The calibration scripts: eval/tools/fact_match_c0/{calib, merge_labels, ceiling, arms_build, scoring, judge_input,
+   read_calibration, draw}.py at the tagged commit (freeze_cosines and fit_bands are NOT used by C1: no embedder, no fit).
+
+2. THE PACK (C1) — fresh, all held-out, disjoint from C0
+   SOURCE (S117-Q123): eval/silver/fact-match-c1/ (the established silver exception), W9-A item A-10's export by lane C1X
+   (eval/tools/fact_match_c1_export.py, squash-merged to main at 94924ea50): sample-chunks.jsonl + pipeline-claims.jsonl
+   (FRESH passages and their persisted claims, read from the E-final `km` store READ ONLY before the W9-3 reset; "fresh" =
+   C1X's FIVE doors, the same five the draw re-applies below) + the Fable silver pass-1 rows over those passages
+   (silver-final.jsonl, or a pass1/ directory), all four languages, sized by the r1 PLAN's chunk budget (de ~325, zh up to
+   ~677, en ~288, ru ~533 chunks). C1X records zh's supply as concentrated in one textbook (763 of 916 zh chunks in its
+   re-export, per the controller's ruling) — accepted, and read with D8.
+   DRAW: `PYTHONPATH=src:eval/tools python eval/tools/fact_match_c0/draw.py --c1-pack <source> --out <C1 pack>` at the
+   tagged commit (`run_c1`, eval/tools/fact_match_c0/draw.py:837):
+     * THE SPENT DOOR (D7): the draw REFUSES the whole source (nothing written) when ANY of its chunks is spent under lane
+       C1X's five doors, BY IMPORT of the MODULE OF RECORD eval/tools/fact_match_c1_export.py — sha256
+       f6adbe3cd64ffb29bc1b679804b7fafe16efce67a448d113cfdf0b96ab8d4a66, as squash-merged to main at 94924ea50 (lane C1X
+       tip 439ae2ce6) and pinned in code as `C1X_MODULE_SHA256` (eval/tools/fact_match_c0/draw.py:721): door 1 chunk id
+       (C0's 619 + every silver pack's ids), door 2 verbatim-text sha256, door 3 symmetric near-duplicate (max of forward
+       and reverse char-12-gram shingle containment >= 0.3 with ONE silver text; reverse only for texts with >= 5 sampled
+       shingles), door 4 a verbatim spent quote of >= 40 chars, door 5 a spent claim span (the chunk's document sha256 +
+       canonical offsets) — `spent_reason` / `build_spent_index` / `collect_silver_exclusions` / `c0_chunk_ids` over the
+       MAIN checkout's eval/silver minus the C1 source and output (`spent_door`, eval/tools/fact_match_c0/draw.py:754).
+       FAIL-CLOSED (`_c1x`, eval/tools/fact_match_c0/draw.py:724): a module that does not import, or whose bytes are not
+       the module of record, REFUSES — the draw has no other door (the pre-merge local twin was removed). The
+       draw-manifest's "spent_exclusion.door_run" records the module file, its sha256 and the per-door hit counts.
+       Pins: tests/unit/eval_tools/test_fact_match_c0.py::test_c1_draw_fails_closed_when_c1x_is_not_importable_or_not_the_module_of_record,
+       ::test_the_module_of_record_is_the_merged_exporter, ::test_c1_draw_feeds_spent_reason_the_chunk_span_and_counts_every_door,
+       and one test per content door through the real module (C0 id, identical text, re-chunked near-duplicate, swallowed
+       short passage, spent quote). Executed on real silver (eval/reports/session-118/lanes/r1b/probes/q03_c1_draw_dry_run.out.txt,
+       real module): eval/silver/fable-real as committed REFUSES ("A_as_committed" exit 2, pack_written false).
+     * strata by the SHIPPED revision-2 policy S at tier 1 (no embedder); anchor-fail pairs never drawn; one pair per silver
+       fact (unit); at most one pair per chunk per stratum;
+     * seed C1_SEED = 118 (eval/tools/fact_match_c0/draw.py:80; the draw refuses C0's seed 108);
+     * allocation (D4) C1_QUOTA per language (eval/tools/fact_match_c0/draw.py:81): 100 MATCH / 50 UNDECIDED / 140
+       NO_MATCH + C1_CANARIES 10 (5 identical = SAME, 5 foreign-document value corruptions = DIFFERENT) = 300 pairs, x 4
+       languages = 1,200 pairs; a stratum that cannot be filled REFUSES that cell by name (the draw's exit is 3). A pack whose
+       draw-manifest carries ANY refusal is never committed or labelled: the source is re-sized and the draw re-run;
+     * split (D3): every pair, canaries included, is stamped "heldout" (eval/tools/fact_match_c0/draw.py:913); split_unit stays the chunk, so
+       Wilson n is still DISTINCT CHUNKS when smaller (bars.toml [inputs].wilson_n);
+     * outputs as revision 1: pairs.jsonl, chunks.jsonl, chunk-docs.jsonl, blind label shards for labellers A and B,
+       draw-manifest.json ("c1" true, "all_heldout" true, seed, quota, module_sha, policy_sha, the spent-door record, the
+       source file shas), SHA256SUMS.txt.
+   The C1 pack (and its SHA256SUMS.txt sha) is COMMITTED under eval/silver/ BEFORE any label exists; the labelling dispatch
+   texts pin that sha. The ARMS file is built from the pack alone (arms_build.py --pack <C1> --bars bars.toml, doc map = the
+   pack's chunk-docs.jsonl, seeded per pair and arm as in revision 1) and committed beside it.
+   POWER (r1 PLAN R1.1 (e), session-117 lane R1 probe p02, by key): B1 posterior-predictive from the dev rate of ratio_0.4
+   ("B1_ratio_0.4_dev(142/147)") 0.934 at n 400 pooled MATCH units; B2 ("B2_pooled_c0(...304/320)") 0.921 at n 560 and
+   ("B2_m4_heldout(140/148)") 0.782 at n 560 — B2 may fail for a reason no matcher change addresses (r1 PLAN F-1: the
+   extent rule leaves NO_MATCH invariant); that risk is accepted and stated before the read.
+
+3. LABELS — revision 1 §3 unchanged (two blind agent labellers A / B, rubric c0-rubric-v1, a blind adjudicator on
+   disagreements, merge_labels.py; binary collapse SAME vs {DIFFERENT, PARTIAL}, CANNOT_TELL excluded; same-family agents
+   disclosed — B0 is an in-family agreement level). merge_labels.py writes labels-final-heldout.jsonl (all of C1) and an
+   empty labels-final-dev.jsonl.
+
+4. ORDER (the pre-registration discipline for revision 2)
+   a. PINNED ORDER: the src edit (D1) + the C1 tooling + the p01 equivalence (q01) -> THIS PREREG -> Fable review -> the
+      annotated, pushed tag m-prereg-w1-matcher-r2 -> the C1 source export + silver pass -> the C1 draw at the tagged commit
+      (its module_sha must equal §1, and its "spent_exclusion.door_run.module_sha256" must equal §2's module of record)
+      -> arms -> pack + arms committed -> labels. A fact_match.py / policy.toml / draw.py edit
+      after the tag voids an un-labelled pack and forces a new revision; after labels exist it forces a new revision AND a
+      new pack.
+   b. labels frozen; ceiling.py computes B0 per cell and the POOLED agreement per population (POP:S) — no matcher involved;
+   c. bar values computed mechanically from bars.toml's formula max(0.85, min(0.90, a - 0.05)) and C1's own agreement;
+   d. NO fit: S has no band (M4 c0-run/bands.json "S" entity "no_band": "no hi threshold qualifies"); the read takes that
+      file (sha256 0b29562a5a3adc79888ee9c896e301eab3bdb4b3a3fecdccb53a142a83cca8bb) as --bands, and the no-cosines door
+      refuses if it ever pinned an S band;
+   e. judge pass (1b, B5): `judge_input.py build --pack <C1> --bands <that file> --no-cosines --all-heldout --arms <C1 arms>
+      --bars bars.toml --out <run root> --key-out <outside it>` builds, WITHOUT a label, every S pair whose tiers-1-2
+      verdict is UNDECIDED or MATCH plus every corrupted twin tiers 1-2 would not reject; frozen, sha-pinned verdicts;
+   f. read (ONCE): `read_calibration.py --pack <C1> --labels-heldout <final>/labels-final-heldout.jsonl --ceiling
+      ceiling.json --bands <that file> --no-cosines --all-heldout --arms <C1 arms> --bars eval/packs/fact-match/bars.toml
+      --prereg eval/packs/fact-match/PREREG-w1-matcher-r2.txt --judge-verdicts judge-verdicts.jsonl --out <dir>` — NO
+      --cluster-map (document clusters only, §5a). Phase 1 computes every verdict with no label (and refuses any input defect,
+      a pinned band under --no-cosines, a non-held-out pair or a pack without chunk-docs.jsonl under --all-heldout, a
+      held-out pair with no cluster); then the ledger <C1 pack>/HELDOUT-READ-LEDGER.<C1 pairs sha16>.json is
+      written; then labels are joined. A C1 ledger present refuses a second C1 read. C0's ledger is a different file and
+      keeps refusing C0.
+   g. the report to the owner (the M4 report's shape); then the owner's pin or not. No re-fit, no re-draw, no second read.
+
+5. BARS — bars.toml is authoritative and UNCHANGED (revision 1 §5 carries word for word). Population S only: B0 per language
+   cell; B1 pooled Wilson LB + each language's point precision >= the pooled bar (R-109-35); B2 pooled (point values
+   report-only, R-109-43); B3 report-only for S; B4 per language cell on the gated S arms value / entity / num_x10 /
+   quote_shift (attribute through B5, option 1b); B5 judge (kappa >= 0.60 on held-out UNDECIDED base items; false accept <=
+   0.05 pooled and per arm at >= 20 judged). PINNABLE POPULATION S = revision 1's population rule. Where B5 fails in a
+   language, silver readings there fall back to ranges (option 2) — S117-Q125 keeps every silver reading report-only unless
+   the owner pins.
+5a. THE CLUSTER-BOOTSTRAP READING (D8; REPORT-ONLY in this revision). Wilson n counts DISTINCT CHUNKS, which treats passages
+   of one document as independent; zh's C1 supply is one textbook for about 83 % of its passages, so a zh (and pooled)
+   bound on chunks overstates the evidence. The read therefore prints, beside every pooled B1 / B2 reading and every
+   language's B1, a CLUSTER BOOTSTRAP: clusters = the pack's chunk-docs.jsonl document key — DECLARED: no family map
+   (--cluster-map) is used for the read of record; a family map could only enter by a NEW revision committed with its
+   sha256 BEFORE any label exists, never chosen after labels are seen — resampled with replacement WITHIN each language cell (stratified), 2,000
+   resamples, seed 118, lower bound = the 2.5th percentile of k/n (`cluster_bootstrap`,
+   eval/tools/fact_match_c0/read_calibration.py:440), printed "(report-only)" beside the pooled bar value, with no
+   verdict word and no pass/fail flag. Construct
+   (a) the matcher's precision / NPV across documents; (b) cluster geometry (how many documents carry a language), the
+   family merge; (c) a language carried by one cluster has a degenerate interval — read per language, never a pass; (d) unit
+   pin tests/unit/eval_tools/test_fact_match_calibration.py::test_cluster_bootstrap_sees_clustered_errors_the_wilson_bound_cannot
+   — 10 errors in 100 MATCH pairs, one per document vs all in one document: identical Wilson bound, lower bootstrap bound for
+   the concentrated case. REPORT-ONLY by the controller's ruling: R-116-11's bar governs the pin and bars.toml is
+   unchanged; making a cluster bound gate would be an owner question, not asked in this revision.
+
+6. CONSTRUCT VALIDITY (a)-(d) PER GATED BAR — revision 1 §6 carries for (a) and (b); revision 2's (c) and (d):
+   B1 (a) whether pairs the revision-2 matcher calls the same fact are the same fact, in every language. (b) as revision 1,
+      plus dev-to-held-out shrinkage of a rule chosen on dev (the session-117 dev -> held-out move on this pack family was
+      0.052 on B1). (c) pooled n 400 MATCH units: min k for LB >= 0.90 is 372 (p02 "min_k_for_wilson_lb_ge_bar" "400");
+      P(pass) posterior-predictive 0.934 (p02 "B1_ratio_0.4_dev(142/147)" by_n 400); per-language point check at n 100.
+      (d) KNOWN-WORSE: the revision-1 matcher's plug-in P(pass) at its dev rate 0.881 is 0.001 at n 400 (p02
+      "B1_rev1_dev(148/168)|rate 0.8810" "400"); on C1's REAL labels the read prints "rev1_value_rule" (D6; scoring.known_worse,
+      eval/tools/fact_match_c0/scoring.py:98) beside the matcher, plus revision 1's value_blind / entity_blind /
+      anchor_blind — all report-only, never a verdict word.
+   B2 (a) whether rejected pairs are different facts. (b) locate misses, value extent, the labellers' PARTIAL convention.
+      (c) 560 pooled NO_MATCH units: P(pass) 0.782-0.921 by the rate believed (p02, §2 POWER). The extent rule cannot move
+      NO_MATCH (r1 PLAN F-1, p01 "nomatch_npv_pooled" k 164 / n 172 identical for every extent variant). (d) revision 1's
+      two-way known-worse (UNDECIDED folded into NO_MATCH) and value_blind, unchanged.
+   B4 (a)/(b) as revision 1. (c) the rule can only lower MATCH, so a corrupted twin cannot newly MATCH: session-117 p01
+      "b4_dev_any_corrupted_match" 0 for every variant on the dev arms; on C1 read per language cell. A thin arm (few base
+      MATCHes) is NO READING, never a pass. (d) revision 1's registered known-worse variants on their own arms.
+   B5 unchanged by revision 2 (a judge property); M4's de / ru B5 FAIL means those languages stay on ranges unless C1's judge
+      pass clears B5 there.
+   NO-COSINES EQUIVALENCE (D5), executed on real data: eval/reports/session-118/lanes/r1b/probes/q02_no_cosines_equivalence.
+   out.txt, every population-S pair of C0 and every arm row, scored with the frozen cosines and with no embedder under the
+   shipped revision-2 policy: "base_differs" 0 of "base_scored" 840, "arm_differs" 0 of "arm_scored" 3487, every read
+   phase-1 table equal ("read_phase1_tables_equal_by_cell_variant" all true), and a pinned S entity band refuses
+   ("pinned_band_refusal_in_no_cosines_mode"). The door that keeps this true is `refuse_no_cosines_with_a_band`
+   (eval/tools/fact_match_c0/scoring.py:37).
+
+7. WHAT IS NOT GATED (report-only, no verdict word): revision 1 §7's list, plus the cluster-bootstrap readings (§5a), the
+   rev1_value_rule variant's readings,
+   B3-S (C1's only reading of the recall cost of the extent rule — over-strictness shows there, never as a pass), the per-
+   language B2 point values, the population-weighted readings.
+
+8. OUT OF SCOPE FOR THIS REVISION (said so the reviewer need not find it)
+   - FM-G (S117-Q124 (i), a gold cell with B3 report-only for G): B3-for-G report-only is a bars.toml change, which this
+     revision does not make (R-116-11 keeps the bars), and the gold cell needs lane T's restage precondition (r1 PLAN R1.2
+     (c)) to have run. It enters as a LATER revision with its own tag, never silently.
+   - Populations X and A (no attribute evidence; R-116-11 keeps them unpinned) and the TRACKING / e_ref build (r1 PLAN R1.3).
+   - Re-reading C0: C0's held-out half is spent (its ledger refuses); C0's dev half remains the design set only.
+
+9. OPEN BEFORE THE TAG: the controller's Fable review of this draft; then the tag; then C1X's merge (the spent door of
+   record), the silver pass over eval/silver/fact-match-c1/, the draw, the arms and the labelling dispatches (pinned to
+   the C1 pack's SHA256SUMS sha). STATED FOR THE OWNER'S READING: zh's C1 supply is one textbook for about 83 % of its
+   passages, so the pair-count (Wilson) interval OVERSTATES the evidence for zh precision; the document-cluster bootstrap
+   bound (§5a) is the honest reading and is shown to the owner BESIDE the gated figure, never instead of it and never as
+   a gate in this revision.

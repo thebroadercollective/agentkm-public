@@ -1,0 +1,12 @@
+{
+  "fmt": "score100",
+  "verdict": {
+    "verdict": "better",
+    "delta": 7.399999999999998,
+    "ci_lo": 7.399999999999996,
+    "ci_hi": 7.399999999999998,
+    "noise_floor": 2.0,
+    "mdd": 5.0,
+    "sentence": "Candidate is better for km-extract: +7.4 [7.4, 7.4] Extraction Quality; noise floor 2.0; MDD 5.0. Judged 60 of 60 units."
+  }
+}

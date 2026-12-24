@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "pack_id": "kmeval-extract-trivial",
+  "suite": "extract",
+  "version": 1,
+  "km_sha": "trivial",
+  "prompt_shas": {},
+  "source_bundle_sha": null,
+  "contexts_sha": null,
+  "items_sha256": "3fb7f25f18641b49bb71d50b83f5b0d0d5a76af5419ff81c653743679c9d5410",
+  "counts": {
+    "en/synthetic/-": 1,
+    "ru/synthetic/-": 1,
+    "zh/synthetic/-": 1
+  },
+  "deviations": [],
+  "judge": null,
+  "budget_output_tokens": 1000,
+  "calibration": {},
+  "trust": {},
+  "notes": "synthetic trivial pack"
+}

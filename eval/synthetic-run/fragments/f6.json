@@ -1,0 +1,2389 @@
+{
+ "lane": "f6",
+ "documents": [
+  {
+   "path": "docs/paper/f6-homonym-survey-en.md",
+   "source_type": "paper",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F6] EN survey paper — homonym groups 1-7 (Nordfrost, Vaskehavn, Kaltvind, Brimfjord, Halvard, Isbryn, Selvag) given live ambiguous usage; hosts the monitoring-system logging/PTI facts. Twinned by the RU survey.",
+   "render": {
+    "title": "# Naming Collisions in Maritime Cold-Chain Records: A Survey",
+    "sections": [
+     "## 1. Method",
+     "## 2. Collisions by Family Name",
+     "## 3. Monitoring Platforms and Ledgers",
+     "## 4. Discussion"
+    ],
+    "narratives": [
+     {
+      "text": "Across the marine cold chain a single northern family name is reused for a ship, a component, an operator and a code of practice; this survey collects the resulting collisions and asks what they cost an automated reader.",
+      "mentions": [
+       [
+        "e-sp-064",
+        "marine cold chain"
+       ]
+      ]
+     },
+     {
+      "text": "The clearest case is Nordfrost. MV Nordfrostr sails under charter to Nordfrost Line AS, carries a Nordfrost NF-12 genset on deck, and is surveyed against the Nordfrost Carriage Code — four records, four different things, one word.",
+      "mentions": [
+       [
+        "e-vessel-nordfrostr",
+        "MV Nordfrostr"
+       ],
+       [
+        "e-sp-026",
+        "Nordfrost Line AS"
+       ],
+       [
+        "e-sp-019",
+        "Nordfrost NF-12 genset"
+       ],
+       [
+        "e-sp-037",
+        "Nordfrost Carriage Code"
+       ]
+      ],
+      "relations": [
+       [
+        "Nordfrost Line AS",
+        "uses",
+        "MV Nordfrostr"
+       ],
+       [
+        "MV Nordfrostr",
+        "conforms_to",
+        "Nordfrost Carriage Code"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "MV Nordfrostr sails under charter to Nordfrost Line AS",
+        "entity_surface": "MV Nordfrostr",
+        "attribute_surface": "operator",
+        "value_type": "text",
+        "value_raw": "Nordfrost Line AS",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Vaskehavn is ambiguous in the other direction: the Vaskehavn cold terminal is a berth with reefer plugs, while the Vaskehavn Port Authority that licenses it is a public body, and daily correspondence uses the bare name for both.",
+      "mentions": [
+       [
+        "e-term-vaskehavn",
+        "Vaskehavn cold terminal"
+       ],
+       [
+        "e-sp-031",
+        "Vaskehavn Port Authority"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "the Vaskehavn cold terminal is a berth with reefer plugs",
+        "entity_surface": "Vaskehavn cold terminal",
+        "attribute_surface": "type",
+        "value_type": "text",
+        "value_raw": "berth with reefer plugs",
+        "modality": "observation"
+       },
+       {
+        "quote": "the Vaskehavn Port Authority that licenses it is a public body",
+        "entity_surface": "Vaskehavn Port Authority",
+        "attribute_surface": "type",
+        "value_type": "text",
+        "value_raw": "public body",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Kaltvind names a builder and three of its products at once: the Kaltvind KV-880 reefer unit, the later Kaltvind KV-880S reefer unit and the larger Kaltvind KV-940 reefer unit all come from Kaltvind Marine AS.",
+      "mentions": [
+       [
+        "e-reefer-kv880",
+        "Kaltvind KV-880 reefer unit"
+       ],
+       [
+        "e-reefer-kv880s",
+        "Kaltvind KV-880S reefer unit"
+       ],
+       [
+        "e-sp-020",
+        "Kaltvind KV-940 reefer unit"
+       ],
+       [
+        "e-sp-027",
+        "Kaltvind Marine AS"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "the larger Kaltvind KV-940 reefer unit",
+        "entity_surface": "Kaltvind KV-940 reefer unit",
+        "attribute_surface": "size_comparison",
+        "value_type": "text",
+        "value_raw": "larger",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Brimfjord behaves the same way — MV Brimfjord discharges at the Brimfjord cold store, which Brimfjord Terminal Operators runs under lease — and Halvard is worse, because MV Halvard, the Halvard Sound berth and the surveyor Halvard Sund can appear in one inspection report.",
+      "mentions": [
+       [
+        "e-sp-001",
+        "MV Brimfjord"
+       ],
+       [
+        "e-sp-009",
+        "Brimfjord cold store"
+       ],
+       [
+        "e-sp-033",
+        "Brimfjord Terminal Operators"
+       ],
+       [
+        "e-sp-002",
+        "MV Halvard"
+       ],
+       [
+        "e-sp-014",
+        "Halvard Sound berth"
+       ],
+       [
+        "e-sp-051",
+        "Halvard Sund"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "MV Brimfjord discharges at the Brimfjord cold store",
+        "entity_surface": "MV Brimfjord",
+        "attribute_surface": "discharge_location",
+        "value_type": "text",
+        "value_raw": "Brimfjord cold store",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Isbryn spans three planes of one installation: the Isbryn IB-9 compressor is charged with Isbryn R-410 refrigerant and reports every reading to the Isbryn Telemetry Grid.",
+      "mentions": [
+       [
+        "e-sp-023",
+        "Isbryn IB-9 compressor"
+       ],
+       [
+        "e-sp-043",
+        "Isbryn R-410 refrigerant"
+       ],
+       [
+        "e-sp-048",
+        "Isbryn Telemetry Grid"
+       ]
+      ],
+      "relations": [
+       [
+        "Isbryn IB-9 compressor",
+        "part_of",
+        "Isbryn Telemetry Grid"
+       ]
+      ]
+     },
+     {
+      "text": "Selvag covers a ship, a berth, an operator and a piece of software: MV Selvag Frost berths at Selvag quay 4 in a window issued by the Selvag Slot Planner and invoiced by Selvag Cold Logistics.",
+      "mentions": [
+       [
+        "e-sp-006",
+        "MV Selvag Frost"
+       ],
+       [
+        "e-sp-011",
+        "Selvag quay 4"
+       ],
+       [
+        "e-sp-050",
+        "Selvag Slot Planner"
+       ],
+       [
+        "e-sp-028",
+        "Selvag Cold Logistics"
+       ]
+      ]
+     },
+     {
+      "text": "None of these names is a synonym. Splitting them apart is the correct outcome, and a reader that merges the Vaskehavn cold terminal with the Vaskehavn Port Authority has destroyed the distinction the records depend on.",
+      "mentions": [
+       [
+        "e-term-vaskehavn",
+        "Vaskehavn cold terminal"
+       ],
+       [
+        "e-sp-031",
+        "Vaskehavn Port Authority"
+       ]
+      ]
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "declared",
+     "note": "§2.1.1(b) carve-out (session-20 G-F repair): the F6 homonym scaffolding narrates which entity is which, and the extractor reads several of those sentences as claims. Every narrative-attributable scaffold claim observed across the two session-20 census rounds is enumerated below and carved out of the precision denominator by name; title/header and cross-sentence anaphoric quote variants of the same assertions are carve-only."
+    }
+   }
+  },
+  {
+   "path": "docs/paper/f6-obzor-omonimov-ru.md",
+   "source_type": "paper",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "twin_of": "docs/paper/f6-homonym-survey-en.md",
+   "description": "[F6] RU twin of the survey paper — same homonym groups 1-7 in Cyrillic surface forms, same six facts with identical value_norm.",
+   "render": {
+    "title": "# Совпадения имён в документах морской холодовой цепи: обзор",
+    "sections": [
+     "## 1. Методика",
+     "## 2. Совпадения по именам",
+     "## 3. Платформы мониторинга и реестры",
+     "## 4. Обсуждение"
+    ],
+    "narratives": [
+     {
+      "text": "В морской холодовой цепи одно и то же северное имя носят судно, узел, оператор и свод правил; настоящий обзор собирает такие совпадения и оценивает, во что они обходятся автоматическому читателю.",
+      "mentions": [
+       [
+        "e-sp-064",
+        "морской холодовой цепи"
+       ]
+      ]
+     },
+     {
+      "text": "Самый наглядный случай — Нордфрост. Судно «Нордфростр» работает по чартеру компании «Нордфрост Лайн», несёт на палубе генератор «Нордфрост НФ-12» и освидетельствуется по документу «Кодекс перевозок Нордфрост»: четыре записи, четыре разные сущности, одно слово.",
+      "mentions": [
+       [
+        "e-vessel-nordfrostr",
+        "Нордфростр"
+       ],
+       [
+        "e-sp-026",
+        "Нордфрост Лайн"
+       ],
+       [
+        "e-sp-019",
+        "Нордфрост НФ-12"
+       ],
+       [
+        "e-sp-037",
+        "Кодекс перевозок Нордфрост"
+       ]
+      ],
+      "relations": [
+       [
+        "Нордфрост Лайн",
+        "uses",
+        "Нордфростр"
+       ],
+       [
+        "Нордфростр",
+        "conforms_to",
+        "Кодекс перевозок Нордфрост"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "Самый наглядный случай — Нордфрост. Судно «Нордфростр»",
+        "entity_surface": "Нордфростр",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Нордфрост",
+        "modality": "observation"
+       },
+       {
+        "quote": "компании «Нордфрост Лайн»",
+        "entity_surface": "Нордфрост Лайн",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Нордфрост",
+        "modality": "observation"
+       },
+       {
+        "quote": "генератор «Нордфрост НФ-12»",
+        "entity_surface": "Нордфрост НФ-12",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Нордфрост",
+        "modality": "observation"
+       },
+       {
+        "quote": "документу «Кодекс перевозок Нордфрост»",
+        "entity_surface": "Кодекс перевозок Нордфрост",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Нордфрост",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "С Васкехавном неоднозначность обратная: холодильный терминал Васкехавн — это причал с рефрижераторными розетками, а Администрация порта Васкехавн, которая выдаёт ему разрешения, — орган власти; в переписке обоих называют одним словом.",
+      "mentions": [
+       [
+        "e-term-vaskehavn",
+        "холодильный терминал Васкехавн"
+       ],
+       [
+        "e-sp-031",
+        "Администрация порта Васкехавн"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "С Васкехавном неоднозначность обратная",
+        "entity_surface": "Васкехавн",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Васкехавн",
+        "modality": "observation"
+       },
+       {
+        "quote": "Администрация порта Васкехавн",
+        "entity_surface": "Администрация порта Васкехавн",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Васкехавн",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Кальтвинд — это одновременно изготовитель и три его изделия: установки «Кальтвинд КВ-880» и «Кальтвинд КВ-880С», а также более крупная «Кальтвинд КВ-940», выпускаются компанией «Кальтвинд Марин».",
+      "mentions": [
+       [
+        "e-reefer-kv880",
+        "Кальтвинд КВ-880"
+       ],
+       [
+        "e-reefer-kv880s",
+        "Кальтвинд КВ-880С"
+       ],
+       [
+        "e-sp-020",
+        "Кальтвинд КВ-940"
+       ],
+       [
+        "e-sp-027",
+        "Кальтвинд Марин"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "установки «Кальтвинд КВ-880»",
+        "entity_surface": "Кальтвинд КВ-880",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Кальтвинд",
+        "modality": "observation"
+       },
+       {
+        "quote": "«Кальтвинд КВ-880С»",
+        "entity_surface": "Кальтвинд КВ-880С",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Кальтвинд",
+        "modality": "observation"
+       },
+       {
+        "quote": "«Кальтвинд КВ-940»",
+        "entity_surface": "Кальтвинд КВ-940",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Кальтвинд",
+        "modality": "observation"
+       },
+       {
+        "quote": "компанией «Кальтвинд Марин»",
+        "entity_surface": "Кальтвинд Марин",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Кальтвинд",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "С Бримфьордом картина та же: судно «Бримфьорд» разгружается на Бримфьордском холодильном складе, который арендует «Бримфьорд Терминал Оперейторс». С Хальвардом сложнее: судно «Хальвард», причал Хальвард-Саунд и сюрвейер Хальвард Сунд встречаются в одном акте осмотра.",
+      "mentions": [
+       [
+        "e-sp-001",
+        "Бримфьорд"
+       ],
+       [
+        "e-sp-009",
+        "Бримфьордском холодильном складе"
+       ],
+       [
+        "e-sp-033",
+        "Бримфьорд Терминал Оперейторс"
+       ],
+       [
+        "e-sp-002",
+        "Хальвард"
+       ],
+       [
+        "e-sp-014",
+        "причал Хальвард-Саунд"
+       ],
+       [
+        "e-sp-051",
+        "Хальвард Сунд"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "судно «Бримфьорд»",
+        "entity_surface": "Бримфьорд",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Бримфьорд",
+        "modality": "observation"
+       },
+       {
+        "quote": "Бримфьордском холодильном складе",
+        "entity_surface": "Бримфьордский холодильный склад",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Бримфьорд",
+        "modality": "observation"
+       },
+       {
+        "quote": "«Бримфьорд Терминал Оперейторс»",
+        "entity_surface": "Бримфьорд Терминал Оперейторс",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Бримфьорд",
+        "modality": "observation"
+       },
+       {
+        "quote": "судно «Хальвард»",
+        "entity_surface": "Хальвард",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Хальвард",
+        "modality": "observation"
+       },
+       {
+        "quote": "причал Хальвард-Саунд",
+        "entity_surface": "Хальвард-Саунд",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Хальвард",
+        "modality": "observation"
+       },
+       {
+        "quote": "сюрвейер Хальвард Сунд",
+        "entity_surface": "Хальвард Сунд",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Хальвард",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Исбрюн охватывает три плоскости одной установки: компрессор «Исбрюн ИБ-9» заправлен хладагентом «Исбрюн Р-410» и передаёт показания в телеметрическую сеть Исбрюн.",
+      "mentions": [
+       [
+        "e-sp-023",
+        "Исбрюн ИБ-9"
+       ],
+       [
+        "e-sp-043",
+        "Исбрюн Р-410"
+       ],
+       [
+        "e-sp-048",
+        "телеметрическую сеть Исбрюн"
+       ]
+      ],
+      "relations": [
+       [
+        "Исбрюн ИБ-9",
+        "part_of",
+        "телеметрическую сеть Исбрюн"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "компрессор «Исбрюн ИБ-9»",
+        "entity_surface": "Исбрюн ИБ-9",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Исбрюн",
+        "modality": "observation"
+       },
+       {
+        "quote": "хладагентом «Исбрюн Р-410»",
+        "entity_surface": "Исбрюн Р-410",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Исбрюн",
+        "modality": "observation"
+       },
+       {
+        "quote": "телеметрическую сеть Исбрюн",
+        "entity_surface": "Исбрюн",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Исбрюн",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Сельвог — это судно, причал, оператор и программа: судно «Сельвог Фрост» швартуется к причалу 4 Сельвог в окне, выданном планировщиком слотов Сельвог, а счёт выставляет «Сельвог Колд Лоджистикс».",
+      "mentions": [
+       [
+        "e-sp-006",
+        "Сельвог Фрост"
+       ],
+       [
+        "e-sp-011",
+        "причалу 4 Сельвог"
+       ],
+       [
+        "e-sp-050",
+        "планировщиком слотов Сельвог"
+       ],
+       [
+        "e-sp-028",
+        "Сельвог Колд Лоджистикс"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "судно «Сельвог Фрост»",
+        "entity_surface": "Сельвог Фрост",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Сельвог",
+        "modality": "observation"
+       },
+       {
+        "quote": "планировщиком слотов Сельвог",
+        "entity_surface": "Сельвог",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Сельвог",
+        "modality": "observation"
+       },
+       {
+        "quote": "«Сельвог Колд Лоджистикс»",
+        "entity_surface": "Сельвог Колд Лоджистикс",
+        "attribute_surface": "имя",
+        "value_type": "text",
+        "value_raw": "Сельвог",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Ни одно из этих имён не является синонимом другого. Правильный исход — развести их, а читатель, объединивший холодильный терминал Васкехавн с Администрацией порта Васкехавн, теряет различие, на котором держатся записи.",
+      "mentions": [
+       [
+        "e-term-vaskehavn",
+        "холодильный терминал Васкехавн"
+       ],
+       [
+        "e-sp-031",
+        "Администрацией порта Васкехавн"
+       ]
+      ]
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "declared",
+     "note": "Изъятие по §2.1.1(b) (ремонт G-F, сессия 20): каркасный текст семейства F6 поясняет, какая сущность какая, и экстрактор читает часть этих предложений как утверждения. Все утверждения каркаса, привязанные к нарративу и наблюдавшиеся в двух раундах переписи сессии 20, перечислены ниже и исключаются из знаменателя точности поимённо; варианты цитат из заголовков и межфразовых анафор исключаются только механизмом carve."
+    }
+   }
+  },
+  {
+   "path": "docs/textbook/f6-cold-chain-primer-en.md",
+   "source_type": "textbook",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F6] EN cold-chain primer — homonym groups 8-11 (Frostlinje, Kryo, Marnes, Tundra); hosts the concept-plane reference values. Twinned by the RU primer.",
+   "render": {
+    "title": "# A Primer on Marine Cold-Chain Practice",
+    "sections": [
+     "## 1. Names and Things",
+     "## 2. Reference Values",
+     "## 3. Worked Examples"
+    ],
+    "narratives": [
+     {
+      "text": "This primer introduces the vocabulary of the marine cold chain and the reference figures a student is expected to recognise before reading a survey report.",
+      "mentions": [
+       [
+        "e-sp-064",
+        "marine cold chain"
+       ]
+      ]
+     },
+     {
+      "text": "Kryo- is a prefix, not an owner: a kryolapse excursion is a temperature event, the kryostasis principle is a rule of practice, the Kryotek KT-500 reefer unit is a machine, and Kryomix K-22 refrigerant is a fluid.",
+      "mentions": [
+       [
+        "e-conc-kryolapse",
+        "kryolapse excursion"
+       ],
+       [
+        "e-sp-063",
+        "kryostasis principle"
+       ],
+       [
+        "e-sp-017",
+        "Kryotek KT-500 reefer unit"
+       ],
+       [
+        "e-sp-044",
+        "Kryomix K-22 refrigerant"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "Kryo- is a prefix, not an owner",
+        "entity_surface": "Kryo-",
+        "attribute_surface": "nature",
+        "value_type": "text",
+        "value_raw": "a prefix, not an owner",
+        "modality": "specification"
+       },
+       {
+        "quote": "a kryolapse excursion is a temperature event",
+        "entity_surface": "kryolapse",
+        "attribute_surface": "definition",
+        "value_type": "text",
+        "value_raw": "a temperature event",
+        "modality": "specification"
+       },
+       {
+        "quote": "the kryostasis principle is a rule of practice",
+        "entity_surface": "kryostasis principle",
+        "attribute_surface": "definition",
+        "value_type": "text",
+        "value_raw": "a rule of practice",
+        "modality": "specification"
+       },
+       {
+        "quote": "the Kryotek KT-500 reefer unit is a machine",
+        "entity_surface": "Kryotek KT-500",
+        "attribute_surface": "type",
+        "value_type": "text",
+        "value_raw": "a machine",
+        "modality": "specification"
+       },
+       {
+        "quote": "Kryomix K-22 refrigerant is a fluid",
+        "entity_surface": "Kryomix K-22",
+        "attribute_surface": "type",
+        "value_type": "text",
+        "value_raw": "a fluid",
+        "modality": "specification"
+       }
+      ]
+     },
+     {
+      "text": "Frostlinje AS builds the Frostlinje FL-6 evaporator and also chairs the committee behind the Frostlinje FL-2 reefer integrity standard, so the bare word settles nothing.",
+      "mentions": [
+       [
+        "e-sp-034",
+        "Frostlinje AS"
+       ],
+       [
+        "e-sp-024",
+        "Frostlinje FL-6 evaporator"
+       ],
+       [
+        "e-sp-035",
+        "Frostlinje FL-2 reefer integrity standard"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "Frostlinje AS builds the Frostlinje FL-6 evaporator",
+        "entity_surface": "Frostlinje AS",
+        "attribute_surface": "product",
+        "value_type": "text",
+        "value_raw": "Frostlinje FL-6 evaporator",
+        "modality": "observation"
+       },
+       {
+        "quote": "chairs the committee behind the Frostlinje FL-2 reefer integrity standard",
+        "entity_surface": "Frostlinje AS",
+        "attribute_surface": "standard_oversight",
+        "value_type": "text",
+        "value_raw": "Frostlinje FL-2 reefer integrity standard",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Marnes Shipping AS runs MV Marnes Carrier into the Marnes Bay terminal, whose discharge window is limited by the Marnes Bay Environmental Order MEO-2.",
+      "mentions": [
+       [
+        "e-sp-029",
+        "Marnes Shipping AS"
+       ],
+       [
+        "e-sp-007",
+        "MV Marnes Carrier"
+       ],
+       [
+        "e-sp-010",
+        "Marnes Bay terminal"
+       ],
+       [
+        "e-sp-041",
+        "Marnes Bay Environmental Order MEO-2"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "Marnes Shipping AS runs MV Marnes Carrier",
+        "entity_surface": "Marnes Shipping AS",
+        "attribute_surface": "vessel",
+        "value_type": "text",
+        "value_raw": "MV Marnes Carrier",
+        "modality": "observation"
+       },
+       {
+        "quote": "whose discharge window is limited by the Marnes Bay Environmental Order MEO-2",
+        "entity_surface": "Marnes Bay terminal",
+        "attribute_surface": "governing_order",
+        "value_type": "text",
+        "value_raw": "Marnes Bay Environmental Order MEO-2",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Tundra names a ship, a hub, a line, a rule and a route at once: MV Tundraskaal works the tundra transit corridor for Tundra Reefer Line, calls at the Tundra Gate cold hub, and is bound by the Tundra Corridor Transit Rule TCR-8.",
+      "mentions": [
+       [
+        "e-sp-005",
+        "MV Tundraskaal"
+       ],
+       [
+        "e-sp-060",
+        "tundra transit corridor"
+       ],
+       [
+        "e-sp-030",
+        "Tundra Reefer Line"
+       ],
+       [
+        "e-sp-013",
+        "Tundra Gate cold hub"
+       ],
+       [
+        "e-sp-042",
+        "Tundra Corridor Transit Rule TCR-8"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "Tundra names a ship, a hub, a line, a rule and a route at once",
+        "entity_surface": "Tundra",
+        "attribute_surface": "scope",
+        "value_type": "text",
+        "value_raw": "a ship, a hub, a line, a rule and a route at once",
+        "modality": "specification"
+       },
+       {
+        "quote": "MV Tundraskaal works the tundra transit corridor for Tundra Reefer Line",
+        "entity_surface": "MV Tundraskaal",
+        "attribute_surface": "operator",
+        "value_type": "text",
+        "value_raw": "Tundra Reefer Line",
+        "modality": "observation"
+       },
+       {
+        "quote": "calls at the Tundra Gate cold hub",
+        "entity_surface": "MV Tundraskaal",
+        "attribute_surface": "port_call",
+        "value_type": "text",
+        "value_raw": "Tundra Gate",
+        "modality": "observation"
+       },
+       {
+        "quote": "bound by the Tundra Corridor Transit Rule TCR-8",
+        "entity_surface": "MV Tundraskaal",
+        "attribute_surface": "governing_rule",
+        "value_type": "text",
+        "value_raw": "Tundra Corridor Transit Rule TCR-8",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "A student should read every such name as a question rather than an identity, and record the plane — vessel, facility, organisation, document or concept — before recording any value from the marine cold chain literature.",
+      "mentions": [
+       [
+        "e-sp-064",
+        "marine cold chain"
+       ]
+      ]
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "declared",
+     "note": "§2.1.1(b) carve-out (session-20 G-F repair): the F6 homonym scaffolding narrates which entity is which, and the extractor reads several of those sentences as claims. Every narrative-attributable scaffold claim observed across the two session-20 census rounds is enumerated below and carved out of the precision denominator by name; title/header and cross-sentence anaphoric quote variants of the same assertions are carve-only."
+    }
+   }
+  },
+  {
+   "path": "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md",
+   "source_type": "textbook",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "twin_of": "docs/textbook/f6-cold-chain-primer-en.md",
+   "description": "[F6] RU twin of the cold-chain primer — same homonym groups 8-11, same six concept-plane facts with identical value_norm.",
+   "render": {
+    "title": "# Учебник по практике морской холодовой цепи",
+    "sections": [
+     "## 1. Имена и вещи",
+     "## 2. Справочные значения",
+     "## 3. Разобранные примеры"
+    ],
+    "narratives": [
+     {
+      "text": "Настоящий учебник вводит терминологию морской холодовой цепи и справочные значения, которые студент должен узнавать до чтения обзорных отчётов.",
+      "mentions": [
+       [
+        "e-sp-064",
+        "морской холодовой цепи"
+       ]
+      ]
+     },
+     {
+      "text": "Крио- — это приставка, а не владелец: криолапс — температурное событие, принцип криостаза — правило практики, установка «Криотек КТ-500» — машина, а хладагент «Криомикс К-22» — жидкость.",
+      "mentions": [
+       [
+        "e-conc-kryolapse",
+        "криолапс"
+       ],
+       [
+        "e-sp-063",
+        "принцип криостаза"
+       ],
+       [
+        "e-sp-017",
+        "Криотек КТ-500"
+       ],
+       [
+        "e-sp-044",
+        "Криомикс К-22"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "установка «Криотек КТ-500» — машина",
+        "entity_surface": "Криотек КТ-500",
+        "attribute_surface": "type",
+        "value_type": "text",
+        "value_raw": "машина",
+        "modality": "specification"
+       },
+       {
+        "quote": "хладагент «Криомикс К-22» — жидкость",
+        "entity_surface": "Криомикс К-22",
+        "attribute_surface": "type",
+        "value_type": "text",
+        "value_raw": "жидкость",
+        "modality": "specification"
+       }
+      ]
+     },
+     {
+      "text": "Компания «Фростлинье АС» выпускает испаритель «Фростлинье ФЛ-6» и председательствует в комитете, ведущем стандарт «Фростлинье ФЛ-2», поэтому само слово ничего не решает.",
+      "mentions": [
+       [
+        "e-sp-034",
+        "Фростлинье АС"
+       ],
+       [
+        "e-sp-024",
+        "Фростлинье ФЛ-6"
+       ],
+       [
+        "e-sp-035",
+        "Фростлинье ФЛ-2"
+       ]
+      ]
+     },
+     {
+      "text": "Компания «Марнес Шиппинг» направляет судно «Марнес Кэрриер» на терминал Марнес-Бей, окно выгрузки которого ограничено экологическим предписанием Марнес-Бей МЕО-2.",
+      "mentions": [
+       [
+        "e-sp-029",
+        "Марнес Шиппинг"
+       ],
+       [
+        "e-sp-007",
+        "Марнес Кэрриер"
+       ],
+       [
+        "e-sp-010",
+        "терминал Марнес-Бей"
+       ],
+       [
+        "e-sp-041",
+        "экологическим предписанием Марнес-Бей МЕО-2"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "направляет судно «Марнес Кэрриер» на терминал Марнес-Бей",
+        "entity_surface": "Марнес Кэрриер",
+        "attribute_surface": "destination",
+        "value_type": "text",
+        "value_raw": "Марнес-Бей",
+        "modality": "observation"
+       },
+       {
+        "quote": "терминал Марнес-Бей",
+        "entity_surface": "Марнес-Бей",
+        "attribute_surface": "type",
+        "value_type": "text",
+        "value_raw": "терминал",
+        "modality": "specification"
+       },
+       {
+        "quote": "окно выгрузки которого ограничено экологическим предписанием Марнес-Бей МЕО-2",
+        "entity_surface": "Марнес-Бей",
+        "attribute_surface": "subject_to",
+        "value_type": "text",
+        "value_raw": "Марнес-Бей МЕО-2",
+        "modality": "observation"
+       },
+       {
+        "quote": "экологическим предписанием Марнес-Бей МЕО-2",
+        "entity_surface": "Марнес-Бей МЕО-2",
+        "attribute_surface": "type",
+        "value_type": "text",
+        "value_raw": "экологическим предписанием",
+        "modality": "specification",
+        "value_norm": "экологическое предписание"
+       }
+      ]
+     },
+     {
+      "text": "Тундра — это сразу судно, хаб, линия, правило и маршрут: судно «Тундраскооль» работает на тундровом транзитном коридоре в интересах «Тундра Рифер Лайн», заходит в холодовый хаб Тундра-Гейт и подчиняется правилу транзита Тундрового коридора ТКР-8.",
+      "mentions": [
+       [
+        "e-sp-005",
+        "Тундраскооль"
+       ],
+       [
+        "e-sp-060",
+        "тундровом транзитном коридоре"
+       ],
+       [
+        "e-sp-030",
+        "Тундра Рифер Лайн"
+       ],
+       [
+        "e-sp-013",
+        "холодовый хаб Тундра-Гейт"
+       ],
+       [
+        "e-sp-042",
+        "правилу транзита Тундрового коридора ТКР-8"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "судно «Тундраскооль» работает на тундровом транзитном коридоре",
+        "entity_surface": "Тундраскооль",
+        "attribute_surface": "operates_on",
+        "value_type": "text",
+        "value_raw": "тундровом транзитном коридоре",
+        "modality": "observation"
+       },
+       {
+        "quote": "в интересах «Тундра Рифер Лайн»",
+        "entity_surface": "Тундраскооль",
+        "attribute_surface": "serves",
+        "value_type": "text",
+        "value_raw": "Тундра Рифер Лайн",
+        "modality": "observation"
+       },
+       {
+        "quote": "заходит в холодовый хаб Тундра-Гейт",
+        "entity_surface": "Тундраскооль",
+        "attribute_surface": "visits",
+        "value_type": "text",
+        "value_raw": "Тундра-Гейт",
+        "modality": "observation"
+       },
+       {
+        "quote": "подчиняется правилу транзита Тундрового коридора ТКР-8",
+        "entity_surface": "Тундраскооль",
+        "attribute_surface": "complies_with",
+        "value_type": "text",
+        "value_raw": "ТКР-8",
+        "modality": "observation"
+       },
+       {
+        "quote": "судно «Тундраскооль»",
+        "entity_surface": "Тундраскооль",
+        "attribute_surface": "type",
+        "value_type": "text",
+        "value_raw": "судно",
+        "modality": "specification"
+       },
+       {
+        "quote": "холодовый хаб Тундра-Гейт",
+        "entity_surface": "Тундра-Гейт",
+        "attribute_surface": "type",
+        "value_type": "text",
+        "value_raw": "холодовый хаб",
+        "modality": "specification"
+       }
+      ]
+     },
+     {
+      "text": "Каждое такое имя студенту следует читать как вопрос, а не как тождество, и фиксировать плоскость — судно, объект, организация, документ или понятие — прежде чем записывать любое значение из литературы по морской холодовой цепи.",
+      "mentions": [
+       [
+        "e-sp-064",
+        "морской холодовой цепи"
+       ]
+      ]
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "declared",
+     "note": "Изъятие по §2.1.1(b) (ремонт G-F, сессия 20): каркасный текст семейства F6 поясняет, какая сущность какая, и экстрактор читает часть этих предложений как утверждения. Все утверждения каркаса, привязанные к нарративу и наблюдавшиеся в двух раундах переписи сессии 20, перечислены ниже и исключаются из знаменателя точности поимённо; варианты цитат из заголовков и межфразовых анафор исключаются только механизмом carve."
+    }
+   }
+  },
+  {
+   "path": "docs/textbook/f6-reefer-terminology-reader-en.md",
+   "source_type": "textbook",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F6] EN terminology reader (untwinned) — homonym groups 12-14 (Skerry, Havbryn, Polar); hosts the secondary-fluid charge/logging facts.",
+   "render": {
+    "title": "# Reefer Terminology Reader",
+    "sections": [
+     "## A. Fluids and Charges",
+     "## B. Systems, Sensors and Ledgers",
+     "## C. Reference Figures"
+    ],
+    "narratives": [
+     {
+      "text": "This reader lists the fluids, systems and record-keepers a reefer engineer meets on a northern rotation, together with the reference figures used across the marine cold chain.",
+      "mentions": [
+       [
+        "e-sp-064",
+        "marine cold chain"
+       ]
+      ]
+     },
+     {
+      "text": "Skerry is four things at once: MV Skerry Dawn, the Skerry Point reefer yard she works, the Skerry SK-2 door seal fitted to her boxes, and the Skerry Class Survey Rules the yard is audited against.",
+      "mentions": [
+       [
+        "e-sp-003",
+        "MV Skerry Dawn"
+       ],
+       [
+        "e-sp-012",
+        "Skerry Point reefer yard"
+       ],
+       [
+        "e-sp-025",
+        "Skerry SK-2 door seal"
+       ],
+       [
+        "e-sp-036",
+        "Skerry Class Survey Rules"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "MV Skerry Dawn, the Skerry Point reefer yard she works",
+        "entity_surface": "MV Skerry Dawn",
+        "attribute_surface": "location",
+        "value_type": "text",
+        "value_raw": "Skerry Point",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Havbryn is the widest collision in this reader: MV Havbryn Star discharges into the Havbryn transit store, every pallet is watched by a Havbryn HB-2 sensor, the readings are written to the Havbryn Chain Ledger, the envelope itself comes from the Havbryn Envelope Standard HE-1, and the scheme is administered by the Havbryn Cold Chain Alliance.",
+      "mentions": [
+       [
+        "e-sp-008",
+        "MV Havbryn Star"
+       ],
+       [
+        "e-sp-016",
+        "Havbryn transit store"
+       ],
+       [
+        "e-sp-018",
+        "Havbryn HB-2 sensor"
+       ],
+       [
+        "e-sp-049",
+        "Havbryn Chain Ledger"
+       ],
+       [
+        "e-sp-038",
+        "Havbryn Envelope Standard HE-1"
+       ],
+       [
+        "e-sp-032",
+        "Havbryn Cold Chain Alliance"
+       ]
+      ],
+      "relations": [
+       [
+        "Havbryn HB-2 sensor",
+        "part_of",
+        "Havbryn Chain Ledger"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "MV Havbryn Star discharges into the Havbryn transit store",
+        "entity_surface": "MV Havbryn Star",
+        "attribute_surface": "action",
+        "value_type": "text",
+        "value_raw": "discharges into the Havbryn transit store",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Polar splits between hardware and software: the Polar Watch PW-3 datalogger is a box in the container, while the Polar Watch monitoring platform is the service that reads it; MV Polar Reach and the Polar Quay cold terminal share the word and nothing else.",
+      "mentions": [
+       [
+        "e-sp-022",
+        "Polar Watch PW-3 datalogger"
+       ],
+       [
+        "e-sp-047",
+        "Polar Watch monitoring platform"
+       ],
+       [
+        "e-sp-004",
+        "MV Polar Reach"
+       ],
+       [
+        "e-sp-015",
+        "Polar Quay cold terminal"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "the Polar Watch PW-3 datalogger",
+        "entity_surface": "Polar Watch PW-3",
+        "attribute_surface": "type",
+        "value_type": "text",
+        "value_raw": "datalogger",
+        "modality": "observation"
+       },
+       {
+        "quote": "the Polar Watch monitoring platform",
+        "entity_surface": "Polar Watch",
+        "attribute_surface": "type",
+        "value_type": "text",
+        "value_raw": "monitoring platform",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Two secondary fluids dominate the northern rotation: Glacine GL-7 brine in the older loops and Frostgel FG-3 coolant in retrofitted ones.",
+      "mentions": [
+       [
+        "e-sp-045",
+        "Glacine GL-7 brine"
+       ],
+       [
+        "e-sp-046",
+        "Frostgel FG-3 coolant"
+       ]
+      ],
+      "claims": [
+       {
+        "quote": "Glacine GL-7 brine in the older loops",
+        "entity_surface": "Glacine GL-7",
+        "attribute_surface": "usage context",
+        "value_type": "text",
+        "value_raw": "older loops",
+        "modality": "observation"
+       },
+       {
+        "quote": "Frostgel FG-3 coolant in retrofitted ones",
+        "entity_surface": "Frostgel FG-3",
+        "attribute_surface": "usage context",
+        "value_type": "text",
+        "value_raw": "retrofitted ones",
+        "modality": "observation"
+       }
+      ]
+     },
+     {
+      "text": "Where a record carries only a bare family name, the reader's duty is to keep the candidates apart and raise the question, not to merge them into one entry of the marine cold chain register.",
+      "mentions": [
+       [
+        "e-sp-064",
+        "marine cold chain"
+       ]
+      ]
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "declared",
+     "note": "§2.1.1(b) carve-out (session-20 G-F repair): the F6 homonym scaffolding narrates which entity is which, and the extractor reads several of those sentences as claims. Every narrative-attributable scaffold claim observed across the two session-20 census rounds is enumerated below and carved out of the precision denominator by name; title/header and cross-sentence anaphoric quote variants of the same assertions are carve-only."
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "id": "f-f6-001",
+   "entity": "e-sp-047",
+   "attribute": "logging_interval_max",
+   "value_raw": "15 min",
+   "value_norm": {
+    "mag": 15,
+    "unit": "min",
+    "si": 900
+   },
+   "modality": "observation",
+   "language": "en",
+   "docs": [
+    "docs/paper/f6-homonym-survey-en.md"
+   ]
+  },
+  {
+   "id": "f-f6-002",
+   "entity": "e-sp-047",
+   "attribute": "pti_duration_max",
+   "value_raw": "4 h",
+   "value_norm": {
+    "mag": 4,
+    "unit": "h",
+    "si": 14400
+   },
+   "modality": "finding",
+   "language": "en",
+   "docs": [
+    "docs/paper/f6-homonym-survey-en.md"
+   ]
+  },
+  {
+   "id": "f-f6-003",
+   "entity": "e-sp-048",
+   "attribute": "logging_interval_max",
+   "value_raw": "10 min",
+   "value_norm": {
+    "mag": 10,
+    "unit": "min",
+    "si": 600
+   },
+   "modality": "observation",
+   "language": "en",
+   "docs": [
+    "docs/paper/f6-homonym-survey-en.md"
+   ]
+  },
+  {
+   "id": "f-f6-004",
+   "entity": "e-sp-048",
+   "attribute": "pti_duration_max",
+   "value_raw": "5 h",
+   "value_norm": {
+    "mag": 5,
+    "unit": "h",
+    "si": 18000
+   },
+   "modality": "finding",
+   "language": "en",
+   "docs": [
+    "docs/paper/f6-homonym-survey-en.md"
+   ]
+  },
+  {
+   "id": "f-f6-005",
+   "entity": "e-sp-049",
+   "attribute": "logging_interval_max",
+   "value_raw": "30 min",
+   "value_norm": {
+    "mag": 30,
+    "unit": "min",
+    "si": 1800
+   },
+   "modality": "observation",
+   "language": "en",
+   "docs": [
+    "docs/paper/f6-homonym-survey-en.md"
+   ]
+  },
+  {
+   "id": "f-f6-006",
+   "entity": "e-sp-049",
+   "attribute": "pti_duration_max",
+   "value_raw": "6 h",
+   "value_norm": {
+    "mag": 6,
+    "unit": "h",
+    "si": 21600
+   },
+   "modality": "finding",
+   "language": "en",
+   "docs": [
+    "docs/paper/f6-homonym-survey-en.md"
+   ]
+  },
+  {
+   "id": "f-f6-011",
+   "entity": "e-sp-047",
+   "attribute": "logging_interval_max",
+   "value_raw": "15 мин",
+   "value_norm": {
+    "mag": 15,
+    "unit": "min",
+    "si": 900
+   },
+   "modality": "observation",
+   "language": "ru",
+   "docs": [
+    "docs/paper/f6-obzor-omonimov-ru.md"
+   ],
+   "render": [
+    {
+     "template": "По результатам замеров {attr} {ent} составляет {val}.",
+     "mention_surface": "платформы мониторинга «Полар Вотч»",
+     "claim_surface": "Платформа мониторинга Полар Вотч"
+    },
+    {
+     "template": "Замеры показали: {attr} {ent} — {val}.",
+     "mention_surface": "платформы мониторинга «Полар Вотч»",
+     "claim_surface": "Платформа мониторинга Полар Вотч"
+    },
+    {
+     "template": "В ходе обследования зафиксировано значение параметра «{attr}» для {ent}: {val}.",
+     "mention_surface": "платформы мониторинга «Полар Вотч»",
+     "claim_surface": "Платформа мониторинга Полар Вотч"
+    },
+    {
+     "template": "По данным телеметрии {attr} {ent} держится на уровне {val}.",
+     "mention_surface": "платформы мониторинга «Полар Вотч»",
+     "claim_surface": "Платформа мониторинга Полар Вотч"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-012",
+   "entity": "e-sp-047",
+   "attribute": "pti_duration_max",
+   "value_raw": "4 ч",
+   "value_norm": {
+    "mag": 4,
+    "unit": "h",
+    "si": 14400
+   },
+   "modality": "finding",
+   "language": "ru",
+   "docs": [
+    "docs/paper/f6-obzor-omonimov-ru.md"
+   ],
+   "render": [
+    {
+     "template": "Исследование показывает, что {attr} {ent} составляет {val}.",
+     "mention_surface": "платформы мониторинга «Полар Вотч»",
+     "claim_surface": "Платформа мониторинга Полар Вотч"
+    },
+    {
+     "template": "По итогам обзора {attr} {ent} — {val}.",
+     "mention_surface": "платформы мониторинга «Полар Вотч»",
+     "claim_surface": "Платформа мониторинга Полар Вотч"
+    },
+    {
+     "template": "Авторы приходят к выводу, что для {ent} {attr} составляет {val}.",
+     "mention_surface": "платформы мониторинга «Полар Вотч»",
+     "claim_surface": "Платформа мониторинга Полар Вотч"
+    },
+    {
+     "template": "В обзоре приведено значение параметра «{attr}» для {ent}: {val}.",
+     "mention_surface": "платформы мониторинга «Полар Вотч»",
+     "claim_surface": "Платформа мониторинга Полар Вотч"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-013",
+   "entity": "e-sp-048",
+   "attribute": "logging_interval_max",
+   "value_raw": "10 мин",
+   "value_norm": {
+    "mag": 10,
+    "unit": "min",
+    "si": 600
+   },
+   "modality": "observation",
+   "language": "ru",
+   "docs": [
+    "docs/paper/f6-obzor-omonimov-ru.md"
+   ],
+   "render": [
+    {
+     "template": "По результатам замеров {attr} {ent} составляет {val}.",
+     "mention_surface": "телеметрической сети «Исбрюн»",
+     "claim_surface": "Телеметрическая сеть Исбрюн"
+    },
+    {
+     "template": "Замеры показали: {attr} {ent} — {val}.",
+     "mention_surface": "телеметрической сети «Исбрюн»",
+     "claim_surface": "Телеметрическая сеть Исбрюн"
+    },
+    {
+     "template": "В ходе обследования зафиксировано значение параметра «{attr}» для {ent}: {val}.",
+     "mention_surface": "телеметрической сети «Исбрюн»",
+     "claim_surface": "Телеметрическая сеть Исбрюн"
+    },
+    {
+     "template": "По данным телеметрии {attr} {ent} держится на уровне {val}.",
+     "mention_surface": "телеметрической сети «Исбрюн»",
+     "claim_surface": "Телеметрическая сеть Исбрюн"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-014",
+   "entity": "e-sp-048",
+   "attribute": "pti_duration_max",
+   "value_raw": "5 ч",
+   "value_norm": {
+    "mag": 5,
+    "unit": "h",
+    "si": 18000
+   },
+   "modality": "finding",
+   "language": "ru",
+   "docs": [
+    "docs/paper/f6-obzor-omonimov-ru.md"
+   ],
+   "render": [
+    {
+     "template": "Исследование показывает, что {attr} {ent} составляет {val}.",
+     "mention_surface": "телеметрической сети «Исбрюн»",
+     "claim_surface": "Телеметрическая сеть Исбрюн"
+    },
+    {
+     "template": "По итогам обзора {attr} {ent} — {val}.",
+     "mention_surface": "телеметрической сети «Исбрюн»",
+     "claim_surface": "Телеметрическая сеть Исбрюн"
+    },
+    {
+     "template": "Авторы приходят к выводу, что для {ent} {attr} составляет {val}.",
+     "mention_surface": "телеметрической сети «Исбрюн»",
+     "claim_surface": "Телеметрическая сеть Исбрюн"
+    },
+    {
+     "template": "В обзоре приведено значение параметра «{attr}» для {ent}: {val}.",
+     "mention_surface": "телеметрической сети «Исбрюн»",
+     "claim_surface": "Телеметрическая сеть Исбрюн"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-015",
+   "entity": "e-sp-049",
+   "attribute": "logging_interval_max",
+   "value_raw": "30 мин",
+   "value_norm": {
+    "mag": 30,
+    "unit": "min",
+    "si": 1800
+   },
+   "modality": "observation",
+   "language": "ru",
+   "docs": [
+    "docs/paper/f6-obzor-omonimov-ru.md"
+   ],
+   "render": [
+    {
+     "template": "По результатам замеров {attr} {ent} составляет {val}.",
+     "mention_surface": "реестра цепи «Хавбрюн»",
+     "claim_surface": "Реестр цепи Хавбрюн"
+    },
+    {
+     "template": "Замеры показали: {attr} {ent} — {val}.",
+     "mention_surface": "реестра цепи «Хавбрюн»",
+     "claim_surface": "Реестр цепи Хавбрюн"
+    },
+    {
+     "template": "В ходе обследования зафиксировано значение параметра «{attr}» для {ent}: {val}.",
+     "mention_surface": "реестра цепи «Хавбрюн»",
+     "claim_surface": "Реестр цепи Хавбрюн"
+    },
+    {
+     "template": "По данным телеметрии {attr} {ent} держится на уровне {val}.",
+     "mention_surface": "реестра цепи «Хавбрюн»",
+     "claim_surface": "Реестр цепи Хавбрюн"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-016",
+   "entity": "e-sp-049",
+   "attribute": "pti_duration_max",
+   "value_raw": "6 ч",
+   "value_norm": {
+    "mag": 6,
+    "unit": "h",
+    "si": 21600
+   },
+   "modality": "finding",
+   "language": "ru",
+   "docs": [
+    "docs/paper/f6-obzor-omonimov-ru.md"
+   ],
+   "render": [
+    {
+     "template": "Исследование показывает, что {attr} {ent} составляет {val}.",
+     "mention_surface": "реестра цепи «Хавбрюн»",
+     "claim_surface": "Реестр цепи Хавбрюн"
+    },
+    {
+     "template": "По итогам обзора {attr} {ent} — {val}.",
+     "mention_surface": "реестра цепи «Хавбрюн»",
+     "claim_surface": "Реестр цепи Хавбрюн"
+    },
+    {
+     "template": "Авторы приходят к выводу, что для {ent} {attr} составляет {val}.",
+     "mention_surface": "реестра цепи «Хавбрюн»",
+     "claim_surface": "Реестр цепи Хавбрюн"
+    },
+    {
+     "template": "В обзоре приведено значение параметра «{attr}» для {ent}: {val}.",
+     "mention_surface": "реестра цепи «Хавбрюн»",
+     "claim_surface": "Реестр цепи Хавбрюн"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-021",
+   "entity": "e-sp-063",
+   "attribute": "logging_interval_max",
+   "value_raw": "20 min",
+   "value_norm": {
+    "mag": 20,
+    "unit": "min",
+    "si": 1200
+   },
+   "modality": "principle",
+   "language": "en",
+   "docs": [
+    "docs/textbook/f6-cold-chain-primer-en.md"
+   ],
+   "render": [
+    {
+     "template": "Under the {ent}, the {attr} is {val}.",
+     "mention_surface": "kryostasis principle"
+    },
+    {
+     "template": "The {ent} sets the {attr} at {val}.",
+     "mention_surface": "kryostasis principle"
+    },
+    {
+     "template": "Textbooks derive {a_attr} of {val} from the {ent}.",
+     "mention_surface": "kryostasis principle"
+    },
+    {
+     "template": "As a rule of practice, the {ent} puts the {attr} at {val}.",
+     "mention_surface": "kryostasis principle"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-022",
+   "entity": "e-sp-063",
+   "attribute": "pti_duration_max",
+   "value_raw": "8 h",
+   "value_norm": {
+    "mag": 8,
+    "unit": "h",
+    "si": 28800
+   },
+   "modality": "principle",
+   "language": "en",
+   "docs": [
+    "docs/textbook/f6-cold-chain-primer-en.md"
+   ],
+   "render": [
+    {
+     "template": "Under the {ent}, the {attr} is {val}.",
+     "mention_surface": "kryostasis principle"
+    },
+    {
+     "template": "The {ent} sets the {attr} at {val}.",
+     "mention_surface": "kryostasis principle"
+    },
+    {
+     "template": "Textbooks derive {a_attr} of {val} from the {ent}.",
+     "mention_surface": "kryostasis principle"
+    },
+    {
+     "template": "As a rule of practice, the {ent} puts the {attr} at {val}.",
+     "mention_surface": "kryostasis principle"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-023",
+   "entity": "e-sp-063",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "72 h",
+   "value_norm": {
+    "mag": 72,
+    "unit": "h",
+    "si": 259200
+   },
+   "modality": "principle",
+   "language": "en",
+   "docs": [
+    "docs/textbook/f6-cold-chain-primer-en.md"
+   ],
+   "render": [
+    {
+     "template": "Under the {ent}, the {attr} is {val}.",
+     "mention_surface": "kryostasis principle"
+    },
+    {
+     "template": "The {ent} sets the {attr} at {val}.",
+     "mention_surface": "kryostasis principle"
+    },
+    {
+     "template": "Textbooks derive {a_attr} of {val} from the {ent}.",
+     "mention_surface": "kryostasis principle"
+    },
+    {
+     "template": "As a rule of practice, the {ent} puts the {attr} at {val}.",
+     "mention_surface": "kryostasis principle"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-024",
+   "entity": "e-sp-063",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "120 kg",
+   "value_norm": {
+    "mag": 120,
+    "unit": "kg",
+    "si": 120
+   },
+   "modality": "principle",
+   "language": "en",
+   "docs": [
+    "docs/textbook/f6-cold-chain-primer-en.md"
+   ],
+   "render": [
+    {
+     "template": "Under the {ent}, the {attr} is {val}.",
+     "mention_surface": "kryostasis principle"
+    },
+    {
+     "template": "The {ent} sets the {attr} at {val}.",
+     "mention_surface": "kryostasis principle"
+    },
+    {
+     "template": "Textbooks derive {a_attr} of {val} from the {ent}.",
+     "mention_surface": "kryostasis principle"
+    },
+    {
+     "template": "As a rule of practice, the {ent} puts the {attr} at {val}.",
+     "mention_surface": "kryostasis principle"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-025",
+   "entity": "e-sp-064",
+   "attribute": "logging_interval_max",
+   "value_raw": "60 min",
+   "value_norm": {
+    "mag": 60,
+    "unit": "min",
+    "si": 3600
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/textbook/f6-cold-chain-primer-en.md"
+   ],
+   "render": [
+    {
+     "template": "Across the {ent}, the {attr} shall be {val}.",
+     "mention_surface": "marine cold chain"
+    },
+    {
+     "template": "The {ent} requires {a_attr} of {val}.",
+     "mention_surface": "marine cold chain"
+    },
+    {
+     "template": "Practice across the {ent} sets the {attr} at {val}.",
+     "mention_surface": "marine cold chain"
+    },
+    {
+     "template": "For any operator in the {ent}, the {attr} is {val}.",
+     "mention_surface": "marine cold chain"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-026",
+   "entity": "e-sp-064",
+   "attribute": "pti_duration_max",
+   "value_raw": "12 h",
+   "value_norm": {
+    "mag": 12,
+    "unit": "h",
+    "si": 43200
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/textbook/f6-cold-chain-primer-en.md"
+   ],
+   "render": [
+    {
+     "template": "Across the {ent}, the {attr} shall be {val}.",
+     "mention_surface": "marine cold chain"
+    },
+    {
+     "template": "The {ent} requires {a_attr} of {val}.",
+     "mention_surface": "marine cold chain"
+    },
+    {
+     "template": "Practice across the {ent} sets the {attr} at {val}.",
+     "mention_surface": "marine cold chain"
+    },
+    {
+     "template": "For any operator in the {ent}, the {attr} is {val}.",
+     "mention_surface": "marine cold chain"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-031",
+   "entity": "e-sp-063",
+   "attribute": "logging_interval_max",
+   "value_raw": "20 мин",
+   "value_norm": {
+    "mag": 20,
+    "unit": "min",
+    "si": 1200
+   },
+   "modality": "principle",
+   "language": "ru",
+   "docs": [
+    "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+   ],
+   "render": [
+    {
+     "template": "Согласно {ent}, {attr} составляет {val}.",
+     "mention_surface": "принципу криостаза",
+     "claim_surface": "принцип криостаза"
+    },
+    {
+     "template": "Из {ent} следует, что {attr} составляет {val}.",
+     "mention_surface": "принципа криостаза",
+     "claim_surface": "принцип криостаза"
+    },
+    {
+     "template": "Учебная практика выводит из {ent} значение параметра «{attr}»: {val}.",
+     "mention_surface": "принципа криостаза",
+     "claim_surface": "принцип криостаза"
+    },
+    {
+     "template": "В соответствии с {ent} {attr} принимается на уровне {val}.",
+     "mention_surface": "принципом криостаза",
+     "claim_surface": "принцип криостаза"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-032",
+   "entity": "e-sp-063",
+   "attribute": "pti_duration_max",
+   "value_raw": "8 ч",
+   "value_norm": {
+    "mag": 8,
+    "unit": "h",
+    "si": 28800
+   },
+   "modality": "principle",
+   "language": "ru",
+   "docs": [
+    "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+   ],
+   "render": [
+    {
+     "template": "Согласно {ent}, {attr} составляет {val}.",
+     "mention_surface": "принципу криостаза",
+     "claim_surface": "принцип криостаза"
+    },
+    {
+     "template": "Из {ent} следует, что {attr} составляет {val}.",
+     "mention_surface": "принципа криостаза",
+     "claim_surface": "принцип криостаза"
+    },
+    {
+     "template": "Учебная практика выводит из {ent} значение параметра «{attr}»: {val}.",
+     "mention_surface": "принципа криостаза",
+     "claim_surface": "принцип криостаза"
+    },
+    {
+     "template": "В соответствии с {ent} {attr} принимается на уровне {val}.",
+     "mention_surface": "принципом криостаза",
+     "claim_surface": "принцип криостаза"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-033",
+   "entity": "e-sp-063",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "72 ч",
+   "value_norm": {
+    "mag": 72,
+    "unit": "h",
+    "si": 259200
+   },
+   "modality": "principle",
+   "language": "ru",
+   "docs": [
+    "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+   ],
+   "render": [
+    {
+     "template": "Согласно {ent}, {attr} составляет {val}.",
+     "mention_surface": "принципу криостаза",
+     "claim_surface": "принцип криостаза"
+    },
+    {
+     "template": "Из {ent} следует, что {attr} составляет {val}.",
+     "mention_surface": "принципа криостаза",
+     "claim_surface": "принцип криостаза"
+    },
+    {
+     "template": "Учебная практика выводит из {ent} значение параметра «{attr}»: {val}.",
+     "mention_surface": "принципа криостаза",
+     "claim_surface": "принцип криостаза"
+    },
+    {
+     "template": "В соответствии с {ent} {attr} принимается на уровне {val}.",
+     "mention_surface": "принципом криостаза",
+     "claim_surface": "принцип криостаза"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-034",
+   "entity": "e-sp-063",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "120 кг",
+   "value_norm": {
+    "mag": 120,
+    "unit": "kg",
+    "si": 120
+   },
+   "modality": "principle",
+   "language": "ru",
+   "docs": [
+    "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+   ],
+   "render": [
+    {
+     "template": "Согласно {ent}, {attr} составляет {val}.",
+     "mention_surface": "принципу криостаза",
+     "claim_surface": "принцип криостаза"
+    },
+    {
+     "template": "Из {ent} следует, что {attr} составляет {val}.",
+     "mention_surface": "принципа криостаза",
+     "claim_surface": "принцип криостаза"
+    },
+    {
+     "template": "Учебная практика выводит из {ent} значение параметра «{attr}»: {val}.",
+     "mention_surface": "принципа криостаза",
+     "claim_surface": "принцип криостаза"
+    },
+    {
+     "template": "В соответствии с {ent} {attr} принимается на уровне {val}.",
+     "mention_surface": "принципом криостаза",
+     "claim_surface": "принцип криостаза"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-035",
+   "entity": "e-sp-064",
+   "attribute": "logging_interval_max",
+   "value_raw": "60 мин",
+   "value_norm": {
+    "mag": 60,
+    "unit": "min",
+    "si": 3600
+   },
+   "modality": "requirement",
+   "language": "ru",
+   "docs": [
+    "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+   ],
+   "render": [
+    {
+     "template": "Для {ent} установлено значение параметра «{attr}»: {val}.",
+     "mention_surface": "морской холодовой цепи",
+     "claim_surface": "морская холодовая цепь"
+    },
+    {
+     "template": "Требование {ent}: {attr} — {val}.",
+     "mention_surface": "морской холодовой цепи",
+     "claim_surface": "морская холодовая цепь"
+    },
+    {
+     "template": "В практике {ent} {attr} составляет {val}.",
+     "mention_surface": "морской холодовой цепи",
+     "claim_surface": "морская холодовая цепь"
+    },
+    {
+     "template": "Для всех участников {ent} действует значение параметра «{attr}» — {val}.",
+     "mention_surface": "морской холодовой цепи",
+     "claim_surface": "морская холодовая цепь"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-036",
+   "entity": "e-sp-064",
+   "attribute": "pti_duration_max",
+   "value_raw": "12 ч",
+   "value_norm": {
+    "mag": 12,
+    "unit": "h",
+    "si": 43200
+   },
+   "modality": "requirement",
+   "language": "ru",
+   "docs": [
+    "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+   ],
+   "render": [
+    {
+     "template": "Для {ent} установлено значение параметра «{attr}»: {val}.",
+     "mention_surface": "морской холодовой цепи",
+     "claim_surface": "морская холодовая цепь"
+    },
+    {
+     "template": "Требование {ent}: {attr} — {val}.",
+     "mention_surface": "морской холодовой цепи",
+     "claim_surface": "морская холодовая цепь"
+    },
+    {
+     "template": "В практике {ent} {attr} составляет {val}.",
+     "mention_surface": "морской холодовой цепи",
+     "claim_surface": "морская холодовая цепь"
+    },
+    {
+     "template": "Для всех участников {ent} действует значение параметра «{attr}» — {val}.",
+     "mention_surface": "морской холодовой цепи",
+     "claim_surface": "морская холодовая цепь"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-041",
+   "entity": "e-sp-045",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "240 kg",
+   "value_norm": {
+    "mag": 240,
+    "unit": "kg",
+    "si": 240
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/textbook/f6-reefer-terminology-reader-en.md"
+   ]
+  },
+  {
+   "id": "f-f6-042",
+   "entity": "e-sp-045",
+   "attribute": "logging_interval_max",
+   "value_raw": "45 min",
+   "value_norm": {
+    "mag": 45,
+    "unit": "min",
+    "si": 2700
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/textbook/f6-reefer-terminology-reader-en.md"
+   ]
+  },
+  {
+   "id": "f-f6-043",
+   "entity": "e-sp-046",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "180 kg",
+   "value_norm": {
+    "mag": 180,
+    "unit": "kg",
+    "si": 180
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/textbook/f6-reefer-terminology-reader-en.md"
+   ]
+  },
+  {
+   "id": "f-f6-044",
+   "entity": "e-sp-046",
+   "attribute": "logging_interval_max",
+   "value_raw": "25 min",
+   "value_norm": {
+    "mag": 25,
+    "unit": "min",
+    "si": 1500
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/textbook/f6-reefer-terminology-reader-en.md"
+   ]
+  },
+  {
+   "id": "f-f6-045",
+   "entity": "e-sp-064",
+   "attribute": "genset_autonomy_min",
+   "value_raw": "48 h",
+   "value_norm": {
+    "mag": 48,
+    "unit": "h",
+    "si": 172800
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/textbook/f6-reefer-terminology-reader-en.md"
+   ],
+   "render": [
+    {
+     "template": "Across the {ent}, the {attr} shall be {val}.",
+     "mention_surface": "marine cold chain"
+    },
+    {
+     "template": "The {ent} requires {a_attr} of {val}.",
+     "mention_surface": "marine cold chain"
+    },
+    {
+     "template": "Practice across the {ent} sets the {attr} at {val}.",
+     "mention_surface": "marine cold chain"
+    },
+    {
+     "template": "For any operator in the {ent}, the {attr} is {val}.",
+     "mention_surface": "marine cold chain"
+    }
+   ]
+  },
+  {
+   "id": "f-f6-046",
+   "entity": "e-sp-064",
+   "attribute": "refrigerant_charge_mass",
+   "value_raw": "95 kg",
+   "value_norm": {
+    "mag": 95,
+    "unit": "kg",
+    "si": 95
+   },
+   "modality": "principle",
+   "language": "en",
+   "docs": [
+    "docs/textbook/f6-reefer-terminology-reader-en.md"
+   ],
+   "render": [
+    {
+     "template": "Across the {ent}, a reference {attr} of {val} is assumed.",
+     "mention_surface": "marine cold chain"
+    },
+    {
+     "template": "The {ent} works from {a_attr} of {val}.",
+     "mention_surface": "marine cold chain"
+    },
+    {
+     "template": "Reference tables for the {ent} give {a_attr} of {val}.",
+     "mention_surface": "marine cold chain"
+    },
+    {
+     "template": "In the {ent}, the {attr} is normally taken as {val}.",
+     "mention_surface": "marine cold chain"
+    }
+   ]
+  }
+ ],
+ "anomalies": [
+  {
+   "id": "an-f6-001",
+   "kind": "homonym",
+   "note": "Shared surface 'Nordfrost' over 4 distinct entities (vessel / genset / operator / carriage code). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-vessel-nordfrostr",
+    "e-sp-019",
+    "e-sp-026",
+    "e-sp-037"
+   ],
+   "surface": "Nordfrost",
+   "docs": [
+    "docs/paper/f6-homonym-survey-en.md",
+    "docs/paper/f6-obzor-omonimov-ru.md"
+   ],
+   "coverage": "rendered"
+  },
+  {
+   "id": "an-f6-002",
+   "kind": "homonym",
+   "note": "Shared surface 'Vaskehavn' over 2 distinct entities (cold terminal / port authority). Split-over-merge: the correct resolver outcome is 2 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-term-vaskehavn",
+    "e-sp-031"
+   ],
+   "surface": "Vaskehavn",
+   "docs": [
+    "docs/paper/f6-homonym-survey-en.md",
+    "docs/paper/f6-obzor-omonimov-ru.md"
+   ],
+   "coverage": "rendered"
+  },
+  {
+   "id": "an-f6-003",
+   "kind": "homonym",
+   "note": "Shared surface 'Kaltvind' over 4 distinct entities (three reefer units / their builder). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-reefer-kv880",
+    "e-reefer-kv880s",
+    "e-sp-020",
+    "e-sp-027"
+   ],
+   "surface": "Kaltvind",
+   "docs": [
+    "docs/paper/f6-homonym-survey-en.md",
+    "docs/paper/f6-obzor-omonimov-ru.md"
+   ],
+   "coverage": "rendered"
+  },
+  {
+   "id": "an-f6-004",
+   "kind": "homonym",
+   "note": "Shared surface 'Brimfjord' over 3 distinct entities (vessel / cold store / terminal operator). Split-over-merge: the correct resolver outcome is 3 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-sp-001",
+    "e-sp-009",
+    "e-sp-033"
+   ],
+   "surface": "Brimfjord",
+   "docs": [
+    "docs/paper/f6-homonym-survey-en.md",
+    "docs/paper/f6-obzor-omonimov-ru.md"
+   ],
+   "coverage": "rendered"
+  },
+  {
+   "id": "an-f6-005",
+   "kind": "homonym",
+   "note": "Shared surface 'Halvard' over 3 distinct entities (vessel / berth / surveyor (a person)). Split-over-merge: the correct resolver outcome is 3 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-sp-002",
+    "e-sp-014",
+    "e-sp-051"
+   ],
+   "surface": "Halvard",
+   "docs": [
+    "docs/paper/f6-homonym-survey-en.md",
+    "docs/paper/f6-obzor-omonimov-ru.md"
+   ],
+   "coverage": "rendered"
+  },
+  {
+   "id": "an-f6-006",
+   "kind": "homonym",
+   "note": "Shared surface 'Isbryn' over 3 distinct entities (compressor / refrigerant / telemetry grid). Split-over-merge: the correct resolver outcome is 3 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-sp-023",
+    "e-sp-043",
+    "e-sp-048"
+   ],
+   "surface": "Isbryn",
+   "docs": [
+    "docs/paper/f6-homonym-survey-en.md",
+    "docs/paper/f6-obzor-omonimov-ru.md"
+   ],
+   "coverage": "rendered"
+  },
+  {
+   "id": "an-f6-007",
+   "kind": "homonym",
+   "note": "Shared surface 'Selvag' over 4 distinct entities (vessel / quay / operator / slot planner). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-sp-006",
+    "e-sp-011",
+    "e-sp-028",
+    "e-sp-050"
+   ],
+   "surface": "Selvag",
+   "docs": [
+    "docs/paper/f6-homonym-survey-en.md",
+    "docs/paper/f6-obzor-omonimov-ru.md"
+   ],
+   "coverage": "rendered"
+  },
+  {
+   "id": "an-f6-008",
+   "kind": "homonym",
+   "note": "Shared surface 'Frostlinje' over 3 distinct entities (evaporator / company / integrity standard). Split-over-merge: the correct resolver outcome is 3 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-sp-024",
+    "e-sp-034",
+    "e-sp-035"
+   ],
+   "surface": "Frostlinje",
+   "docs": [
+    "docs/textbook/f6-cold-chain-primer-en.md",
+    "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+   ],
+   "coverage": "rendered"
+  },
+  {
+   "id": "an-f6-009",
+   "kind": "homonym",
+   "note": "Shared surface 'Kryo' over 4 distinct entities (excursion phenomenon / reefer unit / refrigerant / principle — a concept-instance mix). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-conc-kryolapse",
+    "e-sp-017",
+    "e-sp-044",
+    "e-sp-063"
+   ],
+   "surface": "Kryo",
+   "docs": [
+    "docs/textbook/f6-cold-chain-primer-en.md",
+    "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+   ],
+   "coverage": "rendered"
+  },
+  {
+   "id": "an-f6-010",
+   "kind": "homonym",
+   "note": "Shared surface 'Marnes' over 4 distinct entities (vessel / terminal / shipping company / environmental order). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-sp-007",
+    "e-sp-010",
+    "e-sp-029",
+    "e-sp-041"
+   ],
+   "surface": "Marnes",
+   "docs": [
+    "docs/textbook/f6-cold-chain-primer-en.md",
+    "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+   ],
+   "coverage": "rendered"
+  },
+  {
+   "id": "an-f6-011",
+   "kind": "homonym",
+   "note": "Shared surface 'Tundra' over 5 distinct entities (vessel / cold hub / line / transit rule / route concept). Split-over-merge: the correct resolver outcome is 5 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-sp-005",
+    "e-sp-013",
+    "e-sp-030",
+    "e-sp-042",
+    "e-sp-060"
+   ],
+   "surface": "Tundra",
+   "docs": [
+    "docs/textbook/f6-cold-chain-primer-en.md",
+    "docs/textbook/f6-uchebnik-kholodovoi-tsepi-ru.md"
+   ],
+   "coverage": "rendered"
+  },
+  {
+   "id": "an-f6-012",
+   "kind": "homonym",
+   "note": "Shared surface 'Skerry' over 4 distinct entities (vessel / reefer yard / door seal / survey rules). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-sp-003",
+    "e-sp-012",
+    "e-sp-025",
+    "e-sp-036"
+   ],
+   "surface": "Skerry",
+   "docs": [
+    "docs/textbook/f6-reefer-terminology-reader-en.md"
+   ],
+   "coverage": "rendered"
+  },
+  {
+   "id": "an-f6-013",
+   "kind": "homonym",
+   "note": "Shared surface 'Havbryn' over 6 distinct entities (vessel / transit store / sensor / alliance / envelope standard / chain ledger). Split-over-merge: the correct resolver outcome is 6 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-sp-008",
+    "e-sp-016",
+    "e-sp-018",
+    "e-sp-032",
+    "e-sp-038",
+    "e-sp-049"
+   ],
+   "surface": "Havbryn",
+   "docs": [
+    "docs/textbook/f6-reefer-terminology-reader-en.md"
+   ],
+   "coverage": "rendered"
+  },
+  {
+   "id": "an-f6-014",
+   "kind": "homonym",
+   "note": "Shared surface 'Polar' over 4 distinct entities (vessel / cold terminal / datalogger / monitoring platform). Split-over-merge: the correct resolver outcome is 4 separate entities; never a merge, and never a contradiction between them.",
+   "entities": [
+    "e-sp-004",
+    "e-sp-015",
+    "e-sp-022",
+    "e-sp-047"
+   ],
+   "surface": "Polar",
+   "docs": [
+    "docs/textbook/f6-reefer-terminology-reader-en.md"
+   ],
+   "coverage": "rendered"
+  }
+ ]
+}

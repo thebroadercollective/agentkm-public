@@ -1,0 +1,82 @@
+[
+ {
+  "format": "text",
+  "language": "fa",
+  "path": "docs/chat/ops-shift-log-fa.md",
+  "provenance": "synthetic",
+  "sha256": "f915dcbf921cef656866f46e01ab186a8ce0e0467e4dc390b873daed33361f40",
+  "source_type": "chat"
+ },
+ {
+  "format": "text",
+  "language": "fa",
+  "path": "docs/contract/nova-supply-agreement-fa.md",
+  "provenance": "synthetic",
+  "sha256": "c6a6c7134f7ce52a65859a71e3b63df974de91ee27bbe4e12db6d9219d3d6874",
+  "source_type": "contract"
+ },
+ {
+  "format": "text",
+  "language": "fa",
+  "path": "docs/email/orion-commissioning-fa.md",
+  "provenance": "synthetic",
+  "sha256": "54effb252a070f2e2f0e04c516e113dcadb3b695cd67d17df6f321dfd92177e0",
+  "source_type": "email"
+ },
+ {
+  "format": "text",
+  "language": "fa",
+  "path": "docs/paper/cavitation-field-study-fa.md",
+  "provenance": "synthetic",
+  "sha256": "f8cd3bab8e6f79d65705031e586acdc7945837ca77c2a63e92937afa674af538",
+  "source_type": "paper"
+ },
+ {
+  "format": "text",
+  "language": "fa",
+  "path": "docs/standard/stp-7412-pump-acceptance-fa.md",
+  "provenance": "synthetic",
+  "sha256": "05212d23692f70eb1d8650ff84b0e3a5402a9737fd0384b8dec9b579200bb906",
+  "source_type": "standard"
+ },
+ {
+  "format": "text",
+  "language": "fa",
+  "path": "docs/standard/tr-1108-pressure-vessels-fa.md",
+  "provenance": "synthetic",
+  "sha256": "22cf255b8db8f2921fca8a08113755f982bd32c70bfc07966c2f9df48b9e1fb6",
+  "source_type": "standard"
+ },
+ {
+  "format": "text",
+  "language": "fa",
+  "path": "docs/techdoc/ns3000-datasheet-fa.md",
+  "provenance": "synthetic",
+  "sha256": "6e54103bc81f7315b2c2e6871e910daee3e3751d051eb4140ffddb19dd96c80d",
+  "source_type": "techdoc"
+ },
+ {
+  "format": "text",
+  "language": "fa",
+  "path": "docs/techdoc/pkl40-manual-fa.md",
+  "provenance": "synthetic",
+  "sha256": "d26cd454495f82b7b7ad9c5fff3b872d98781413fcab5dda037436ebd4884411",
+  "source_type": "techdoc"
+ },
+ {
+  "format": "text",
+  "language": "fa",
+  "path": "docs/techdoc/vikhr120-datasheet-fa.md",
+  "provenance": "synthetic",
+  "sha256": "81a3da7f0beef86e493f1237211d373a7f4709b37e7c0263b2363efb0b6533ca",
+  "source_type": "techdoc"
+ },
+ {
+  "format": "text",
+  "language": "fa",
+  "path": "docs/textbook/hydraulics-basics-fa.md",
+  "provenance": "synthetic",
+  "sha256": "e3a9a479cc0cd601f432653e543b6d1c7ab78aa46083cd72280a56ed7e5b5bf7",
+  "source_type": "textbook"
+ }
+]

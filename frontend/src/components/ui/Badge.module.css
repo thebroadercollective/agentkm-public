@@ -1,0 +1,39 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  border-radius: 999px;
+  padding: 0 var(--space-2);
+  font-size: var(--font-size-1);
+  font-weight: 500;
+  line-height: 20px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.neutral {
+  background: var(--surface-raised);
+  color: var(--muted);
+  border-color: var(--rule);
+}
+
+.accent,
+.ok {
+  background: var(--verdigris-tint);
+  color: var(--verdigris);
+  border-color: color-mix(in srgb, var(--verdigris) 25%, transparent);
+}
+
+/* Amber is never used for 12px text: a caution badge sets ink on the amber
+   tint with an amber edge, so it reads without a contrast loss. */
+.warn {
+  background: var(--amber-tint);
+  color: var(--ink);
+  border-color: color-mix(in srgb, var(--amber) 50%, transparent);
+}
+
+.error {
+  background: var(--signal-red-tint);
+  color: var(--signal-red);
+  border-color: color-mix(in srgb, var(--signal-red) 30%, transparent);
+}

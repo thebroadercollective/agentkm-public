@@ -1,0 +1,285 @@
+{
+  "census": "figure",
+  "prereg_section": "3.5/OPEN-5",
+  "report_only": true,
+  "rule": {
+    "graphic_source": "embedded images only",
+    "sub_page_area_fraction": [
+      0.01,
+      0.6
+    ],
+    "caption_gap_page_height_fraction": 0.03,
+    "conventions": [
+      "caption-excluded",
+      "caption-included"
+    ],
+    "furniture_recur_min": 3,
+    "furniture_rule": "a sub-page image whose bbox signature (rounded to whole points) recurs on >= 3 pages of the SAME document is FURNITURE (a running logo, header or footer graphic), not a figure — the OI-256 census's own recurrence rule applied to graphics. RAW and FILTERED counts are both emitted; neither is hidden.",
+    "provenance": {
+      "area_and_caption_rules": "PRE-REGISTERED in docs/plans/wave-8/w8-3/lane-O-plan.md §3.5, before this census first ran (area fraction [0.01, 0.60], caption gap 0.03, both conventions, sweep)",
+      "furniture_rule": "NOT pre-registered. ADDED AT THE WORK-REVIEW FOLD (round-1 MAJOR-2) with the RAW census already visible; recur_min = 3 is BORROWED from the OI-256 census (eval/reports/session-75/l5/multicol_census.py), not fitted to this data; the sweep below reports its sensitivity (432 / 462 / 488 at recur_min 2 / 3 / 5, about +/-6 %). RAW and FILTERED counts are both emitted."
+    }
+  },
+  "documents_inspected": 26,
+  "documents_excluded_from_the_pack": [
+    "week-1-slides"
+  ],
+  "pack_restricted": {
+    "pages_inspected": 1726,
+    "pages_with_a_graphic": 867,
+    "pages_with_a_subpage_figure_caption_excluded": 622,
+    "pages_with_a_subpage_figure_after_furniture_filter": 462,
+    "note": "the PACK's own population — `excluded` pairs dropped and `excluded_pages` skipped. This is the row arm B's denominator would be drawn from; the unrestricted numbers beside it are every page of every born-digital half."
+  },
+  "documents_missing_on_this_host": [],
+  "pages_inspected": 1749,
+  "pages_with_a_graphic": 887,
+  "pages_with_a_subpage_figure_caption_excluded": 622,
+  "pages_with_a_subpage_figure_caption_included": 636,
+  "pages_with_a_subpage_figure_after_furniture_filter": 462,
+  "sweep_box_counts": {
+    "area in [0.005,0.5]": 955,
+    "area in [0.005,0.6]": 958,
+    "area in [0.005,0.7]": 959,
+    "area in [0.01,0.5]": 916,
+    "area in [0.01,0.6]": 919,
+    "area in [0.01,0.7]": 920,
+    "area in [0.02,0.5]": 737,
+    "area in [0.02,0.6]": 740,
+    "area in [0.02,0.7]": 741
+  },
+  "furniture_sweep_pack_restricted": {
+    "recur_min=2": 432,
+    "recur_min=3": 462,
+    "recur_min=5": 488
+  },
+  "per_document": [
+    {
+      "slug": "skripal_opcw-amesbury-technical-report",
+      "pages": 2,
+      "pages_with_a_graphic": 1,
+      "pages_with_a_subpage_figure_caption_excluded": 0,
+      "pages_with_a_subpage_figure_caption_included": 1,
+      "pages_with_a_subpage_figure_after_furniture_filter": 0,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "Bitwig_Studio_User_Guide_en_53",
+      "pages": 696,
+      "pages_with_a_graphic": 433,
+      "pages_with_a_subpage_figure_caption_excluded": 425,
+      "pages_with_a_subpage_figure_caption_included": 429,
+      "pages_with_a_subpage_figure_after_furniture_filter": 394,
+      "furniture_signatures": 20
+    },
+    {
+      "slug": "crypto_en_post-quantum-wikipedia",
+      "pages": 21,
+      "pages_with_a_graphic": 2,
+      "pages_with_a_subpage_figure_caption_excluded": 1,
+      "pages_with_a_subpage_figure_caption_included": 2,
+      "pages_with_a_subpage_figure_after_furniture_filter": 1,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "Linear_Algebra_Review",
+      "pages": 29,
+      "pages_with_a_graphic": 1,
+      "pages_with_a_subpage_figure_caption_excluded": 1,
+      "pages_with_a_subpage_figure_caption_included": 1,
+      "pages_with_a_subpage_figure_after_furniture_filter": 1,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "energy_ru_nord-stream-wikipedia",
+      "pages": 21,
+      "pages_with_a_graphic": 6,
+      "pages_with_a_subpage_figure_caption_excluded": 3,
+      "pages_with_a_subpage_figure_caption_included": 5,
+      "pages_with_a_subpage_figure_after_furniture_filter": 3,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "energy_ru_renewables-wikipedia",
+      "pages": 9,
+      "pages_with_a_graphic": 6,
+      "pages_with_a_subpage_figure_caption_excluded": 5,
+      "pages_with_a_subpage_figure_caption_included": 6,
+      "pages_with_a_subpage_figure_after_furniture_filter": 5,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "crypto_en_aes-fips197",
+      "pages": 52,
+      "pages_with_a_graphic": 1,
+      "pages_with_a_subpage_figure_caption_excluded": 1,
+      "pages_with_a_subpage_figure_caption_included": 1,
+      "pages_with_a_subpage_figure_after_furniture_filter": 1,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "skripal_opcw-technical-assistance-report",
+      "pages": 2,
+      "pages_with_a_graphic": 1,
+      "pages_with_a_subpage_figure_caption_excluded": 0,
+      "pages_with_a_subpage_figure_caption_included": 1,
+      "pages_with_a_subpage_figure_after_furniture_filter": 0,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "energy_ru_ran-energy-forecast",
+      "pages": 33,
+      "pages_with_a_graphic": 2,
+      "pages_with_a_subpage_figure_caption_excluded": 2,
+      "pages_with_a_subpage_figure_caption_included": 2,
+      "pages_with_a_subpage_figure_after_furniture_filter": 2,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "GlassandSteel_UserManual",
+      "pages": 28,
+      "pages_with_a_graphic": 15,
+      "pages_with_a_subpage_figure_caption_excluded": 15,
+      "pages_with_a_subpage_figure_caption_included": 15,
+      "pages_with_a_subpage_figure_after_furniture_filter": 15,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "crypto_en_sha-fips180-4",
+      "pages": 36,
+      "pages_with_a_graphic": 1,
+      "pages_with_a_subpage_figure_caption_excluded": 1,
+      "pages_with_a_subpage_figure_caption_included": 1,
+      "pages_with_a_subpage_figure_after_furniture_filter": 1,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "GOST-70177-22",
+      "pages": 42,
+      "pages_with_a_graphic": 42,
+      "pages_with_a_subpage_figure_caption_excluded": 0,
+      "pages_with_a_subpage_figure_caption_included": 0,
+      "pages_with_a_subpage_figure_after_furniture_filter": 0,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "energy_ru_opec-wikipedia",
+      "pages": 10,
+      "pages_with_a_graphic": 8,
+      "pages_with_a_subpage_figure_caption_excluded": 5,
+      "pages_with_a_subpage_figure_caption_included": 7,
+      "pages_with_a_subpage_figure_after_furniture_filter": 5,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "GOST-34.12",
+      "pages": 15,
+      "pages_with_a_graphic": 15,
+      "pages_with_a_subpage_figure_caption_excluded": 0,
+      "pages_with_a_subpage_figure_caption_included": 0,
+      "pages_with_a_subpage_figure_after_furniture_filter": 0,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "Green_Book_chapter_Covid_14a_17_3_26",
+      "pages": 53,
+      "pages_with_a_graphic": 1,
+      "pages_with_a_subpage_figure_caption_excluded": 1,
+      "pages_with_a_subpage_figure_caption_included": 1,
+      "pages_with_a_subpage_figure_after_furniture_filter": 1,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "crypto_ru_post-quantum-wikipedia",
+      "pages": 5,
+      "pages_with_a_graphic": 2,
+      "pages_with_a_subpage_figure_caption_excluded": 0,
+      "pages_with_a_subpage_figure_caption_included": 2,
+      "pages_with_a_subpage_figure_after_furniture_filter": 0,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "Allen-Strange-Electronic-Music",
+      "pages": 168,
+      "pages_with_a_graphic": 168,
+      "pages_with_a_subpage_figure_caption_excluded": 0,
+      "pages_with_a_subpage_figure_caption_included": 0,
+      "pages_with_a_subpage_figure_after_furniture_filter": 0,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "energy_ru_govt-energy-report",
+      "pages": 107,
+      "pages_with_a_graphic": 107,
+      "pages_with_a_subpage_figure_caption_excluded": 107,
+      "pages_with_a_subpage_figure_caption_included": 107,
+      "pages_with_a_subpage_figure_after_furniture_filter": 1,
+      "furniture_signatures": 2
+    },
+    {
+      "slug": "GOST-56066-2014",
+      "pages": 12,
+      "pages_with_a_graphic": 12,
+      "pages_with_a_subpage_figure_caption_excluded": 0,
+      "pages_with_a_subpage_figure_caption_included": 0,
+      "pages_with_a_subpage_figure_after_furniture_filter": 0,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "conversions-fr-webinar",
+      "pages": 34,
+      "pages_with_a_graphic": 34,
+      "pages_with_a_subpage_figure_caption_excluded": 34,
+      "pages_with_a_subpage_figure_caption_included": 34,
+      "pages_with_a_subpage_figure_after_furniture_filter": 11,
+      "furniture_signatures": 2
+    },
+    {
+      "slug": "crypto_en_digital-signature-fips186-5",
+      "pages": 86,
+      "pages_with_a_graphic": 4,
+      "pages_with_a_subpage_figure_caption_excluded": 3,
+      "pages_with_a_subpage_figure_caption_included": 3,
+      "pages_with_a_subpage_figure_after_furniture_filter": 3,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "Probability_Review",
+      "pages": 12,
+      "pages_with_a_graphic": 2,
+      "pages_with_a_subpage_figure_caption_excluded": 2,
+      "pages_with_a_subpage_figure_caption_included": 2,
+      "pages_with_a_subpage_figure_after_furniture_filter": 2,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "EPAImportRequirements",
+      "pages": 22,
+      "pages_with_a_graphic": 2,
+      "pages_with_a_subpage_figure_caption_excluded": 2,
+      "pages_with_a_subpage_figure_caption_included": 2,
+      "pages_with_a_subpage_figure_after_furniture_filter": 2,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "Nicky-Romero-Kickstart-2-Manual",
+      "pages": 14,
+      "pages_with_a_graphic": 11,
+      "pages_with_a_subpage_figure_caption_excluded": 11,
+      "pages_with_a_subpage_figure_caption_included": 11,
+      "pages_with_a_subpage_figure_after_furniture_filter": 11,
+      "furniture_signatures": 0
+    },
+    {
+      "slug": "skripal_dawn-sturgess-inquiry-report",
+      "pages": 179,
+      "pages_with_a_graphic": 10,
+      "pages_with_a_subpage_figure_caption_excluded": 3,
+      "pages_with_a_subpage_figure_caption_included": 3,
+      "pages_with_a_subpage_figure_after_furniture_filter": 3,
+      "furniture_signatures": 0
+    }
+  ],
+  "bias_directions_for_arm_b": "BOTH directions are stated because neither population is neutral. (1) With furniture IN, a dots `Picture` box that CORRECTLY ignores a running logo scores as a MISS, so RECALL is biased DOWN. (2) With graphics restricted to embedded raster images (vector drawings off by default), a chart drawn as vector paths is absent from the reference, so a CORRECT `Picture` on it scores as a FALSE POSITIVE and PRECISION is biased DOWN. The FILTERED population is the one arm B's denominator is drawn from; (2) remains, and is reported beside every arm-B number rather than corrected for.",
+  "note": "the candidate reference population for arm B (in-page localisation). A8 v1 exports a figure only when the page's transcription abstained or was near-blank, in which case the figure IS the whole page and box IoU is trivially high — so the reference must be these genuinely SUB-PAGE bounds, which are page-exact by construction on a born-digital half."
+}

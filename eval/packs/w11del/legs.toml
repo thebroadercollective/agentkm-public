@@ -1,0 +1,257 @@
+# OI-1148 removal card: THE LEGS (which reads each run owes). Lane DEL-8, session 147; r1.
+#
+# groups: REG registry census | PRE preconditions | FIT fixture fitness (exposure) | TBL one read a table
+#         (generated) | REM the remainder still exists | REMC the remainder's CONTENT did not move but where its
+#         rule says (generated) | AUD audit rows | FILE the files | PAGE the page line | RET retirement |
+#         TEN tensions | REV review items | CL clusters and fact counts | VEC the vector read | SRC "source removed" |
+#         NEWID new ids after re-ingest | HOLD a held version | NEWV a released newer version | PERS personal-store
+#         rules | ACT one read per machine-act rule of DESIGN-KG 1.9 (WAITING on lanes L3a / L5)
+# phases: the phases the leg may be read at; `w11del check` refuses any other (exit 3).
+# require_exposure: snapshot counts that must be >= 1, else the leg is NO READING (the fixture is fixed first);
+#         the snapshot itself exits 2.
+# lint_spot: at phase drained, PAGE.5 re-lints every touched published page with the product's lint functions.
+# contract_sections: sections of contract-stub.toml the leg reads; a stub there is NO READING (PRE.6).
+# floor_lever / floor_applies_to: which lever holds the page floor on the leg's store, and whom it binds.
+# live: people act between snapshot and read. watched_source: a file added under a source root is counted.
+
+format = 2
+
+[legs.PROOF-SHARED]
+act = "remove"
+policy = "shared"
+groups = ["REG", "PRE", "FIT", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "TEN", "REV", "CL", "VEC", "SRC", "NEWID"]
+require_exposure = ["docs", "chunks", "claims", "relations", "retire_predicted", "pages_touched", "pages_floor_predicted", "entities_keep_evidence", "relation_only_evidence", "past_answers", "conversation_sources", "old_revisions", "audit_rows", "tensions_machine", "tensions_person_touched", "review_open_naming", "usage_bodies", "pointers_in", "pointer_facts", "children", "originals_present", "runaway_captures", "vectors", "raw_copies", "derived_entries", "decide_states", "aliases_retire", "cited_passages"]
+contract_sections = ["retirement", "retirement_route", "removal_audit", "tension", "review_close", "floor", "source_state", "registry", "files"]
+note = "the card's own synthetic store on a lane database, removed by the product's removal core (the sensitivity proof)"
+
+[legs.PROOF-PERSONAL]
+act = "remove"
+policy = "personal"
+phases = ["drained"]
+groups = ["PRE", "FIT", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "REV", "CL"]
+require_exposure = ["docs", "chunks", "claims", "retire_predicted", "pages_touched", "past_answers"]
+contract_sections = ["removal_audit", "floor", "files"]
+single_store_proof = true
+note = "the personal policy on the same synthetic store, single-store schema: PERS and the EMPTY classes are read on a personal clone in R-2"
+
+[legs.PROOF-HOLD]
+act = "hold"
+policy = "shared"
+phases = ["commit"]
+groups = ["PRE", "HOLD", "AUD", "FILE", "REM", "REMC"]
+require_exposure = ["docs"]
+contract_sections = ["hold", "files"]
+note = "a held newer version on the synthetic store"
+
+[legs.PROOF-DIRECT]
+act = "remove"
+policy = "shared"
+phases = ["drained"]
+groups = ["PRE", "FIT", "TBL", "REM", "REMC", "AUD", "PAGE", "RET", "TEN", "REV", "CL", "NEWV"]
+require_exposure = ["docs", "chunks", "claims", "held_docs"]
+contract_sections = ["retirement", "removal_audit", "tension", "review_close", "floor", "hold"]
+note = "a directed replace on the synthetic store: the older version removed, the held version released"
+
+[legs.PROOF-BESIDE]
+act = "beside"
+policy = "shared"
+phases = ["drained"]
+groups = ["PRE", "FIT", "REM", "REMC", "AUD", "NEWV"]
+require_exposure = ["docs", "held_docs"]
+contract_sections = ["hold"]
+note = "keep-beside on the synthetic store: nothing removed, the held version released beside the older"
+
+[legs.PROOF-LEGB]
+act = "defect"
+policy = "shared"
+phases = ["drained"]
+groups = ["PRE", "FIT", "TBL", "PAGE", "RET", "CL", "REV"]
+require_exposure = ["docs", "claims", "pages_touched", "retire_predicted"]
+contract_sections = ["retirement", "review_close", "floor"]
+note = "leg B on the synthetic store: a document's facts and relations deleted with no page rule, then the sweep"
+
+[legs.PROOF-BARE]
+act = "remove"
+policy = "shared"
+phases = ["drained", "resubmitted"]
+groups = ["REG", "PRE", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "TEN", "REV", "CL", "VEC", "NEWID"]
+require_exposure = ["docs"]
+contract_sections = ["retirement", "retirement_route", "removal_audit", "tension", "review_close", "floor", "registry", "files"]
+note = "a document with no passage on the synthetic store (a quarantined one): removed and submitted again; a read over nothing prints scope=0"
+
+[legs.R1-ACTR]
+act = "remove"
+policy = "shared"
+phases = ["commit", "drained"]
+groups = ["REG", "PRE", "FIT", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "TEN", "REV", "CL", "VEC", "SRC"]
+require_exposure = ["docs", "chunks", "claims", "relations", "retire_predicted", "pages_touched", "entities_keep_evidence", "relation_only_evidence", "past_answers", "old_revisions", "audit_rows", "originals_present", "vectors", "raw_copies", "derived_entries", "runaway_captures", "tensions_machine", "tensions_person_touched", "pointer_facts", "pointers_in", "usage_bodies", "review_open_naming", "cited_passages"]
+contract_sections = ["retirement", "retirement_route", "removal_audit", "tension", "review_close", "floor", "source_state", "registry", "files"]
+lint_spot = true
+note = "clone run R-1, leg A request 1: several documents in ONE request through the route; the exposures the authored documents cannot produce are planted on the clone before the snapshot (RUN-ORDER-R1 step A-5)"
+
+[legs.R1-ACTR-FLOOR]
+act = "remove"
+policy = "shared"
+phases = ["commit", "drained"]
+groups = ["REG", "PRE", "FIT", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "TEN", "REV", "CL", "VEC", "SRC"]
+require_exposure = ["docs", "chunks", "claims", "pages_touched", "pages_floor_predicted", "originals_present", "vectors", "raw_copies", "derived_entries"]
+contract_sections = ["retirement", "retirement_route", "removal_audit", "tension", "review_close", "floor", "source_state", "registry", "files"]
+lint_spot = true
+note = "clone run R-1, leg A request 2: one document through the command; its page falls below the fact floor"
+
+[legs.R1-ACTR-WORST]
+act = "remove"
+policy = "shared"
+phases = ["commit", "drained"]
+groups = ["REG", "PRE", "FIT", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "TEN", "REV", "CL", "VEC", "SRC"]
+require_exposure = ["docs", "chunks", "claims", "pages_touched", "originals_present", "vectors", "raw_copies", "derived_entries"]
+contract_sections = ["retirement", "retirement_route", "removal_audit", "tension", "review_close", "floor", "source_state", "registry", "files"]
+lint_spot = true
+note = "clone run R-1, leg A request 3: the largest page change"
+
+[legs.R1-REHEARSAL]
+act = "remove"
+policy = "shared"
+phases = ["commit", "drained"]
+groups = ["REG", "PRE", "FIT", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "TEN", "REV", "CL", "VEC", "SRC"]
+require_exposure = ["docs"]
+contract_sections = ["retirement", "retirement_route", "removal_audit", "tension", "review_close", "floor", "source_state", "registry", "files"]
+lint_spot = true
+note = "clone run R-1, the dress rehearsal of the live set on the clone's copies: a real document shows what it shows (a read over nothing is printed scope=0)"
+
+[legs.R1-RESUBMIT]
+act = "remove"
+policy = "shared"
+phases = ["resubmitted"]
+groups = ["PRE", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "CL", "NEWID"]
+require_exposure = ["docs"]
+contract_sections = ["retirement", "removal_audit", "floor", "files"]
+note = "the same file submitted again after its removal (R-147-71): a new document, new ids; nothing binds to a retired thing (AL-2.5)"
+
+[legs.R1-LEGB]
+act = "defect"
+policy = "shared"
+phases = ["drained"]
+groups = ["PRE", "FIT", "TBL", "PAGE", "RET", "CL", "REV"]
+require_exposure = ["docs", "claims", "pages_touched"]
+contract_sections = ["retirement", "review_close", "floor"]
+lint_spot = true
+note = "leg B: the synthesized defect read before the sweep (must FAIL) and after it (must PASS)"
+
+[legs.LIVE-T0]
+act = "remove"
+policy = "shared"
+phases = ["commit", "drained"]
+groups = ["REG", "PRE", "FIT", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "TEN", "REV", "CL", "VEC"]
+require_exposure = ["docs", "chunks", "claims", "relations", "retire_predicted", "pages_touched", "originals_present", "vectors", "raw_copies", "derived_entries"]
+contract_sections = ["retirement", "retirement_route", "removal_audit", "tension", "review_close", "floor", "registry", "files"]
+lint_spot = true
+live = true
+note = "live verification, the four authored documents removed in one request (PLAN-W11DEL r0 4.3 T0); nothing they alone speak of is left to keep, so the kept side is owed by LIVE-T2 (D-2632)"
+
+[legs.LIVE-T1T2]
+act = "remove"
+policy = "shared"
+phases = ["commit", "drained"]
+groups = ["REG", "PRE", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "TEN", "REV", "CL", "VEC"]
+require_exposure = ["docs"]
+contract_sections = ["retirement", "retirement_route", "removal_audit", "tension", "review_close", "floor", "registry", "files"]
+lint_spot = true
+live = true
+watched_source = true
+note = "live verification, the two kit documents, and the authored four if T0 could not be read (4.3 T1); a cell with no exposure is printed scope=0, never widened"
+
+[legs.LIVE-T2]
+act = "remove"
+policy = "shared"
+phases = ["commit", "drained"]
+groups = ["REG", "PRE", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "TEN", "REV", "CL", "VEC"]
+require_exposure = ["docs", "chunks", "entities_keep_evidence"]
+contract_sections = ["retirement", "retirement_route", "removal_audit", "tension", "review_close", "floor", "registry", "files"]
+lint_spot = true
+live = true
+watched_source = true
+note = "live verification, one real document a cell (4.3 T2): a thing that other documents still speak of must be there to be kept (D-2632)"
+
+[legs.LIVE-RESUBMIT]
+act = "remove"
+policy = "shared"
+phases = ["resubmitted"]
+groups = ["PRE", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "CL", "NEWID"]
+require_exposure = ["docs"]
+contract_sections = ["retirement", "removal_audit", "floor", "files"]
+live = true
+watched_source = true
+note = "live verification and the single re-read pass: the re-submission by the manifest"
+
+[legs.RR-PASS]
+act = "remove"
+policy = "shared"
+phases = ["commit", "drained"]
+groups = ["REG", "PRE", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "TEN", "REV", "CL", "VEC"]
+require_exposure = ["docs"]
+contract_sections = ["retirement", "retirement_route", "removal_audit", "tension", "review_close", "floor", "registry", "files"]
+lint_spot = true
+live = true
+watched_source = true
+note = "the single removal-and-re-ingest pass (D-2204): each document of the pass removed, read, submitted again (LIVE-RESUBMIT)"
+
+[legs.R2-ACTI]
+act = "reingest"
+policy = "shared"
+phases = ["drained"]
+groups = ["REG", "PRE", "FIT", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "TEN", "REV", "CL", "SRC", "NEWID"]
+require_exposure = ["docs", "chunks", "claims", "pages_touched"]
+contract_sections = ["retirement", "tension", "review_close", "floor", "source_state", "registry", "files"]
+lint_spot = true
+note = "clone run R-2 / T-S12: a rerun from identify (the documents row and the intake copy stay; every passage id is new)"
+
+[legs.R2-HOLD]
+act = "hold"
+policy = "shared"
+phases = ["commit"]
+groups = ["PRE", "HOLD", "AUD", "FILE", "REM", "REMC"]
+require_exposure = ["docs"]
+contract_sections = ["hold", "files"]
+note = "clone run R-2 / T-S12: a held newer version has contributed nothing, and nothing else moved (R-147-74)"
+
+[legs.R2-DIRECT]
+act = "remove"
+policy = "shared"
+phases = ["commit", "drained"]
+groups = ["REG", "PRE", "FIT", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "TEN", "REV", "CL", "VEC", "SRC", "NEWV"]
+require_exposure = ["docs", "chunks", "claims", "held_docs", "originals_present"]
+contract_sections = ["retirement", "retirement_route", "removal_audit", "tension", "review_close", "floor", "source_state", "registry", "files", "hold"]
+lint_spot = true
+note = "clone run R-2 / T-S12: a directed replace (R-147-70): the older version removed AND the held version released and ingested"
+
+[legs.R2-BESIDE]
+act = "beside"
+policy = "shared"
+phases = ["commit", "drained"]
+groups = ["PRE", "FIT", "REM", "REMC", "AUD", "FILE", "NEWV"]
+require_exposure = ["docs", "held_docs"]
+contract_sections = ["hold", "files"]
+note = "clone run R-2 / T-S12: keep-beside (R-147-70): nothing removed, both versions contribute, the newer names the older"
+
+[legs.R2-PERSONAL]
+act = "remove"
+policy = "personal"
+phases = ["commit", "drained"]
+groups = ["PRE", "FIT", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "REV", "CL", "PERS"]
+require_exposure = ["docs", "chunks", "claims", "pages_touched"]
+contract_sections = ["removal_audit", "floor", "files"]
+lint_spot = true
+note = "clone run R-2 / T-S12: the personal pair's parity read on km_personal's clone"
+
+[legs.TS12-GRAPH]
+act = "remove"
+policy = "shared"
+phases = ["commit", "drained"]
+groups = ["REG", "PRE", "FIT", "TBL", "REM", "REMC", "AUD", "FILE", "PAGE", "RET", "TEN", "REV", "CL", "VEC", "SRC", "ACT"]
+require_exposure = ["docs", "chunks", "claims", "relations", "retire_predicted", "pages_touched", "pages_floor_predicted", "entities_keep_evidence", "past_answers", "old_revisions", "originals_present"]
+contract_sections = ["retirement", "retirement_route", "removal_audit", "tension", "review_close", "floor", "source_state", "registry", "files", "tension_acts"]
+lint_spot = true
+floor_lever = "graph"
+floor_applies_to = "all"
+note = "PLAN-K3's T-S12 in step S-8, on the clone L9b's rebuild built: the whole card with the act rules of DESIGN-KG 1.9"

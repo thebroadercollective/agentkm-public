@@ -1,0 +1,18 @@
+[08:05] h.larsen: Slot planning watch — anything from the Selvag Slot Planner feed or the Brimfjord cold store board?
+[08:13] h.larsen: noted
+[08:19] t.brekke: on it
+[08:22] h.larsen: The Selvag Slot Planner is rated for a maximum logging interval of approximately 5 min.
+[08:24] h.larsen: Watch supervisor Halvard Sund logs the reefer round at a maximum logging interval of 20 min.
+[08:29] h.sund: Instrument readings show the minimum holdover time of the Brimfjord cold store at 12 h.
+[08:34] h.larsen: During the shift, the minimum holdover time of the Brimfjord cold store was recorded at 12 h.
+[08:37] h.sund: Instrument readings show the power draw of the Selvag Slot Planner at approximately 45 kW.
+[08:41] t.brekke: Selvag Slot Planner: maximum logging interval — approximately 5 min.
+[08:45] t.brekke: Log anything the planner rejects before handover.
+[08:54] h.larsen: We observed the power draw of the Selvag Slot Planner at roughly 45 kW.
+[08:57] h.sund: As designed, the Selvag Slot Planner provides a maximum logging interval of 5 min.
+[09:05] h.sund: ack
+[09:10] h.sund: A cold-chain break is what the figures below are guarding against. Quick update: the minimum holdover time of the Brimfjord cold store is roughly 12 h.
+[09:17] h.larsen: During the shift, the power draw of the Selvag Slot Planner was recorded at 45 kW.
+[09:19] h.sund: Logged value: power draw of the Selvag Slot Planner — 45 kW.
+[09:23] h.sund: We observed the minimum holdover time of the Brimfjord cold store at approximately 12 h.
+[09:31] h.sund: The maximum logging interval of the Selvag Slot Planner is 5 min.

@@ -1,0 +1,182 @@
+RUNBOOK-XB2-S3A — THE M12 LABEL ROUND (the name / common-noun labels of the extraction-prompt test): EVERY OPERATOR
+LINE, TYPED
+Session 146, TASKPLAN-XB2 task XB2-S3A; controller D-1497 (the plan), D-1498 (the lane; OD-1..OD-4 confirmed);
+PREREG-xc2-r4 R7 (i); CARD-XPROMPT 7.1; owner R-146-18 (the staged label spend). Operator: XB2-ORCH under the
+controller's word. The kit: eval/tools/m12kit (its contract CONTRACT-S3A.txt; its CLI is `python -m m12kit VERB`,
+contract section 6). The reader type: eval/tools/m12kit/agents/m12-rows-labeller-opus.md, forked from
+gq3-rows-labeller-opus. Counts, paths and rule ids only (LANE.09, INV.06). Review tier FULL (D-1497 (a)).
+
+HOW TO READ IT
+- Every step is a typed line, typed AS IS, in ONE bash shell, in order. Read each line's output before the next
+  (BG.13); every line captures its exit code FIRST and prints it ("<ID> rc=N") with the meaning of each code. A step
+  marked "only if" runs only in that case. Nothing here is typed by reference to another document (BG.17).
+- NO STEP CALLS A MODEL. The readers are the orchestrator's Agent dispatches (W3), made only after the controller's
+  GO (GO1) and the agent-registry notice of the installed type (I1). No line opens a network socket or a database.
+- Exit codes of the kit (contract section 6): 0 done, 2 refused (a door: nothing was written), 3 a STOP. Of the
+  transcript audit (scripts/fa/gold/round_audit.py, the pinned copy in the lane): 0 clean, 2 refused or out of bounds.
+- Every kit verb prints counts and words only; text and ids live under $RUN/local-only/ (0700, LANE.09). The step
+  logs go to this sitting's dir XS (counts and words only). Nothing here writes a tracked file (BG.03).
+- The kit runs at the controller's KIT TAG (m-xb2-s3a-kit, G0): the lane is NEVER committed to during the round, and
+  every stage verb re-reads every door (G0-G7) itself; the lines of section D read them before the act.
+- Shards are sized by MEASURED bytes with the canary first; staging refuses an over-budget shard (LANE.14).
+- Static check of this file: scripts/records/runbook_lint.py --go (U5 runs it at the sitting).
+
+=====================================================================================================================
+U   THE SHELL (once; in a NEW shell after a break: U1, U2r, U3, U4, then on from the step the record names)
+=====================================================================================================================
+  [U1]  $ M=/home/user/source/agentkm; LANE=/home/user/source/agentkm-wt/s146-xb2s3a; PY=$M/.venv/bin/python; LPP=$LANE/src:$LANE/eval/tools; RUN=/home/user/km-runs/s146/xb2/m12kit/run; LO=$RUN/local-only; REH=/home/user/km-runs/s146/xb2s3a/rehearsal; AGENTS=$M/.claude/agents; TYPE=m12-rows-labeller-opus; KIT_TAG=m-xb2-s3a-kit; MAXRD=1; RA="$PY -B $LANE/scripts/fa/gold/round_audit.py"
+        (MAXRD = re-dispatches a shard may have after a refused audit, W5. Only the controller's recorded ruling raises
+        it, in the shell, never here.)
+  [U2]  $ XS=/home/user/km-runs/s146/xb2/m12kit/sitting-$(date -u +%Y%m%dT%H%M%SZ); mkdir -p -m 700 "$XS" && echo "XS=$XS (this sitting's log dir: every step's output, counts and words only)"
+  [U2r] only in a NEW shell after U2 ran: $ XS=$(ls -1d /home/user/km-runs/s146/xb2/m12kit/sitting-* | tail -n 1); echo "XS=$XS (the newest sitting dir: read that it is this sitting's)"
+  [U3]  $ TR=$(ls -1dt /home/user/.claude/projects/-home-ai-source-agentkm/*/subagents 2>/dev/null | head -n 1); test -n "$TR" && echo "TR=$TR (the newest session's subagents dir: read that it is the session that makes this round's dispatches)"
+        Every dispatch of this round is made from that ONE session: the audit (W4) and the meter (MT) read TR. A
+        dispatch from another session is a STOP (S6) to the controller; the meter and the audit refuse an output with
+        no matched transcript, so a missed session never passes silently.
+  [U4]  $ B=$(git -C "$LANE" branch --show-current); if test "$B" = s146-xb2s3a; then echo "U4 lane branch $B (LANE.02)"; else echo "U4 STOP: the lane is on branch '$B', not s146-xb2s3a"; fi
+  [U5]  $ $PY -B "$LANE/scripts/records/runbook_lint.py" --go --format typed "$LANE/eval/tools/m12kit/RUNBOOK-XB2-S3A.txt" > "$XS/U5-lint.txt" 2>&1; rc=$?; tail -n 1 "$XS/U5-lint.txt"; echo "U5 rc=$rc (0 = RUNBOOK-LINT-GO verdict=PASS: no step of this file is untyped; anything else: STOP, the file is not ready)"
+
+=====================================================================================================================
+R   REHEARSALS (zero model cost; BG.15's cheap dry run: the whole chain on synthesized reader outputs)
+=====================================================================================================================
+  Run before the tag (the orchestrator's evidence, after any kit edit), and again at will: it needs no tag and no
+  door. A rehearsal root skips G1 (clean tree, tag) and G3 (the kit door) and the audit, nothing else (A-18), and
+  every rehearsal output says "NOT OF RECORD: rehearsal": it proves the kit's mechanics, never a reading. `rehearse
+  --root R --case C` writes the case under R/<case>, a fresh root (A-23). A rehearsal root is never dispatched (S8)
+  and never read as data. Capped scope (BG.19).
+  [R1]  $ RR=$REH/r-$(date -u +%Y%m%dT%H%M%SZ); mkdir -p -m 700 "$RR" && echo "RR=$RR (this pass's rehearsal dir: each case in its own subdirectory named for the case)"
+  [R2]  $ for c in agree splits malformed plants-miss tnn-low spend-stop; do (cd "$LANE" && PYTHONPATH="$LPP" systemd-run --user --scope --quiet -p MemoryMax=8G -p MemorySwapMax=0 -p CPUQuota=1200% $PY -B -m m12kit rehearse --root "$RR" --case "$c") > "$RR/$c.txt" 2>&1; rc=$?; echo "R2 $c rc=$rc"; head -n 1 "$RR/$c.txt"; done; echo "R2 done (each case, NOT OF RECORD: rc 0 = the case read its pinned expected word (OK); 3 = it did not (NOT OK): STOP, the kit is not ready; 2 = refused (a root not empty))"
+
+=====================================================================================================================
+D   THE DOORS BEFORE ANY WAVE (at the kit tag; each door refuses before anything is written)
+=====================================================================================================================
+  [D1]  $ H=$(git -C "$LANE" rev-parse HEAD); T=$(git -C "$LANE" rev-parse -q --verify "refs/tags/$KIT_TAG^{commit}"); N=$(git -C "$LANE" status --porcelain --untracked-files=no | wc -l); if test -n "$T" && test "$H" = "$T" && test "$N" = 0; then echo "D1 kit head = tag $KIT_TAG ${H:0:12}, tracked tree clean"; else echo "D1 STOP: head ${H:0:12}, tag '${T:0:12}' (empty = absent), dirty tracked lines $N: no wave (G0, G1)"; fi
+  [D2]  $ (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit pins) > "$XS/D2-pins.txt" 2>&1; rc=$?; cat "$XS/D2-pins.txt"; echo "D2 rc=$rc (0 = G1 holds: every pinned file at its sha256, the PREREG tag m-prereg-xc2-r4, the addendum pin; 2 = a pin moved or absent: STOP S6, re-review)"
+  [D3]  $ (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit rubric --run "$RUN") > "$XS/D3-rubric.txt" 2>&1; rc=$?; cat "$XS/D3-rubric.txt"; echo "D3 rc=$rc (0 = frozen/rubric-m12.txt written once: the ROWS rubric with the pinned addendum and the 38 definition lines byte for byte; 2 = refused (written already, a pin): STOP S6)"
+  [D4]  $ (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit freeze --run "$RUN") > "$XS/D4-freeze.txt" 2>&1; rc=$?; cat "$XS/D4-freeze.txt"; echo "D4 rc=$rc (0 = units, plants and freeze.json written once and bound to the draw, the manifest, the runs of record and S2's PROCEED (G2), counts per language; 2 = refused: STOP S6)"
+  [D5]  $ (cd "$LANE" && PYTHONPATH="$LPP" systemd-run --user --scope --quiet -p MemoryMax=8G -p MemorySwapMax=0 -p CPUQuota=1200% $PY -B -m m12kit door --out "$LO/door") > "$XS/D5-door.txt" 2>&1; rc=$?; tail -n 16 "$XS/D5-door.txt"; echo "D5 rc=$rc (0 = THE KIT DOOR OPEN (G3): KG1 PASS through S3 and every known-bad on its target's own word, through the kit's route; 3 = CLOSED: S7, an EVAL.32 STOP to the controller, no label is bought, never a re-run to open it; 2 = refused)"
+  [D6]  $ KD="$LO/door/KIT-DOOR.txt"; K=$(grep -c -x -F 'XP-M12KIT-DOOR: OPEN' "$KD"); A=$(grep -c '^XP-M12KIT-DOOR:' "$KD"); if test -s "$KD" && test "$K" = 1 && test "$A" = 1; then echo "D6 KIT-DOOR.txt reads OPEN on its one key line"; else echo "D6 STOP: KIT-DOOR.txt absent, CLOSED or malformed (key lines $A, open lines $K): no wave (G3)"; fi
+
+  THE READER TYPE (G4; the install is the controller's records act, LANE.05; its bytes are fixed by the kit tag)
+  [I1]  (controller only, LANE.05): $ install -m 0644 "$LANE/eval/tools/m12kit/agents/$TYPE.md" "$AGENTS/$TYPE.md" && cmp "$LANE/eval/tools/m12kit/agents/$TYPE.md" "$AGENTS/$TYPE.md" && echo "I1 installed, byte-equal to the lane's fork"
+        Then wait for the harness's agent-registry notice that lists m12-rows-labeller-opus (LANE.05): no dispatch
+        before it.
+  [I2]  $ (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit verify-installed) > "$XS/I2-verify.txt" 2>&1; rc=$?; cat "$XS/I2-verify.txt"; echo "I2 rc=$rc (0 = the installed type is byte-equal to the lane's fork, tools Read, Write, model claude-opus-5-5 (G4); 2 = STOP S6: not installed, or moved)"
+  [I3]  $ $RA check-installed --agents-dir "$AGENTS" --types "$TYPE" --root "$LO" > "$XS/I3-installed.txt" 2>&1; rc=$?; cat "$XS/I3-installed.txt"; echo "I3 rc=$rc (0 = the audit's own read of the type: Read, Write and its model; its sha256 recorded in passes/installed-types.json (LANE.04); 2 = STOP S6)"
+
+  THE CONTROLLER'S GO (G0: the GO file naming a D-row AND the kit head at the kit tag; no real stage verb runs without
+  both; the controller writes $RUN/GO-LABELS.txt only after D1-D6 and I1-I3 read as above)
+  [GO1] $ H=$(git -C "$LANE" rev-parse HEAD); T=$(git -C "$LANE" rev-parse -q --verify "refs/tags/$KIT_TAG^{commit}"); if test -s "$RUN/GO-LABELS.txt" && grep -q -E 'D-[0-9]+' "$RUN/GO-LABELS.txt" && test -n "$T" && test "$H" = "$T"; then echo "GO1 GO-LABELS.txt names a D-row; kit head = tag $KIT_TAG"; else echo "GO1 STOP: no controller GO or the head is not the kit tag (G0): no stage verb, no dispatch"; fi
+
+=====================================================================================================================
+S   THE SPEND LINE AND THE STOP RULE: PRINTED BEFORE THE CANARY (D#10.8; G5; controller D-1497 (b))
+=====================================================================================================================
+  [P1]  $ printf '%s\n' \
+          'SPEND LINE (owner R-146-18, the staged label spend, quoted): "first 6.2-9.2M for the name / common-noun check, then only on a gain 16.8-32.8M for the fact and hallucination read; on harm or no gain no labels are bought".' \
+          'THE STAGES: (1) M12, this round, FIRST: at most 9.2M billed tokens for the name / common-noun check (rules spend m12_ceiling_billed_tokens 9,200,000). (2) The fact labels (Leg S; not this kit) only on a gain: 16.8-32.8M. 42.0M in all (rules spend labels_ceiling_billed_tokens 42,000,000). On harm or no gain no labels are bought and the figures go to the owner.' \
+          'STOP RULE (G5): before EVERY wave the meter of record is read (MT); a wave is staged only when the spent figure plus the projection of the wave stays at or under 9.2M for M12 and at or under 42.0M in all; else the stage verb REFUSES with ONE owner line (OWN.01: the spent figure, the remainder, the cost to finish) and nothing more is dispatched until the owner rules.' \
+          'METER OF RECORD (controller D-1497 (b)): the billed field of the pinned oi791s1.meter transcript_tokens (input, output, cache-creation and cache-read tokens, each API message once) summed over every transcript of the dispatches of this round, matched by prompt path (meter.by_prompt); the kit verb meter prints it; no other figure is the spend of record.' \
+          | tee "$XS/P1-spend-line.txt"
+  THE SPEND DOOR'S READING [MT]: run before EVERY stage verb (the canary's first wave included: it reads 0 spent
+  there) and once after the last wave.
+  [MT]  $ MTF="$XS/MT-$(date -u +%Y%m%dT%H%M%SZ).txt"; (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit meter --run "$RUN" --transcripts "$TR") > "$MTF" 2>&1; rc=$?; cat "$MTF"; echo "MT rc=$rc (0 = GO: the spend line, the spent figure of record, the remainder under 9.2M and 42.0M; 3 = STOP S5: the next wave would pass a ceiling: its ONE owner line prints, nothing more is dispatched; 2 = refused (NO SILENT GO: an output or audit record with no matched transcript: TR names the wrong session, U3): never bypassed)"
+
+=====================================================================================================================
+W   THE DISPATCH PROTOCOL: after EVERY stage verb that staged a wave (LANE.04, LANE.05, LANE.16, LANE.12)
+=====================================================================================================================
+  A wave's audit pass is named w<NNN> (its wave number in state.json); a re-dispatch pass of it is w<NNN>-rd<k>.
+  A pass is marked on the wave's shard ids: round_audit reads each shard's manifests/<shard_id>.json (its "shards"
+  list: shard_id, agent, prompt_path, render_path = the input file, output_path, rubric_path = frozen/rubric-m12.txt).
+  The kit opens an output only when the LATEST pass naming its shard was audited clean on the SAME bytes (LANE.04).
+  The file names under shards/, prompts/ and outputs/ are opaque tokens (A-12: the reader sees no slot or wave): every
+  path below is READ from the mark record or the manifest, never built from a shard id.
+  W1 marks every staged wave that holds no mark yet, BEFORE its dispatch:
+  [W1]  $ WV=$($PY -I -c 'import json, sys, pathlib; lo = pathlib.Path(sys.argv[1]); st = json.loads((lo / "state.json").read_text(encoding="utf-8")); print(" ".join("w%03d" % w["wave"] for w in st["waves"] if not (lo / "passes" / ("w%03d.start.json" % w["wave"])).exists()))' "$LO"); echo "W1 waves to mark: $(echo $WV | wc -w)"; for w in $WV; do SH=$($PY -I -c 'import json, sys, pathlib; st = json.loads((pathlib.Path(sys.argv[1]) / "state.json").read_text(encoding="utf-8")); print(",".join(s for w in st["waves"] if "w%03d" % w["wave"] == sys.argv[2] for s in w["shards"]))' "$LO" "$w"); $RA mark --root "$LO" --pass "$w" --waves "$SH" > "$XS/W1-mark-$w.txt" 2>&1; rc=$?; cat "$XS/W1-mark-$w.txt"; echo "W1 mark $w rc=$rc (0 = marked; 2 = refused (an output already there, no manifest): STOP, read it)"; done
+  W2 lists the PENDING passes (marked, not yet audited) and the prompt path of every dispatch they need:
+  [W2]  $ PEND=$($PY -I -c 'import sys, pathlib; P = pathlib.Path(sys.argv[1]) / "passes"; print(" ".join(sorted(f.name[:-11] for f in P.glob("*.start.json") if not (P / (f.name[:-11] + ".audit.json")).exists())))' "$LO"); echo "W2 pending passes: $(echo $PEND | wc -w)"; for p in $PEND; do $PY -I -c 'import json, sys; r = json.load(open(sys.argv[1], encoding="utf-8")); print("DISPATCH pass %s: %d prompt(s), type %s" % (r["pass"], len(r["shards"]), ",".join(sorted({s.get("agent", "MISSING") for s in r["shards"]})))); print("\n".join("  " + s["prompt_path"] for s in r["shards"]))' "$LO/passes/$p.start.json"; done
+  [W3]  THE DISPATCH (an Agent act of the orchestrator, not a shell line). For EVERY prompt path W2 printed: ONE
+        subagent of type m12-rows-labeller-opus whose task text is EXACTLY that path and nothing else (LANE.05), only
+        after GO1 and the registry notice (I1). The reads of one shard (slot 1, slot 2, a third read, a re-issue) are
+        SEPARATE dispatches to separate agents, never one agent for two slots: two independent Opus 5.5 reads with
+        separate contexts plus the transcript audit (LANE.16, LANE.04). Up to 10 at once (LANE.12). Relay nothing a
+        reader hands back but its counts (units read, items labelled). The harness advisor stays OFF (R-146-30; D-1357):
+        an advisor call is out of bounds and the audit refuses it. Never a prompt under a rehearsal root (S8).
+  W4 is the transcript audit, run AFTER every agent of the pending passes has handed back:
+  [W4]  after every reader of the pending passes handed back: $ for p in $PEND; do $RA audit --root "$LO" --pass "$p" --transcripts "$TR" > "$XS/W4-audit-$p.txt" 2>&1; rc=$?; tail -n 2 "$XS/W4-audit-$p.txt"; echo "W4 audit $p rc=$rc (0 = AUDIT OK: every shard clean, its output sha256 recorded; 2 = REFUSED: read the classes; either way W5 next)"; done
+        A "no transcript" class for a reader that HAS handed back means TR names the wrong session: fix TR (U3) and
+        run W4 again; W5 is never run on that reading.
+  W5 runs after EVERY W4, never on a wrong-TR reading. It takes each shard that is not clean, AND each shard audited
+  clean whose output is absent or empty (a reader that handed back without writing: F-m6, RV-S3AKIT m6); their
+  outputs are moved aside UNREAD and a NEW pass is marked naming only those shards; then W2 (it lists the new pass),
+  W3 (FRESH readers, the SAME prompt paths: the same lane-reads) and W4 again, all BEFORE collect (C2 / M2). MAXRD
+  holds for both: a second refusal or a second absent output is the same STOP S1. A plant still unlabelled after
+  that is a genuine miss (A-14).
+  [W5]  after every W4: $ for p in $PEND; do test -e "$LO/passes/$p.audit.json" || { echo "W5 $p not audited yet: W4 first"; continue; }; BAD=$($PY -I -c 'import json, sys, pathlib; a = json.load(open(sys.argv[1], encoding="utf-8")); r = json.load(open(sys.argv[2], encoding="utf-8")); o = {s["shard_id"]: pathlib.Path(s["output_path"]) for s in r["shards"]}; print(",".join(s for s, v in sorted(a["by_shard"].items()) if v != "clean" or not o[s].is_file() or not o[s].read_bytes().strip()))' "$LO/passes/$p.audit.json" "$LO/passes/$p.start.json"); test -n "$BAD" || continue; b=${p%-rd*}; k=${p##*-rd}; test "$k" = "$p" && k=0; if test "$k" -ge "$MAXRD"; then echo "W5 STOP S1: pass $p is a re-dispatch and still not clean or still without an output: to the controller"; continue; fi; n="$b-rd$((k + 1))"; mkdir -p -m 700 "$LO/aside"; for o in $($PY -I -c 'import json, sys; r = json.load(open(sys.argv[1], encoding="utf-8")); bad = set(sys.argv[2].split(",")); print("\n".join(s["output_path"] for s in r["shards"] if s["shard_id"] in bad))' "$LO/passes/$p.start.json" "$BAD"); do if test -e "$o"; then mv "$o" "$LO/aside/$p-$(basename "$o")"; fi; done; $RA mark --root "$LO" --pass "$n" --waves "$BAD" > "$XS/W5-mark-$n.txt" 2>&1; rc=$?; cat "$XS/W5-mark-$n.txt"; echo "W5 $p -> $n rc=$rc (0 = marked, the outputs moved aside UNREAD: W2, W3, W4; 2 = refused: STOP)"; done
+
+=====================================================================================================================
+C   THE CANARY (OD-4: per language ONE shard of the first prefix units, read in slots 1 AND 2, then its third reads;
+    before any main shard)
+=====================================================================================================================
+  C1 comes after MT (there it reads 0 spent and prints the spend line).
+  [C1]  after MT: $ (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit stage-canary --run "$RUN") > "$XS/C1-stage-canary.txt" 2>&1; rc=$?; cat "$XS/C1-stage-canary.txt"; echo "C1 rc=$rc (0 = the canary waves staged (slot 1 and slot 2, one shard a language): W1-W5; 2 = refused (a door G0-G5): STOP S6 or S5, nothing dispatched)"
+  [C2]  after W4 and W5 leave no canary shard owed: $ F="$XS/C2-collect-$(date -u +%Y%m%dT%H%M%SZ).txt"; (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit collect --run "$RUN") > "$F" 2>&1; rc=$?; cat "$F"; echo "C2 rc=$rc (0 = read: lines, refused classes, unlabelled items, re-issues owed by slot, third reads owed (D-1389's trigger), the disagreement count; 3 = STOP S2: an item EXHAUSTED; 2 = refused: an output whose latest pass is not audited clean on the same bytes (W4, W5))"
+  [C3]  only if C2 printed a re-issue owed, after MT: $ F="$XS/C3-stage-reissue-$(date -u +%Y%m%dT%H%M%SZ).txt"; (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit stage-reissue --run "$RUN") > "$F" 2>&1; rc=$?; cat "$F"; echo "C3 rc=$rc (0 = the re-issue wave staged (only the items that owe one): W1-W5, then C2; 2 = refused: STOP S5 or S6)"
+  [C4]  once C2 owes no re-issue in slots 1 and 2, after MT: $ (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit stage-third --run "$RUN") > "$XS/C4-stage-third.txt" 2>&1; rc=$?; cat "$XS/C4-stage-third.txt"; echo "C4 rc=$rc (0 = the third-read wave staged (only the items D-1389's trigger names): W1-W5, then C2, C3 for slot 3 if owed; 2 = refused: when it says nothing is owed, go to C5; otherwise STOP S5 or S6)"
+  [C5]  $ (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit consolidate --run "$RUN") > "$XS/C5-consolidate.txt" 2>&1; rc=$?; cat "$XS/C5-consolidate.txt"; echo "C5 rc=$rc (0 = labels/labels.json over every read so far: final, unsure and UNRESOLVED counts per language, known answers planted / missed / stop (N7), read by C6; 2 = refused: a read still owed)"
+  C6 reads the consolidated canary: L3-C (G6) and the canary's known answers against the ROWS kit's own stop rule
+  (rows_rule G2; A-5).
+  [C6]  $ (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit canary-check --run "$RUN") > "$XS/C6-canary-check.txt" 2>&1; rc=$?; cat "$XS/C6-canary-check.txt"; if test -e "$RUN/OQ-L3.txt"; then echo "C6 OQ-L3.txt present: the L3-C HOLD (S3): C7"; fi; if test -e "$RUN/CANARY-UNREADABLE.txt"; then echo "C6 CANARY-UNREADABLE.txt present: the T_NN UNREADABLE STOP (S10): C11"; fi; echo "C6 rc=$rc (0 = T_nn on the canary units at or over 0.10 in en and ru, printed per language, and the known answers within the stop rule: go to Z1; 3 = a STOP, read its lines: the HOLD S3 (OQ-L3.txt written, counts only: C7) and / or S9 (the KNOWN-ANSWER STOP: the canary's known answers missed beyond the ROWS stop rule, an EVAL.32 STOP before any main wave: C9) and / or S10 (the T_NN UNREADABLE STOP: the canary's T_nn unreadable in en or ru, CANARY-UNREADABLE.txt written: C11); 2 = refused)"
+  [C7]  only if C6 wrote OQ-L3.txt: $ cat "$RUN/OQ-L3.txt"; echo "C7 HOLD: the controller takes this ONE owner line to the owner (OWN.01: the canary's T_nn count, the cost of the remaining shards, options (1) finish M12 as planned, (2) stop) and writes OQ-L3-ANSWER.txt naming option 1 or 2 with a D-row; stage-main refuses until then (EVAL.10: no reading switches anything)"
+  [C8]  only after the controller wrote the answer: $ cat "$RUN/OQ-L3-ANSWER.txt"; echo "C8 (option 1: go to Z1 once every hold C6 named is answered (C8, C10, C12); option 2: the round is stopped by the owner, every later stage verb refuses: go to F4 and the hand-back)"
+  [C9]  only if C6 printed the KNOWN-ANSWER STOP: $ grep -c -F 'STOP (EVAL.32)' "$XS/C6-canary-check.txt"; echo "C9 KNOWN-ANSWER STOP (S9): the controller decides (EVAL.32) and writes $RUN/KNOWN-ANSWERS-ANSWER.txt naming a D-row and resume or stop (A-22; only the controller writes it; no reading releases the hold); stage-main refuses until then"
+  [C10] only after the controller wrote it: $ KA="$RUN/KNOWN-ANSWERS-ANSWER.txt"; cat "$KA"; if test -s "$KA" && grep -q -E 'D-[0-9]+' "$KA"; then echo "C10 the answer names a D-row"; else echo "C10 STOP: the answer is absent or names no D-row"; fi; echo "C10 (resume: go to Z1 once every hold C6 named is answered (C8, C10, C12); stop: state.stopped is set, every later stage verb refuses: go to F4 and the hand-back)"
+  [C11] only if C6 wrote CANARY-UNREADABLE.txt: $ cat "$RUN/CANARY-UNREADABLE.txt"; echo "C11 T_NN UNREADABLE STOP (S10): a STOP to the controller, never read as under or over 0.10 (A-21; EVAL.33); the controller writes $RUN/CANARY-UNREADABLE-ANSWER.txt naming exactly one D-row (F-M1 (e); only the controller writes it; no reading releases the hold); size and stage-main refuse until then"
+  [C12] only after the controller wrote it: $ UA="$RUN/CANARY-UNREADABLE-ANSWER.txt"; cat "$UA"; ND=$(grep -o -E 'D-[0-9]+' "$UA" | sort -u | wc -l); if test -s "$UA" && test "$ND" = 1; then echo "C12 the answer names exactly one D-row"; else echo "C12 STOP: the answer is absent or names $ND D-rows (exactly one releases the hold)"; fi; echo "C12 (then go to Z1 once every hold C6 named is answered (C8, C10, C12))"
+
+=====================================================================================================================
+Z   SIZE (G7; OD-1: one common n for every language, fixed ONCE from the canary's MEASURED values)
+=====================================================================================================================
+  Z1 comes after an MT run made after the canary's last audit: the canary's billed tokens of record enter the size
+  rule.
+  [Z1]  after MT: $ (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit size --run "$RUN") > "$XS/Z1-size.txt" 2>&1; rc=$?; cat "$XS/Z1-size.txt"; echo "Z1 rc=$rc (0 = n fixed ONCE, printed per language with the projection of M12 and of the staged total, score/size.json written and bound to score/canary.json's sha256; anything else: read its words: OQ-M12.txt written = Z2; size: the canary's state (re-read from its files): (a) consolidate, (b) canary-check, (c) OQ-L3, (d) KNOWN-ANSWERS, (e) CANARY-UNREADABLE (F-M1) = back to C2-C12; otherwise STOP S6)"
+  [Z2]  only if Z1 wrote OQ-M12.txt: $ cat "$RUN/OQ-M12.txt"; echo "Z2 STOP S4: n under 26 (chunks_min_per_language): ONE owner line with the computed cost (OQ-M12; OWN.01); nothing more is staged until the owner rules"
+
+=====================================================================================================================
+M   THE MAIN READ (the prefix positions under the fixed n; the spend door before EVERY wave)
+=====================================================================================================================
+  [M1]  after MT: $ (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit stage-main --run "$RUN") > "$XS/M1-stage-main.txt" 2>&1; rc=$?; cat "$XS/M1-stage-main.txt"; echo "M1 rc=$rc (0 = the main waves staged (slot 1 and slot 2 of every main shard): W1-W5 for every wave; 2 = refused, read its words: stage-main: the canary's state (re-read from its files): (a) consolidate, (b) canary-check, (c) OQ-L3, (d) KNOWN-ANSWERS, (e) CANARY-UNREADABLE (F-M1; back to C2-C12); G7 SIZE: n not fixed, or score/size.json absent or not bound to the current score/canary.json and n (Z1 again); a door; or the spend door (its ONE owner line prints: S5): nothing dispatched)"
+  [M2]  after W4 and W5 leave no main shard owed: $ F="$XS/M2-collect-$(date -u +%Y%m%dT%H%M%SZ).txt"; (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit collect --run "$RUN") > "$F" 2>&1; rc=$?; cat "$F"; echo "M2 rc=$rc (0 = read: lines, refused classes, unlabelled items, re-issues owed by slot, third reads owed, the disagreement count; 3 = STOP S2: an item EXHAUSTED; 2 = refused: W4, W5 first)"
+  [M3]  only if M2 printed a re-issue owed, after MT: $ F="$XS/M3-stage-reissue-$(date -u +%Y%m%dT%H%M%SZ).txt"; (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit stage-reissue --run "$RUN") > "$F" 2>&1; rc=$?; cat "$F"; echo "M3 rc=$rc (0 = the re-issue wave staged: W1-W5, then M2; 2 = refused: STOP S5 or S6)"
+  [M4]  once M2 owes no re-issue in slots 1 and 2, after MT: $ (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit stage-third --run "$RUN") > "$XS/M4-stage-third.txt" 2>&1; rc=$?; cat "$XS/M4-stage-third.txt"; echo "M4 rc=$rc (0 = the third-read wave staged (D-1389's trigger only): W1-W5, then M2, M3 for slot 3 if owed; 2 = refused: when it says nothing is owed, go to M5; otherwise STOP S5 or S6)"
+  [M5]  $ (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit consolidate --run "$RUN") > "$XS/M5-consolidate.txt" 2>&1; rc=$?; cat "$XS/M5-consolidate.txt"; echo "M5 rc=$rc (0 = labels/labels.json final over the canary and the main read: final, unsure and UNRESOLVED counts per language, known answers planted / missed / stop (N7); 2 = refused: a read still owed)"
+
+=====================================================================================================================
+F   SCORE AND THE HAND-BACK
+=====================================================================================================================
+  [F1]  $ (cd "$LANE" && PYTHONPATH="$LPP" $PY -B -m m12kit score --run "$RUN") > "$XS/F1-score.txt" 2>&1; rc=$?; cat "$XS/F1-score.txt"; echo "F1 rc=$rc (0 = scored: score/m12.json (the pinned m12.score), score/s3.json (the pinned decide_s3 on S2's word of record), score/headroom.json (L3-H); the S3 word and its reasons print as words and counts; 2 = refused: a read owed or a door)"
+  [F2]  MT once more: the spent figure of record and the remainder after the last wave.
+  LIMIT m7 (RV-S3AKIT), said beside the N7 known-answer figure in every relay: plants are identifiable by shape
+  (one-item units with synthetic passages among real units of many items; OD-3's reshaping of the ROWS plants). It
+  limits N7's power; it moves no rule.
+  [F3]  $ for f in m12.json s3.json headroom.json; do if test -s "$LO/score/$f"; then echo "F3 score/$f written"; else echo "F3 score/$f ABSENT: STOP, read F1"; fi; done
+  [F4]  $ $PY -I /home/user/km-runs/s146/privacy/scan.py "$XS" > "$XS/F4-privacy.txt" 2>&1; rc=$?; tail -n 5 "$XS/F4-privacy.txt"; echo "F4 rc=$rc (read every hit: a sha256 in a stamp is expected; any other hit outside local-only/: STOP and read it)"
+  [F5]  $ tail -n 12 "$XS/F1-score.txt"; ls -1 "$XS"; echo "F5 THE HAND-BACK: each step's rc with its counts and words only (LANE.09; no unit id, no label, no text); the M12 figures go to the owner only after their FULL figure review (REV.01; EVAL.20: directions before the review, figures after)"
+
+=====================================================================================================================
+STOP POINTS (each returns to the controller; nothing more is dispatched until it rules)
+=====================================================================================================================
+  S1 an audit that stays unclean, or an output still absent or empty, after its re-dispatch (W5; one more only on the
+  controller's recorded ruling);
+  S2 an item EXHAUSTED (C2 / M2 rc 3);  S3 the L3-C HOLD (C6 rc 3 with OQ-L3.txt written) until the owner's answer;
+  option 2 ends the round;
+  S4 OQ-M12 (Z2);  S5 the spend door (MT rc 3, or a stage verb refusing on the spend): ONE owner line with the spent
+  figure, the remainder and the cost to finish (OWN.01; R-146-18);  S6 the kit refusing (a pin, the tag, the GO, the
+  material, the reader type, a dispatch from a second session): never bypassed;  S7 THE KIT DOOR CLOSED (D5): an
+  EVAL.32 STOP, no label is bought;  S8 never dispatch a prompt of a rehearsal root (they skip the audit);  S9 the
+  canary's known answers missed beyond the ROWS kit's own stop rule: canary-check exits 3 (C6; A-5), an EVAL.32 STOP
+  before any main wave (no spend on a broken instrument); released only by the controller's KNOWN-ANSWERS-ANSWER.txt
+  naming a D-row and resume or stop (C9, C10; A-22);  S10 the canary's T_nn unreadable in en or ru (A-21):
+  canary-check exits 3 and writes CANARY-UNREADABLE.txt, never read as under or over 0.10; size and stage-main refuse
+  until the controller's CANARY-UNREADABLE-ANSWER.txt names exactly one D-row (C11, C12; F-M1 (e)).
+  On the full read, known answers missed beyond that stop rule are read by the pinned verdict as NO READING (N7) and
+  the relay says so, with limit m7 beside the N7 figure (plants are identifiable by shape: a limit, not a moved rule).

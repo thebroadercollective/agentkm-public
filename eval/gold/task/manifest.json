@@ -1,0 +1,15 @@
+{
+  "suite": "task",
+  "version": "1.0.0-synthetic",
+  "provenance": "synthetic",
+  "content_hash": "52fe74e5601761a4237524d71784abc952aa2c7f70b0e02542f83e9f464f80e0",
+  "item_count": 32,
+  "strata_counts": {
+    "point": 9,
+    "synthesis": 6,
+    "scaffolding": 6,
+    "contradiction": 11
+  },
+  "annotation": {},
+  "created": "2026-07-06"
+}

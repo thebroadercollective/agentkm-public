@@ -1,0 +1,279 @@
+# PRE-REGISTRATION — the R-108-21 reading of the R-108-8 proof test (single_sighting: keep demoting or fall back)
+# ==============================================================================================================
+# Session 109, lane T0 (OI-487 fix plan W4 (d)). Author: lane T0; reviewed by the controller's Fable review; frozen by
+# the controller's annotated, PUSHED tag (the lane never tags or pushes). This file is TOML syntax on purpose:
+# eval/tools/sighting_precision.py load_prereg (eval/tools/sighting_precision.py:858@12e3e7e4) reads the four
+# top-level constants below and the [pins] table; the tool's of-record door checks this file's sha256 against the sha
+# recorded on the command line and the [pins] against what the reading actually reads (check_of_record,
+# eval/tools/sighting_precision.py:938@12e3e7e4, and check_pins, eval/tools/sighting_precision.py:989@12e3e7e4).
+# Every other table is the record (TOML keys the tool does not read) or prose in comments.
+# REVISION r1 (session 109): folds of the controller's Fable review round 1
+# (eval/reports/session-109/reviews/lane-t0-prereg-fable-r1.txt, main checkout) and round 2 (lane-t0-prereg-fable-r2.txt).
+# The one clause beyond R-108-21's text — floor_breach below — is RULED: R-109-29 (B)
+# (eval/reports/session-109/owner-rulings.md, main checkout).
+# After the tag: never edit this file. A change is an AMENDMENT — a new file with a new tag, committed and reviewed
+# BEFORE the reading it governs, naming what it changes and whether any reading had already been seen.
+#
+# ---------------------------------------------------------------------------------------------------------------
+# 1. THE RULING THIS FILE IMPLEMENTS (quoted, eval/reports/session-108/owner-rulings.md, R-108-21 and R-108-22)
+#    R-108-21: "option (B): single_sighting keeps demoting only if seen-once claims are at least 5 points less often
+#    correct than corroborated ones with 95 % confidence (document-cluster CI), the gap points the same way in en,
+#    ru and zh, and the check's own known-worse test works in each language (else the demotion is dropped). 5 points
+#    is the owner's convention."
+#    R-108-22: the blind "is this claim true?" cross-check is RECORD-ONLY; "it never decides — R-108-21's rule alone
+#    decides."
+#    R-108-8 (the parent): count sightings with the new semantic key; keep demoting only if an offline check shows
+#    single sightings are measurably less accurate than corroborated ones, otherwise fall back to report-only.
+# ---------------------------------------------------------------------------------------------------------------
+
+# The owner's margin M (R-108-21: "5 points is the owner's convention"). A CONVENTION in the D-IMPL-253 shape:
+# pre-registered, not a measured noise floor; clearing it is not evidence beyond what the rule says.
+margin = 0.05
+# Claims per group per language (the Fable-silver n >= 150 power convention used for every silver cell; a convention,
+# not derived). THIS FLOOR IS NOT IN R-108-21's TEXT (nor in option (B) as put to the owner); it came from the
+# session-108 plan's decision-rule section. What a breach DOES is floor_breach below — an owner decision.
+min_n_per_group = 150
+# RULED: R-109-29 (B) (the owner's answer to lane T0 REPORT "OWNER ITEMS" O-1, Fable r1 #1).
+# floor_breach = what happens when a pre-registered language is below min_n_per_group in either group:
+#   "drop"       the language fails rule (ii), so the demotion is dropped (the session-108 plan's reading — an
+#                unruled clause that drops the demotion for the reason the owner rejected option (C));
+#   "no-reading" NO reading of record: the tool prints "floor not met in [...]: no reading of record", exits 3, writes
+#                nothing and prints no rule outcome; the decision goes back to the owner (FloorNotMet);
+#   "none"       no floor clause at all (the owner's rule as worded; a thin language reads its point sign as is).
+# R-109-29 (B): "no-reading" — a shortfall below 150 claims in either group in any language is "NO READING — back to
+# the owner" (the tool raises FloorNotMet, exit 3, nothing written, no rule outcome).
+floor_breach = "no-reading"
+# The pre-registered languages of rule (ii): the three first-class languages. de is not first-class and has no cell
+# in the pack; it is reported "unmeasured", never inferred.
+languages = ["en", "ru", "zh"]
+
+# ---------------------------------------------------------------------------------------------------------------
+# 2. PINS — the frozen inputs. For a reading of record the tool's door REFUSES unless: sha256 of the tool's own file
+#    bytes == tool_sha256 (the WHOLE file — every function and constant, _cmd_read included); the frame's sha ==
+#    frame_sha256 (read_frame separately refuses a frame whose bytes differ from its own frame.sha256 sidecar); every
+#    file in [pins.pack_sha256] hashes to its pin (check_pins; tests t17 + t20). Interim readings (R-a, R-b) do not
+#    pass the door, so each of their runlines re-checks the same three pins itself and refuses on a miss.
+#    The door's self-hash is a DRIFT GUARD (it hashes its own file from inside), not tamper evidence. R-c's runline
+#    therefore ALSO carries the EXTERNAL pin line, recorded in its output and committed beside the reading:
+#    `sha256sum eval/tools/sighting_precision.py` = tool_sha256, `git rev-parse HEAD` = tool_commit (or a descendant
+#    whose tool bytes equal the pin — the sha256sum decides), and `git status --porcelain` empty (Fable r2 NIT 5).
+#    Report-only additions (R-a's reach / typed-only / per value_type rows) go in a SEPARATE module that imports this
+#    tool, so the pinned file does not move before R-c. Any change to the pinned file before R-c is an amendment.
+# ---------------------------------------------------------------------------------------------------------------
+[pins]
+tool_path = "eval/tools/sighting_precision.py"
+tool_sha256 = "843d7f63c96e414fc8ca2827910145c8c366a9c49218df0d954a2a61e814a5e5"
+tool_commit = "12e3e7e4"
+tool_git_blob = "05c2a69201cddfb44b5ba28e089baa70d6a57ab4"
+frame_dir = "eval/reports/session-108/lanes/t0/frame"
+frame_sha256 = "8b6f04881c4467c8f62a9d636dd29e7d26ba231736ad68a18332306986e8f9fb"
+frame_read_utc = "2026-09-27T01:08:28Z"
+pack = "eval/silver/strata-w8-5"
+
+[pins.pack_sha256]
+# The files the frame was frozen against (frame-meta.json) plus the draw manifest. silver-final.jsonl does not exist
+# yet (the G.6a finalize is held): its sha is added by the pre-R-c amendment that records the finalize, never later.
+"pipeline-claims.jsonl" = "05b7661e1546e63547ba38f4a6582f515e6a6fe5e475ccb6fa3b6d4eed357a55"
+"sample-chunks.jsonl" = "d7ee2e562dc55a58cd05bff632fdcb684419a6e7a63c7fff567f3afd9b678f0b"
+"sample-manifest.json" = "2a13ca7da6ebf8725cd1eec2df742dcfd1015125f6257c2a26416f414afc43bb"
+
+[estimator]
+# Population: ELIGIBLE claims = frame claims with effective_n >= 3 (the demote predicate's own condition,
+# MIN_EFFECTIVE_N), minus the resolve-time multi-document-corroborated votes-1 claims (frame field
+# resolve_corroborated; 3 claims), which are counted and reported but belong to neither group (assign_groups,
+# eval/tools/sighting_precision.py:441@12e3e7e4). Pre-run: excluded ineligible_effective_n 100, resolve_corroborated 3.
+min_effective_n = 3
+# Groups under the key: single = votes == 1; corroborated = votes >= 2.
+# Precision of a group = matched claims / claims, through ONE matcher applied to both groups (MatchSet; a two-matcher
+# reading raises TwoMatchers).
+# The estimator: the STRATIFIED difference over cells k = (language, value_type),
+#   delta_s = sum_k w_k (P_corr,k - P_single,k) / sum_k w_k,   w_k = n_single,k * n_corr,k / (n_single,k + n_corr,k),
+# cells missing either group contribute nothing (stratified_delta, eval/tools/sighting_precision.py:531@12e3e7e4).
+strata = ["language", "value_type"]
+# The CI: percentile bootstrap, resampling DOCUMENTS with replacement (doc_id; OI-346: the document is the unit),
+# B draws, random.Random(seed); the 95 % interval is [draws[int(0.025*B)], draws[int(0.975*B)-1]] of the sorted draws
+# (cluster_ci / _bootstrap_draws, eval/tools/sighting_precision.py:555@12e3e7e4). ci_low is draws[75] at B = 3000.
+# In plain words: ci_low is the lower end of a TWO-SIDED 95 % interval, i.e. a one-sided 97.5 % statement. This is the
+# reading option (B) was quoted to the owner with ("about 11 points or more overall" = 0.05 + the two-sided
+# half-width). The CI runs at the reading's --seed (108 here); the reading stamps b, seed, tool_sha256, the PREREG
+# path + sha and the key/matcher module + source sha in its own output.
+bootstrap_unit = "doc_id"
+bootstrap_b = 3000
+seed = 108
+ci_level = 0.95
+
+[rule]
+# THE DECISION RULE (R-108-21 option B), applied mechanically by apply_rule (eval/tools/sighting_precision.py:883@12e3e7e4)
+# ONLY on a reading of record (R-c below). keep-demoting iff (i) AND (ii); otherwise fall-back-to-report-only.
+#  (i)  ci_low of delta_s over ALL eligible claims > margin (STRICT '>'; 0.05 exactly is NOT enough).
+#  (ii) for EVERY language in `languages` (en, ru, zh), ALL of:
+#         the language's own point delta_s (the same stratified estimator over that language's claims) > 0, and
+#         the language's known-worse check works: d_ok[lang] is True (section 4).
+#       STRICT on both clauses: a language with a non-positive point gap or without its (d) makes (ii) FALSE; it is
+#       never dropped to let the other languages carry the rule.
+#  (ii-floor) BEYOND R-108-21's text, R-109-29 (B) (floor_breach above): a language with fewer than
+#       min_n_per_group claims in either group means NO reading of record at all (exit 3, no rule outcome, back to
+#       the owner).
+#  (iii) preconditions — without them the tool prints NO rule outcome at all. Enforced by the of-record door
+#       (check_of_record, eval/tools/sighting_precision.py:938@12e3e7e4; CLI refusals exit 2 and write nothing):
+#       silver mode "final" (G.6a silver-final facts; tests t17 + t25); this file at the sha recorded on the command
+#       line; a re-sighting key neither flagged interim nor defined in the tool (source identity); a matcher neither
+#       flagged interim nor defined in the tool whose m4_pin_sha EQUALS the sha of the named M4 PREREG file, which
+#       itself equals the sha recorded on the command line; the [pins] (tool bytes, frame, pack files; section 2).
+#       NOT checked by the tool, checked by R-c's runline and its review: that the key IS lane R's merged R.2
+#       production key, that the matcher IS lane M's M1, and that the M4 PREREG and this file are at their pushed tags.
+#  (iii-seam) THE MATCHER SEAM CONTRACT (Fable r1 #3 (iv)): the matcher is called as
+#       matcher(silver_fact, claim, chunk_text) -> bool, and True means MATCH ONLY. Lane M's M1 is three-valued
+#       (MATCH / UNDECIDED / no); at this seam UNDECIDED and every abstention map to False (the conservative reading:
+#       an undecided pair never counts as correct in either group, and never rescues a WORSE-arm swap). Lane M's
+#       adapter must ship, on the callable: m4_pin_sha (the sha256 of the tagged M4 PREREG file), matcher_name, and
+#       the signature above — a HAND-OFF to lane M, not an assumption (no such attribute exists in lane M's code
+#       today). The re-sighting key is called as key(records_of_ONE_chunk) -> {claim_id: votes}.
+#  The R-108-22 blind check NEVER enters (i)-(iii).
+rule_i = "ci_low > margin (strict)"
+rule_ii = "every language: point delta_s > 0 and d_ok (strict)"
+rule_ii_floor = "R-109-29 (B): floor_breach = no-reading"
+seam_true_means = "MATCH only (UNDECIDED / abstain = False)"
+outcome_true = "keep-demoting"
+outcome_false = "fall-back-to-report-only"
+# Not a clause: nothing is re-derived. The widths measured below do not move margin; there is no "re-derive if the
+# band moves" clause and no multiplier (both WITHDRAWN in session 108, lane T0 plan r1 #1/#8).
+
+[known_worse]
+# 4. THE KNOWN-WORSE ARM, PER LANGUAGE (R-108-21: "the check's own known-worse test works in each language").
+# Construction (worse_arms, eval/tools/sighting_precision.py:625@12e3e7e4, and swap_rematch,
+# eval/tools/sighting_precision.py:692@12e3e7e4):
+#   WORSE-S: each SINGLE-group claim is a victim with probability swap_fraction (random.Random(seed), frame order);
+#            its value_raw is replaced by a DONOR value drawn with a second random.Random(seed), in this order
+#            (revision r1, Fable r1 #2 — the r0 pool took any language, so ~3 of 4 zh victims got a Latin/Cyrillic
+#            value and the zh arm tested "a foreign script does not match a Han fact", which any matcher passes):
+#              1. a claim of the SAME LANGUAGE and value_type in ANOTHER chunk;
+#              2. else a claim of the same VALUE SCRIPT (value_script: han / cyrillic / latin / other / none, by
+#                 Unicode character names) and value_type in another chunk;
+#              3. else NO DONOR: the victim is left as it was and NOT counted as corrupted.
+#            A candidate that value_agree()s with the victim's own value is never a donor (a swap must change the
+#            value). The corrupted victims are re-matched through the SAME matcher; the per-language point delta_s is
+#            recomputed.
+#   WORSE-C: the same on the CORROBORATED group.
+#   underpowered[lang] = fewer than min_corrupted corrupted victims in that language in EITHER arm.
+#   d_ok[lang] = NOT underpowered[lang] AND (WORSE-S delta_s[lang] > base) AND (WORSE-C delta_s[lang] < base).
+# What it checks: that the instrument (matcher + silver) SEES a wrong value OF THAT LANGUAGE — a value-blind matcher
+# fails it in every language (tests/unit/eval_tools/test_sighting_precision.py t24), a matcher blind only to Han
+# values fails it in zh under this pool and passed it under the r0 pool (t24b), a language with no corrupted victims
+# fails it (t24c). Deterministic given the seed. On the frozen frame every eligible claim has a SAME-LANGUAGE donor
+# (eval/reports/session-109/lanes/t0/probes/p05_donor_pool.out.txt: no_donor 0 and same_script 0 in every
+# language x group; expected corrupted per arm en ~390/615, ru ~364/649, zh ~174/179 single/corr, all >= 30). zh is
+# carried by text (493 single / 564 corr) and boolean (56 / 20); its quantity (16 / 13) and date (15 / 0) cells are
+# tiny, so a zh reading is not to be read per value_type.
+swap_fraction = 0.30
+min_corrupted = 30  # a convention (like margin and min_n_per_group), not derived
+donor_order = ["same language + value_type", "same value script + value_type", "no donor (not corrupted)"]
+arms = ["worse_s", "worse_c"]
+# The permutation NULL (labels permuted within (language, value_type), 200 permutations, seed 108) checks CENTRING
+# only; it is reported, never gated, and nothing in the rule is derived from its band (it understates the
+# document-clustered noise: permutation destroys the within-document correlation). In a PRE-RUN the constant 200 is
+# also load-bearing for gap-hiddenness (section 7 (c)) and must not be raised there.
+null_permutations = 200
+
+[readings]
+# 5. THE THREE READINGS, IN ORDER. Only R-c is of record; R-a and R-b are REPORT-ONLY and print no rule outcome
+# (the tool stamps them "interim - not the R-108-8 reading").
+# R-a  key interim_t1, matcher interim_t1, silver "prefinal" (pass-1 facts minus pass-2 non-OK verdicts: 4133 facts,
+#      eval/reports/session-109/lanes/t0/probes/p01_ra_readiness.out.txt) with the "prefinal+additions" bracket
+#      (+ 337 unconfirmed pass-2 additions: 4470 facts). Runs only AFTER this file is tagged.
+# R-b  silver "final" (after the controller's G.6a pass 3 + finalize) and lane M's M4-pinned M1 matcher; key still
+#      interim. Report-only.
+# R-c  R-b's inputs + lane R's R.2 production key through the key seam. THE READING OF RECORD: apply_rule runs on it.
+#      If R.2's key cannot be expressed through the seam (records of ONE chunk -> votes), that is an amendment
+#      before R-c, never a silent adaptation. R.2 reads attribute_surface and quote as well as entity_surface and
+#      value_raw: join_pack already carries all four (JOIN_TEXT_FIELDS, eval/tools/sighting_precision.py:1093@12e3e7e4),
+#      so R-c needs no change to the pinned tool. R.2's key EMBEDS through the gateway (a model-plane call inside the
+#      reading of record): its runline records the embed serve's engine-reported root and busts the response cache
+#      (OI-57); both are movers listed in section 7 (b).
+ra = { key = "interim_t1", matcher = "interim_t1", silver = ["prefinal", "prefinal+additions"], of_record = false }
+rb = { key = "interim_t1", matcher = "M1 (M4-pinned)", silver = ["final"], of_record = false }
+rc = { key = "R.2 production key", matcher = "M1 (M4-pinned)", silver = ["final"], of_record = true }
+
+[blind_check]
+# 6. R-108-22 — RECORD-ONLY. ~250 claims per group (<= 3 per document per group) + ~60 planted false claims, blind to
+# group; "partial" is pre-declared NOT supported (the partial-as-supported reading is printed beside it); the row is
+# VOID when more than plant_void_fraction of the plants read "yes" — R-108-22's "accepted" means the label "yes"
+# ONLY; a plant labelled "partial" is not counted as accepted (consistent with partial_counts_as). Scored by
+# blind_check_row (eval/tools/sighting_precision.py:1017@12e3e7e4); reported as sign agreement with the matcher
+# reading. It never enters the rule.
+per_group = 250
+max_per_doc_per_group = 3
+plants = 60
+plant_void_fraction = 0.10
+partial_counts_as = "not supported"
+gating = false
+
+# ---------------------------------------------------------------------------------------------------------------
+# 7. CONSTRUCT VALIDITY OF THE GATED READING (delta_s under R-c), (a)-(d)
+# ---------------------------------------------------------------------------------------------------------------
+# (a) What property of the measured thing moves it: whether claims the extractor produced in only one valid pass
+#     are less often supported by the chunk's labelled facts than claims it produced in two or more passes.
+# (b) What else moves it:
+#     - the MATCHER: a paraphrase-prone claim can be both less often re-sighted and less often matched (a matcher
+#       artefact that looks like a precision gap). Mitigation: one matcher for both groups; R-c reads through M1
+#       (tier 2 semantic, M4-pinned), not a lexical test; session-108 p03b showed the prototype gap on TYPED values
+#       (quantity/date through the deterministic recompute on both the key and the matcher) at +0.2472 vs text
+#       +0.2521 — i.e. not a text-wording artefact (a PRIOR LOOK, see section 9).
+#     - SILVER COMPLETENESS: a fact the labeller omitted reads as an extractor error in whichever group holds more
+#       such claims. Bounded by the reach row in each reading; the blind check is independent of it (record-only).
+#     - COMPOSITION (value_type, language): handled by the stratified estimator — the pooled permutation null sat at
+#       +0.0369 in session 108 (a Simpson offset), the stratified one at -0.0003.
+#     - DOCUMENT CLUSTERING: claims of one document are right or wrong together — handled by the document-cluster
+#       CI. Measured design effect (pre-run, key widths.all.design_effect) 6.57.
+#     - THE KEY: which claims are "single" depends on the re-sighting key (shipped vs semantic disagree both ways,
+#       session-108 PLAN F6); R-c reads R.2's production key, the one the demotion would use.
+#     - THE PRE-FINAL SILVER: R-a only.
+#     - R-c ONLY: the EMBED SERVE behind R.2's key (which weights answer the gateway alias) and LiteLLM response
+#       caching (OI-57) — the runline records the serve's engine-reported root and passes no-cache; the M1 matcher's
+#       UNDECIDED mapping (fixed at the seam: False, [rule] (iii-seam)).
+# (c) Its floor/ceiling and noise under the real emissions, computed by committed code on the frozen frame
+#     (eval/reports/session-109/lanes/t0/prerun/prerun.prefinal.json, the GAP-HIDDEN pre-run: interim key,
+#     interim matcher, prefinal silver, B 3000, seed 108 — the R-a instruments). No centre is computed by the
+#     pre-run. An ARITHMETIC channel exists in principle: the iid half-width and the permutation-null band both scale
+#     with the cells' match variances, and var_perm - var_iid ~ Delta^2 / N (Fable r1 #4); it was probed inoperative
+#     at null_permutations = 200 (the reviewer's synthetic recovery through prerun_widths scattered by +-0.5 at every
+#     planted gap; eval/reports/session-109/reviews/lane-t0-fable-r1-leak_demo.out.txt, main checkout) — so that
+#     constant is load-bearing for gap-hiddenness and must not be raised in a pre-run. Nobody computed the channel on
+#     the committed real JSON.
+#       95 % document-cluster half-width: all 0.0572, en 0.1007, ru 0.0781, zh 0.1128
+#         (keys widths.<scope>.half_width_doc_cluster, rounded to 4 places);
+#       design effect: all 6.57, en 9.22, ru 5.58, zh 4.04 (widths.<scope>.design_effect);
+#       permutation null 2.5/50/97.5: all -0.0236 / +0.0004 / +0.0228 (key null.all) — centred;
+#       what rule (i) then demands in practice: an overall point gap of about margin + 0.0572 = 0.107
+#         (power.rule_i_point_gap_needed_approx 0.1072);
+#       what a 95 %-likely positive per-language point reading needs: a true gap of about en 0.084, ru 0.066,
+#         zh 0.095 (power.per_language_true_gap_for_95pct_positive_point);
+#       the 150 floor on this pack: the smallest group of any language under any key is 214 (strict_oi80 zh n_corr;
+#         interim_t1 zh 580 / 597, shipped zh 532 / 645) — the floor does not bind here (counts.<key>.<lang>);
+#       the "+additions" bracket moves no width by more than 0.003
+#         (eval/reports/session-109/lanes/t0/prerun/prerun.prefinal_plus_additions.json).
+#     R-c re-measures these widths on its own instruments and reports them; they do not move margin.
+# (d) Evidence it separates known-better from known-worse:
+#     - the WORSE-S / WORSE-C arms (section 4) run in EVERY reading, per language; session 108's prototype (pooled,
+#       interim instruments, p03) moved the stratified gap +0.2495 -> +0.3609 under WORSE-S and -> +0.0638 under
+#       WORSE-C, so the reading is not saturated and CAN fall;
+#     - the (d) check itself can fail: t24 (value-blind matcher -> d_ok False in every language), t24b (a Han-blind
+#       matcher -> d_ok False in zh under the same-language pool), t24c (no corrupted victims -> underpowered, False);
+#     - the gap-hidden pre-run prints no centre-bearing number (t21 on a planted-gap fixture, t22: the pre-run never
+#       calls the estimator on the unresampled actual labels, t23: no reveal option) — see (c) for the arithmetic
+#       channel and why it stays closed at 200 permutations.
+#
+# ---------------------------------------------------------------------------------------------------------------
+# 8. WHAT IS GATED — only R-c's rule outcome, and only as the INPUT to lane R's demotion switch (R.2's second half,
+#    after this outcome). Everything else is report-only: R-a, R-b, the per-key rows, the null, the widths, the reach
+#    row, the blind check. The tool writes no km row, no km.strata_gates row and prints no verdict word
+#    (D-IMPL-278 decision 1).
+#
+# 9. PRE-REGISTRATION HONESTY. A prior look exists: session 108's feasibility probe p03 (interim prototype key and
+#    matcher, pre-final silver) printed a stratified gap of about +0.25 BEFORE the owner wrote R-108-21
+#    (eval/reports/session-108/lanes/t0/PLAN.txt F5 and §5). The margin is the owner's consequence-based convention,
+#    not derived from that number or from any band; the reading of record is taken on different inputs (silver-final,
+#    the M4-pinned matcher, R.2's key). The session-109 pre-run computed widths ONLY (no centre; the arithmetic channel
+#    of section 7 (c) probed inoperative). The floor clause (floor_breach) was ruled by the owner (R-109-29 (B)) AFTER the pre-run's
+#    counts were seen (smallest group 214) and BEFORE any gap was seen. R-a will show the controller the interim gap before R-c; any amendment written after R-a is a
+#    post-look amendment and must say so to the owner.

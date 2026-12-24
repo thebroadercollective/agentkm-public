@@ -1,0 +1,34 @@
+[
+  {
+    "path": "docs/textbook/pump-selection-principles-en.md",
+    "sha256": "42063d1ff172d148812bc818f37268bf42f93f4771d67a8fe96ee7d5865d39b8",
+    "source_type": "textbook",
+    "language": "en",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/textbook/seal-systems-en.md",
+    "sha256": "e0b04ada765b3d5c9c5595da3c0784c05c2522ecf83c39c2b7daceee8f5af756",
+    "source_type": "textbook",
+    "language": "en",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/textbook/teoriya-tsentrobezhnykh-nasosov-ru.md",
+    "sha256": "edb2fb6153c0a2b9a0f4d695a05e1a7b8f5b3cdca67fef21245c150ae15dd59b",
+    "source_type": "textbook",
+    "language": "ru",
+    "format": "text",
+    "provenance": "synthetic"
+  },
+  {
+    "path": "docs/textbook/tortsevye-uplotneniya-ru.md",
+    "sha256": "8eae8430731eb09347c0c3301a4bd5b214bfa68edb98dc167be5efd9a277ca82",
+    "source_type": "textbook",
+    "language": "ru",
+    "format": "text",
+    "provenance": "synthetic"
+  }
+]

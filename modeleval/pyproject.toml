@@ -1,0 +1,13 @@
+# kmeval — tool configuration only. There is NO dependency list here on purpose:
+# the runtime is the pinned km tree's own locked venv (plan Rev 2 §2, p1-M1); every dependency
+# kmeval imports (fastapi, uvicorn, httpx, pydantic, bcrypt) is already in km's uv.lock.
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

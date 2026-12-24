@@ -1,0 +1,146 @@
+/* Users / Roles admin tab (Wave 6a Task B9, FR-A2 / M9). Reuses the design
+   tokens (A1a) and the ui/* primitives; only the tab-local chrome lives here. */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.heading {
+  font-size: var(--font-size-5);
+  line-height: var(--line-height-5);
+  margin: 0;
+}
+
+.intro {
+  margin: 0;
+  max-width: 46rem;
+  color: var(--muted);
+  font-size: var(--font-size-2);
+  line-height: var(--line-height-2);
+}
+
+/* The user column: name/display over a monospace user_id caption. */
+.who {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.whoName {
+  font-weight: 600;
+}
+
+.whoId {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-1);
+  color: var(--muted);
+}
+
+/* Muted placeholder in the capability column when a user cannot adjudicate. */
+.none {
+  color: var(--muted);
+}
+
+/* Confirm-dialog body. */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.prompt {
+  margin: 0;
+  font-size: var(--font-size-3);
+  line-height: var(--line-height-3);
+}
+
+.fine {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-size-2);
+  line-height: var(--line-height-2);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-size: var(--font-size-2);
+}
+
+.field textarea {
+  font: inherit;
+  padding: var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-1);
+  background: var(--bg);
+  color: var(--fg);
+  resize: vertical;
+}
+
+.formError {
+  margin: 0;
+  color: var(--error);
+  font-size: var(--font-size-2);
+}
+
+/* Personal User Stores (session 142 lane E-UI, PUS-T5.3). */
+.check {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-2);
+}
+
+.field input {
+  font: inherit;
+  padding: var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-1);
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.storeActions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  justify-content: flex-end;
+}
+
+.numbers {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  gap: var(--space-2) var(--space-4);
+  margin: 0;
+}
+
+.numbers dt {
+  color: var(--muted);
+  font-size: var(--font-size-1);
+}
+
+.numbers dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.failures {
+  border-collapse: collapse;
+  font-size: var(--font-size-2);
+}
+
+.failures caption {
+  text-align: start;
+  color: var(--muted);
+  padding-bottom: var(--space-1);
+}
+
+.failures th,
+.failures td {
+  text-align: start;
+  padding: var(--space-1) var(--space-3) var(--space-1) 0;
+  font-family: var(--font-mono);
+}

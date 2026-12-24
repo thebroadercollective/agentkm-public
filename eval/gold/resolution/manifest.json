@@ -1,0 +1,30 @@
+{
+  "suite": "resolution",
+  "version": "1.0.0-synthetic",
+  "provenance": "synthetic",
+  "content_hash": "1f9ca38b4abfe15dd83452ccb994a84a092b44bf006287b6f0e8bf29c55a9888",
+  "item_count": 146,
+  "strata_counts": {
+    "cross_script_twin/en-ru": 46,
+    "homonym/en-en": 21,
+    "homonym/ru-ru": 11,
+    "homonym/en-ru": 2,
+    "alias_variant/en-en": 18,
+    "alias_variant/en-ru": 8,
+    "alias_variant/ru-ru": 6,
+    "plain/en-en": 15,
+    "plain/ru-ru": 12,
+    "plain/en-ru": 7
+  },
+  "annotation": {
+    "revalidation": {
+      "session": 58,
+      "date": "2026-08-30",
+      "method": "D-IMPL-226 leg 1: deterministic prepass + 16 blind Fable lanes + blind confirmation + third-pass tiebreak (2-of-3 rule)",
+      "report": "eval/reports/session-58/leg1-revalidation.md",
+      "trust_label": "synthetic, Fable-revalidated",
+      "result": "146/146 audited; 1 flag (res-0074) unresolved 1-of-3 dispute, excluded not repaired; 0 repairs"
+    }
+  },
+  "created": "2026-07-06"
+}

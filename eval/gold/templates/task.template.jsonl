@@ -1,0 +1,4 @@
+# km-eval annotation template — suite 'task', item model TaskQuestion
+# One JSON object per line (JSONL); Literal fields show their first allowed value.
+# Delete these comment lines before adding items under eval/gold/task/.
+{"id": "", "question": "", "language": "en", "kind": "point", "gold_answer": "", "expected_facts": [], "required_citation_docs": [], "required_tensions": []}

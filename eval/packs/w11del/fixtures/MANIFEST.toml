@@ -1,0 +1,30 @@
+# OI-1148 removal card: THE AUTHORED DOCUMENTS (lane DEL-8, session 147).
+# Synthetic: written for this card, every name invented, no corpus text (INV.06, LANE.09 do not bind their text).
+# What each set is DESIGNED to show. Extraction is a model's: whether the store shows it is READ, never assumed
+# (the snapshot's exposure counts; a required exposure of 0 is NO READING and the documents are fixed first).
+
+format = 1
+
+[leg_a]                         # clone run R-1 leg A (DESIGN-W11DEL r1 section 5; PLAN-W11DEL r0 4.1)
+documents = ["A01", "A02", "A03", "A04", "A05", "A06", "A07", "A08", "A09", "A10", "A11", "A12"]
+remove_request_1 = ["A01", "A02", "A09"]   # ONE multi-document request through the route (several ids, one Farsi)
+remove_request_2 = ["A04"]                 # through the CLI
+remove_request_3 = ["A11"]                 # the document that carries most facts of one thing (the worst page change)
+
+[leg_a.designed]
+thing_that_keeps_evidence = "Veltrane Hydrology Cooperative (A01, A02 removed; A03, A07, A08, A12 kept)"
+thing_with_exactly_three_facts_all_removed = "Orsk-Dannel Pumping Station (A01); its other mentions are A02's relation and A10"
+relation_whose_only_evidence_goes = "Veltrane operates Orsk-Dannel Pumping Station (A02 only)"
+thing_left_with_a_relation_only = "Halvard Sluice Gate (A02 only): no fact and no relation left after request 1"
+thing_below_the_floor_after_removal = "Tessaly Ridge Observation Well (A04 two facts, A05 two facts): two left after request 2"
+page_with_a_large_change = "Kessingland Reservoir (A11 eight facts, A12 four): request 3 removes two thirds of its facts"
+cross_language = "A09 (fa) and A10 (ru) name things of A01 / A02 in another script"
+
+[t0]                            # live verification set T0 (PLAN-W11DEL r0 4.3): four documents, one request
+documents = ["T01", "T02", "T03", "T04"]
+remove_request = ["T01", "T02", "T03", "T04"]
+
+[t0.designed]
+two_documents_sharing_one_thing_and_one_relation = "T01, T02: Dunmorrow Tidal Authority; 'maintains the Skerrin Lock'"
+one_farsi_document = "T03"
+thing_with_exactly_three_facts = "Skerrin Lock in T04 (three facts); T01 and T02 add the relation only"

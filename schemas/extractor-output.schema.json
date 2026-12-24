@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agentkm.local/schemas/extractor-output.schema.json",
+  "title": "KM extractor output (extractor-v1)",
+  "description": "Mechanical transcription of the prompts/extractor/v1.md OUTPUT block. One JSON object per chunk id, wrapped in {\"chunks\": {\"<i>\": {entities, relations, claims}}}. polarity is affirms|negates (NEVER denies). All char offsets index the chunk-local text frame; the extract stage maps them to canonical offsets.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["chunks"],
+  "properties": {
+    "chunks": {
+      "type": "object",
+      "description": "Keys are the chunk ids supplied to render_extractor_call; each value is one chunk's extraction.",
+      "additionalProperties": {
+        "$ref": "#/$defs/chunkExtraction"
+      }
+    }
+  },
+  "$defs": {
+    "chunkExtraction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["entities", "relations", "claims"],
+      "properties": {
+        "entities": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/entity"}
+        },
+        "relations": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/relation"}
+        },
+        "claims": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/claim"}
+        }
+      }
+    },
+    "entity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["surface", "entity_class", "type_guess"],
+      "properties": {
+        "surface": {"type": "string", "minLength": 1},
+        "entity_class": {"type": "string", "enum": ["concept", "instance"]},
+        "type_guess": {"type": "string"},
+        "identifiers": {
+          "type": "object",
+          "description": "Free-form {kind: value|[values]} harvested designators; resolve normalizes.",
+          "additionalProperties": true
+        }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["subj_surface", "predicate", "obj_surface", "quote"],
+      "properties": {
+        "subj_surface": {"type": "string", "minLength": 1},
+        "predicate": {
+          "type": "string",
+          "enum": ["implements", "conforms_to", "instance_of", "uses", "part_of"]
+        },
+        "obj_surface": {"type": "string", "minLength": 1},
+        "quote": {"type": "string", "minLength": 1}
+      }
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity_surface",
+        "attribute_surface",
+        "attribute_hint",
+        "value_type",
+        "value_raw",
+        "value_norm",
+        "modality",
+        "polarity",
+        "scope",
+        "source_confidence",
+        "extraction_conf",
+        "span"
+      ],
+      "properties": {
+        "entity_surface": {"type": "string", "minLength": 1},
+        "attribute_surface": {"type": "string", "minLength": 1},
+        "attribute_hint": {"type": "string"},
+        "value_type": {
+          "type": "string",
+          "enum": ["quantity", "date", "enum", "boolean", "identifier", "text"]
+        },
+        "value_raw": {"type": "string"},
+        "value_norm": {
+          "description": "{mag,unit,si} for quantity | canonical token string | ISO date | null for text | (v2, inert) {min,max,unit_si} envelope for a principle/specification bound or range. anyOf, not oneOf: the existing permissive 'object' arm already accepts the v2 envelope shape too, so adding the dedicated $ref cannot narrow what extractor-v1 output validates — purely additive/documentary until Phase 2 activates the envelope-emitting prompt.",
+          "anyOf": [
+            {"type": ["string", "number", "boolean", "null"]},
+            {"type": "object"},
+            {"$ref": "#/$defs/valueNormEnvelope"}
+          ]
+        },
+        "modality": {
+          "type": "string",
+          "enum": [
+            "requirement",
+            "specification",
+            "observation",
+            "decision",
+            "projection",
+            "principle",
+            "finding"
+          ]
+        },
+        "polarity": {"type": "string", "enum": ["affirms", "negates"]},
+        "scope": {
+          "type": "object",
+          "description": "Free-form condition keys (config, region, firmware, date, ...).",
+          "additionalProperties": true
+        },
+        "source_confidence": {
+          "type": "string",
+          "enum": ["asserted", "approximate", "tentative", "tbd"]
+        },
+        "extraction_conf": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+        "born_advisory": {
+          "type": "boolean",
+          "description": "Reference-plane principle/finding claims (loader authoritatively re-maps)."
+        },
+        "span": {"$ref": "#/$defs/span"}
+      }
+    },
+    "valueNormEnvelope": {
+      "description": "v2 (inert until Phase 2 — OI-20): bound/range value_norm for a principle or specification claim, alternative to the scalar {mag,unit,si} point form. min/max are nullable for a one-sided bound but never both null (a claim with no stated bound uses the scalar form instead).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min", "max", "unit_si"],
+      "properties": {
+        "min": {"type": ["number", "null"]},
+        "max": {"type": ["number", "null"]},
+        "unit_si": {"type": "string", "minLength": 1}
+      }
+    },
+    "span": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["quote", "char_start", "char_end"],
+      "properties": {
+        "quote": {"type": "string", "minLength": 1},
+        "char_start": {"type": "integer", "minimum": 0},
+        "char_end": {"type": "integer", "minimum": 0}
+      }
+    }
+  }
+}

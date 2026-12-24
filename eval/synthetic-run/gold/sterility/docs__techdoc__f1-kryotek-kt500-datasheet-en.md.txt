@@ -1,0 +1,13 @@
+# Kryotek KT-500 Reefer Unit — Technical Datasheet
+
+This datasheet is issued for the Kryotek KT-500 and is read with the tables in the sections that follow.
+
+## Overview
+
+The tables below cover the Kryotek KT-500 fitted with the Frostlinje FL-6 evaporator and logged by the Polar Watch PW-3 datalogger.
+
+## Machinery Data
+
+Duty-dependent data are tabulated separately for transit duty and for defrost duty; the two tables are not interchangeable.
+
+## Duty-Dependent Data

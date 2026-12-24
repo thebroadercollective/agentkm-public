@@ -1,0 +1,33 @@
+TBC Utilities — Line 4 commissioning note
+
+Line 4 air path — commissioning note
+
+The air path was balanced on 2025-02-04
+with all terminal filters installed.
+
+AHU-1
+
+HEPA-A
+
+AHU-1 delivers 4 200 m³/h at the design
+static pressure. The HEPA-A final filter was
+recorded at 118 Pa clean differential
+pressure, and Room 4A held 12.5 Pa positive
+to the corridor throughout the four-hour
+hold.
+These three readings sit BESIDE the
+diagram, not inside it: an arm that
+transcribes the picture and drops the
+column has lost them.
+
+Room 4A
+
+Return
+Figure 1. Cleanroom air path. Node labels are text;
+connections are strokes.
+
+Commissioning note CN-L4-002 — uncontrolled when printed
+
+Page 1 of 2
+
+

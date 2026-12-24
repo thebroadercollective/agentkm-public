@@ -1,0 +1,4 @@
+# km-eval annotation template — suite 'resolution', item model ResolutionPair
+# One JSON object per line (JSONL); Literal fields show their first allowed value.
+# Delete these comment lines before adding items under eval/gold/resolution/.
+{"id": "", "a": {"surface": "", "language": "", "context": "", "doc": ""}, "b": {"surface": "", "language": "", "context": "", "doc": ""}, "label": "same", "trap": "cross_script_twin", "language_pair": "en-en"}

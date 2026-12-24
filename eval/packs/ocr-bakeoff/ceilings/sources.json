@@ -1,0 +1,72 @@
+{
+  "F1": {
+    "path": "eval/reports/session-72/e6/w1b-ingestion/incumbent/tier2/ocr.json",
+    "sha256": "62bd30074e87927f70ec682df20815f141da76608ff1c1a21ce174c3dca81132",
+    "read": true
+  },
+  "F1r": {
+    "path": "eval/reports/session-72/e6/w1b-ingestion/incumbent/tier2/ocr/raw.jsonl",
+    "sha256": "6c78d884c823c29c24d498e0f4a6dca1722f1cc2ac7d51caae3c0b41a8cd36b2",
+    "read": false
+  },
+  "F2": {
+    "path": "eval/reports/session-69/e6/w1-ingestion/incumbent/tier2/ocr.json",
+    "sha256": "bc807120e7c5520ab56d26ea4a27a579a6fa338b7212bb6fc7073bf096867fe0",
+    "read": true
+  },
+  "F2r": {
+    "path": "eval/reports/session-69/e6/w1-ingestion/incumbent/tier2/ocr/raw.jsonl",
+    "sha256": "da42274265123e61be2cfe17fcbf51a53aff621704561a6c28d5b33a1ffc0b27",
+    "read": false
+  },
+  "F3": {
+    "path": "eval/silver/ocr-fable-ru/page-scores.jsonl",
+    "sha256": "ac164174e9129a48c7cde15418af4537ee30cefa9d7da6be71f7268982b79680",
+    "read": true
+  },
+  "F4": {
+    "path": "eval/silver/ocr-fable-ru/inventory.jsonl",
+    "sha256": "89b094b1d8bfa323da3375e53e9ee5de0c6496a9b3ad9184c24a0cc3db95f4ab",
+    "read": true
+  },
+  "F5": {
+    "path": "eval/silver/ocr-fable-ru/sample-manifest.jsonl",
+    "sha256": "a2d6c65d93f1e4cbb0ce746967ebf4c02cbaecc3cab9293ab6846fcd35e9cd13",
+    "read": true
+  },
+  "F6": {
+    "path": "eval/silver/ocr-1b-lightmedium/sample-manifest.jsonl",
+    "sha256": "f9c1b60369c6df68c2023daa083acea81534e33380fc90e78fb04cc83e6fc406",
+    "read": true
+  },
+  "F7": {
+    "path": "eval/silver/ocr-1b-lightmedium/page-scores.jsonl",
+    "sha256": "ce07ef77f1ad3c6d6359f391b341172c23393cbe85bdd7579099edee3853b320",
+    "read": false
+  },
+  "F8": {
+    "path": "eval/silver/ocr-1b-lightmedium/inventory.jsonl",
+    "sha256": "0e1addc38ebcb06d3f10e3904ab9ef40264fe84d98839bf7f7241472b0342e75",
+    "read": false
+  },
+  "F9": {
+    "path": "eval/real/gold/ocr-differential/manifest.json",
+    "sha256": "eacfc3b03a0be19aab7ac64f70ca105a896156bff04d8d8d740be8f9dd2be31b",
+    "read": false
+  },
+  "F10": {
+    "path": "eval/real/gold/ocr-differential/pairs.json",
+    "sha256": "1dbfe93ea300d5784658e293d6c74ea1da2d1508600ac23db447e9d245413875",
+    "read": false
+  },
+  "F10s": {
+    "path": "eval/reports/session-78/e-final/g4-3-oi177/tg2-report.json",
+    "sha256": "739360e66a566903cdffcfc25aac9be54281461eb2d439d5edb1255493defa31",
+    "read": true
+  },
+  "F13": {
+    "path": "eval/reports/session-73/e6/scorecard-report-only/ocr_compare.json",
+    "sha256": "7254230d3799c79e29b79addb7730da060f88e6ea23e02815f944ce205ad5d47",
+    "read": true
+  }
+}

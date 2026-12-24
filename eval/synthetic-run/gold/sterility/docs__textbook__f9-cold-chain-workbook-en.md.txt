@@ -1,0 +1,13 @@
+# Cold-Chain Planning Workbook
+
+This workbook rehearses the planning arithmetic a cold-chain controller performs before signing a slot on the tundra transit corridor.
+
+## 1. Reading a Slot Plan
+
+The exercises are written around five watch-keepers — Halvard Sund, Hedda Larsen, Tore Brekke, Anna Orlova and Ivar Mundal — so that each figure belongs to a named duty rather than to the corridor as a whole.
+
+## 2. Worked Exercises
+
+Where a figure is quoted from the Selvag Slot Planner or from the Brimfjord cold store board, the student should record which of the two it came from before using it.
+
+## 3. Corridor Figures

@@ -1,0 +1,24 @@
+# OI-256 multi-column census — lane O re-run record (work-review MINOR-4)
+#
+# instrument: eval/reports/session-75/l5/multicol_census.py — COMMITTED at session 75. Lane O
+#   RE-RUNS it rather than writing a second detector that could disagree with it.
+# runline:    PYTHONPATH=$PWD/src python eval/reports/session-75/l5/multicol_census.py
+# ran at:     lane O branch, commit 9334523b (worktree agent-a0df27766d8eec387), 2026-09-17
+# reading:    REPORT-ONLY, and it reproduces the session-75 numbers exactly.
+#   The OI-11 row's older '14/27 docs and 90/441 pages' figure remains UNVERIFIABLE (its
+#   reproductions do not exist in the repo). The DIRECTION of the original finding stands;
+#   its MAGNITUDE does not. D-IMPL-285: a run is never asserted without its record — this file.
+# -------------------------------------------------------------------------------------------
+params: Params(band=0.08, recur_min=3, gutter_search=(0.3, 0.7), cross_max=0.25, min_blocks_per_column=2, max_blocks=60)
+documents (page-exact digital originals): 27
+OCR-bound pages inspected: 418
+multi-column pages: 39
+multi-column WITH a band block (y-band label only): 27
+multi-column WITH recurrence-verified running furniture: 20
+documents with >=1 multi-column+furniture page: 4
+  - EPAImportRequirements (1/20)
+  - GlassandSteel_UserManual (13/20)
+  - Probability_Review (1/12)
+  - interim-clinical-considerations (5/20)
+fixture candidates (<= 60 blocks): 20
+single-column control candidates: 264

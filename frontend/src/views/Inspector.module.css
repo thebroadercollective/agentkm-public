@@ -1,0 +1,72 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  max-width: 78rem;
+  margin: 0 auto;
+  min-width: 0;
+}
+
+/* PageHeader brings its own bottom margin; the page gap spaces the sections. */
+.page > header {
+  margin-bottom: calc(-1 * var(--space-3));
+}
+
+.lookup {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  /* The header's action slot shrink-wraps; size against the viewport (16px gutters) so the field
+     fills a phone's width without overflowing it. */
+  width: min(26rem, calc(100vw - 2 * var(--space-4)));
+  min-width: 0;
+}
+
+.input {
+  flex: 1 1 auto;
+  min-width: 0;
+  font: inherit;
+  font-family: var(--font-mono);
+  font-size: var(--font-size-1);
+  color: var(--ink);
+  padding: 7px var(--space-3);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+}
+
+.input::placeholder {
+  font-family: var(--font-sans);
+  color: var(--muted);
+}
+
+.input:focus-visible {
+  outline: none;
+  border-color: var(--verdigris);
+  box-shadow: var(--focus-ring);
+}
+
+.loading {
+  display: grid;
+  place-items: center;
+  padding: var(--space-7) 0;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.h2 {
+  margin: 0;
+  font-size: var(--font-size-3);
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .page {
+    gap: var(--space-5);
+  }
+}

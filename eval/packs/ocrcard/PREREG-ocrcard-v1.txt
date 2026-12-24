@@ -1,0 +1,42 @@
+OCRCARD PREREG v1 (session 130, lane OCRBUILD; regenerated at the r6 RE-FOLD, lane OCRREFOLD: rubric v1.2, the verbatim
+native gate, the meter-of-record guards, the controller-prefix post-check) — plan eval/reports/session-130/ocrcard/PLAN.txt
+r4 rows B1 / B2; owner
+rulings R-130-4 (design), R-130-10 (descriptive survey: no PASS/FAIL word on the gap), R-130-15 (raters Opus 5.5; pilot P1 + P2
+approved; the full sitting approved in advance but run only after the re-fold on P1 / P2's records passes a NEW Fable review
+bound to that plan's sha — 03-admit refuses the sitting without 01-freeze's plan-bound FROZEN record).
+The registered rule is eval/tools/ocrcard_table.py (byte-identical to the reviewed probe
+eval/reports/session-130/ocrcard/probes/ocrcard_table.py r3). The rubric's sha is a re-fold key (r3 MINOR-4). Every runline
+leg runs `ocrcard.py verify-pins` first and refuses (exit 3) on any PIN-MOVED / PARAM-MOVED line.
+Format: `PIN <repo-relative path> <sha256>` and `PARAM <name> <value>` (the tool's constant must equal the value).
+
+PIN eval/reports/session-130/ocrcard/frame/frame.jsonl 75f257262c5e4921ab7d86fdb9b6f9bbc7989292e98bc52e4b970ce107d30ab9
+PIN eval/reports/session-130/ocrcard/frame/native.jsonl 5453354124920182525b516a5e23abdff6c20621296ec4298c69f5f0edce097e
+PIN eval/reports/session-130/ocrcard/frame/draw.jsonl 58b6c45043c0e6ddfea8bb08afdaba7eecad6c22f4b9e58b22dc81cdd94a7e05
+PIN eval/reports/session-130/ocrcard/frame/claims-draw.jsonl 854462b6ba97d3272ee28597e80feefb270f080ac28d2f5474db7c803336cf04
+PIN eval/reports/session-130/ocrcard/frame/native-draw-v2.jsonl 5c6e6c9a1473c71c776af91bdb5c7db175b8e2d2d8eabf05f10c34e2efda8bc4
+PIN eval/reports/session-130/ocrcard/frame/native-claims-draw.jsonl 062f40f817b6de79722f9b4c1df42ab73614426a3df406cc26713546d126ee12
+PIN eval/reports/session-130/ocrcard/frame/planted-draw.jsonl d10bafaeab51b555425ca70736925dccc79a32e28413c243a70f568bc409388f
+PIN eval/reports/session-130/ocrcard/frame/pilot-draw.jsonl 44b200ef425320506a90803e32c6538ecf2e390c9434cbf2b27e48a503423dac
+PIN eval/reports/session-130/ocrcard/frame/pilot-claims.jsonl f667483c05c8c6ee1744e2748e0a9f32a78677c293febb0431a77f6705f49911
+PIN eval/tools/ocrcard.py 4503b5bc730dc2c77b4e6eaf7c048cfe5f8a25c2ea61b9b63ce2f796d5e5f609
+PIN eval/tools/ocrcard_table.py 06e2a36ad3482a06ea4f4fc51c64663c955e902b0f6e7adea7bf1f72787a6bc7
+PIN eval/tools/ocrcard_render.py bf8dc31ffd55ba74be3a70d03b3b79efea414298c0621dfca47f09877c6d91c0
+PIN eval/tools/ocrcard_postcheck.py 2a40406a9abab7b72f6906242d15edc86c8d92701f81820a592d24dd6d5d06d0
+PIN eval/packs/ocrcard/rubric-ocrcard-v1.2.md 92de9533decb886057c3a5f9e7d240537f8e55f9ad7244f42aa5c9b2b5b4577e
+PIN eval/packs/ocrcard/ocrcard-judge.agent-template.md 64f1c37be0b7352754c35390e4a08549825f8e024410b0f3ac8e6200c5794011
+PIN eval/packs/ocrcard/ocrcard-adjudicator.agent-template.md fa25ac83ab1bfcf1c56b248e21182e32531187fd26d983011453298bd456be7b
+PARAM seed 1304
+PARAM k 10
+PARAM pilot_call_cap 42
+PARAM call_cap 150
+PARAM page_w 2280
+PARAM tile_w 1200
+PARAM tile_h 1500
+PARAM overlap 120
+PARAM batch_pages 3
+PARAM native_dpi 200
+PARAM screen_min_verifiable 45
+PARAM rerun_floor 0.85
+PARAM edge_margin_px 150
+PARAM rerate_allowance 6
+PARAM scan_layer_area 0.6

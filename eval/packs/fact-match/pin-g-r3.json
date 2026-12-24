@@ -1,0 +1,54 @@
+{
+ "bands_as_read": {
+  "content": {
+   "bands": {}
+  },
+  "path": "eval/reports/session-136/lanes/trackb2/wave/final/bands.json",
+  "sha256": "40672018e4f926cc2d3ac8224a59ec8c75bdbc2508b4b5e4deee2be30370d5f8"
+ },
+ "bands_pinned": false,
+ "bars_derivation": {
+  "formula": "R-109-30",
+  "packet_step": "PLAN-r7 section 7 B5 condition 3",
+  "path": "eval/reports/session-136/lanes/tbpin/run/b5-bars.json",
+  "sha256": "c86fcd9ebc7739b60a753d1714593e509a26f193a662a21afed227a34c01b196"
+ },
+ "bars_f1_lower": {
+  "en": 0.8907,
+  "ru": 0.8907,
+  "zh": 0.7203
+ },
+ "bars_r3_path": "eval/packs/fact-match/bars-r3-fmg.toml",
+ "bars_r3_sha256": "14485ebe42652f6ebf7723bb1ce0b807b37ef3e261e1d32f2c2eba60fdf419f6",
+ "ceiling": {
+  "path": "eval/reports/session-136/lanes/trackb2/wave/final/ceiling.json",
+  "sha256": "4a1915b431cb41cde4c1a64cac8fe3154fe8f1994655601055ccedd1f9680d86"
+ },
+ "module_pin": {
+  "path": "eval/packs/fact-match/module-pin-r3.json",
+  "sha256": "44ea0a18d35a1b1237079ec4fac7d10dba2f3922cb8c12b65ab5c1cf31bb5f56"
+ },
+ "owner_answer": "Pin policy G (Rec.)",
+ "pin": "fm-g-owner-pin-v1",
+ "policy_id": "G",
+ "policy_sha": "1fbefaeaa3a17bae2440da0cf32800bff55ae8da5b34730e7d6fc9ba6a9f5471",
+ "prereg_path": "eval/packs/fact-match/PREREG-w1-matcher-r3.txt",
+ "prereg_sha256": "47c7a089faa202dbdd26c1660e6cff2a85f976bf8edba2016892f2ecc512bdba",
+ "prereg_tag": "m-prereg-w1-matcher-r3",
+ "read": {
+  "report_path": "eval/reports/session-136/lanes/trackb2/wave/read/report.txt",
+  "report_sha256": "88ad1e3145bdd36e28d2fc3935cf06fc29ae138f3ed40acc0c445147106125dd",
+  "results_path": "eval/reports/session-136/lanes/trackb2/wave/read/results.json",
+  "results_sha256": "c8c7e906131ebdb59c9aca3eb40ca719b3f5a69a079e3e3dbaa2836595944610",
+  "verdict_line": "POPULATION G: pinnable yes (3 cells)"
+ },
+ "read_review": {
+  "path": "eval/reports/session-136/reviews/REVIEW-trackb-read-fable-r1.txt",
+  "sha256": "a4666b39f07c47132588a0afaf565ea389cef2adfdbcab322fadec35c652f02a",
+  "verdict": "SOUND WITH CAVEATS"
+ },
+ "ruling": "R-136-48",
+ "ruling_source": "eval/reports/session-136/owner-rulings.txt",
+ "ruling_text_key": "R-136-48 (2026-10-29; OI-686 Track B — the G pin; PLAN-r7 §7 B3)",
+ "scope": "policy G at the pinned module sha = the T1 matcher of record for verbatim-value, same-referent claims (R-136-48 option text); no gate row is written by this record; the T1 write + W9-9 stay post-W9 (PW1); F-1/OI-739 stays a precondition of any LATER re-test (R-136-28)"
+}

@@ -1,0 +1,222 @@
+.turn {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.question {
+  margin: 0 0 var(--space-4);
+  max-width: var(--measure-prose);
+  font-size: var(--font-size-5);
+  line-height: var(--line-height-5);
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.labelRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--verdigris);
+  font-weight: 600;
+  font-size: var(--font-size-2);
+}
+
+/* Review M2: a no-evidence turn — neutral, muted, no seal. */
+.labelNeutral {
+  display: inline-flex;
+  align-items: center;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: var(--font-size-2);
+}
+
+.seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--verdigris);
+  color: var(--on-accent);
+}
+
+.meta {
+  color: var(--muted);
+  font-size: var(--font-size-1);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px var(--space-1);
+  margin: var(--space-2) 0 var(--space-4) calc(-1 * var(--space-2));
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--rule);
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 30px;
+  padding: 0 var(--space-2);
+  border: 0;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.action:hover {
+  background: var(--ink-hover);
+  color: var(--ink);
+}
+
+.action:disabled {
+  cursor: default;
+  opacity: 0.6;
+  background: transparent;
+}
+
+/* Hide citations: a small switch drawn in CSS */
+.switch {
+  position: relative;
+  width: 24px;
+  height: 14px;
+  border-radius: 7px;
+  background: var(--rule-strong);
+  transition: background-color var(--transition-fast);
+}
+
+.switch::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--surface);
+  transition: transform var(--transition-fast);
+}
+
+.on {
+  color: var(--ink);
+}
+
+.on .switch {
+  background: var(--verdigris);
+}
+
+.on .switch::after {
+  transform: translateX(10px);
+}
+
+.trace {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  padding-left: var(--space-2);
+  color: var(--muted);
+  font-size: var(--font-size-1);
+}
+
+.traceLabel {
+  white-space: nowrap;
+}
+
+.traceId {
+  font-size: var(--font-size-1);
+  color: var(--ink);
+}
+
+.traceCopy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.traceCopy:hover {
+  background: var(--ink-hover);
+  color: var(--ink);
+}
+
+.oldNote {
+  display: flex;
+  gap: var(--space-2);
+  align-items: flex-start;
+  max-width: var(--measure-prose);
+  margin: 0 0 var(--space-4);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-1);
+  background: var(--amber-tint);
+  color: var(--ink);
+  font-size: var(--font-size-2);
+}
+
+.oldNote svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--amber);
+}
+
+.coverage {
+  display: flex;
+  gap: var(--space-2);
+  align-items: flex-start;
+  max-width: var(--measure-prose);
+  margin: var(--space-3) 0 0;
+  padding-top: var(--space-3);
+  border-top: 1px dashed var(--rule);
+  color: var(--muted);
+  font-size: var(--font-size-1);
+  line-height: var(--line-height-2);
+}
+
+.coverage svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+@media (max-width: 599px) {
+  .question {
+    font-size: var(--font-size-4);
+  }
+
+  /* Review M6: the actions WRAP on a phone (no hidden horizontal scroll, nothing cut off at the edge). */
+  .actions {
+    flex-wrap: wrap;
+  }
+
+  .trace {
+    margin-left: 0;
+  }
+}

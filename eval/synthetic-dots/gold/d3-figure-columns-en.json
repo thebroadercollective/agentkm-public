@@ -1,0 +1,148 @@
+{
+ "doc": "d3-figure-columns-en",
+ "language": "en",
+ "page_count": 2,
+ "pages": [
+  {
+   "beside_text_bbox_pt": [
+    320.0,
+    140.0,
+    535.0,
+    520.0
+   ],
+   "beside_text_paragraphs": [
+    "The air path was balanced on 2025-02-04 with all terminal filters installed.",
+    "AHU-1 delivers 4 200 m³/h at the design static pressure. The HEPA-A final filter was recorded at 118 Pa clean differential pressure, and Room 4A held 12.5 Pa positive to the corridor throughout the four-hour hold.",
+    "These three readings sit BESIDE the diagram, not inside it: an arm that transcribes the picture and drops the column has lost them."
+   ],
+   "facts": [
+    {
+     "attribute": "design air flow",
+     "entity": "AHU-1",
+     "recoverable_only_from": "text beside the figure",
+     "unit": "m³/h",
+     "value": "4 200"
+    },
+    {
+     "attribute": "clean differential pressure",
+     "entity": "HEPA-A",
+     "recoverable_only_from": "text beside the figure",
+     "unit": "Pa",
+     "value": "118"
+    },
+    {
+     "attribute": "room overpressure",
+     "entity": "Room 4A",
+     "recoverable_only_from": "text beside the figure",
+     "unit": "Pa",
+     "value": "12.5"
+    }
+   ],
+   "figure": {
+    "bbox_convention": "PDF user space, PyMuPDF orientation: origin TOP-LEFT, y increasing downward, units = points, page 595.0 x 842.0",
+    "bbox_pt": [
+     62.0,
+     150.0,
+     172.0,
+     464.0
+    ],
+    "caption": "Figure 1. Cleanroom air path. Node labels are text; connections are strokes.",
+    "edges": [
+     [
+      "AHU-1",
+      "HEPA-A"
+     ],
+     [
+      "HEPA-A",
+      "Room 4A"
+     ],
+     [
+      "Room 4A",
+      "Return"
+     ]
+    ],
+    "is_vector_strokes_only": true,
+    "node_labels": [
+     "AHU-1",
+     "HEPA-A",
+     "Room 4A",
+     "Return"
+    ]
+   },
+   "furniture": {
+    "footer": "Commissioning note CN-L4-002 — uncontrolled when printed",
+    "header": "TBC Utilities — Line 4 commissioning note",
+    "page_number": "Page 1 of 2"
+   },
+   "page": 1,
+   "targets": [
+    "figure_beside_text",
+    "furniture"
+   ]
+  },
+  {
+   "columns": [
+    {
+     "bbox_pt": [
+      60.0,
+      80.0,
+      290.0,
+      470.0
+     ],
+     "first_line": "C.1 Balancing method",
+     "last_line": "Readings were repeated three times per terminal and the median recorded. No terminal required more than one re-set.",
+     "order": 1,
+     "paragraphs": [
+      "C.1 Balancing method",
+      "Each terminal was set with the branch damper at its commissioning position and the readings taken after a ten-minute settling period. The reference instrument was a calibrated hot-wire anemometer, certificate CAL-2024-318.",
+      "Readings were repeated three times per terminal and the median recorded. No terminal required more than one re-set."
+     ],
+     "side": "left"
+    },
+    {
+     "bbox_pt": [
+      315.0,
+      80.0,
+      535.0,
+      470.0
+     ],
+     "first_line": "C.2 Acceptance",
+     "last_line": "All four terminals of Room 4A were accepted on the first pass. The witness signature sheet is held with the commissioning file.",
+     "order": 2,
+     "paragraphs": [
+      "C.2 Acceptance",
+      "A terminal is accepted when the measured flow is within 10 % of the design flow and the room differential pressure stays positive for the whole hold period.",
+      "All four terminals of Room 4A were accepted on the first pass. The witness signature sheet is held with the commissioning file."
+     ],
+     "side": "right"
+    }
+   ],
+   "facts": [],
+   "formulas": [
+    {
+     "latex": "Q = C_d \\cdot A \\cdot \\sqrt{2 \\Delta p / \\rho}",
+     "legend": "where Q is volumetric flow, Cd the discharge coefficient, A the throat area, Δp the measured differential pressure and ρ the air density.",
+     "rendered": "Q = Cd · A · √(2 · Δp / ρ)"
+    }
+   ],
+   "furniture": {
+    "footer": "Commissioning note CN-L4-002 — uncontrolled when printed",
+    "header": "TBC Utilities — Line 4 commissioning note",
+    "page_number": "Page 2 of 2"
+   },
+   "page": 2,
+   "reading_order": [
+    1,
+    2
+   ],
+   "targets": [
+    "two_column",
+    "formula",
+    "furniture"
+   ]
+  }
+ ],
+ "pdf": "eval/synthetic-dots/corpus/d3-figure-columns-en.pdf",
+ "sha256": "108ba5c11a18f52ef74a320211982919933b16f337a2be1b00331926950e94df",
+ "source_type": "techdoc"
+}

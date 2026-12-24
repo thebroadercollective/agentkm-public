@@ -1,0 +1,33 @@
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-size-2);
+}
+
+.excerpt {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--font-size-prose);
+  line-height: var(--line-height-prose);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.excerpt mark {
+  background: var(--verdigris-tint-strong);
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+.pageImage {
+  max-width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-1);
+}

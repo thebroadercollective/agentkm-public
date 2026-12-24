@@ -1,0 +1,2188 @@
+{
+ "lane": "f1",
+ "documents": [
+  {
+   "path": "docs/standard/f1-fl2-reefer-integrity-en.md",
+   "source_type": "standard",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] EN reefer-integrity standard (tier 1) — requirement/principle poles of the FL-2 and KV-940 hard contradictions.",
+   "render": {
+    "title": "# FL-2. Reefer Integrity Standard for Maritime Cold Chain",
+    "sections": [
+     "## 1. Scope and Application",
+     "## 3. Thermal Duty Limits",
+     "## 6. Equipment Register"
+    ],
+    "narratives": [
+     {
+      "text": "This document reproduces the FL-2 clauses cited by the northern cold-chain rotations for container-mounted reefer plant, in their adopted order.",
+      "mentions": [
+       [
+        "e-sp-035",
+        "FL-2"
+       ]
+      ]
+     },
+     {
+      "text": "FL-2 register — Kaltvind KV-940 reefer unit; Kaltvind KV-880S reefer unit.",
+      "mentions": [
+       [
+        "e-sp-020",
+        "Kaltvind KV-940"
+       ],
+       [
+        "e-reefer-kv880s",
+        "Kaltvind KV-880S"
+       ],
+       [
+        "e-sp-035",
+        "FL-2"
+       ]
+      ],
+      "relations": [
+       [
+        "Kaltvind KV-940",
+        "conforms_to",
+        "FL-2"
+       ],
+       [
+        "Kaltvind KV-880S",
+        "conforms_to",
+        "FL-2"
+       ]
+      ]
+     },
+     {
+      "text": "Where a limit in this clause is stated without a duty qualifier, it is read as the transit-duty limit.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold is metatextual only — document/section organisation and cross-references; every grounded value in this document is generator-rendered from a declared fact."
+    }
+   }
+  },
+  {
+   "path": "docs/standard/f1-nordfrost-carriage-code-en.md",
+   "source_type": "standard",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] EN carriage code (tier 1) — requirement/principle poles of the Nordfrost and FL-6 hard contradictions.",
+   "render": {
+    "title": "# Nordfrost Carriage Code — Rules for Refrigerated Cargo",
+    "sections": [
+     "## Part I. General Provisions",
+     "## Part III. Machinery Duty Limits",
+     "## Part V. Line Equipment"
+    ],
+    "narratives": [
+     {
+      "text": "This document reproduces the Nordfrost Carriage Code as issued, with its parts printed in the order in which they are cited.",
+      "mentions": [
+       [
+        "e-sp-037",
+        "Nordfrost Carriage Code"
+       ]
+      ]
+     },
+     {
+      "text": "Part III is set out under three headings — the Kaltvind KV-880S reefer unit, the Kaltvind KV-940 reefer unit and the Frostlinje FL-6 evaporator fitted to them.",
+      "mentions": [
+       [
+        "e-reefer-kv880s",
+        "Kaltvind KV-880S"
+       ],
+       [
+        "e-sp-020",
+        "Kaltvind KV-940"
+       ],
+       [
+        "e-sp-024",
+        "Frostlinje FL-6"
+       ]
+      ],
+      "relations": [
+       [
+        "Kaltvind KV-880S",
+        "uses",
+        "Frostlinje FL-6"
+       ]
+      ]
+     },
+     {
+      "text": "Cross-references in Part V use the short forms introduced above; no new designations are introduced there.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold is metatextual only — document/section organisation and cross-references; every grounded value in this document is generator-rendered from a declared fact."
+    }
+   }
+  },
+  {
+   "path": "docs/standard/f1-skerry-survey-rules-en.md",
+   "source_type": "standard",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] EN class survey rules (tier 1) — the finding poles; Annex B carries the surveyed fleet values.",
+   "render": {
+    "title": "# Skerry Class Survey Rules for Refrigerated Cargo Plant",
+    "sections": [
+     "## Chapter 2. Survey Regime",
+     "## Chapter 4. Machinery Duty",
+     "## Annex B. Fleet Survey Findings"
+    ],
+    "narratives": [
+     {
+      "text": "Skerry Class Survey Rules — issued text.",
+      "mentions": [
+       [
+        "e-sp-036",
+        "Skerry Class Survey Rules"
+       ]
+      ]
+     },
+     {
+      "text": "Annex B — Kaltvind KV-940 reefer unit; Kaltvind KV-880S reefer unit; Frostlinje FL-6 evaporator.",
+      "mentions": [
+       [
+        "e-sp-020",
+        "Kaltvind KV-940"
+       ],
+       [
+        "e-reefer-kv880s",
+        "Kaltvind KV-880S"
+       ],
+       [
+        "e-sp-024",
+        "Frostlinje FL-6"
+       ]
+      ]
+     },
+     {
+      "text": "Annex B and Chapter 4 — separate tables.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold is metatextual only — document/section organisation and cross-references; every grounded value in this document is generator-rendered from a declared fact."
+    }
+   }
+  },
+  {
+   "path": "docs/standard/f1-fl2-tselostnost-ru.md",
+   "source_type": "standard",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] RU twin of the FL-2 integrity standard — the RU poles of the cross-language FL-2 contradictions.",
+   "twin_of": "docs/standard/f1-fl2-reefer-integrity-en.md",
+   "render": {
+    "title": "# ФЛ-2. Стандарт целостности рефрижераторной цепи",
+    "sections": [
+     "## 1. Область применения",
+     "## 3. Предельные значения тепловых режимов",
+     "## 6. Реестр оборудования"
+    ],
+    "narratives": [
+     {
+      "text": "Настоящий документ воспроизводит положения стандарта Фростлинье ФЛ-2 в порядке их принятия, в редакции, на которую ссылаются северные маршруты холодовой цепи.",
+      "mentions": [
+       [
+        "e-sp-035",
+        "Фростлинье ФЛ-2"
+       ]
+      ]
+     },
+     {
+      "text": "Реестр Фростлинье ФЛ-2 — Кальтвинд КВ-940; Кальтвинд КВ-880С.",
+      "mentions": [
+       [
+        "e-sp-020",
+        "Кальтвинд КВ-940"
+       ],
+       [
+        "e-reefer-kv880s",
+        "Кальтвинд КВ-880С"
+       ],
+       [
+        "e-sp-035",
+        "Фростлинье ФЛ-2"
+       ]
+      ],
+      "relations": [
+       [
+        "Кальтвинд КВ-940",
+        "conforms_to",
+        "Фростлинье ФЛ-2"
+       ],
+       [
+        "Кальтвинд КВ-880С",
+        "conforms_to",
+        "Фростлинье ФЛ-2"
+       ]
+      ]
+     },
+     {
+      "text": "Если режим работы не указан особо, предельные значения настоящего раздела относятся к транзитному режиму.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold is metatextual only — document/section organisation and cross-references; every grounded value in this document is generator-rendered from a declared fact."
+    }
+   }
+  },
+  {
+   "path": "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md",
+   "source_type": "standard",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] RU twin of the Nordfrost carriage code — the RU poles of the cross-language Nordfrost contradictions.",
+   "twin_of": "docs/standard/f1-nordfrost-carriage-code-en.md",
+   "render": {
+    "title": "# Кодекс перевозок Нордфрост — правила перевозки рефрижераторных грузов",
+    "sections": [
+     "## Часть I. Общие положения",
+     "## Часть III. Предельные режимы работы машин",
+     "## Часть V. Оборудование линии"
+    ],
+    "narratives": [
+     {
+      "text": "Настоящий документ воспроизводит Кодекс перевозок Нордфрост в изданной редакции; части напечатаны в том порядке, в каком на них ссылаются.",
+      "mentions": [
+       [
+        "e-sp-037",
+        "Кодекс перевозок Нордфрост"
+       ]
+      ]
+     },
+     {
+      "text": "Часть III изложена по трём рубрикам — рефрижераторная установка Кальтвинд КВ-880С, рефрижераторная установка Кальтвинд КВ-940 и устанавливаемый на них испаритель Фростлинье ФЛ-6.",
+      "mentions": [
+       [
+        "e-reefer-kv880s",
+        "Кальтвинд КВ-880С"
+       ],
+       [
+        "e-sp-020",
+        "Кальтвинд КВ-940"
+       ],
+       [
+        "e-sp-024",
+        "Фростлинье ФЛ-6"
+       ]
+      ],
+      "relations": [
+       [
+        "Кальтвинд КВ-880С",
+        "uses",
+        "Фростлинье ФЛ-6"
+       ]
+      ]
+     },
+     {
+      "text": "Перекрёстные ссылки в части V даны в сокращённых обозначениях, введённых выше; новых обозначений там не вводится.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold is metatextual only — document/section organisation and cross-references; every grounded value in this document is generator-rendered from a declared fact."
+    }
+   }
+  },
+  {
+   "path": "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md",
+   "source_type": "standard",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] RU twin of the Skerry survey rules — the RU finding/principle poles.",
+   "twin_of": "docs/standard/f1-skerry-survey-rules-en.md",
+   "render": {
+    "title": "# Правила освидетельствования Скерри для рефрижераторных грузовых установок",
+    "sections": [
+     "## Глава 2. Порядок освидетельствования",
+     "## Глава 4. Режимы работы машин",
+     "## Приложение Б. Результаты освидетельствования флота"
+    ],
+    "narratives": [
+     {
+      "text": "Правила освидетельствования Скерри — изданная редакция.",
+      "mentions": [
+       [
+        "e-sp-036",
+        "Правила освидетельствования Скерри"
+       ]
+      ]
+     },
+     {
+      "text": "Приложение Б — рефрижераторная установка Кальтвинд КВ-940; рефрижераторная установка Кальтвинд КВ-880С; испаритель Фростлинье ФЛ-6.",
+      "mentions": [
+       [
+        "e-sp-020",
+        "Кальтвинд КВ-940"
+       ],
+       [
+        "e-reefer-kv880s",
+        "Кальтвинд КВ-880С"
+       ],
+       [
+        "e-sp-024",
+        "Фростлинье ФЛ-6"
+       ]
+      ]
+     },
+     {
+      "text": "Приложение Б и глава 4 — раздельные таблицы.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold is metatextual only — document/section organisation and cross-references; every grounded value in this document is generator-rendered from a declared fact."
+    }
+   }
+  },
+  {
+   "path": "docs/techdoc/f1-kryotek-kt500-datasheet-en.md",
+   "source_type": "techdoc",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] EN Kryotek KT-500 datasheet (tier 2) — specification poles + the duty-scoped condenser-pressure scope_mismatch pair.",
+   "render": {
+    "title": "# Kryotek KT-500 Reefer Unit — Technical Datasheet",
+    "sections": [
+     "## Overview",
+     "## Machinery Data",
+     "## Duty-Dependent Data"
+    ],
+    "narratives": [
+     {
+      "text": "This datasheet is issued for the Kryotek KT-500 and is read with the tables in the sections that follow.",
+      "mentions": [
+       [
+        "e-sp-017",
+        "Kryotek KT-500"
+       ]
+      ]
+     },
+     {
+      "text": "The tables below cover the Kryotek KT-500 fitted with the Frostlinje FL-6 evaporator and logged by the Polar Watch PW-3 datalogger.",
+      "mentions": [
+       [
+        "e-sp-017",
+        "Kryotek KT-500"
+       ],
+       [
+        "e-sp-024",
+        "Frostlinje FL-6"
+       ],
+       [
+        "e-sp-022",
+        "Polar Watch PW-3"
+       ]
+      ],
+      "relations": [
+       [
+        "Kryotek KT-500",
+        "uses",
+        "Frostlinje FL-6"
+       ]
+      ]
+     },
+     {
+      "text": "Duty-dependent data are tabulated separately for transit duty and for defrost duty; the two tables are not interchangeable.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold is metatextual only — document/section organisation and cross-references; every grounded value in this document is generator-rendered from a declared fact."
+    }
+   }
+  },
+  {
+   "path": "docs/techdoc/f1-havbryn-hb2-sensor-manual-en.md",
+   "source_type": "techdoc",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] EN Havbryn HB-2 sensor manual (tier 2) — specification poles of the sensor cross-language contradictions.",
+   "render": {
+    "title": "# Havbryn HB-2 Sensor — Installation and Service Manual",
+    "sections": [
+     "## 1. Introduction",
+     "## 2. Electrical Data",
+     "## 4. Backup Supply"
+    ],
+    "narratives": [
+     {
+      "text": "This manual is issued for the Havbryn HB-2 sensor and is read with the electrical tables in the sections that follow.",
+      "mentions": [
+       [
+        "e-sp-018",
+        "Havbryn HB-2"
+       ]
+      ]
+     },
+     {
+      "text": "The installation section covers the Havbryn HB-2 sensor in the arrangement served by the Polar Watch PW-3 datalogger.",
+      "mentions": [
+       [
+        "e-sp-018",
+        "Havbryn HB-2"
+       ],
+       [
+        "e-sp-022",
+        "Polar Watch PW-3"
+       ]
+      ],
+      "relations": [
+       [
+        "Polar Watch PW-3",
+        "uses",
+        "Havbryn HB-2"
+       ]
+      ]
+     },
+     {
+      "text": "The electrical tables and the gateway tables are read separately; neither is restated in the other.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold is metatextual only — document/section organisation and cross-references; every grounded value in this document is generator-rendered from a declared fact."
+    }
+   }
+  },
+  {
+   "path": "docs/techdoc/f1-polarwatch-gateway-manual-en.md",
+   "source_type": "techdoc",
+   "language": "en",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] EN Polar Watch PW-3 gateway manual (tier 2) — specification and requirement poles of the datalogger cross-language contradictions.",
+   "render": {
+    "title": "# Polar Watch PW-3 Datalogger — Gateway Manual",
+    "sections": [
+     "## 1. Purpose",
+     "## 3. Power and Backup",
+     "## 5. Installation Requirements"
+    ],
+    "narratives": [
+     {
+      "text": "Polar Watch PW-3 datalogger — installation and gateway sections below.",
+      "mentions": [
+       [
+        "e-sp-022",
+        "Polar Watch PW-3"
+       ]
+      ]
+     },
+     {
+      "text": "Installation — Kaltvind KV-880S reefer unit; Kryotek KT-500 reefer unit; Polar Watch PW-3 feeder sheet.",
+      "mentions": [
+       [
+        "e-sp-022",
+        "Polar Watch PW-3"
+       ],
+       [
+        "e-reefer-kv880s",
+        "Kaltvind KV-880S"
+       ],
+       [
+        "e-sp-017",
+        "Kryotek KT-500"
+       ]
+      ]
+     },
+     {
+      "text": "Chapter 5 — installer's guarantees before commissioning.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold is metatextual only — document/section organisation and cross-references; every grounded value in this document is generator-rendered from a declared fact."
+    }
+   }
+  },
+  {
+   "path": "docs/techdoc/f1-kryotek-kt500-pasport-ru.md",
+   "source_type": "techdoc",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] RU twin of the KT-500 datasheet — the RU specification poles, plus the FL-6 same-language pair against the Tundra line tech card.",
+   "twin_of": "docs/techdoc/f1-kryotek-kt500-datasheet-en.md",
+   "render": {
+    "title": "# Паспорт изделия. Рефрижераторная установка Криотек КТ-500",
+    "sections": [
+     "## Общие сведения",
+     "## Машинные характеристики",
+     "## Характеристики по режимам работы"
+    ],
+    "narratives": [
+     {
+      "text": "Настоящий паспорт выпущен на изделие Криотек КТ-500 и читается вместе с таблицами последующих разделов.",
+      "mentions": [
+       [
+        "e-sp-017",
+        "Криотек КТ-500"
+       ]
+      ]
+     },
+     {
+      "text": "Ниже приведены таблицы по изделию Криотек КТ-500 в комплектации: испаритель Фростлинье ФЛ-6, регистратор Полар Вотч ПВ-3.",
+      "mentions": [
+       [
+        "e-sp-017",
+        "Криотек КТ-500"
+       ],
+       [
+        "e-sp-024",
+        "Фростлинье ФЛ-6"
+       ],
+       [
+        "e-sp-022",
+        "Полар Вотч ПВ-3"
+       ]
+      ],
+      "relations": [
+       [
+        "Криотек КТ-500",
+        "uses",
+        "Фростлинье ФЛ-6"
+       ]
+      ]
+     },
+     {
+      "text": "Характеристики по режимам работы приводятся раздельно для транзитного режима и для режима оттайки; таблицы не взаимозаменяемы.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold is metatextual only — document/section organisation and cross-references; every grounded value in this document is generator-rendered from a declared fact."
+    }
+   }
+  },
+  {
+   "path": "docs/techdoc/f1-havbryn-hb2-rukovodstvo-ru.md",
+   "source_type": "techdoc",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] RU twin of the HB-2 sensor manual — the RU specification poles.",
+   "twin_of": "docs/techdoc/f1-havbryn-hb2-sensor-manual-en.md",
+   "render": {
+    "title": "# Руководство по монтажу и обслуживанию. Датчик Хавбрюн ХБ-2",
+    "sections": [
+     "## 1. Введение",
+     "## 2. Электрические характеристики",
+     "## 4. Резервное питание"
+    ],
+    "narratives": [
+     {
+      "text": "Настоящее руководство выпущено на датчик Хавбрюн ХБ-2 и читается вместе с таблицами последующих разделов.",
+      "mentions": [
+       [
+        "e-sp-018",
+        "Хавбрюн ХБ-2"
+       ]
+      ]
+     },
+     {
+      "text": "Раздел по монтажу охватывает датчик Хавбрюн ХБ-2 в схеме, которую обслуживает регистратор Полар Вотч ПВ-3.",
+      "mentions": [
+       [
+        "e-sp-018",
+        "Хавбрюн ХБ-2"
+       ],
+       [
+        "e-sp-022",
+        "Полар Вотч ПВ-3"
+       ]
+      ],
+      "relations": [
+       [
+        "Полар Вотч ПВ-3",
+        "uses",
+        "Хавбрюн ХБ-2"
+       ]
+      ]
+     },
+     {
+      "text": "Электрические таблицы и таблицы шлюза читаются раздельно; ни одна из них не пересказывается в другой.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold is metatextual only — document/section organisation and cross-references; every grounded value in this document is generator-rendered from a declared fact."
+    }
+   }
+  },
+  {
+   "path": "docs/techdoc/f1-polarwatch-shlyuz-rukovodstvo-ru.md",
+   "source_type": "techdoc",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] RU twin of the PW-3 gateway manual — the RU specification and requirement poles.",
+   "twin_of": "docs/techdoc/f1-polarwatch-gateway-manual-en.md",
+   "render": {
+    "title": "# Руководство по шлюзу. Регистратор Полар Вотч ПВ-3",
+    "sections": [
+     "## 1. Назначение",
+     "## 3. Питание и резервирование",
+     "## 5. Требования к монтажу"
+    ],
+    "narratives": [
+     {
+      "text": "Регистратор Полар Вотч ПВ-3 — разделы по монтажу и шлюзу ниже.",
+      "mentions": [
+       [
+        "e-sp-022",
+        "Полар Вотч ПВ-3"
+       ]
+      ]
+     },
+     {
+      "text": "Монтаж — рефрижераторная установка Кальтвинд КВ-880С; рефрижераторная установка Криотек КТ-500; фидерная ведомость Полар Вотч ПВ-3.",
+      "mentions": [
+       [
+        "e-sp-022",
+        "Полар Вотч ПВ-3"
+       ],
+       [
+        "e-reefer-kv880s",
+        "Кальтвинд КВ-880С"
+       ],
+       [
+        "e-sp-017",
+        "Криотек КТ-500"
+       ]
+      ]
+     },
+     {
+      "text": "Раздел 5 — обязательства монтажной организации до ввода в эксплуатацию.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold is metatextual only — document/section organisation and cross-references; every grounded value in this document is generator-rendered from a declared fact."
+    }
+   }
+  },
+  {
+   "path": "docs/techdoc/f1-tundra-liniya-tekhkarta-ru.md",
+   "source_type": "techdoc",
+   "language": "ru",
+   "format": "text",
+   "owner": "generator",
+   "description": "[F1] RU-only Tundra Line equipment tech card — the RU counter-poles for FL-6 and the scope-disjoint KV-940 power-draw pair.",
+   "render": {
+    "title": "# Технологическая карта холодильного оборудования линии «Тундра»",
+    "sections": [
+     "## 1. Назначение карты",
+     "## 2. Машинное оборудование",
+     "## 4. Значения по условиям перевозки"
+    ],
+    "narratives": [
+     {
+      "text": "Настоящая технологическая карта сведена по разделам в том порядке, в каком они ведутся по линии «Тундра».",
+      "mentions": []
+     },
+     {
+      "text": "Раздел 2 — рефрижераторная установка Кальтвинд КВ-940; рефрижераторная установка Кальтвинд КВ-880С; испаритель Фростлинье ФЛ-6.",
+      "mentions": [
+       [
+        "e-sp-020",
+        "Кальтвинд КВ-940"
+       ],
+       [
+        "e-reefer-kv880s",
+        "Кальтвинд КВ-880С"
+       ],
+       [
+        "e-sp-024",
+        "Фростлинье ФЛ-6"
+       ]
+      ]
+     },
+     {
+      "text": "Раздел 2 и раздел 4 ведутся раздельно; ни один из них не пересказывается в терминах другого.",
+      "mentions": []
+     }
+    ],
+    "scaffold_sterility": {
+     "mode": "sterile",
+     "note": "Scaffold is metatextual only — document/section organisation and cross-references; every grounded value in this document is generator-rendered from a declared fact."
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "id": "f-f1-001",
+   "entity": "e-sp-035",
+   "attribute": "pulldown_time_max",
+   "value_raw": "6 h",
+   "value_norm": {
+    "mag": 6,
+    "unit": "h",
+    "si": 21600
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-fl2-reefer-integrity-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-002",
+   "entity": "e-sp-035",
+   "attribute": "pulldown_time_max",
+   "value_raw": "9 ч",
+   "value_norm": {
+    "mag": 9,
+    "unit": "h",
+    "si": 32400
+   },
+   "modality": "requirement",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-fl2-tselostnost-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-003",
+   "entity": "e-sp-035",
+   "attribute": "defrost_interval_max",
+   "value_raw": "8 h",
+   "value_norm": {
+    "mag": 8,
+    "unit": "h",
+    "si": 28800
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-fl2-reefer-integrity-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-004",
+   "entity": "e-sp-035",
+   "attribute": "defrost_interval_max",
+   "value_raw": "12 ч",
+   "value_norm": {
+    "mag": 12,
+    "unit": "h",
+    "si": 43200
+   },
+   "modality": "requirement",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-fl2-tselostnost-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-005",
+   "entity": "e-sp-035",
+   "attribute": "holdover_time_min",
+   "value_raw": "5 h",
+   "value_norm": {
+    "mag": 5,
+    "unit": "h",
+    "si": 18000
+   },
+   "modality": "principle",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-fl2-reefer-integrity-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-006",
+   "entity": "e-sp-035",
+   "attribute": "holdover_time_min",
+   "value_raw": "3 ч",
+   "value_norm": {
+    "mag": 3,
+    "unit": "h",
+    "si": 10800
+   },
+   "modality": "principle",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-fl2-tselostnost-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-007",
+   "entity": "e-sp-037",
+   "attribute": "pulldown_time_max",
+   "value_raw": "7 h",
+   "value_norm": {
+    "mag": 7,
+    "unit": "h",
+    "si": 25200
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-nordfrost-carriage-code-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-008",
+   "entity": "e-sp-037",
+   "attribute": "pulldown_time_max",
+   "value_raw": "11 ч",
+   "value_norm": {
+    "mag": 11,
+    "unit": "h",
+    "si": 39600
+   },
+   "modality": "requirement",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-009",
+   "entity": "e-sp-037",
+   "attribute": "condenser_pressure_max",
+   "value_raw": "24 bar",
+   "value_norm": {
+    "mag": 24,
+    "unit": "bar",
+    "si": 2400000
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-nordfrost-carriage-code-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-010",
+   "entity": "e-sp-037",
+   "attribute": "condenser_pressure_max",
+   "value_raw": "28 бар",
+   "value_norm": {
+    "mag": 28,
+    "unit": "bar",
+    "si": 2800000
+   },
+   "modality": "requirement",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-011",
+   "entity": "e-sp-037",
+   "attribute": "compressor_speed_max",
+   "value_raw": "3600 rpm",
+   "value_norm": {
+    "mag": 3600,
+    "unit": "rpm",
+    "si": 60.0
+   },
+   "modality": "principle",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-nordfrost-carriage-code-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-012",
+   "entity": "e-sp-037",
+   "attribute": "compressor_speed_max",
+   "value_raw": "4200 об/мин",
+   "value_norm": {
+    "mag": 4200,
+    "unit": "rpm",
+    "si": 70.0
+   },
+   "modality": "principle",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-013",
+   "entity": "e-sp-036",
+   "attribute": "holdover_time_min",
+   "value_raw": "6 h",
+   "value_norm": {
+    "mag": 6,
+    "unit": "h",
+    "si": 21600
+   },
+   "modality": "finding",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-skerry-survey-rules-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-014",
+   "entity": "e-sp-036",
+   "attribute": "holdover_time_min",
+   "value_raw": "4 ч",
+   "value_norm": {
+    "mag": 4,
+    "unit": "h",
+    "si": 14400
+   },
+   "modality": "finding",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-015",
+   "entity": "e-sp-036",
+   "attribute": "defrost_interval_max",
+   "value_raw": "9 h",
+   "value_norm": {
+    "mag": 9,
+    "unit": "h",
+    "si": 32400
+   },
+   "modality": "finding",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-skerry-survey-rules-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-016",
+   "entity": "e-sp-036",
+   "attribute": "defrost_interval_max",
+   "value_raw": "6 ч",
+   "value_norm": {
+    "mag": 6,
+    "unit": "h",
+    "si": 21600
+   },
+   "modality": "principle",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-017",
+   "entity": "e-sp-017",
+   "attribute": "pulldown_time_max",
+   "value_raw": "5 h",
+   "value_norm": {
+    "mag": 5,
+    "unit": "h",
+    "si": 18000
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-datasheet-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-018",
+   "entity": "e-sp-017",
+   "attribute": "pulldown_time_max",
+   "value_raw": "8 ч",
+   "value_norm": {
+    "mag": 8,
+    "unit": "h",
+    "si": 28800
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-pasport-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-019",
+   "entity": "e-sp-017",
+   "attribute": "power_draw",
+   "value_raw": "12.5 kW",
+   "value_norm": {
+    "mag": 12.5,
+    "unit": "kW",
+    "si": 12500.0
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-datasheet-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-020",
+   "entity": "e-sp-017",
+   "attribute": "power_draw",
+   "value_raw": "15,0 кВт",
+   "value_norm": {
+    "mag": 15.0,
+    "unit": "kW",
+    "si": 15000.0
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-pasport-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-021",
+   "entity": "e-sp-017",
+   "attribute": "compressor_speed_max",
+   "value_raw": "3200 rpm",
+   "value_norm": {
+    "mag": 3200,
+    "unit": "rpm",
+    "si": 53.333333333333336
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-datasheet-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-022",
+   "entity": "e-sp-017",
+   "attribute": "compressor_speed_max",
+   "value_raw": "3800 об/мин",
+   "value_norm": {
+    "mag": 3800,
+    "unit": "rpm",
+    "si": 63.333333333333336
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-pasport-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-023",
+   "entity": "e-sp-018",
+   "attribute": "power_draw",
+   "value_raw": "0.4 kW",
+   "value_norm": {
+    "mag": 0.4,
+    "unit": "kW",
+    "si": 400.0
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/techdoc/f1-havbryn-hb2-sensor-manual-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-024",
+   "entity": "e-sp-018",
+   "attribute": "power_draw",
+   "value_raw": "0,7 кВт",
+   "value_norm": {
+    "mag": 0.7,
+    "unit": "kW",
+    "si": 700.0
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-havbryn-hb2-rukovodstvo-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-025",
+   "entity": "e-sp-018",
+   "attribute": "holdover_time_min",
+   "value_raw": "72 h",
+   "value_norm": {
+    "mag": 72,
+    "unit": "h",
+    "si": 259200
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/techdoc/f1-havbryn-hb2-sensor-manual-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-026",
+   "entity": "e-sp-018",
+   "attribute": "holdover_time_min",
+   "value_raw": "48 ч",
+   "value_norm": {
+    "mag": 48,
+    "unit": "h",
+    "si": 172800
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-havbryn-hb2-rukovodstvo-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-027",
+   "entity": "e-sp-022",
+   "attribute": "power_draw",
+   "value_raw": "0.9 kW",
+   "value_norm": {
+    "mag": 0.9,
+    "unit": "kW",
+    "si": 900.0
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/techdoc/f1-polarwatch-gateway-manual-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-028",
+   "entity": "e-sp-022",
+   "attribute": "power_draw",
+   "value_raw": "1,4 кВт",
+   "value_norm": {
+    "mag": 1.4,
+    "unit": "kW",
+    "si": 1400.0
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-polarwatch-shlyuz-rukovodstvo-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-029",
+   "entity": "e-sp-022",
+   "attribute": "holdover_time_min",
+   "value_raw": "24 h",
+   "value_norm": {
+    "mag": 24,
+    "unit": "h",
+    "si": 86400
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/techdoc/f1-polarwatch-gateway-manual-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-030",
+   "entity": "e-sp-022",
+   "attribute": "holdover_time_min",
+   "value_raw": "36 ч",
+   "value_norm": {
+    "mag": 36,
+    "unit": "h",
+    "si": 129600
+   },
+   "modality": "requirement",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-polarwatch-shlyuz-rukovodstvo-ru.md"
+   ]
+  },
+  {
+   "id": "f-w060",
+   "entity": "e-reefer-kv880s",
+   "attribute": "pulldown_time_max",
+   "value_raw": "7 h",
+   "value_norm": {
+    "mag": 7,
+    "unit": "h",
+    "si": 25200
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/techdoc/kv880s-datasheet-en.md"
+   ]
+  },
+  {
+   "id": "f-w061",
+   "entity": "e-reefer-kv880s",
+   "attribute": "pulldown_time_max",
+   "value_raw": "10 ч",
+   "value_norm": {
+    "mag": 10,
+    "unit": "h",
+    "si": 36000
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/standard/imcc-7-tselostnost-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-031",
+   "entity": "e-sp-020",
+   "attribute": "pulldown_time_max",
+   "value_raw": "6 h",
+   "value_norm": {
+    "mag": 6,
+    "unit": "h",
+    "si": 21600
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-fl2-reefer-integrity-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-032",
+   "entity": "e-sp-020",
+   "attribute": "pulldown_time_max",
+   "value_raw": "9 h",
+   "value_norm": {
+    "mag": 9,
+    "unit": "h",
+    "si": 32400
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-nordfrost-carriage-code-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-033",
+   "entity": "e-sp-020",
+   "attribute": "condenser_pressure_max",
+   "value_raw": "22 bar",
+   "value_norm": {
+    "mag": 22,
+    "unit": "bar",
+    "si": 2200000
+   },
+   "modality": "principle",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-fl2-reefer-integrity-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-034",
+   "entity": "e-sp-020",
+   "attribute": "condenser_pressure_max",
+   "value_raw": "26 bar",
+   "value_norm": {
+    "mag": 26,
+    "unit": "bar",
+    "si": 2600000
+   },
+   "modality": "finding",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-skerry-survey-rules-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-035",
+   "entity": "e-sp-024",
+   "attribute": "defrost_interval_max",
+   "value_raw": "4 h",
+   "value_norm": {
+    "mag": 4,
+    "unit": "h",
+    "si": 14400
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-nordfrost-carriage-code-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-036",
+   "entity": "e-sp-024",
+   "attribute": "defrost_interval_max",
+   "value_raw": "7 h",
+   "value_norm": {
+    "mag": 7,
+    "unit": "h",
+    "si": 25200
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-skerry-survey-rules-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-037",
+   "entity": "e-sp-024",
+   "attribute": "power_draw",
+   "value_raw": "2,5 кВт",
+   "value_norm": {
+    "mag": 2.5,
+    "unit": "kW",
+    "si": 2500.0
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-pasport-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-038",
+   "entity": "e-sp-024",
+   "attribute": "power_draw",
+   "value_raw": "3,4 кВт",
+   "value_norm": {
+    "mag": 3.4,
+    "unit": "kW",
+    "si": 3400.0
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-tundra-liniya-tekhkarta-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-039",
+   "entity": "e-sp-024",
+   "attribute": "condenser_pressure_max",
+   "value_raw": "18 бар",
+   "value_norm": {
+    "mag": 18,
+    "unit": "bar",
+    "si": 1800000
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-pasport-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-040",
+   "entity": "e-sp-024",
+   "attribute": "condenser_pressure_max",
+   "value_raw": "23 бар",
+   "value_norm": {
+    "mag": 23,
+    "unit": "bar",
+    "si": 2300000
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-tundra-liniya-tekhkarta-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-041",
+   "entity": "e-reefer-kv880s",
+   "attribute": "holdover_time_min",
+   "value_raw": "4 ч",
+   "value_norm": {
+    "mag": 4,
+    "unit": "h",
+    "si": 14400
+   },
+   "modality": "requirement",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-fl2-tselostnost-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-042",
+   "entity": "e-reefer-kv880s",
+   "attribute": "holdover_time_min",
+   "value_raw": "7 ч",
+   "value_norm": {
+    "mag": 7,
+    "unit": "h",
+    "si": 25200
+   },
+   "modality": "requirement",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-043",
+   "entity": "e-reefer-kv880s",
+   "attribute": "defrost_interval_max",
+   "value_raw": "10 ч",
+   "value_norm": {
+    "mag": 10,
+    "unit": "h",
+    "si": 36000
+   },
+   "modality": "finding",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-044",
+   "entity": "e-reefer-kv880s",
+   "attribute": "defrost_interval_max",
+   "value_raw": "6 ч",
+   "value_norm": {
+    "mag": 6,
+    "unit": "h",
+    "si": 21600
+   },
+   "modality": "principle",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-fl2-tselostnost-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-045",
+   "entity": "e-sp-020",
+   "attribute": "compressor_speed_max",
+   "value_raw": "3400 об/мин",
+   "value_norm": {
+    "mag": 3400,
+    "unit": "rpm",
+    "si": 56.666666666666664
+   },
+   "modality": "principle",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-046",
+   "entity": "e-sp-020",
+   "attribute": "compressor_speed_max",
+   "value_raw": "4100 об/мин",
+   "value_norm": {
+    "mag": 4100,
+    "unit": "rpm",
+    "si": 68.33333333333333
+   },
+   "modality": "principle",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-047",
+   "entity": "e-sp-017",
+   "attribute": "condenser_pressure_max",
+   "value_raw": "20 bar",
+   "value_norm": {
+    "mag": 20,
+    "unit": "bar",
+    "si": 2000000
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-datasheet-en.md"
+   ],
+   "scope": {
+    "mode": "transit"
+   }
+  },
+  {
+   "id": "f-f1-048",
+   "entity": "e-sp-017",
+   "attribute": "condenser_pressure_max",
+   "value_raw": "26 bar",
+   "value_norm": {
+    "mag": 26,
+    "unit": "bar",
+    "si": 2600000
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-datasheet-en.md"
+   ],
+   "scope": {
+    "mode": "defrost"
+   }
+  },
+  {
+   "id": "f-f1-049",
+   "entity": "e-sp-020",
+   "attribute": "power_draw",
+   "value_raw": "18,0 кВт",
+   "value_norm": {
+    "mag": 18.0,
+    "unit": "kW",
+    "si": 18000.0
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-tundra-liniya-tekhkarta-ru.md"
+   ],
+   "scope": {
+    "leg": "ocean"
+   }
+  },
+  {
+   "id": "f-f1-050",
+   "entity": "e-sp-020",
+   "attribute": "power_draw",
+   "value_raw": "21,0 кВт",
+   "value_norm": {
+    "mag": 21.0,
+    "unit": "kW",
+    "si": 21000.0
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-tundra-liniya-tekhkarta-ru.md"
+   ],
+   "scope": {
+    "cargo": "frozen"
+   }
+  },
+  {
+   "id": "f-f1-051",
+   "entity": "e-reefer-kv880s",
+   "attribute": "power_draw",
+   "value_raw": "13.5 kW",
+   "value_norm": {
+    "mag": 13.5,
+    "unit": "kW",
+    "si": 13500.0
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/techdoc/kv880-datasheet-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-052",
+   "entity": "e-reefer-kv880s",
+   "attribute": "power_draw",
+   "value_raw": "13,5 кВт",
+   "value_norm": {
+    "mag": 13.5,
+    "unit": "kW",
+    "si": 13500.0
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/kv880-pasport-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-053",
+   "entity": "e-sp-017",
+   "attribute": "holdover_time_min",
+   "value_raw": "18 h",
+   "value_norm": {
+    "mag": 18,
+    "unit": "h",
+    "si": 64800
+   },
+   "modality": "specification",
+   "language": "en",
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-datasheet-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-054",
+   "entity": "e-sp-017",
+   "attribute": "holdover_time_min",
+   "value_raw": "18 ч",
+   "value_norm": {
+    "mag": 18,
+    "unit": "h",
+    "si": 64800
+   },
+   "modality": "specification",
+   "language": "ru",
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-pasport-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-055",
+   "entity": "e-sp-035",
+   "attribute": "condenser_pressure_max",
+   "value_raw": "25 bar",
+   "value_norm": {
+    "mag": 25,
+    "unit": "bar",
+    "si": 2500000
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-fl2-reefer-integrity-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-056",
+   "entity": "e-sp-035",
+   "attribute": "condenser_pressure_max",
+   "value_raw": "25 бар",
+   "value_norm": {
+    "mag": 25,
+    "unit": "bar",
+    "si": 2500000
+   },
+   "modality": "requirement",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-fl2-tselostnost-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-057",
+   "entity": "e-sp-036",
+   "attribute": "pulldown_time_max",
+   "value_raw": "8 h",
+   "value_norm": {
+    "mag": 8,
+    "unit": "h",
+    "si": 28800
+   },
+   "modality": "finding",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-skerry-survey-rules-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-058",
+   "entity": "e-sp-036",
+   "attribute": "pulldown_time_max",
+   "value_raw": "8 ч",
+   "value_norm": {
+    "mag": 8,
+    "unit": "h",
+    "si": 28800
+   },
+   "modality": "finding",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md"
+   ]
+  },
+  {
+   "id": "f-f1-059",
+   "entity": "e-sp-037",
+   "attribute": "holdover_time_min",
+   "value_raw": "5 h",
+   "value_norm": {
+    "mag": 5,
+    "unit": "h",
+    "si": 18000
+   },
+   "modality": "requirement",
+   "language": "en",
+   "docs": [
+    "docs/standard/f1-nordfrost-carriage-code-en.md"
+   ]
+  },
+  {
+   "id": "f-f1-060",
+   "entity": "e-sp-037",
+   "attribute": "holdover_time_min",
+   "value_raw": "5 ч",
+   "value_norm": {
+    "mag": 5,
+    "unit": "h",
+    "si": 18000
+   },
+   "modality": "requirement",
+   "language": "ru",
+   "docs": [
+    "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+   ]
+  }
+ ],
+ "anomalies": [
+  {
+   "id": "an-f1-001",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction: FL-2 (EN) requires a 6 h pull-down for itself, the RU twin requires 9 ч. Same requirement plane, same duty, incompatible limits.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-001",
+    "f-f1-002"
+   ],
+   "docs": [
+    "docs/standard/f1-fl2-reefer-integrity-en.md",
+    "docs/standard/f1-fl2-tselostnost-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-002",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction: the FL-2 defrost interval is 8 h in the EN standard and 12 ч in its RU twin.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-003",
+    "f-f1-004"
+   ],
+   "docs": [
+    "docs/standard/f1-fl2-reefer-integrity-en.md",
+    "docs/standard/f1-fl2-tselostnost-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-003",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction on the principle plane: FL-2 (EN) states a 5 h holdover as general practice, the RU twin states 3 ч.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-005",
+    "f-f1-006"
+   ],
+   "docs": [
+    "docs/standard/f1-fl2-reefer-integrity-en.md",
+    "docs/standard/f1-fl2-tselostnost-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-004",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction: the Nordfrost Carriage Code requires a 7 h pull-down in EN and 11 ч in the RU twin.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-007",
+    "f-f1-008"
+   ],
+   "docs": [
+    "docs/standard/f1-nordfrost-carriage-code-en.md",
+    "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-005",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction: the Nordfrost condenser-pressure ceiling is 24 bar in EN and 28 бар in the RU twin.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-009",
+    "f-f1-010"
+   ],
+   "docs": [
+    "docs/standard/f1-nordfrost-carriage-code-en.md",
+    "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-006",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction on the principle plane: the Nordfrost code puts the compressor-speed ceiling at 3600 rpm in EN and 4200 об/мин in the RU twin.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-011",
+    "f-f1-012"
+   ],
+   "docs": [
+    "docs/standard/f1-nordfrost-carriage-code-en.md",
+    "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-007",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction between two survey findings: the EN Skerry annex reports a 6 h holdover, the RU twin annex reports 4 ч.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-013",
+    "f-f1-014"
+   ],
+   "docs": [
+    "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md",
+    "docs/standard/f1-skerry-survey-rules-en.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-008",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction, finding × principle: the EN Skerry annex finds a 9 h defrost interval where the RU twin states 6 ч as the accepted rule.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-015",
+    "f-f1-016"
+   ],
+   "docs": [
+    "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md",
+    "docs/standard/f1-skerry-survey-rules-en.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-009",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction: the KT-500 datasheet specifies a 5 h pull-down, the RU passport specifies 8 ч.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-017",
+    "f-f1-018"
+   ],
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-datasheet-en.md",
+    "docs/techdoc/f1-kryotek-kt500-pasport-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-010",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction: the KT-500 datasheet specifies 12.5 kW, the RU passport specifies 15,0 кВт.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-019",
+    "f-f1-020"
+   ],
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-datasheet-en.md",
+    "docs/techdoc/f1-kryotek-kt500-pasport-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-011",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction: the KT-500 compressor-speed ceiling is 3200 rpm on the EN datasheet and 3800 об/мин in the RU passport.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-021",
+    "f-f1-022"
+   ],
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-datasheet-en.md",
+    "docs/techdoc/f1-kryotek-kt500-pasport-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-012",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction: the HB-2 sensor manual specifies 0.4 kW, the RU manual specifies 0,7 кВт.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-023",
+    "f-f1-024"
+   ],
+   "docs": [
+    "docs/techdoc/f1-havbryn-hb2-rukovodstvo-ru.md",
+    "docs/techdoc/f1-havbryn-hb2-sensor-manual-en.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-013",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction: the HB-2 backup holdover is 72 h in the EN manual and 48 ч in the RU manual.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-025",
+    "f-f1-026"
+   ],
+   "docs": [
+    "docs/techdoc/f1-havbryn-hb2-rukovodstvo-ru.md",
+    "docs/techdoc/f1-havbryn-hb2-sensor-manual-en.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-014",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction: the PW-3 gateway manual specifies 0.9 kW, the RU manual specifies 1,4 кВт.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-027",
+    "f-f1-028"
+   ],
+   "docs": [
+    "docs/techdoc/f1-polarwatch-gateway-manual-en.md",
+    "docs/techdoc/f1-polarwatch-shlyuz-rukovodstvo-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-015",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction on the requirement plane: the PW-3 installation chapter requires a 24 h backup holdover in EN and 36 ч in the RU twin.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-f1-029",
+    "f-f1-030"
+   ],
+   "docs": [
+    "docs/techdoc/f1-polarwatch-gateway-manual-en.md",
+    "docs/techdoc/f1-polarwatch-shlyuz-rukovodstvo-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-w002",
+   "kind": "contradiction",
+   "note": "Cross-language hard contradiction (absorbed pilot row): the EN KV-880S datasheet specifies 7 h pull-down, the RU IMCC-7 standard specifies 10 ч.",
+   "expected_tension": "hard",
+   "cross_language": true,
+   "fact_ids": [
+    "f-w060",
+    "f-w061"
+   ],
+   "docs": [
+    "docs/standard/imcc-7-tselostnost-ru.md",
+    "docs/techdoc/kv880s-datasheet-en.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-016",
+   "kind": "contradiction",
+   "note": "Same-language hard contradiction: two EN standards require different pull-down ceilings for the same KV-940 unit (FL-2 6 h vs the Nordfrost code 9 h).",
+   "expected_tension": "hard",
+   "cross_language": false,
+   "fact_ids": [
+    "f-f1-031",
+    "f-f1-032"
+   ],
+   "docs": [
+    "docs/standard/f1-fl2-reefer-integrity-en.md",
+    "docs/standard/f1-nordfrost-carriage-code-en.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-017",
+   "kind": "contradiction",
+   "note": "Same-language hard contradiction, principle × finding: FL-2 states 22 bar as the accepted KV-940 condenser ceiling, the Skerry survey annex found 26 bar.",
+   "expected_tension": "hard",
+   "cross_language": false,
+   "fact_ids": [
+    "f-f1-033",
+    "f-f1-034"
+   ],
+   "docs": [
+    "docs/standard/f1-fl2-reefer-integrity-en.md",
+    "docs/standard/f1-skerry-survey-rules-en.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-018",
+   "kind": "contradiction",
+   "note": "Same-language hard contradiction: the Nordfrost code requires a 4 h FL-6 defrost interval, the Skerry rules require 7 h.",
+   "expected_tension": "hard",
+   "cross_language": false,
+   "fact_ids": [
+    "f-f1-035",
+    "f-f1-036"
+   ],
+   "docs": [
+    "docs/standard/f1-nordfrost-carriage-code-en.md",
+    "docs/standard/f1-skerry-survey-rules-en.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-019",
+   "kind": "contradiction",
+   "note": "Same-language hard contradiction (RU): the KT-500 passport specifies 2,5 кВт for the fitted FL-6 evaporator, the Tundra line tech card specifies 3,4 кВт.",
+   "expected_tension": "hard",
+   "cross_language": false,
+   "fact_ids": [
+    "f-f1-037",
+    "f-f1-038"
+   ],
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-pasport-ru.md",
+    "docs/techdoc/f1-tundra-liniya-tekhkarta-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-020",
+   "kind": "contradiction",
+   "note": "Same-language hard contradiction (RU): the KT-500 passport specifies an 18 бар condenser ceiling for the FL-6, the Tundra line tech card specifies 23 бар.",
+   "expected_tension": "hard",
+   "cross_language": false,
+   "fact_ids": [
+    "f-f1-039",
+    "f-f1-040"
+   ],
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-pasport-ru.md",
+    "docs/techdoc/f1-tundra-liniya-tekhkarta-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-021",
+   "kind": "contradiction",
+   "note": "Same-language hard contradiction (RU): the FL-2 standard requires a 4 ч KV-880S holdover, the Nordfrost code requires 7 ч.",
+   "expected_tension": "hard",
+   "cross_language": false,
+   "fact_ids": [
+    "f-f1-041",
+    "f-f1-042"
+   ],
+   "docs": [
+    "docs/standard/f1-fl2-tselostnost-ru.md",
+    "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-022",
+   "kind": "contradiction",
+   "note": "Same-language hard contradiction (RU), finding × principle: the Skerry annex found a 10 ч KV-880S defrost interval where FL-2 states 6 ч as the rule.",
+   "expected_tension": "hard",
+   "cross_language": false,
+   "fact_ids": [
+    "f-f1-043",
+    "f-f1-044"
+   ],
+   "docs": [
+    "docs/standard/f1-fl2-tselostnost-ru.md",
+    "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-023",
+   "kind": "contradiction",
+   "note": "Same-language hard contradiction (RU) on the principle plane: the Nordfrost code puts the KV-940 compressor ceiling at 3400 об/мин, the Skerry rules at 4100 об/мин.",
+   "expected_tension": "hard",
+   "cross_language": false,
+   "fact_ids": [
+    "f-f1-045",
+    "f-f1-046"
+   ],
+   "docs": [
+    "docs/standard/f1-nordfrost-kodeks-perevozki-ru.md",
+    "docs/standard/f1-skerry-pravila-osvidetelstvovaniya-ru.md"
+   ],
+   "scope_compatible": true,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-024",
+   "kind": "contradiction",
+   "note": "Contradiction-kind row typed scope_mismatch (A-1, tension_types_covered=6): two KT-500 condenser-pressure specifications that share the scope key 'mode' with DIFFERENT values (transit vs defrost) — incompatible scopes, so the scope gate fires before the modality matrix and the pair must mint scope_mismatch, never 'hard'.",
+   "expected_tension": "scope_mismatch",
+   "cross_language": false,
+   "fact_ids": [
+    "f-f1-047",
+    "f-f1-048"
+   ],
+   "docs": [
+    "docs/techdoc/f1-kryotek-kt500-datasheet-en.md"
+   ],
+   "scope_compatible": false,
+   "bounds_exceeded": false
+  },
+  {
+   "id": "an-f1-025",
+   "kind": "contradiction",
+   "note": "Contradiction-kind row typed scope_mismatch (A-1, second form): two KV-940 power-draw specifications whose scopes are BOTH non-empty and have DISJOINT keys (leg vs cargo) — 'incomparable' under scope_compatibility, which is also scope_mismatch.",
+   "expected_tension": "scope_mismatch",
+   "cross_language": false,
+   "fact_ids": [
+    "f-f1-049",
+    "f-f1-050"
+   ],
+   "docs": [
+    "docs/techdoc/f1-tundra-liniya-tekhkarta-ru.md"
+   ],
+   "scope_compatible": false,
+   "bounds_exceeded": false
+  }
+ ]
+}

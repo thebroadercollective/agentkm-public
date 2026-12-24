@@ -1,0 +1,7 @@
+# Kaltvind KV-880 Reefer Unit — Technical Datasheet
+
+The Kaltvind KV-880 is a container-mounted reefer unit built for maritime cold-chain service.
+
+## Overview
+
+## Thermal Performance
